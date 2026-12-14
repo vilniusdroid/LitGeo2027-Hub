@@ -15,18 +15,19 @@
 
 <div class="topbar">
   <div class="topbar-info">
-    <span class="hl">LitGeo 2027 Hub</span>
-    <span class="sep">·</span>
-    <span>2026 Gruod. 14 d. → I etapas: Kovo vid. → Šalies etapas ir iGeo Jelgavoje</span>
-    <span class="sep">·</span>
-    <span class="hl" id="offlineBadge">Offline PWA paruošta</span>
+    <span class="hl topbar-brand">LitGeo<span class="lbl-desktop"> 2027 Hub</span></span>
+    <span class="sep lbl-desktop">·</span>
+    <span class="lbl-desktop">2026 Gruod. 14 d. → I etapas: Kovo vid. → Šalies etapas ir iGeo Jelgavoje</span>
+    <span class="sep lbl-desktop">·</span>
+    <span class="hl lbl-desktop" id="offlineBadge">Offline PWA paruošta</span>
   </div>
   <div class="topbar-actions">
-    <button class="tb-btn tb-btn-offline" id="btnCacheOffline" title="Atsisiųsti visus duomenis ir visas objektų nuotraukas į Service Worker talpyklą darbui be interneto">📥 Atsisiųsti viską offline</button>
-    <button class="tb-btn" id="btnExportBackup" title="Atsisiųsti visą pažangą JSON failu">⬇ Eksportuoti JSON</button>
-    <button class="tb-btn" id="btnImportBackup" title="Įkelti išsaugotą pažangos kopiją">⬆ Importuoti JSON</button>
+    <button class="tb-btn tb-btn-offline" id="btnCacheOffline" title="Atsisiųsti visus duomenis ir visas objektų nuotraukas į Service Worker talpyklą darbui be interneto">📥<span class="lbl-desktop"> Atsisiųsti viską offline</span><span class="lbl-mobile-only"> Offline</span></button>
+    <button class="tb-btn tb-btn-icon" id="btnExportBackup" title="Atsisiųsti visą pažangą JSON failu" aria-label="Eksportuoti JSON">⬇<span class="lbl-desktop"> Eksportuoti JSON</span></button>
+    <button class="tb-btn tb-btn-icon" id="btnImportBackup" title="Įkelti išsaugotą pažangos kopiją" aria-label="Importuoti JSON">⬆<span class="lbl-desktop"> Importuoti JSON</span></button>
     <input type="file" id="importFileInput" accept="application/json,.json" hidden>
-    <button class="tb-btn" id="btnThemeToggle" title="Šviesi / Tamsi tema">🌙 Tema</button>
+    <button class="tb-btn tb-btn-icon" id="btnThemeToggle" title="Šviesi / Tamsi tema" aria-label="Keisti temą">🌙 Tema</button>
+    <button class="tb-btn tb-btn-prog" id="btnMobileProgress" aria-expanded="false" aria-controls="progressStrip">Progresas ▾</button>
   </div>
 </div>
 
@@ -40,7 +41,7 @@
   </div>
 </header>
 
-<div class="progress-strip">
+<div class="progress-strip" id="progressStrip">
   <div class="prog-item">
     <span class="prog-label">Planas (16)</span>
     <div class="prog-track"><div class="prog-fill" id="pPlanFill" style="background:var(--red)"></div></div>
@@ -267,6 +268,30 @@
 
   </main>
 </div>
+
+<!-- ═══ MOBILE-ONLY FIXED BOTTOM NAVIGATION BAR (<= 640px) ═══ -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobilioji navigacija">
+  <button class="bottom-nav-item active" data-tab="plan" type="button">
+    <span class="bn-ico">📅</span>
+    <span class="bn-lbl">Planas</span>
+  </button>
+  <button class="bottom-nav-item" data-tab="objects" type="button">
+    <span class="bn-ico">🌍</span>
+    <span class="bn-lbl">Objektai</span>
+  </button>
+  <button class="bottom-nav-item" data-tab="capitals" type="button">
+    <span class="bn-ico">🗺️</span>
+    <span class="bn-lbl">Sostinės</span>
+  </button>
+  <button class="bottom-nav-item" data-tab="exams" type="button">
+    <span class="bn-ico">📝</span>
+    <span class="bn-lbl">Egzaminai</span>
+  </button>
+  <button class="bottom-nav-item" data-tab="reference" type="button">
+    <span class="bn-ico">📚</span>
+    <span class="bn-lbl">Žinynas</span>
+  </button>
+</nav>
 
 <!-- ═══ UNIVERSAL MODAL (POP-UP KONSPEKTAS / OBJEKTO PERŽIŪRA / REDAGAVIMAS) ═══ -->
 <div class="modal-overlay" id="modalOverlay">

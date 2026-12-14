@@ -3,7 +3,7 @@
   'use strict';
 
   const STORAGE_KEY = 'litgeo_2027_hub_v1';
-  const SW_CACHE_NAME = 'litgeo-2027-hub-v3';
+  const SW_CACHE_NAME = 'litgeo-2027-hub-v4';
   const DAY_MS = 86400000;
 
   const app = {
@@ -35,6 +35,9 @@
       scale: 1,
       tx: 0,
       ty: 0,
+      renderedScale: 1,
+      renderedTx: 0,
+      renderedTy: 0,
       dragging: false,
       dragMoved: false,
       lastX: 0,
@@ -46,6 +49,8 @@
       totalKm: 0,
       greatHits: 0,
     },
+    _encObserver: null,
+    _mapBaseCache: null,
 
     // Tab 3 Trainer state
     trKey: null,
@@ -168,13 +173,29 @@
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
     const btn = document.getElementById('btnThemeToggle');
-    if (btn) btn.textContent = theme === 'dark' ? '☀️ Šviesi' : '🌙 Tamsi';
+    if (btn) {
+      btn.innerHTML = theme === 'dark'
+        ? '☀️<span class="lbl-desktop"> Šviesi</span>'
+        : '🌙<span class="lbl-desktop"> Tamsi</span>';
+    }
+    app._mapBaseCache = null;
     if (app.objMode === 'map') drawWorldMap();
   }
 
   function initHeaderControls() {
     const savedTheme = app.state.theme || 'light';
     applyTheme(savedTheme);
+
+    const progBtn = document.getElementById('btnMobileProgress');
+    const progStrip = document.getElementById('progressStrip');
+    if (progBtn && progStrip) {
+      progBtn.addEventListener('click', () => {
+        const open = progStrip.classList.toggle('mobile-open');
+        progBtn.classList.toggle('is-open', open);
+        progBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        progBtn.textContent = open ? 'Progresas ▴' : 'Progresas ▾';
+      });
+    }
 
     document.getElementById('btnThemeToggle').addEventListener('click', () => {
       const next = (app.state.theme || 'light') === 'light' ? 'dark' : 'light';
@@ -312,14 +333,14 @@
         if (totalImgs > 0 && cachedImgs >= totalImgs) {
           btn.classList.add('is-done');
           btn.classList.remove('is-caching');
-          btn.textContent = `✅ Offline paruošta (${cachedImgs}/${totalImgs})`;
+          btn.innerHTML = `✅<span class="lbl-desktop"> Offline paruošta</span> (${cachedImgs}/${totalImgs})`;
           if (badge) badge.textContent = `✈️ 100% Offline (${cachedImgs} nuotr.)`;
         } else if (cachedImgs > 0) {
           btn.classList.remove('is-done', 'is-caching');
-          btn.textContent = `📥 Atsisiųsti viską offline (${cachedImgs}/${totalImgs})`;
+          btn.innerHTML = `📥<span class="lbl-desktop"> Atsisiųsti viską offline</span> (${cachedImgs}/${totalImgs})`;
         } else {
           btn.classList.remove('is-done', 'is-caching');
-          btn.textContent = '📥 Atsisiųsti viską offline';
+          btn.innerHTML = '📥<span class="lbl-desktop"> Atsisiųsti viską offline</span><span class="lbl-mobile-only"> Offline</span>';
         }
       } catch (e) {
         // Ignore status check failures on restricted contexts
@@ -409,17 +430,17 @@
         btn.classList.remove('is-caching');
         if (failed === 0) {
           btn.classList.add('is-done');
-          btn.textContent = `✅ Offline paruošta (${done}/${total})`;
+          btn.innerHTML = `✅<span class="lbl-desktop"> Offline paruošta</span> (${done}/${total})`;
           if (badge) badge.textContent = `✈️ 100% Offline (${done} nuotr.)`;
           toast(`Visi duomenys ir ${done}/${total} nuotraukų išsaugoti darbui be interneto!`);
         } else {
-          btn.textContent = `⚠️ ${done}/${total} (spausk tęsti)`;
+          btn.innerHTML = `⚠️ ${done}/${total}<span class="lbl-desktop"> (spausk tęsti)</span>`;
           if (badge) badge.textContent = `Talpykloje: ${done}/${total} nuotr.`;
           toast(`Išsaugota ${done}/${total} nuotraukų (${failed} nepavyko — spausk dar kartą tęsti).`);
         }
       } catch (err) {
         btn.classList.remove('is-caching');
-        btn.textContent = '📥 Atsisiųsti viską offline';
+        btn.innerHTML = '📥<span class="lbl-desktop"> Atsisiųsti viską offline</span><span class="lbl-mobile-only"> Offline</span>';
         toast('Nepavyko atsisiųsti visų failų — patikrink interneto ryšį.');
       } finally {
         isCachingOffline = false;
@@ -447,11 +468,12 @@
   /* ── NAVIGATION & PROGRESS ── */
   function showTab(tabId) {
     document.querySelectorAll('.sect').forEach(s => s.classList.remove('active'));
-    document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+    document.querySelectorAll('.nav-item, .bottom-nav-item').forEach(n => n.classList.remove('active'));
     const sect = document.getElementById('tab-' + tabId);
     if (sect) sect.classList.add('active');
-    const nav = document.querySelector(`.nav-item[data-tab="${tabId}"]`);
-    if (nav) nav.classList.add('active');
+    document.querySelectorAll(`.nav-item[data-tab="${tabId}"], .bottom-nav-item[data-tab="${tabId}"]`).forEach(n => {
+      n.classList.add('active');
+    });
     if (tabId === 'objects' && app.objMode === 'map') {
       requestAnimationFrame(() => drawWorldMap());
     }
@@ -749,6 +771,10 @@
 
   function renderObjectsWorkspace() {
     clearInterval(app.srsTimerId);
+    if (app._encObserver && app.objMode !== 'encyclopedia') {
+      app._encObserver.disconnect();
+      app._encObserver = null;
+    }
     const filtered = getFilteredObjects();
     updateSRSStats(filtered);
 
@@ -807,7 +833,7 @@
         ${
           !isClues
             ? `<div class="srs-img-wrap">
-                 <img src="${esc(imgSrc)}" alt="Olimpiadinis objektas" onerror="this.src='./images/objects/placeholder.svg'">
+                 <img src="${esc(imgSrc)}" alt="Olimpiadinis objektas" decoding="async" onerror="this.src='./images/objects/placeholder.svg'">
                </div>`
             : `<div class="srs-clue-stage">
                  <div style="font-family:'DM Mono',monospace;font-size:11px;color:var(--teal);text-transform:uppercase;margin-bottom:8px">
@@ -827,7 +853,7 @@
                    <button class="btn btn-dark" id="btnRevealSrs" style="padding:11px 26px;font-size:14.5px">👁️ Rodyti atsakymą (Space)</button>
                  </div>`
               : `<div class="srs-answer" style="border-top:none;padding-top:0;margin-top:0">
-                   ${isClues ? `<div class="srs-img-wrap" style="border-radius:10px;margin-bottom:14px;max-height:280px"><img src="${esc(imgSrc)}" alt="${esc(o.name)}" onerror="this.src='./images/objects/placeholder.svg'"></div>` : ''}
+                   ${isClues ? `<div class="srs-img-wrap" style="border-radius:10px;margin-bottom:14px;max-height:280px"><img src="${esc(imgSrc)}" alt="${esc(o.name)}" loading="lazy" decoding="async" onerror="this.src='./images/objects/placeholder.svg'"></div>` : ''}
                    <div class="srs-ans-title">${esc(o.name)}</div>
                    <div class="srs-ans-meta">📍 ${esc(o.country)} · ${esc(o.continent)} ${o.lat != null ? `· (${o.lat}°, ${o.lng}°)` : ''}</div>
                    ${!isClues && o.clue ? `<div class="alert a-teal" style="margin-bottom:10px"><strong>Užuomina:</strong> ${esc(o.clue)}</div>` : ''}
@@ -1006,15 +1032,80 @@
     ctx.stroke();
   }
 
+  function clampMapTransform(w, h) {
+    const ms = app.mapState;
+    ms.scale = Math.max(1, Math.min(10, ms.scale));
+    if (ms.scale <= 1.001) {
+      ms.scale = 1;
+      ms.tx = 0;
+      ms.ty = 0;
+      return;
+    }
+    const minTx = w - w * ms.scale;
+    const minTy = h - h * ms.scale;
+    ms.tx = Math.max(minTx, Math.min(0, ms.tx));
+    ms.ty = Math.max(minTy, Math.min(0, ms.ty));
+  }
+
+  function getCachedBaseMap(w, h, dpr) {
+    const theme = document.documentElement.getAttribute('data-theme') || 'light';
+    const c = app._mapBaseCache;
+    if (c && c.w === w && c.h === h && c.dpr === dpr && c.theme === theme) {
+      return c.canvas;
+    }
+    // Render high-res base layer once per viewport/theme (used for fast 1x redraws)
+    const off = document.createElement('canvas');
+    off.width = Math.round(w * dpr);
+    off.height = Math.round(h * dpr);
+    const octx = off.getContext('2d');
+    octx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const styles = getComputedStyle(document.documentElement);
+    octx.fillStyle = styles.getPropertyValue('--map-ocean').trim() || '#dce8ed';
+    octx.fillRect(0, 0, w, h);
+
+    // Subtle graticule (equator + tropics + prime meridian)
+    octx.strokeStyle = 'rgba(128,128,128,0.18)';
+    octx.lineWidth = 0.7;
+    [0, 23.44, -23.44, 66.56, -66.56].forEach(lat => {
+      const [, y] = project(lat, 0, w, h);
+      octx.beginPath();
+      octx.moveTo(0, y);
+      octx.lineTo(w, y);
+      octx.stroke();
+    });
+    const [mx] = project(0, 0, w, h);
+    octx.beginPath();
+    octx.moveTo(mx, 0);
+    octx.lineTo(mx, h);
+    octx.stroke();
+
+    const savedScale = app.mapState.scale;
+    app.mapState.scale = 1;
+    drawGeoPolygons(octx, w, h);
+    app.mapState.scale = savedScale;
+
+    app._mapBaseCache = { canvas: off, w, h, dpr, theme };
+    return off;
+  }
+
   function drawWorldMap() {
     const canvas = document.getElementById('worldMapCanvas');
+    const stage = document.getElementById('worldMapStage');
     if (!canvas) return;
-    const rect = canvas.parentElement.getBoundingClientRect();
-    const w = Math.max(300, rect.width);
-    const h = Math.max(260, rect.height);
-    const dpr = window.devicePixelRatio || 1;
-    canvas.width = w * dpr;
-    canvas.height = h * dpr;
+    const wrap = canvas.closest('.map-canvas-wrap') || canvas.parentElement;
+    const rect = wrap.getBoundingClientRect();
+    const w = Math.max(300, Math.round(rect.width));
+    const h = Math.max(240, Math.round(rect.height));
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+
+    clampMapTransform(w, h);
+    const ms = app.mapState;
+
+    if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+    }
 
     const ctx = canvas.getContext('2d');
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -1023,31 +1114,39 @@
     ctx.fillStyle = styles.getPropertyValue('--map-ocean').trim() || '#dce8ed';
     ctx.fillRect(0, 0, w, h);
 
-    ctx.save();
-    ctx.translate(app.mapState.tx, app.mapState.ty);
-    ctx.scale(app.mapState.scale, app.mapState.scale);
+    if (ms.scale === 1 && ms.tx === 0 && ms.ty === 0) {
+      // Blazing fast blit from cached offscreen base map
+      const base = getCachedBaseMap(w, h, dpr);
+      ctx.drawImage(base, 0, 0, w, h);
+    } else {
+      ctx.save();
+      ctx.translate(ms.tx, ms.ty);
+      ctx.scale(ms.scale, ms.scale);
 
-    // Subtle graticule (equator + tropics + prime meridian)
-    ctx.strokeStyle = 'rgba(128,128,128,0.18)';
-    ctx.lineWidth = 0.7 / app.mapState.scale;
-    [0, 23.44, -23.44, 66.56, -66.56].forEach(lat => {
-      const [, y] = project(lat, 0, w, h);
+      ctx.strokeStyle = 'rgba(128,128,128,0.18)';
+      ctx.lineWidth = 0.7 / ms.scale;
+      [0, 23.44, -23.44, 66.56, -66.56].forEach(lat => {
+        const [, y] = project(lat, 0, w, h);
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(w, y);
+        ctx.stroke();
+      });
+      const [mx] = project(0, 0, w, h);
       ctx.beginPath();
-      ctx.moveTo(0, y);
-      ctx.lineTo(w, y);
+      ctx.moveTo(mx, 0);
+      ctx.lineTo(mx, h);
       ctx.stroke();
-    });
-    const [mx] = project(0, 0, w, h);
-    ctx.beginPath();
-    ctx.moveTo(mx, 0);
-    ctx.lineTo(mx, h);
-    ctx.stroke();
 
-    drawGeoPolygons(ctx, w, h);
+      drawGeoPolygons(ctx, w, h);
+      ctx.restore();
+    }
 
-    // Draw guess + true pin + connecting line
-    const ms = app.mapState;
+    // Draw guess + true pin + connecting line at crisp vector sharpness
     if (ms.guess && ms.target) {
+      ctx.save();
+      ctx.translate(ms.tx, ms.ty);
+      ctx.scale(ms.scale, ms.scale);
       const [gx, gy] = project(ms.guess.lat, ms.guess.lng, w, h);
       const [tx, ty] = project(ms.target.lat, ms.target.lng, w, h);
 
@@ -1077,8 +1176,23 @@
       ctx.lineWidth = 2 / ms.scale;
       ctx.strokeStyle = '#fff';
       ctx.stroke();
+      ctx.restore();
     }
-    ctx.restore();
+
+    ms.renderedScale = ms.scale;
+    ms.renderedTx = ms.tx;
+    ms.renderedTy = ms.ty;
+    if (stage) stage.style.transform = '';
+  }
+
+  function applyLiveMapTransform() {
+    const stage = document.getElementById('worldMapStage');
+    if (!stage) return;
+    const ms = app.mapState;
+    const relScale = ms.scale / (ms.renderedScale || 1);
+    const relTx = ms.tx - (ms.renderedTx || 0) * relScale;
+    const relTy = ms.ty - (ms.renderedTy || 0) * relScale;
+    stage.style.transform = `translate3d(${relTx.toFixed(2)}px, ${relTy.toFixed(2)}px, 0) scale(${relScale.toFixed(4)})`;
   }
 
   function pickNextMapTarget(filtered) {
@@ -1105,7 +1219,7 @@
     const t = ms.target;
     const avgKm = ms.rounds ? Math.round(ms.totalKm / ms.rounds) : 0;
 
-    let resHtml = `<span style="color:var(--mid);font-size:13px">Spustelėk arba bakstelėk tikslią vietą tuščiame pasaulio žemėlapyje (galima priartinti ir slinkti).</span>`;
+    let resHtml = `<span style="color:var(--mid);font-size:12.5px">Bakstelėk tikslią vietą žemėlapyje (2 pirštais priartink, 1 — slink).</span>`;
     if (ms.guess) {
       const d = ms.guess.distKm;
       const verdict =
@@ -1115,11 +1229,11 @@
             ? `<strong style="color:var(--amber)">🟡 Gerai (${d} km)</strong>`
             : `<strong style="color:var(--red)">🔴 Per toli (${d} km)</strong>`;
       resHtml = `
-        <div>
+        <div style="flex:1;min-width:180px">
           ${verdict} · <strong>${esc(t.name)}</strong> (${esc(t.country)}, ${t.lat}°, ${t.lng}°)
           <div style="font-size:12px;color:var(--mid);margin-top:2px">${esc((t.facts && t.facts[0]) || '')}</div>
         </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
           <button class="btn btn-sm" onclick="app.openObjectDetailModal('${t.id}')">ℹ️ Faktai</button>
           <button class="btn btn-dark btn-sm" id="btnNextMapTarget">Kitas objektas →</button>
         </div>`;
@@ -1128,15 +1242,15 @@
     ws.innerHTML = `
       <div class="map-shell">
         <div class="map-prompt">
-          <div style="flex:1;min-width:240px">
-            <div style="font-family:'DM Mono',monospace;font-size:10.5px;color:var(--teal);text-transform:uppercase;margin-bottom:4px">
-              Tuščias pasaulio žemėlapis (100 % offline) · Raundai: ${ms.rounds} · Vid. paklaida: ${avgKm} km · &lt;300 km: ${ms.greatHits}
+          <div style="flex:1;min-width:220px">
+            <div class="map-prompt-meta" style="font-family:'DM Mono',monospace;font-size:10.5px;color:var(--teal);text-transform:uppercase;margin-bottom:4px">
+              Tuščias žemėlapis (offline) · Raundai: ${ms.rounds} · Vid.: ${avgKm} km · &lt;300 km: ${ms.greatHits}
             </div>
-            <div style="font-family:'Syne',sans-serif;font-size:16px;font-weight:700;line-height:1.4">
-              ${ms.promptMode === 'clue' ? esc(t.clue) : `${esc(t.name)} <span style="font-weight:400;color:var(--mid);font-size:13.5px">(${esc(t.category)})</span>`}
+            <div class="map-prompt-text" style="font-family:'Syne',sans-serif;font-size:16px;font-weight:700;line-height:1.4">
+              ${ms.promptMode === 'clue' ? esc(t.clue) : `${esc(t.name)} <span style="font-weight:400;color:var(--mid);font-size:13px">(${esc(t.category)})</span>`}
             </div>
           </div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <div class="map-prompt-btns" style="display:flex;gap:6px;flex-wrap:wrap">
             <button class="btn btn-sm ${ms.promptMode === 'clue' ? 'btn-teal' : ''}" id="btnMapPromptClue">Pagal užuominą</button>
             <button class="btn btn-sm ${ms.promptMode === 'name' ? 'btn-teal' : ''}" id="btnMapPromptName">Pagal pavadinimą</button>
             <button class="btn btn-sm" id="btnMapSkip">Praleisti ↻</button>
@@ -1144,11 +1258,13 @@
         </div>
 
         <div class="map-canvas-wrap" id="worldMapWrap">
-          <canvas id="worldMapCanvas"></canvas>
+          <div class="map-stage" id="worldMapStage">
+            <canvas id="worldMapCanvas"></canvas>
+          </div>
           <div class="map-zoom-ctrls">
-            <button class="map-zbtn" id="btnZoomIn" title="Priartinti">+</button>
-            <button class="map-zbtn" id="btnZoomOut" title="Atitolinti">−</button>
-            <button class="map-zbtn" id="btnZoomReset" title="Atstatyti vaizdą">⟲</button>
+            <button class="map-zbtn" id="btnZoomIn" title="Priartinti" aria-label="Priartinti">+</button>
+            <button class="map-zbtn" id="btnZoomOut" title="Atitolinti" aria-label="Atitolinti">−</button>
+            <button class="map-zbtn" id="btnZoomReset" title="Atstatyti vaizdą" aria-label="Atstatyti vaizdą">⟲</button>
           </div>
         </div>
 
@@ -1166,15 +1282,17 @@
     requestAnimationFrame(() => drawWorldMap());
   }
 
-  function zoomMapAt(factor, cx, cy) {
+  function zoomMapAt(factor, cx, cy, settleNow = true) {
+    const wrap = document.getElementById('worldMapWrap');
     const ms = app.mapState;
     const oldScale = ms.scale;
     const newScale = Math.max(1, Math.min(10, oldScale * factor));
     ms.tx = cx - ((cx - ms.tx) / oldScale) * newScale;
     ms.ty = cy - ((cy - ms.ty) / oldScale) * newScale;
     ms.scale = newScale;
-    if (ms.scale === 1) { ms.tx = 0; ms.ty = 0; }
-    drawWorldMap();
+    if (wrap) clampMapTransform(wrap.clientWidth, wrap.clientHeight);
+    if (settleNow) drawWorldMap();
+    else applyLiveMapTransform();
   }
 
   function bindMapInteractions(filtered) {
@@ -1183,103 +1301,261 @@
     if (!canvas || !wrap) return;
     const ms = app.mapState;
 
-    document.getElementById('btnZoomIn').onclick = () => zoomMapAt(1.5, wrap.clientWidth / 2, wrap.clientHeight / 2);
-    document.getElementById('btnZoomOut').onclick = () => zoomMapAt(1 / 1.5, wrap.clientWidth / 2, wrap.clientHeight / 2);
+    document.getElementById('btnZoomIn').onclick = () => zoomMapAt(1.5, wrap.clientWidth / 2, wrap.clientHeight / 2, true);
+    document.getElementById('btnZoomOut').onclick = () => zoomMapAt(1 / 1.5, wrap.clientWidth / 2, wrap.clientHeight / 2, true);
     document.getElementById('btnZoomReset').onclick = () => { ms.scale = 1; ms.tx = 0; ms.ty = 0; drawWorldMap(); };
 
-    canvas.onwheel = e => {
+    let wheelSettleTimer = null;
+    wrap.onwheel = e => {
       e.preventDefault();
-      const rect = canvas.getBoundingClientRect();
-      zoomMapAt(e.deltaY < 0 ? 1.25 : 0.8, e.clientX - rect.left, e.clientY - rect.top);
+      const rect = wrap.getBoundingClientRect();
+      zoomMapAt(e.deltaY < 0 ? 1.25 : 0.8, e.clientX - rect.left, e.clientY - rect.top, false);
+      clearTimeout(wheelSettleTimer);
+      wheelSettleTimer = setTimeout(() => drawWorldMap(), 90);
+    };
+
+    // Multi-touch state (1-finger drag pan + 2-finger pinch-to-zoom + 10px tap threshold)
+    const activePointers = new Map();
+    let downX = 0;
+    let downY = 0;
+    let maxMoveDist = 0;
+    let hadPinch = false;
+    let prevPinchDist = 0;
+    let prevPinchMidX = 0;
+    let prevPinchMidY = 0;
+    let rafId = null;
+
+    const scheduleLiveTransform = () => {
+      if (rafId) return;
+      rafId = requestAnimationFrame(() => {
+        rafId = null;
+        clampMapTransform(wrap.clientWidth, wrap.clientHeight);
+        applyLiveMapTransform();
+      });
+    };
+
+    const getTwoPointers = () => {
+      const vals = Array.from(activePointers.values());
+      return [vals[0], vals[1]];
     };
 
     canvas.onpointerdown = e => {
-      ms.dragging = true;
-      ms.dragMoved = false;
-      ms.lastX = e.clientX;
-      ms.lastY = e.clientY;
+      if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
       canvas.setPointerCapture(e.pointerId);
+      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+      if (activePointers.size === 1) {
+        ms.dragging = true;
+        downX = e.clientX;
+        downY = e.clientY;
+        maxMoveDist = 0;
+        hadPinch = false;
+        ms.lastX = e.clientX;
+        ms.lastY = e.clientY;
+      } else if (activePointers.size === 2) {
+        hadPinch = true;
+        const [p1, p2] = getTwoPointers();
+        prevPinchDist = Math.hypot(p2.x - p1.x, p2.y - p1.y) || 1;
+        const rect = wrap.getBoundingClientRect();
+        prevPinchMidX = (p1.x + p2.x) / 2 - rect.left;
+        prevPinchMidY = (p1.y + p2.y) / 2 - rect.top;
+      }
     };
 
     canvas.onpointermove = e => {
-      if (!ms.dragging) return;
-      const dx = e.clientX - ms.lastX;
-      const dy = e.clientY - ms.lastY;
-      if (Math.abs(dx) > 4 || Math.abs(dy) > 4) ms.dragMoved = true;
-      ms.tx += dx;
-      ms.ty += dy;
-      ms.lastX = e.clientX;
-      ms.lastY = e.clientY;
-      drawWorldMap();
+      if (!activePointers.has(e.pointerId)) return;
+      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+      if (activePointers.size >= 2) {
+        hadPinch = true;
+        const [p1, p2] = getTwoPointers();
+        const dist = Math.hypot(p2.x - p1.x, p2.y - p1.y) || 1;
+        const rect = wrap.getBoundingClientRect();
+        const midX = (p1.x + p2.x) / 2 - rect.left;
+        const midY = (p1.y + p2.y) / 2 - rect.top;
+
+        if (prevPinchDist > 0) {
+          const factor = dist / prevPinchDist;
+          const oldScale = ms.scale;
+          const newScale = Math.max(1, Math.min(10, oldScale * factor));
+          // Pan by midpoint shift, then scale around current midpoint
+          ms.tx += midX - prevPinchMidX;
+          ms.ty += midY - prevPinchMidY;
+          ms.tx = midX - ((midX - ms.tx) / oldScale) * newScale;
+          ms.ty = midY - ((midY - ms.ty) / oldScale) * newScale;
+          ms.scale = newScale;
+          scheduleLiveTransform();
+        }
+        prevPinchDist = dist;
+        prevPinchMidX = midX;
+        prevPinchMidY = midY;
+      } else if (activePointers.size === 1 && ms.dragging) {
+        const dx = e.clientX - ms.lastX;
+        const dy = e.clientY - ms.lastY;
+        const totalDist = Math.hypot(e.clientX - downX, e.clientY - downY);
+        if (totalDist > maxMoveDist) maxMoveDist = totalDist;
+        ms.lastX = e.clientX;
+        ms.lastY = e.clientY;
+
+        // Only pan visually when zoomed in or finger moved > 6px
+        if (ms.scale > 1 && totalDist > 4) {
+          ms.tx += dx;
+          ms.ty += dy;
+          scheduleLiveTransform();
+        }
+      }
     };
 
-    canvas.onpointerup = e => {
-      if (!ms.dragging) return;
-      ms.dragging = false;
-      if (ms.dragMoved || ms.guess || !ms.target) return;
-      const rect = canvas.getBoundingClientRect();
-      const sx = (e.clientX - rect.left - ms.tx) / ms.scale;
-      const sy = (e.clientY - rect.top - ms.ty) / ms.scale;
-      const [lat, lng] = unproject(sx, sy, rect.width, rect.height);
-      const distKm = haversineKm(lat, lng, ms.target.lat, ms.target.lng);
-      ms.guess = { lat, lng, distKm };
-      ms.rounds += 1;
-      ms.totalKm += distKm;
-      if (distKm < 300) ms.greatHits += 1;
+    const finishPointer = (e, cancelled) => {
+      if (!activePointers.has(e.pointerId)) return;
+      activePointers.delete(e.pointerId);
 
-      // Update SRS record based on map accuracy
-      const q = distKm < 300 ? 5 : distKm < 800 ? 4 : 3;
-      app.state.srs[ms.target.id] = computeSM2(app.state.srs[ms.target.id], q);
-      saveState();
-      updateProgress();
-      renderMapMode(filtered);
+      if (activePointers.size === 1) {
+        // Transition smoothly back to 1-finger pan after lifting 1 of 2 fingers
+        const rem = Array.from(activePointers.values())[0];
+        ms.lastX = rem.x;
+        ms.lastY = rem.y;
+        prevPinchDist = 0;
+        return;
+      }
+
+      if (activePointers.size === 0) {
+        ms.dragging = false;
+        prevPinchDist = 0;
+        if (rafId) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+
+        const wasGesture = hadPinch || maxMoveDist > 10;
+        if (cancelled || wasGesture) {
+          // Settle crisp vector redraw at new zoom/pan
+          drawWorldMap();
+          return;
+        }
+
+        // Clean tap (<= 10px movement, no pinch) -> place pin!
+        if (ms.guess || !ms.target) return;
+        const rect = wrap.getBoundingClientRect();
+        const sx = (e.clientX - rect.left - ms.tx) / ms.scale;
+        const sy = (e.clientY - rect.top - ms.ty) / ms.scale;
+        const [lat, lng] = unproject(sx, sy, rect.width, rect.height);
+        const distKm = haversineKm(lat, lng, ms.target.lat, ms.target.lng);
+        ms.guess = { lat, lng, distKm };
+        ms.rounds += 1;
+        ms.totalKm += distKm;
+        if (distKm < 300) ms.greatHits += 1;
+
+        // Update SRS record based on map accuracy
+        const q = distKm < 300 ? 5 : distKm < 800 ? 4 : 3;
+        app.state.srs[ms.target.id] = computeSM2(app.state.srs[ms.target.id], q);
+        saveState();
+        updateProgress();
+        renderMapMode(filtered);
+      }
     };
+
+    canvas.onpointerup = e => finishPointer(e, false);
+    canvas.onpointercancel = e => finishPointer(e, true);
   }
 
-  /* ── ENCYCLOPEDIA BROWSE & SEARCH (MODE 4) ── */
+  /* ── ENCYCLOPEDIA BROWSE & SEARCH (MODE 4 — PROGRESSIVE 60/120FPS RENDERING) ── */
+  function buildEncCardEl(o) {
+    const imgSrc = o.image ? './' + o.image : './images/objects/placeholder.svg';
+    const isPrio = !!app.state.priority[o.id];
+    const reps = app.state.srs[o.id]?.repetitions || 0;
+    const card = document.createElement('div');
+    card.className = 'enc-card';
+    card.onclick = () => app.openObjectDetailModal(o.id);
+    card.innerHTML = `
+      <img class="enc-thumb" loading="lazy" decoding="async" src="${esc(imgSrc)}" alt="${esc(o.name)}" onerror="this.src='./images/objects/placeholder.svg'">
+      <div class="enc-info">
+        <div class="enc-name">${esc(o.name)}</div>
+        <div class="enc-sub">📍 ${esc(o.country)} · ${esc(o.category)}</div>
+      </div>
+      <div class="enc-foot">
+        <span style="font-family:'DM Mono',monospace;font-size:10px;color:var(--muted)">${reps ? `SRS ×${reps}` : 'Nauja'}</span>
+        <button class="btn btn-sm ${isPrio ? 'btn-amber' : ''}" type="button">${isPrio ? '★ SRS' : '☆ Į SRS'}</button>
+      </div>`;
+    const prioBtn = card.querySelector('.enc-foot button');
+    prioBtn.dataset.prioId = o.id;
+    prioBtn.onclick = ev => {
+      ev.stopPropagation();
+      app.togglePriority(o.id);
+    };
+    return card;
+  }
+
   function renderEncyclopediaMode(filtered) {
+    if (app._encObserver) {
+      app._encObserver.disconnect();
+      app._encObserver = null;
+    }
+
     const ws = document.getElementById('objWorkspace');
     const q = norm(app.encQuery);
     const matched = q.length >= 2
       ? filtered.filter(o => norm(`${o.name} ${o.country} ${o.continent} ${o.category} ${o.clue} ${(o.facts || []).join(' ')} ${(o.tags || []).join(' ')}`).includes(q))
       : filtered;
 
-    const perPage = 36;
-    const shown = matched.slice(0, app.encPage * perPage);
+    const BATCH_SIZE = 36;
+    let renderedCount = 0;
 
     ws.innerHTML = `
-      <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap">
-        <input type="text" id="encSearchInput" style="flex:1;min-width:220px" value="${esc(app.encQuery)}" placeholder="Filtruoti enciklopedijoje (pvz., tepui, Liushi, GERD, karstas, be_teksto)...">
+      <div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap">
+        <input type="text" id="encSearchInput" style="flex:1;min-width:200px" value="${esc(app.encQuery)}" placeholder="Filtruoti enciklopedijoje (pvz., tepui, Liushi, GERD, karstas)...">
         <button class="btn btn-sm" id="btnEncPrioOnly">⭐ Tik prioritetiniai (${Object.keys(app.state.priority).filter(k => app.state.priority[k]).length})</button>
       </div>
-      <div style="font-size:12px;color:var(--muted);margin-bottom:10px">Rodoma ${shown.length} iš ${matched.length} objektų</div>
-      <div class="enc-grid">
-        ${shown
-          .map(o => {
-            const imgSrc = o.image ? './' + o.image : './images/objects/placeholder.svg';
-            const isPrio = !!app.state.priority[o.id];
-            const reps = app.state.srs[o.id]?.repetitions || 0;
-            return `
-              <div class="enc-card" onclick="app.openObjectDetailModal('${o.id}')">
-                <img class="enc-thumb" loading="lazy" src="${esc(imgSrc)}" alt="${esc(o.name)}" onerror="this.src='./images/objects/placeholder.svg'">
-                <div class="enc-info">
-                  <div class="enc-name">${esc(o.name)}</div>
-                  <div class="enc-sub">📍 ${esc(o.country)} · ${esc(o.category)}</div>
-                </div>
-                <div class="enc-foot">
-                  <span style="font-family:'DM Mono',monospace;font-size:10px;color:var(--muted)">${reps ? `SRS ×${reps}` : 'Nauja'}</span>
-                  <button class="btn btn-sm ${isPrio ? 'btn-amber' : ''}" onclick="event.stopPropagation();app.togglePriority('${o.id}')">${isPrio ? '★ SRS' : '☆ Į SRS'}</button>
-                </div>
-              </div>`;
-          })
-          .join('')}
-      </div>
-      ${
-        shown.length < matched.length
-          ? `<div style="text-align:center;margin-top:18px"><button class="btn btn-dark" id="btnEncLoadMore">Rodyti daugiau (${matched.length - shown.length} liko)</button></div>`
-          : ''
-      }
+      <div style="font-size:12px;color:var(--muted);margin-bottom:10px">Rodoma <strong id="encShownCount">0</strong> iš ${matched.length} objektų</div>
+      <div class="enc-grid" id="encGrid"></div>
+      <div class="enc-sentinel" id="encSentinel"></div>
     `;
+
+    const grid = document.getElementById('encGrid');
+    const sentinel = document.getElementById('encSentinel');
+    const shownCountEl = document.getElementById('encShownCount');
+
+    const appendNextBatch = () => {
+      if (renderedCount >= matched.length) return;
+      const nextSlice = matched.slice(renderedCount, renderedCount + BATCH_SIZE);
+      const frag = document.createDocumentFragment();
+      for (const o of nextSlice) {
+        frag.appendChild(buildEncCardEl(o));
+      }
+      grid.appendChild(frag);
+      renderedCount += nextSlice.length;
+      if (shownCountEl) shownCountEl.textContent = renderedCount;
+
+      const remaining = matched.length - renderedCount;
+      if (remaining > 0) {
+        sentinel.innerHTML = `<button class="btn btn-dark" id="btnEncLoadMore" type="button">Rodyti daugiau (${remaining} liko)</button>`;
+        const moreBtn = document.getElementById('btnEncLoadMore');
+        if (moreBtn) moreBtn.onclick = appendNextBatch;
+      } else {
+        sentinel.innerHTML = matched.length
+          ? `<span style="font-size:12px;color:var(--muted)">Parodyti visi ${matched.length} objektai</span>`
+          : `<span style="font-size:13px;color:var(--muted)">Pagal šį filtrą objektų nerasta.</span>`;
+        if (app._encObserver) {
+          app._encObserver.disconnect();
+          app._encObserver = null;
+        }
+      }
+    };
+
+    // Initial first 36 cards only (never all 838 at once)
+    appendNextBatch();
+
+    if (renderedCount < matched.length && 'IntersectionObserver' in window) {
+      app._encObserver = new IntersectionObserver(
+        entries => {
+          if (entries.some(en => en.isIntersecting)) {
+            appendNextBatch();
+          }
+        },
+        { rootMargin: '420px 0px' }
+      );
+      app._encObserver.observe(sentinel);
+    }
 
     const inp = document.getElementById('encSearchInput');
     inp.oninput = () => {
@@ -1296,22 +1572,24 @@
       app.encQuery = '';
       renderEncyclopediaMode(prioList);
     };
-
-    const moreBtn = document.getElementById('btnEncLoadMore');
-    if (moreBtn) {
-      moreBtn.onclick = () => {
-        app.encPage += 1;
-        renderEncyclopediaMode(filtered);
-      };
-    }
   }
 
   app.togglePriority = function (id) {
     app.state.priority[id] = !app.state.priority[id];
     if (!app.state.priority[id]) delete app.state.priority[id];
     saveState();
-    toast(app.state.priority[id] ? 'Pridėta į SRS prioritetus!' : 'Pašalinta iš prioritetų.');
-    if (app.objMode === 'encyclopedia') renderEncyclopediaMode(getFilteredObjects());
+    const isPrio = !!app.state.priority[id];
+    toast(isPrio ? 'Pridėta į SRS prioritetus!' : 'Pašalinta iš prioritetų.');
+    // Update Encyclopedia button in-place without jumping scroll position
+    document.querySelectorAll(`button[data-prio-id="${id}"]`).forEach(btn => {
+      btn.classList.toggle('btn-amber', isPrio);
+      btn.textContent = isPrio ? '★ SRS' : '☆ Į SRS';
+    });
+    const prioCountBtn = document.getElementById('btnEncPrioOnly');
+    if (prioCountBtn) {
+      const cnt = Object.keys(app.state.priority).filter(k => app.state.priority[k]).length;
+      prioCountBtn.textContent = `⭐ Tik prioritetiniai (${cnt})`;
+    }
   };
 
   app.openObjectDetailModal = function (id) {
@@ -1323,7 +1601,7 @@
     const tagsHtml = `<span class="tag t-ib">${esc(o.pack)}</span><span class="tag t-phys">${esc(o.category)}</span><span class="tag t-sprint">${esc(o.continent)}</span>`;
     const bodyHtml = `
       <div class="srs-img-wrap" style="border-radius:10px;margin-bottom:14px;max-height:340px">
-        <img src="${esc(imgSrc)}" alt="${esc(o.name)}" onerror="this.src='./images/objects/placeholder.svg'">
+        <img src="${esc(imgSrc)}" alt="${esc(o.name)}" loading="lazy" decoding="async" onerror="this.src='./images/objects/placeholder.svg'">
       </div>
       <div class="srs-ans-meta">📍 ${esc(o.country)} ${o.lat != null ? `· Koordinatės: ${o.lat}°, ${o.lng}°` : ''}</div>
       <div class="alert a-teal" style="margin-bottom:12px"><strong>Užuomina:</strong> ${esc(o.clue)}</div>
@@ -1970,7 +2248,7 @@
     initHeaderControls();
     initShortcuts();
 
-    document.querySelectorAll('.nav-item[data-tab]').forEach(el => {
+    document.querySelectorAll('.nav-item[data-tab], .bottom-nav-item[data-tab]').forEach(el => {
       el.addEventListener('click', () => showTab(el.dataset.tab));
     });
 
