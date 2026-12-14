@@ -3,7 +3,7 @@
   'use strict';
 
   const STORAGE_KEY = 'litgeo_2027_hub_v1';
-  const SW_CACHE_NAME = 'litgeo-2027-hub-v2';
+  const SW_CACHE_NAME = 'litgeo-2027-hub-v3';
   const DAY_MS = 86400000;
 
   const app = {
@@ -1795,6 +1795,60 @@
   function renderReferenceTab() {
     if (!app.reference) return;
 
+    // Categorized Glossary of Abbreviations & Models
+    const glossary = app.reference.glossary || [];
+    const catHost = document.getElementById('glossaryCatPills');
+    const tblGloss = document.getElementById('tblGlossary');
+    const glossInput = document.getElementById('glossaryFilterInput');
+    let activeGlossCat = '';
+
+    const renderGlossaryTable = () => {
+      if (!tblGloss) return;
+      const gq = norm((glossInput && glossInput.value) || '');
+      const rows = glossary.filter(g => {
+        if (activeGlossCat && g.category !== activeGlossCat) return false;
+        if (!gq) return true;
+        return norm(`${g.abbr} ${g.full_lt} ${g.full_en} ${g.explanation} ${g.category}`).includes(gq);
+      });
+      tblGloss.innerHTML =
+        '<tr><th style="width:110px">Santrumpa</th><th style="width:28%">Pilnas pavadinimas (LT / EN)</th><th>Aiškus paaiškinimas su pavyzdžiu</th></tr>' +
+        (rows.length
+          ? rows
+              .map(
+                g => `<tr>
+                  <td><span class="gloss-abbr">${esc(g.abbr)}</span><div class="gloss-cat-sub">${esc(g.category)}</div></td>
+                  <td><strong>${esc(g.full_lt)}</strong><div class="gloss-en">${esc(g.full_en)}</div></td>
+                  <td>${esc(g.explanation)}</td>
+                </tr>`
+              )
+              .join('')
+          : '<tr><td colspan="3" style="color:var(--muted)">Pagal šį filtrą terminų nerasta.</td></tr>');
+    };
+
+    if (catHost) {
+      const cats = Array.from(new Set(glossary.map(g => g.category)));
+      const renderPills = () => {
+        catHost.innerHTML =
+          `<button class="gloss-pill${activeGlossCat === '' ? ' active' : ''}" data-cat="">Visi (${glossary.length})</button>` +
+          cats
+            .map(c => {
+              const cnt = glossary.filter(g => g.category === c).length;
+              return `<button class="gloss-pill${activeGlossCat === c ? ' active' : ''}" data-cat="${esc(c)}">${esc(c)} (${cnt})</button>`;
+            })
+            .join('');
+        catHost.querySelectorAll('.gloss-pill').forEach(btn => {
+          btn.onclick = () => {
+            activeGlossCat = btn.dataset.cat;
+            renderPills();
+            renderGlossaryTable();
+          };
+        });
+      };
+      renderPills();
+    }
+    if (glossInput) glossInput.oninput = renderGlossaryTable;
+    renderGlossaryTable();
+
     document.getElementById('tblLtGeology').innerHTML =
       '<tr><th>Struktūra / Periodas</th><th>Padėtis Lietuvoje</th><th>Pagrindinės uolienos, iškasenos ir faktai</th></tr>' +
       app.reference.lithuania_geology.map(r => `<tr><td>${esc(r.structure)}</td><td>${esc(r.location)}</td><td>${r.details}</td></tr>`).join('');
@@ -1820,6 +1874,16 @@
         return;
       }
       const hits = [];
+
+      // 0. Glossary of abbreviations & models
+      if (!scope || scope === 'glossary') {
+        glossary.forEach(g => {
+          const blob = norm(`${g.abbr} ${g.full_lt} ${g.full_en} ${g.explanation} ${g.category}`);
+          if (blob.includes(q)) {
+            hits.push(`<div class="sres"><div><div class="st">📖 Žodynėlis · ${esc(g.category)}</div><div class="sq">${esc(g.abbr)} — ${esc(g.full_lt)} <span style="font-weight:400;color:var(--muted)">(${esc(g.full_en)})</span></div><div class="sn">${esc(g.explanation)}</div></div></div>`);
+          }
+        });
+      }
 
       // 1. 16 Pop-up modals
       if (!scope || scope === 'popup') {

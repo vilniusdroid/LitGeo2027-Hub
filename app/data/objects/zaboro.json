@@ -106,10 +106,9 @@
     "image": "images/zaboro/zaboro_006.webp",
     "clue": "Architektūra ir UNESCO (Meksika): Majų miestas.",
     "facts": [
-      "Majų miestas.",
-      "Meksika, Jukatano provincija (Merida)",
-      "Karių šventykla, observatorija",
-      "Equinox - lygiadienis"
+      "Vienas svarbiausių majų civilizacijos miestų Meksikos Jukatano pusiasalyje (netoli Meridos), UNESCO pasaulio paveldo objektas.",
+      "Kukulkano (El Castillo) piramidė pastatyta kaip akmeninis astronominis kalendorius — per pavasario ir rudens lygiadienius (equinox) šlaitu „nušliaužia“ gyvatės šešėlis.",
+      "Miestas klestėjo dėl karstinių vandens šulinių (cenotų), aprūpinusių gyventojus gėlu vandeniu be paviršinių upių."
     ],
     "tags": [
       "zaboro",
@@ -150,9 +149,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_008.webp",
-    "clue": "Klimatas ir atmosfera (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #8).",
+    "clue": "Atmosferos frontas, susidarantis tada, kai greičiau judantis šaltasis frontas pasiveja šiltąjį ir pakelia šiltą orą nuo žemės paviršiaus.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #8)."
+      "Okliuzijos frontas žymi vidutinių platumų ciklono brandos ir nykimo stadiją, kai šilto oro sektorius atskiriamas nuo žemės paviršiaus.",
+      "Sinoptiniuose žemėlapiuose žymimas violetine linija su kintančiais trikampiais ir pusapskritimiais.",
+      "Lietuvoje okliuzijos frontai dažni rudenį ir žiemą, atnešdami ilgalaikius kritulius ir gūsingą vėją."
     ],
     "tags": [
       "zaboro",
@@ -310,9 +311,11 @@
     "lat": 23.0,
     "lng": 13.0,
     "image": "images/zaboro/zaboro_015.webp",
-    "clue": "Dykumos (Šiaurės Afrika): Ištraukta iš Zaboro prezentacijos (skaidrė #15).",
+    "clue": "Svarbiausios Afrikos salos ir salynai: Madagaskaras (ketvirta pagal dydį pasaulio sala), Kanarai, Žaliasis Kyšulys, Zanzibaras, Sokotra, Mauricijus ir Seišeliai.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #15)."
+      "Madagaskaras atsiskyrė nuo Afrikos prieš ~160 mln. metų, todėl >80 % jo augalų ir gyvūnų (pvz., lemūrai, baobabai) yra endeminiai.",
+      "Atlanto vandenyno salynai (Kanarai, Madeira, Žaliasis Kyšulys) yra vulkaninės karštojo taško kilmės, o Seišeliai — granitinės žemyninės kilmės.",
+      "Zanzibaras (Tanzanija) garsėja istorine prieskonių prekyba ir UNESCO Stountaunu, o Sokotra (Jemenas) — endeminiais drakonmedžiais."
     ],
     "tags": [
       "zaboro",
@@ -422,9 +425,11 @@
     "lat": -17.92444,
     "lng": 25.85667,
     "image": "images/zaboro/zaboro_020.webp",
-    "clue": "Gamtos stebuklai (Zambija / Zimbabvė): Ištraukta iš Zaboro prezentacijos (skaidrė #20).",
+    "clue": "Garsiausi Afrikos nacionaliniai parkai savanos ir džiunglių biomuose: Serengetis, Ngorongoras, Kriugerio, Etošos, Čobės ir Virungos parkai.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #20)."
+      "Serengečio (Tanzanija) ir Masai Maros (Kenija) ekosistemoje kasmet vyksta Didžioji antilopių gnu ir zebrų migracija paskui ITCZ (Vidinės atogrąžų konvergencijos zonos) lietus.",
+      "Kriugerio nacionalinis parkas (PAR) ir Etoša (Namibija) yra pagrindiniai Pietų Afrikos safario turizmo ir laukinių gyvūnų apsaugos centrai.",
+      "Virungos nacionalinis parkas (Kongo DR) saugo nykstančias kalnų gorilas aktyvioje Rytų Afrikos lūžio zonoje."
     ],
     "tags": [
       "zaboro",
@@ -826,9 +831,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_038.webp",
-    "clue": "Visuomeninė geografija (Pietų Afrikos Respublika): Ištraukta iš Zaboro prezentacijos (skaidrė #38).",
+    "clue": "Oficiali rasinės segregacijos ir erdvinio atskyrimo politika Pietų Afrikos Respublikoje (1948–1994 m.), suformavusi griežtai suskirstytą miestų struktūrą.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #38)."
+      "Apartheido metais juodaodžiai gyventojai buvo perkelti į atokius priemiesčius (townships, pvz., Sovetą Johanesburge ar Khayelitsha Keiptaune) ir savivaldžius bantustanus.",
+      "Nors apartheidas panaikintas 1994 m. (Nelsonas Mandela tapo prezidentu), jo erdvinis palikimas iki šiol lemia didžiausią pasaulyje pajamų nelygybę (Džinio koeficientas ~0,63).",
+      "Apartheido miesto modelis yra vienas pagrindinių visuomeninės geografijos ir IB Course Companion (2017, p. 351, 393–394) pavyzdžių."
     ],
     "tags": [
       "zaboro",
@@ -937,9 +944,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_043.webp",
-    "clue": "Biomai ir gamta (Pietų Amerika): Ištraukta iš Zaboro prezentacijos (skaidrė #43).",
+    "clue": "Stambi nenuodinga smauglių šeimos gyvatė, paplitusi Centrinės ir Pietų Amerikos drėgnuosiuose atogrąžų miškuose bei savanose.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #43)."
+      "Paprastasis smauglys (Boa constrictor) gyvena nuo Meksikos iki šiaurės Argentinos — būdingas Neotropinės biogeografinės srities atstovas.",
+      "Grobį uždusina apsivydamas raumeningu kūnu, o ne nuodais; puikiai prisitaikęs gyventi tiek ant žemės, tiek medžių lajoje.",
+      "Biogeografijoje dažnai lyginamas su Azijos ir Afrikos pitonais kaip konvergencinės evoliucijos pavyzdys."
     ],
     "tags": [
       "zaboro",
@@ -958,9 +967,11 @@
     "lat": 26.6,
     "lng": 56.5,
     "image": "images/zaboro/zaboro_044.webp",
-    "clue": "Jūros ir krantai (Iranas / Omanas): Ištraukta iš Zaboro prezentacijos (skaidrė #44).",
+    "clue": "Siauras strateginis jūrų sąsiauris tarp Irano ir Omano, jungiantis Persijos įlanką su Omano įlanka ir Arabijos jūra.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #44)."
+      "Siauriausioje vietoje vos ~39 km pločio; per jį plaukia apie 20 % visos pasaulio jūra gabenamos naftos ir didelė dalis Kataro suskystintųjų gamtinių dujų (SGD).",
+      "Vienas jautriausių pasaulio geopolitinių „butelio kaklelių“ (chokepoints) — bet kokia blokada iškart sukelia pasaulinį energijos kainų šuolį.",
+      "Pietiniame krante priklauso Omano eksklavui (Musandamo pusiasaliui) ir Jungtiniams Arabų Emyratams."
     ],
     "tags": [
       "zaboro",
@@ -1210,9 +1221,11 @@
     "lat": 25.21667,
     "lng": 55.16667,
     "image": "images/zaboro/zaboro_055.webp",
-    "clue": "Ekonomika ir inžinerija (JAE (Dubajus)): Ištraukta iš Zaboro prezentacijos (skaidrė #55).",
+    "clue": "Dirbtinis apie 300 salų archipelagas Persijos įlankoje prie Dubajaus krantų, iš paukščio skrydžio atkartojantis pasaulio žemynų kontūrus.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #55)."
+      "Supiltas iš jūros dugno smėlio (~320 mln. m³) ir apsaugotas 27 km ilgio ovaliu uolienų bangolaužiu; pavyzdys, kaip žmogus keičia kranto liniją (posibilizmas).",
+      "Po 2008 m. finansų krizės dauguma salų liko neužstatytos, o dalis jų patiria pakrančių eroziją ir užnešimą smėliu.",
+      "Dirbtinių salų statyba pažeidė vietinius koralinius rifus, jūros dugno ekosistemas ir pakeitė pakrantės sroves."
     ],
     "tags": [
       "zaboro",
@@ -2127,9 +2140,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_096.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #96).",
+    "clue": "Upės slėnio terasų amžiaus nustatymo taisyklė geomorfologijoje: žemiausia terasa prie pat upės yra jauniausia, o aukščiausios šlaituose — seniausios.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #96)."
+      "Upės terasos susidaro, kai dėl žemės plutos kilimo arba jūros lygio kritimo (atjaunėjimo) upė vėl pradeda giliai graužtis į buvusią savo salpą.",
+      "Terasos numeruojamos ir skaičiuojamos iš apačios į viršų — nuo jauniausios (I viršsalpinė) iki seniausios aukščiausiai slėnio šlaite.",
+      "Lietuvoje ryškias kelias upių terasas turi Nemunas, Neris ir Venta, atspindinčios Baltijos jūros lygio kaitą po ledynmečio."
     ],
     "tags": [
       "zaboro",
@@ -2634,9 +2649,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_119.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #119).",
+    "clue": "Strateginio vertinimo matrica (angl. SWOT), skirstanti teritorijos ar projekto analizę į Stiprybes, Silpnybes (vidines) bei Galimybes ir Grėsmes (išorines).",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #119)."
+      "SSGG (Stiprybės, Silpnybės, Galimybės, Grėsmės; angl. SWOT) plačiai naudojama Lietuvos šalies etapo lauko tyrimuose ir iGeo erdviniame planavime.",
+      "Svarbiausia taisyklė: Stiprybės ir Silpnybės yra vidinės pačios vietovės savybės (pvz., uosto gylis, blogi keliai), o Galimybės ir Grėsmės — išoriniai veiksniai (pvz., ES parama, klimato kaita).",
+      "Atsakymuose kiekvieną punktą būtina pagrįsti konkrečiu faktu iš tiriamos vietovės."
     ],
     "tags": [
       "zaboro",
@@ -2788,9 +2805,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_126.webp",
-    "clue": "Klimatas ir atmosfera (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #126).",
+    "clue": "Kieti ledo gabaliukų krituliai (kruša), susidarantys galinguose kamuoliniuose lietaus debesyse (Cumulonimbus) dėl stiprių kylančių oro srovių.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #126)."
+      "Krušos ledėkai formuojasi tada, kai stiprūs aukštyn kylantys oro srautai daug kartų pakelia vandens lašus aukščiau 0 °C izotermos, kur ant jų sluoksnis po sluoksnio prišąla ledas.",
+      "Kuo stipresnė konvekcija karštą vasaros dieną, tuo didesni krušos gabalai spėja užaugti prieš nukrisdami ant žemės.",
+      "Didžiausia žala daroma žemės ūkio pasėliams, stogams ir automobiliams; dažniausiai krinta vidutinių platumų žemyninėse srityse vasarą."
     ],
     "tags": [
       "zaboro",
@@ -2809,9 +2828,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_127.webp",
-    "clue": "Visuomeninė geografija (Atogrąžų regionai): Ištraukta iš Zaboro prezentacijos (skaidrė #127).",
+    "clue": "Uodų (Anopheles) platinama parazitinė liga, daugiausia paplitusi šiltame ir drėgname Subsacharos Afrikos, Pietų Azijos bei Amazonijos klimate.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #127)."
+      "Subsacharos Afrikoje fiksuojama daugiau nei 90 % visų pasaulio maliarijos atvejų ir mirčių (ypač tarp vaikų iki 5 metų).",
+      "Ligos paplitimas tiesiogiai priklauso nuo temperatūros (>18 °C) ir stovinčio vandens telkinių — šylant klimatui maliarijos riba kyla į aukštesnius kalnų rajonus (pvz., Rytų Afrikoje).",
+      "Kovai naudojami insekticidais apdoroti tinkleliai nuo uodų, pelkių sausinimas, naujos vakcinos ir sveikatos apsaugos stiprinimas (IB Option F)."
     ],
     "tags": [
       "zaboro",
@@ -2852,9 +2873,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_129.webp",
-    "clue": "Visuomeninė geografija (Pietryčių Azija): Ištraukta iš Zaboro prezentacijos (skaidrė #129).",
+    "clue": "Pietryčių Azijos valstybių asociacija — regioninis ekonominis ir politinis blokas, jungiantis 10 Pietryčių Azijos šalių (būstinė Džakartoje).",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #129)."
+      "Įkurta 1967 m.; narės — Indonezija, Tailandas, Vietnamas, Malaizija, Singapūras, Filipinai, Mianmaras, Kambodža, Laosas ir Brunėjus (Rytų Timoras jungiasi).",
+      "Vienija apie 680 mln. gyventojų ir yra vienas sparčiausiai augančių gamybos bei prekybos regionų pasaulyje (ypač Vietnamas, Malaizija ir Singapūras).",
+      "Geopolitinis iššūkis — vieningos pozicijos paieška dėl Kinijos pretenzijų Pietų Kinijos jūroje ir vidinio konflikto Mianmare."
     ],
     "tags": [
       "zaboro",
@@ -2873,9 +2896,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_130.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #130).",
+    "clue": "Du pagrindiniai šilumos ir drėgmės pernašos mechanizmai atmosferoje: vertikalus oro kilimas (konvekcija) ir horizontalus oro masių judėjimas (advekcija).",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #130)."
+      "Konvekcija vyksta, kai nuo įkaitusios žemės šiltas, lengvesnis oras kyla vertikaliai aukštyn — taip susidaro pusiaujo liūtys ir vasaros perkūnijos.",
+      "Advekcija — tai horizontalus oro masių pernešimas vėju (pvz., šilto ir drėgno Atlanto oro atnešimas į Lietuvą vakarų vėjais arba advekcinis rūkas virš šaltos jūros).",
+      "Abu procesai lemia energijos perskirstymą tarp pusiaujo ir ašigalių bei kasdienius orų pokyčius."
     ],
     "tags": [
       "zaboro",
@@ -2916,9 +2941,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_132.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #132).",
+    "clue": "Pasaulio miestų gyventojų tankumo palyginimas: tankiai užstatyti Azijos ir Europos miestai (pvz., Daka, Mumbajus, Barselona) prieš išsiplėtusius Šiaurės Amerikos priemiesčius (pvz., Atlanta, Hiustonas).",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #132)."
+      "Didelio tankumo miestuose (pvz., Barselonoje ar Seule) efektyviai veikia viešasis transportas ir mažesnė vienam gyventojui tenkanti CO₂ emisija.",
+      "Mažo tankumo miestų plėtra į pakraščius (angl. urban sprawl, būdinga JAV ir Australijai) sukuria priklausomybę nuo automobilių, spūstis ir naikina žemės ūkio žemę.",
+      "Lygindamas miestus, visada atskirk paties miesto ribas nuo visos metropolinės aglomeracijos."
     ],
     "tags": [
       "zaboro",
@@ -2961,9 +2988,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_134.webp",
-    "clue": "Miestai ir turizmas (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #134).",
+    "clue": "Reiškinys, kai miesto centras būna 2–5 °C šiltesnis nei aplinkiniai kaimai dėl tamsių asfalto ir betono paviršių bei transporto šilumos.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #134)."
+      "Miesto šilumos salą (angl. Urban Heat Island, UHI) sukelia mažas asfalto atspindys (albedas), mažai augalijos (menkesnis garavimas — evapotranspiracija), pastatų „kanjonai“ ir kondicionierių bei transporto išskiriama šiluma.",
+      "Temperatūrų skirtumas ryškiausias giedromis, ramiomis naktimis, kai įkaitęs betonas lėtai spinduliuoja sukauptą šilumą.",
+      "Mažinimo būdai: žalieji stogai, miesto parkai, atvirų upių atkūrimas (pvz., Čonggečono upė Seule) ir šviesios (didelio albedo) dangos."
     ],
     "tags": [
       "zaboro",
@@ -3004,9 +3033,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_136.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #136).",
+    "clue": "Pagrindinės jūros krantų reljefo formos: erozinės (skardžiai, bangų mūšos nišos, uolų arkos, atlikuonys) ir akumuliacinės (paplūdimiai, nerijos, tombolai).",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #136)."
+      "Erozinių uolėtų kyšulių evoliucijos seka: plyšys uoloje → jūros urvas → arka → atlikuonis (angl. sea stack) → žemas kelmas (angl. stump).",
+      "Akumuliacinės formos susidaro dėl išilginės nešmenų pernašos (longshore drift): smėlio nerija (spit), įlanką užtveriantis baras (bar) ir salą su krantu sujungiantis tombolas.",
+      "Kranto tipą lemia uolienų atsparumas, bangų energija ir jūros lygio svyravimai."
     ],
     "tags": [
       "zaboro",
@@ -3071,9 +3102,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_139.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #139).",
+    "clue": "Pagrindiniai ugnikalnių morfologiniai tipai: lėkšti skydiniai ugnikalniai (skysta bazaltinė lava), statūs stratovulkanai (sprogūs, klampi lava), šlako kūgiai ir kalderos.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #139)."
+      "Skydiniai ugnikalniai (pvz., Mauna Loa Havajuose, Islandija) formuojasi ties karštaisiais taškais ir spredingo zonomis iš skystos, mažai silicio turinčios bazaltinės lavos.",
+      "Stratovulkanai (pvz., Fudžis, Vezuvijus, Merapis) būdingi subdukcijos zonoms: klampi andezitinė lava sulaiko dujas, todėl sukelia pavojingus sprogimus ir piroklastinius srautus.",
+      "Kaldera — milžiniška įgriuva, susidaranti po itin galingo išsiveržimo ištuštėjus magmos židiniui (pvz., Santorinas, Jeloustounas, Toba)."
     ],
     "tags": [
       "zaboro",
@@ -3092,9 +3125,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_140.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #140).",
+    "clue": "Šeimos planavimo ir gyventojų politikos priemonės (kontracepcija, moterų švietimas, pronatalistinės arba antinatalistinės programos), tiesiogiai veikiančios gimstamumo rodiklį (TFR).",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #140)."
+      "Antinatalistinė politika (pvz., buvusi Kinijos vieno vaiko politika 1979–2015 m.) lėtina gyventojų augimą, bet vėliau sukelia greitą visuomenės senėjimą ir lyčių disbalansą.",
+      "Pronatalistinė politika (pvz., Rusijoje, Japonijoje, Prancūzijoje) mokesčių lengvatomis ir nemokamais darželiais siekia pakelti suminį gimstamumo rodiklį (TFR) virš 1,5–2,1.",
+      "Pats veiksmingiausias ilgalaikis gimstamumo mažinimo veiksnys besivystančiose šalyse (pvz., Keraloje Indijoje ar Etiopijoje) — mergaičių vidurinis išsilavinimas ir sveikatos apsauga."
     ],
     "tags": [
       "zaboro",
@@ -3299,9 +3334,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_150.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #150).",
+    "clue": "Globalios atmosferos slėgio juostos ir vyraujantys vėjai: pusiaujo žemas slėgis (Vidinė atogrąžų konvergencijos zona (ITCZ)), tropikų aukštas slėgis (dykumos), pasatai, vidutinių platumų vakarų vėjai ir poliariniai rytų vėjai.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #150)."
+      "Ties pusiauju šiltas oras kyla (žemas slėgis, liūtys), o ties ~30° platumos nusileidžia sausas oras (aukštas slėgis — čia plyti Sachara, Arabijos ir Australijos dykumos).",
+      "Dėl Žemės sukimosi (Koriolio jėgos) vėjai Šiaurės pusrutulyje nukrypsta į dešinę, o Pietų — į kairę, suformuodami pasatus ir vidutinių platumų vakarų vėjus.",
+      "Lietuva yra vidutinių platumų vakarų vėjų juostoje, todėl didžiąją dalį drėgmės ir ciklonų gauna iš Atlanto vandenyno."
     ],
     "tags": [
       "zaboro",
@@ -3924,9 +3961,11 @@
     "lat": 47.0,
     "lng": 152.1,
     "image": "images/zaboro/zaboro_178.webp",
-    "clue": "Salos ir archipelagai (Rusija / Japonija): Ištraukta iš Zaboro prezentacijos (skaidrė #178).",
+    "clue": "Vulkaninis salų lankas tarp Kamčiatkos pusiasalio ir Hokaido salos, skiriantis Ochotsko jūrą nuo Ramiojo vandenyno — Rusijos ir Japonijos teritorinio ginčo objektas.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #178)."
+      "Susidarė Ramiojo vandenyno plokštei neriant po Ochotsko plokšte (subdukcija) — čia priskaičiuojama daugiau nei 100 ugnikalnių, iš kurių ~40 aktyvūs.",
+      "Dėl keturių piečiausių salų (Iturupo, Kunaširo, Šikotano ir Habomajaus, Japonijoje vadinamų „Šiaurinėmis teritorijomis“) Rusija ir Japonija po Antrojo pasaulinio karo iki šiol nepasirašė taikos sutarties.",
+      "Prie salų susitinka šaltoji Ojašio ir šiltoji Kurošio srovės, sukurdamos vienus turtingiausių pasaulio žvejybos rajonų ir dažnus tirštus rūkus."
     ],
     "tags": [
       "zaboro",
@@ -4036,9 +4075,11 @@
     "lat": 35.68972,
     "lng": 139.69222,
     "image": "images/zaboro/zaboro_183.webp",
-    "clue": "Miestai ir turizmas (Japonija): Ištraukta iš Zaboro prezentacijos (skaidrė #183).",
+    "clue": "Didžiausios pasaulio metropolinės aglomeracijos (Tokijo, ~37 mln. gyv.) funkciniai rajonai: finansinis centras (Marunouchi), prekybos/jaunimo centrai (Shibuya, Shinjuku), pramoninis uostas ir technologijų kvartalas (Akihabara).",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #183)."
+      "Tokijas yra klasikinis daugiabranduolio (Harriso–Ullmano) megamiesčio pavyzdys, sujungtas itin punktualiu žiediniu Yamanote geležinkeliu ir Šinkansen greitaisiais traukiniais.",
+      "Dėl itin didelių žemės kainų Tokijo įlankoje aktyviai kuriamos dirbtinės supiltinės salos (pvz., Odaiba), nors jos kelia grunto suskystėjimo riziką per žemės drebėjimus.",
+      "IB Course Companion (2017, p. 380) nagrinėja milžinišką Tokijo ekologinį pėdsaką ir atliekų bei energijos efektyvumo sprendimus."
     ],
     "tags": [
       "zaboro",
@@ -4197,9 +4238,11 @@
     "lat": 30.11667,
     "lng": -42.11667,
     "image": "images/zaboro/zaboro_190.webp",
-    "clue": "Jūros ir krantai (Atlanto vandenynas): Ištraukta iš Zaboro prezentacijos (skaidrė #190).",
+    "clue": "Unikalus giliavandenis šarminių hidroterminių versmių laukas Atlanto vandenyno vidurio kalnagūbryje (Atlantidos masyve), garsėjantis iki 60 m aukščio baltais karbonatiniais kaminais.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #190)."
+      "Skirtingai nei klasikiniai vulkaniniai „juodieji rūkaliai“, „Prarastojo miesto“ (Lost City) versmės susidaro vykstant serpentinizacijai — cheminiai mantijos uolienų reakcijai su jūros vandeniu.",
+      "Išskiria vandenilį ir metaną be saulės šviesos, palaikydamos chemosintetines bakterijų bendrijas — mokslininkai tai laiko viena tikėtiniausių gyvybės atsiradimo Žemėje aplinkų.",
+      "Atradus 2000 m., objektas tapo svarbiu giliavandenės jūrų kasybos reguliavimo ir vandenyno dugno apsaugos klausimu."
     ],
     "tags": [
       "zaboro",
@@ -4314,9 +4357,11 @@
     "lat": 17.33333,
     "lng": -62.75,
     "image": "images/zaboro/zaboro_195.webp",
-    "clue": "Salos ir archipelagai (Sent Kitsas ir Nevis): Ištraukta iš Zaboro prezentacijos (skaidrė #195).",
+    "clue": "Mažiausia pagal plotą ir gyventojų skaičių suvereni valstybė Vakarų pusrutulyje (Mažieji Antilai, Karibų jūra), sostinė Basteras.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #195)."
+      "Sudaryta iš dviejų vulkaninių salų — Sent Kitso ir Nevio; plotas vos 261 km², gyvena apie 47 tūkst. žmonių.",
+      "Anksčiau ekonomika rėmėsi cukranendrių plantacijomis, o šiandien pagrindinės pajamos gaunamos iš turizmo, finansinių paslaugų ir pilietybės mainais už investicijas programos.",
+      "Sent Kitso Brimstone Hill tvirtovė yra UNESCO pasaulio paveldo objektas, atspindintis kolonijinę Karibų istoriją."
     ],
     "tags": [
       "zaboro",
@@ -4335,9 +4380,11 @@
     "lat": null,
     "lng": null,
     "image": "images/zaboro/zaboro_196.webp",
-    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #196).",
+    "clue": "Ledyno nugludinta asimetriška kristalinės uolienos uola („avino kakta“, pranc. roche moutonnée): švelniai nuzulinta iš ledyno atėjimo pusės ir stačiai išlaužta pavėjinėje pusėje.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #196)."
+      "Susidaro ledynui šliaužiant per kietą uolieną: priešledyninis šlaitas gludinamas abrazijos būdu (matomi ledyno rėžiai), o užledyninis — laužomas įšąlančio tirpsmo vandens (angl. plucking).",
+      "Tai tikslus geologinis kompasas, leidžiantis mokslininkams nustatyti buvusio ledynmečio ledyno judėjimo kryptį.",
+      "Dažnai sutinkama Skandinavijoje (Baltijos skyde), Škotijoje, Kanados skyde ir Alpėse."
     ],
     "tags": [
       "zaboro",
@@ -5050,9 +5097,11 @@
     "lat": 61.0472,
     "lng": 7.8122,
     "image": "images/zaboro/zaboro_227.webp",
-    "clue": "Architektūra ir UNESCO (Norvegija): Ištraukta iš Zaboro prezentacijos (skaidrė #227).",
+    "clue": "Geriausiai išlikusi XII a. pabaigos viduramžių medinė karkasinė bažnyčia (stavkyrkje) Vakarų Norvegijoje, Sognės fiordo regione.",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #227)."
+      "Pastatyta apie 1180 m. visiškai nenaudojant vinių — stogas puoštas vikingų laivus primenančiomis drakonų galvomis, o mediena impregnuota pušų derva.",
+      "Klasikinis Skandinavijos tradicinės medinės architektūros (vernacular architecture) pavyzdys, pritaikytas drėgnam ir sniegingam kalnų klimatui (statūs daugiapakopiai stogai).",
+      "Stovi atokiame Lerdalio slėnyje, kuriame šaltas klimatas ir nuošalumas padėjo išsaugoti originalią XII a. konstrukciją."
     ],
     "tags": [
       "zaboro",
@@ -5378,9 +5427,11 @@
     "lat": 38.69167,
     "lng": -9.21611,
     "image": "images/zaboro/zaboro_241.webp",
-    "clue": "Architektūra ir UNESCO (Portugalija (Lisabona)): Ištraukta iš Zaboro prezentacijos (skaidrė #241).",
+    "clue": "Istorinis Lisabonos rajonas prie Težo upės žiočių Portugalijoje, iš kurio XV–XVI a. išplaukė didieji geografinių atradimų keliautojai (Vasko da Gama).",
     "facts": [
-      "Ištraukta iš Zaboro prezentacijos (skaidrė #241)."
+      "Belemo bokštas (1519 m.) ir Šv. Jeronimo vienuolynas yra UNESCO pasaulio paveldo objektai, pastatyti puošniu portugališku manueliniu stiliumi su jūriniais motyvais.",
+      "Šalia stovi Atradimų paminklas (Padrão dos Descobrimentos), skirtas Henrikui Jūrininkui ir Portugalijos jūrų imperijai.",
+      "Strateginė padėtis Težo estuarijoje apsaugojo uostą nuo Atlanto audrų ir pavertė Lisaboną pagrindiniais Europos vartais į Indiją bei Braziliją."
     ],
     "tags": [
       "zaboro",

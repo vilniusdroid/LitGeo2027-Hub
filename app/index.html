@@ -222,13 +222,14 @@
     <section class="sect" id="tab-reference">
       <div class="sect-title">Žinynas, Lietuvos geologija ir Knygų matrica</div>
       <div class="sect-sub">
-        Globali paieška be lietuviškų raidžių skirtumų visuose 16 Pop-up konspektų, visuose ~800+ pasaulio objektų, ~195 sostinėse ir TOPO rinkiniuose.
+        Globali paieška be lietuviškų raidžių skirtumų visuose 16 Pop-up konspektų, 45+ santrumpų žodynėlyje, visuose ~800+ pasaulio objektų, ~195 sostinėse ir TOPO rinkiniuose.
       </div>
 
-      <input type="text" class="search-big" id="globalSearchInput" placeholder="Ieškok bet ko: GERD, Ciudad, Liushi, Olando, tepui, Aukštojas, mammatus, BRELL, Pagramantis...">
+      <input type="text" class="search-big" id="globalSearchInput" placeholder="Ieškok bet ko: CBR, GERD, Falkenmark, Hjulström, Ciudad, Liushi, Olando, Aukštojas, BRELL, PEEL...">
       <div style="margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap">
         <select id="globalSearchScope">
-          <option value="">Viskas (Konspektai + 800+ Objektai + Sostinės + TOPO)</option>
+          <option value="">Viskas (Konspektai + Žodynėlis + 800+ Objektai + Sostinės + TOPO)</option>
+          <option value="glossary">Tik Santrumpų ir terminų žodynėlis</option>
           <option value="popup">Tik 16 Pop-up konspektų</option>
           <option value="objects">Tik Pasaulio objektai (2 skirtukas)</option>
           <option value="cap">Tik Sostinės</option>
@@ -238,6 +239,13 @@
       <div id="globalSearchResults" style="margin-bottom:28px">
         <div style="color:var(--muted);font-size:13px">Įvesk bent 2 raides paieškai pradėti.</div>
       </div>
+
+      <div class="gl">Geografinių santrumpų ir terminų žodynėlis</div>
+      <div class="gloss-controls">
+        <div class="gloss-cats" id="glossaryCatPills"></div>
+        <input type="text" class="gloss-filter" id="glossaryFilterInput" placeholder="Filtruoti žodynėlį (pvz. CBR, HDI, ENSO, BRELL, SuDS)...">
+      </div>
+      <div class="tbl-wrap"><table class="tbl" id="tblGlossary"></table></div>
 
       <div class="gl">Lietuvos geologija ir rekordai</div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">

@@ -36,7 +36,7 @@
     "clue": "Didžiausia pasaulio krioklių sistema (275 kaskados per 2,7 km) ant bazaltinio Paranų plokščiakalnio laipto.",
     "facts": [
       "Velnio gerklė (Garganta del Diablo) — 82 m aukščio U formos tarpeklis.",
-      "Dvigubas UNESCO paveldas (Argentinos ir Brazilijos NP); šalia — Itaipu HE.",
+      "Dvigubas UNESCO paveldas (Argentinos ir Brazilijos nacionaliniai parkai); šalia — Itaipu hidroelektrinė (HE).",
       "2026 m. LitGeo savivaldybių etapo teorinės dalies 15 tšk. užduotis."
     ],
     "tags": [
@@ -324,7 +324,7 @@
     "image": "images/objects/gamtos_stebuklai_015_son_doong_urvas.webp",
     "clue": "Didžiausias žinomas urvas pasaulyje pagal tūrį — jame telpa požeminė upė, nuosavos džiunglės ir debesų mikroklimatas.",
     "facts": [
-      "Fongniakebango NP; pagrindinė galerija >5 km ilgio, 200 m aukščio, 150 m pločio.",
+      "Fongniakebango nacionalinis parkas; pagrindinė galerija >5 km ilgio, 200 m aukščio, 150 m pločio.",
       "Ištirpo karbonatinėse klintyse per 2–5 mln. metų; 80 m aukščio stalagmitai.",
       "Dvi įgriuvusios lubų smegduobės (dolinos) įleidžia saulės šviesą požeminiam miškui."
     ],
@@ -975,7 +975,7 @@
     "lat": -2.3333,
     "lng": 34.8333,
     "image": "images/objects/gamtos_stebuklai_044_seregecio_nacionalinis_parkas.webp",
-    "clue": "Rytų Afrikos savanos ekosistema, garsėjanti didžiąja >1,5 mln. gnu antilopių ir zebrų sezonine migracija paskui ITCZ lietus.",
+    "clue": "Rytų Afrikos savanos ekosistema, garsėjanti didžiąja >1,5 mln. gnu antilopių ir zebrų sezonine migracija paskui Vidinė atogrąžų konvergencijos zona (ITCZ) lietus.",
     "facts": [
       "Migracija vyksta ratu tarp Tanzanijos (Serengetis) ir Kenijos (Masai Mara).",
       "Šalia — Ngorongoro krateris (didžiausia neužtvindyta vulkaninė kaldera pasaulyje).",
@@ -1022,7 +1022,7 @@
     "clue": "Ilgiausia Afrikos upė (~6650 km), susiliejanti iš Baltojo (Viktorijos ež.) ir Mėlynojo Nilo (Tanos ež.) Chartume ir suformuojanti arkinę deltą.",
     "facts": [
       "Mėlynasis Nilas atneša >80 % potvynio vandens ir derlingo dumblo iš Etiopijos kalnyno.",
-      "Svarbiausi objektai: Asuano užtvanka (Egiptas) ir naujoji GERD užtvanka (Etiopija).",
+      "Svarbiausi objektai: Asuano užtvanka (Egiptas) ir naujoji Didžioji Etiopijos renesanso užtvanka (GERD) užtvanka (Etiopija).",
       "97 % Egipto gėlo vandens ir >95 % gyventojų sutelkta siaurame Nilo slėnyje bei deltoje."
     ],
     "tags": [
@@ -1064,7 +1064,7 @@
     "lat": 30.823,
     "lng": 111.003,
     "image": "images/objects/gamtos_stebuklai_048_jangdze_yangtze.webp",
-    "clue": "Ilgiausia Azijos upė (~6300 km), tekanti iš Tibeto plynaukštės per Trijų Tarpeklių HE į Rytų Kinijos jūrą ties Šanchajumi.",
+    "clue": "Ilgiausia Azijos upė (~6300 km), tekanti iš Tibeto plynaukštės per Trijų Tarpeklių hidroelektrinę (HE) į Rytų Kinijos jūrą ties Šanchajumi.",
     "facts": [
       "Baseine gyvena ~1/3 Kinijos gyventojų; pagrindinė ryžių auginimo ir pramonės ašis.",
       "Trijų Tarpeklių HE (22,5 GW) — didžiausia pasaulio elektrinė pagal galią.",
@@ -1156,7 +1156,7 @@
     "facts": [
       "Išteka Zambijos šiaurės vakaruose, kerta 6 šalis, suformuoja deltą Mozambike.",
       "Karibos tvenkinys — didžiausias pasaulyje pagal vandens tūrį.",
-      "2024 m. El Niño sausra smarkiai sumažino Karibos HE gamybą Zambijoje ir Zimbabvėje."
+      "2024 m. El Niño sausra smarkiai sumažino Karibos hidroelektrinės (HE) gamybą Zambijoje ir Zimbabvėje."
     ],
     "tags": [
       "upe",
@@ -1176,7 +1176,7 @@
     "image": "images/objects/gamtos_stebuklai_053_mekongas.webp",
     "clue": "Pagrindinė Indokinijos upė (4350 km), jungianti 6 valstybes nuo Tibeto iki derlingos Vietnamo ryžių deltos Pietų Kinijos jūroje.",
     "facts": [
-      "Aukštupyje Kinijoje vadinama Lancang; statoma dešimtys HE užtvankų, mažinančių dumblo srautą į žemupį.",
+      "Aukštupyje Kinijoje vadinama Lancang; statoma dešimtys hidroelektrinių (HE) užtvankų, mažinančių dumblo srautą į žemupį.",
       "Kambodžoje maitina unikalų Tonle Sapo ežerą (sezoninis tėkmės krypties pasikeitimas).",
       "Mekongo deltoje užauginama >50 % Vietnamo ryžių, bet ją grasina jūros lygio kilimas ir druskėjimas."
     ],
@@ -1350,7 +1350,7 @@
     "lat": -25.408,
     "lng": -54.589,
     "image": "images/objects/gamtos_stebuklai_061_parana_upe.webp",
-    "clue": "Antra ilgiausia Pietų Amerikos upė (4880 km), ant kurios veikia Itaipu HE, o ant intako — Igvasu kriokliai.",
+    "clue": "Antra ilgiausia Pietų Amerikos upė (4880 km), ant kurios veikia Itaipu hidroelektrinė (HE), o ant intako — Igvasu kriokliai.",
     "facts": [
       "Su Urugvajaus upe sudaro plačiausią pasaulio estuariją — La Platą (tarp Buenos Airių ir Montevidėjo).",
       "Svarbiausias Pietų Amerikos hidroenergijos ir sojų eksporto vandens kelias (Hidrovía).",
@@ -1376,7 +1376,7 @@
     "facts": [
       "Baseine — Orinoko sunkiosios naftos juosta (didžiausios įrodytos naftos atsargos pasaulyje).",
       "Kerta Llanos savanas ir formuoja milžinišką pelkėtą deltą į Atlantą.",
-      "Ant intako Caroní pastatyta Guri HE — viena didžiausių pasaulyje."
+      "Ant intako Caroní pastatyta Guri hidroelektrinė (HE) — viena didžiausių pasaulyje."
     ],
     "tags": [
       "upe",
@@ -1420,7 +1420,7 @@
     "facts": [
       "Išteka Juodajame miške (Švarcvalde), įteka į Juodąją jūrą Rumunijoje/Ukrainoje (UNESCO biosferos rezervato delta).",
       "Reino–Maino–Dunojaus kanalas jungia Šiaurės jūrą su Juodąja jūra.",
-      "Geležiniai vartai (tarp Serbijos ir Rumunijos) — galingiausias tarpeklis ir HE."
+      "Geležiniai vartai (tarp Serbijos ir Rumunijos) — galingiausias tarpeklis ir hidroelektrinė (HE)."
     ],
     "tags": [
       "upe",
@@ -1487,8 +1487,8 @@
     "clue": "Dvi milžiniškos Sibiro upės, tekančios į Karos jūrą; Jenisejus yra vandeningiausia Arkties upė, o Obė (su Irtyšiumi) — 7-a ilgiausia pasaulyje.",
     "facts": [
       "Jenisejus skiria plokščią Vakarų Sibiro lygumą nuo Vidurio Sibiro plokščiakalnio.",
-      "Ant Jenisejaus ir Angaros veikia gigantiškos HE (Sajanų–Šušenskojės, Krasnojarsko).",
-      "Obės žiotyse — ilga Obės įlanka (estuarija), svarbi Arkties SGD (Jamalo) eksportui."
+      "Ant Jenisejaus ir Angaros veikia gigantiškos hidroelektrinės (HE) (Sajanų–Šušenskojės, Krasnojarsko).",
+      "Obės žiotyse — ilga Obės įlanka (estuarija), svarbi Arkties suskystintųjų gamtinių dujų (SGD, Jamalo) eksportui."
     ],
     "tags": [
       "upe",
@@ -2391,7 +2391,7 @@
     "lat": 47.95,
     "lng": -118.98,
     "image": "images/objects/gamtos_stebuklai_108_jukono_ir_kolumbijos_upes.webp",
-    "clue": "Svarbios Šiaurės Amerikos Ramiojo vandenyno baseino upės: Kolumbija (didžiausia Š. Amerikos hidroenergijos gamintoja — Grand Coulee HE) ir Jukonas (Aliaskos aukso karštinės arterija).",
+    "clue": "Svarbios Šiaurės Amerikos Ramiojo vandenyno baseino upės: Kolumbija (didžiausia Š. Amerikos hidroenergijos gamintoja — Grand Coulee hidroelektrinė (HE)) ir Jukonas (Aliaskos aukso karštinės arterija).",
     "facts": [
       "Kolumbijos užtvankos sukūrė pigią elektrą Ramiojo vandenyno šiaurės vakarams (aliuminis, Boeing, duomenų centrai), bet smarkiai paveikė lašišų migraciją.",
       "Jukonas teka 3190 km per amžinojo įšalo zonas iš Kanados į Beringo jūrą.",

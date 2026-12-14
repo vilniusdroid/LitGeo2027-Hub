@@ -1,103 +1,425 @@
 {
-  "version": 1,
+  "version": 2,
+  "glossary": [
+    {
+      "category": "Demografija",
+      "abbr": "CBR",
+      "full_lt": "Bendrasis gimstamumo rodiklis",
+      "full_en": "Crude Birth Rate",
+      "explanation": "Gyvų gimusių kūdikių skaičius 1 000 gyventojų per metus (matuojamas promilėmis ‰). Pvz., Nigeryje CBR ≈ 45 ‰, o Lietuvoje ≈ 7–8 ‰."
+    },
+    {
+      "category": "Demografija",
+      "abbr": "CDR",
+      "full_lt": "Bendrasis mirtingumo rodiklis",
+      "full_en": "Crude Death Rate",
+      "explanation": "Mirčių skaičius 1 000 gyventojų per metus (‰). Senstančiose turtingose šalyse (pvz., Lietuvoje ~13 ‰, Japonijoje ~12 ‰) gali būti didesnis nei jaunose besivystančiose šalyse."
+    },
+    {
+      "category": "Demografija",
+      "abbr": "NIR",
+      "full_lt": "Natūralusis gyventojų prieaugis",
+      "full_en": "Natural Increase Rate",
+      "explanation": "Metinis gyventojų skaičiaus pokytis procentais (be migracijos): NIR = (CBR − CDR) / 10. Pvz., jei CBR = 35 ‰ ir CDR = 10 ‰, tai NIR = 2,5 %, o gyventojai padvigubėja per ≈ 70 / 2,5 = 28 metus."
+    },
+    {
+      "category": "Demografija",
+      "abbr": "TFR",
+      "full_lt": "Suminis gimstamumo rodiklis",
+      "full_en": "Total Fertility Rate",
+      "explanation": "Vidutinis vaikų skaičius, kurį per gyvenimą pagimdo viena moteris. Kartų kaitai išlaikyti reikia TFR ≈ 2,1; Pietų Korėjoje jis nukrito iki ~0,75, o Nigeryje siekia ~6–7."
+    },
+    {
+      "category": "Demografija",
+      "abbr": "IMR",
+      "full_lt": "Kūdikių mirtingumo rodiklis",
+      "full_en": "Infant Mortality Rate",
+      "explanation": "Kūdikių mirčių iki 1 metų amžiaus skaičius 1 000 gyvų gimusių kūdikių. Vienas tiksliausių sveikatos apsaugos lygio rodiklių (Japonijoje ~2 ‰, skurdžiausiose šalyse >50 ‰)."
+    },
+    {
+      "category": "Demografija",
+      "abbr": "DTM",
+      "full_lt": "Demografinio perėjimo modelis",
+      "full_en": "Demographic Transition Model",
+      "explanation": "5 etapų modelis, rodantis perėjimą nuo aukšto gimstamumo ir mirtingumo (1 et.) per spartų augimą (2–3 et.) iki senėjančios ir mažėjančios visuomenės (5 et., pvz., Japonija ir Lietuva)."
+    },
+    {
+      "category": "Demografija",
+      "abbr": "IDP",
+      "full_lt": "Šalies viduje perkeltas asmuo",
+      "full_en": "Internally Displaced Person",
+      "explanation": "Žmogus, priverstas palikti namus dėl karo ar nelaimės, bet neperžengęs valstybės sienos (skirtingai nei pabėgėlis — Refugee). Pvz., milijonai žmonių Sirijoje, Sudane ir Ukrainoje."
+    },
+    {
+      "category": "Demografija",
+      "abbr": "HALE",
+      "full_lt": "Sveiko gyvenimo tikėtina trukmė",
+      "full_en": "Health-Adjusted Life Expectancy",
+      "explanation": "Vidutinis metų skaičius, kurį žmogus tikėtinai išgyvens geros sveikatos, be sunkių ligų ar negalios (pvz., Japonijoje ir Kanadoje >71 m., o Čade <50 m.)."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "HDI",
+      "full_lt": "Žmogaus socialinės raidos indeksas",
+      "full_en": "Human Development Index",
+      "explanation": "Jungtinių Tautų rodiklis (nuo 0 iki 1), jungiantis tikėtiną gyvenimo trukmę, švietimą ir bendrąsias nacionalines pajamas vienam gyventojui (PPP). Pvz., Šveicarija ~0,96, Lietuva ~0,88, Nigeris ~0,40."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "IHDI",
+      "full_lt": "Pagal nelygybę pakoreguotas HDI",
+      "full_en": "Inequality-Adjusted HDI",
+      "explanation": "Žmogaus socialinės raidos indeksas, sumažintas atsižvelgiant į pajamų, švietimo ir sveikatos nelygybę šalies viduje. Kuo didesnis skirtumas tarp HDI ir IHDI, tuo didesnė nelygybė (pvz., Pietų Afrikoje, Brazilijoje)."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "PPP",
+      "full_lt": "Perkamosios galios paritetas",
+      "full_en": "Purchasing Power Parity",
+      "explanation": "Pajamų perskaičiavimo metodas, atsižvelgiantis į kainų skirtumus tarp šalių (kiek prekių realiai galima nupirkti už tą patį 1 dolerį). Pvz., Indijoje BVP (PPP) yra kelis kartus didesnis nei nominalus BVP."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "Gini",
+      "full_lt": "Džinio koeficientas",
+      "full_en": "Gini Coefficient",
+      "explanation": "Pajamų nelygybės matas nuo 0 (visiška lygybė) iki 1 (arba 100 % — visos pajamos vieno žmogaus rankose), apskaičiuojamas iš Lorenzo kreivės. Pvz., Slovėnija ~0,24, Lietuva ~0,36, Pietų Afrika ~0,63."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "MPI",
+      "full_lt": "Daugiamatis skurdo indeksas",
+      "full_en": "Multidimensional Poverty Index",
+      "explanation": "Skurdo rodiklis, matuojantis ne pajamas pinigais, o realų nepriteklių 3 srityse: sveikata (mityba), švietimas (mokyklos lankymas) ir gyvenimo sąlygos (švarus vanduo, elektra, būstas)."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "HIPC",
+      "full_lt": "Labai įsiskolinusios neturtingos šalys",
+      "full_en": "Heavily Indebted Poor Countries",
+      "explanation": "Pasaulio banko ir TVF programa, nurašanti nepakeliamas valstybių skolas mainais už skaidrumą ir investicijas į švietimą bei sveikatą (pvz., Uganda, Gana, Bolivija)."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "LLDC",
+      "full_lt": "Besivystančios sausumos šalys (be priėjimo prie jūros)",
+      "full_en": "Landlocked Developing Countries",
+      "explanation": "32 besivystančios valstybės, neturinčios tiesioginio išėjimo į vandenyną (pvz., Bolivija, Etiopija, Mongolija, Kazachstanas). Jų prekybos ir transporto kaštai vidutiniškai 1,5–2 kartus didesni."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "TNK / TNC",
+      "full_lt": "Transnacionalinė korporacija",
+      "full_en": "Transnational Corporation",
+      "explanation": "Didelė įmonė, kurios būstinė yra vienoje šalyje, o gamyklos, tiekimo grandinės ir pardavimai — daugelyje valstybių (pvz., „Apple“, „Tata Group“, „Samsung“)."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "SEZ",
+      "full_lt": "Specialioji ekonominė zona",
+      "full_en": "Special Economic Zone",
+      "explanation": "Teritorija su mokesčių, muitų ir reguliavimo lengvatomis užsienio investicijoms bei eksportui pritraukti. Ryškiausias pavyzdys — Šendženas Kinijoje (išaugo nuo 30 tūkst. iki >17 mln. gyv.)."
+    },
+    {
+      "category": "Raida ir ekonomika",
+      "abbr": "McKelvey",
+      "full_lt": "Makelvio išteklių ir atsargų diagrama",
+      "full_en": "McKelvey Resource Box",
+      "explanation": "Matrica, skirstanti gamtinius išteklius pagal geologinį ištirtumą ir ekonominį pelningumą. „Atsargos“ (Reserves) — tik ta dalis, kuri jau atrasta ir šiandien pelningai išgaunama; brangstant žaliavai ar tobulėjant technologijai, atsargos plečiasi."
+    },
+    {
+      "category": "Hidrologija ir krantai",
+      "abbr": "Falkenmark",
+      "full_lt": "Falkenmark vandens streso indeksas",
+      "full_en": "Falkenmark Water Stress Indicator",
+      "explanation": "Vandens prieinamumo ribos 1 žmogui per metus: <1 700 m³ — vandens stresas, <1 000 m³ — vandens trūkumas, <500 m³ — absoliutus trūkumas (pvz., Kuveitas ir Jordanija <150 m³)."
+    },
+    {
+      "category": "Hidrologija ir krantai",
+      "abbr": "Hjulström",
+      "full_lt": "Hjulströmo kreivė",
+      "full_en": "Hjulström Curve",
+      "explanation": "Grafikas, susiejantis upės tėkmės greitį su nuosėdų dalelių dydžiu (erozija, pernaša, sėdimas). Dėl kohezijos molį (<0,002 mm) eroduoti reikia didesnio greičio (~100 cm/s) nei smėlį (~20 cm/s)."
+    },
+    {
+      "category": "Hidrologija ir krantai",
+      "abbr": "GERD",
+      "full_lt": "Didžioji Etiopijos renesanso užtvanka",
+      "full_en": "Grand Ethiopian Renaissance Dam",
+      "explanation": "Didžiausia Afrikos hidroelektrinė (5,15 GW, 74 mlrd. m³ tvenkinys) ant Mėlynojo Nilo Etiopijoje — svarbiausias šiuolaikinis tarpvalstybinio vandens ginčo su Egiptu ir Sudanu pavyzdys."
+    },
+    {
+      "category": "Hidrologija ir krantai",
+      "abbr": "UNCLOS / EEZ",
+      "full_lt": "JT Jūrų teisės konvencija ir Išskirtinė ekonominė zona",
+      "full_en": "UN Convention on the Law of the Sea / Exclusive Economic Zone",
+      "explanation": "Tarptautinė jūrų teisė: 12 jūrmylių (~22 km) nuo kranto — teritoriniai vandenys, o 200 jūrmylių (~370 km) — EEZ, kurioje šalis turi išimtinę teisę žvejoti ir išgauti naftą, dujas bei mineralus."
+    },
+    {
+      "category": "Hidrologija ir krantai",
+      "abbr": "SuDS",
+      "full_lt": "Tvariosios miesto drenažo sistemos",
+      "full_en": "Sustainable Drainage Systems",
+      "explanation": "Gamtą imituojantys lietaus vandens sulaikymo sprendimai miestuose (pralaidžios dangos, žalieji stogai, lietaus sodai, sulaikymo tvenkiniai), prailginantys delsos laiką ir mažinantys liūčių potvynius („Kempinės miestas“)."
+    },
+    {
+      "category": "Hidrologija ir krantai",
+      "abbr": "NSR / NWP",
+      "full_lt": "Šiaurės jūrų kelias ir Šiaurės vakarų kelias",
+      "full_en": "Northern Sea Route / Northwest Passage",
+      "explanation": "Du dėl Arkties ledo tirpimo atsiveriantys laivybos koridoriai: NSR eina palei Rusijos šiaurinę pakrantę (sutrumpina kelią iš Šanchajaus į Roterdamą ~30–40 %), o NWP — per Kanados Arkties salyną."
+    },
+    {
+      "category": "Klimatas ir pavojai",
+      "abbr": "ENSO",
+      "full_lt": "El Ninjas – Pietų osciliacija",
+      "full_en": "El Niño–Southern Oscillation",
+      "explanation": "Periodinis Ramiojo vandenyno temperatūros ir slėgio svyravimas. Per El Ninją pasatai susilpnėja, šiltas vanduo susikaupia prie Pietų Amerikos — Peru ir Ekvadore kyla liūtys, o Australijoje ir Indonezijoje — sausros bei gaisrai."
+    },
+    {
+      "category": "Klimatas ir pavojai",
+      "abbr": "NAO",
+      "full_lt": "Šiaurės Atlanto osciliacija",
+      "full_en": "North Atlantic Oscillation",
+      "explanation": "Atmosferos slėgio skirtumas tarp Islandijos minimumo ir Azorų maksimumo. Teigiama NAO fazė sustiprina vakarų vėjus ir atneša šiltas, drėgnas žiemas į Lietuvą; neigiama — šaltas, sniegingas žiemas."
+    },
+    {
+      "category": "Klimatas ir pavojai",
+      "abbr": "ITCZ",
+      "full_lt": "Vidinė atogrąžų konvergencijos zona",
+      "full_en": "Intertropical Convergence Zone",
+      "explanation": "Žemo slėgio juosta ties pusiauju, kur susitinka šiaurės rytų ir pietryčių pasatai, kyla šiltas oras ir krinta gausios liūtys. Slinkdama paskui Saulę į šiaurę/pietus ji lemia savanų ir musonų lietinguosius sezonus."
+    },
+    {
+      "category": "Klimatas ir pavojai",
+      "abbr": "Mw",
+      "full_lt": "Momentinės magnitudės skalė",
+      "full_en": "Moment Magnitude Scale",
+      "explanation": "Šiuolaikinė logaritminė žemės drebėjimo energijos skalė (pakeitusi Richterio skalę). Kiekvienas +1,0 balas reiškia ~32 kartus daugiau išskirtos energijos (pvz., 2010 m. Čilės Mw 8,8 išskyrė ~500 kartų daugiau energijos nei Haičio Mw 7,0)."
+    },
+    {
+      "category": "Klimatas ir pavojai",
+      "abbr": "PAR",
+      "full_lt": "Spaudimo ir atleidimo modelis",
+      "full_en": "Pressure and Release Model",
+      "explanation": "Pavojų geografijos modelis, aiškinantis, kad nelaimė kyla susidūrus dviem jėgoms: gamtiniam pavojui ir visuomenės pažeidžiamumui (giluminės priežastys → dinaminis spaudimas → nesaugios sąlygos, pvz., lūšnynai ant nestabilaus šlaito)."
+    },
+    {
+      "category": "Klimatas ir pavojai",
+      "abbr": "gha",
+      "full_lt": "Pasaulinis hektaras",
+      "full_en": "Global Hectare",
+      "explanation": "Biologiškai produktyvaus žemės ir vandens ploto vienetas ekologiniam pėdsakui matuoti. Žemės biotalpa ~1,6 gha vienam žmogui, o vidutinis JAV gyventojas sunaudoja ~8 gha, Lietuvos — ~5–6 gha."
+    },
+    {
+      "category": "Klimatas ir pavojai",
+      "abbr": "Dfb",
+      "full_lt": "Vidutinių platumų žemyninis klimatas su vėsia vasara (Köppenas)",
+      "full_en": "Warm-Summer Humid Continental Climate",
+      "explanation": "Köppeno klimato klasifikacijos kodas, apibūdinantis Lietuvą, Baltijos šalis ir dalį Lenkijos bei Skandinavijos: D = šalta žiema (<0 °C), f = krituliai visus metus be sauso sezono, b = šilčiausio mėnesio vidurkis <22 °C."
+    },
+    {
+      "category": "Miestai ir ūkis",
+      "abbr": "UHI",
+      "full_lt": "Miesto šilumos sala",
+      "full_en": "Urban Heat Island",
+      "explanation": "Reiškinys, kai miesto centras būna 2–5 °C šiltesnis nei aplinkiniai kaimai dėl tamsaus asfalto ir betono (mažo albedo), menkų želdynų ir transporto bei šildymo/vėsinimo išskiriamos šilumos."
+    },
+    {
+      "category": "Miestai ir ūkis",
+      "abbr": "CBD",
+      "full_lt": "Centrinis verslo rajonas",
+      "full_en": "Central Business District",
+      "explanation": "Geriausiai pasiekiamas miesto branduolys su aukščiausiomis žemės kainomis, dangoraižiais, biurais, bankais ir pagrindine prekyba (pvz., Manhatanas Niujorke, Londono Sitis, Vilniaus Konstitucijos pr.)."
+    },
+    {
+      "category": "Miestai ir ūkis",
+      "abbr": "IPM",
+      "full_lt": "Integruota kenkėjų kontrolė",
+      "full_en": "Integrated Pest Management",
+      "explanation": "Tvarus žemės ūkio metodas, mažinantis cheminių pesticidų naudojimą derinant biologinius kenkėjų priešus, sėjomainą ir tikslinį purškimą."
+    },
+    {
+      "category": "Miestai ir ūkis",
+      "abbr": "AMP / MPA",
+      "full_lt": "Jūrų saugoma teritorija",
+      "full_en": "Marine Protected Area (Aire Marine Protégée)",
+      "explanation": "Teisiškai saugoma vandenyno ar pakrantės akvatorija, kurioje ribojama žvejyba, gavyba ir masinis turizmas, siekiant atkurti koralinius rifus ir žuvų išteklius (pvz., Didžiojo barjerinio rifo zonos, Sent Lusija)."
+    },
+    {
+      "category": "Lietuva ir energetika",
+      "abbr": "BRELL",
+      "full_lt": "Baltarusijos–Rusijos–Estijos–Latvijos–Lietuvos elektros žiedas",
+      "full_en": "Belarus–Russia–Estonia–Latvia–Lithuania Power Ring",
+      "explanation": "Posovietinė elektros tinklų dažnio valdymo sistema, nuo kurios Baltijos šalys galutinai atsijungė 2025 m. vasario 9 d., sėkmingai sinchronizavusios tinklus su Kontinentine Europa."
+    },
+    {
+      "category": "Lietuva ir energetika",
+      "abbr": "SGD",
+      "full_lt": "Suskystintosios gamtinės dujos",
+      "full_en": "Liquefied Natural Gas (LNG)",
+      "explanation": "Iki −162 °C atšaldytos ir ~600 kartų suspaustos dujos, gabenamos tanklaiviais. Klaipėdos SGD terminalas „Independence“ (nuo 2014 m.) panaikino Lietuvos priklausomybę nuo Rusijos dujotiekių."
+    },
+    {
+      "category": "Lietuva ir energetika",
+      "abbr": "HAE",
+      "full_lt": "Hidroakumuliacinė elektrinė",
+      "full_en": "Pumped-Storage Hydroelectric Plant",
+      "explanation": "Milžiniška vandens „baterija“: kai elektros perteklius (pvz., vėjuotą naktį), vanduo pumpuojamas į aukštutinį baseiną, o piko metu leidžiamas žemyn pro turbinas. Kruonio HAE galia — 900 MW."
+    },
+    {
+      "category": "Lietuva ir energetika",
+      "abbr": "OSP",
+      "full_lt": "Valstybės duomenų agentūra (buv. Lietuvos statistikos departamentas)",
+      "full_en": "Official Statistics Portal of Lithuania",
+      "explanation": "Oficialus Lietuvos statistikos portalas (osp.stat.gov.lt), vienas svarbiausių įrankių šalies etapo „Geo tyrimų internete“ užduotyje tikrinant gyventojų, ūkio ir regionų rodiklius."
+    },
+    {
+      "category": "Olimpiados ir iGeo",
+      "abbr": "WRT",
+      "full_lt": "Rašytinių atsakymų testas (iGeo)",
+      "full_en": "Written Response Test",
+      "explanation": "40 % galutinio iGeo rezultato sudaranti dalis: 6 konkrečių problemų skyriai po 15 tšk. (90 tšk.) per 3 valandas su žemėlapiais, grafikais ir statistika."
+    },
+    {
+      "category": "Olimpiados ir iGeo",
+      "abbr": "MMT",
+      "full_lt": "Multimedijos testas (iGeo)",
+      "full_en": "Multimedia Test",
+      "explanation": "20 % galutinio iGeo rezultato: 40 keturių variantų testo klausimų su nuotraukomis, žemėlapiais, grafikais ar vaizdo įrašais (po 1–2 min. kiekvienam klausimui)."
+    },
+    {
+      "category": "Olimpiados ir iGeo",
+      "abbr": "FWE",
+      "full_lt": "Lauko tyrimo užduotis (iGeo)",
+      "full_en": "Fieldwork Exercise",
+      "explanation": "40 % galutinio iGeo rezultato: 3 etapų praktinis tyrimas vietovėje — kartografavimas, erdvinės problemos analizė ir erdvinio sprendimo plano braižymas."
+    },
+    {
+      "category": "Olimpiados ir iGeo",
+      "abbr": "PEEL",
+      "full_lt": "Struktūruotos esė pastraipos formulė",
+      "full_en": "Point – Explain – Evidence – Link",
+      "explanation": "4 žingsnių pastraipos modelis esė ir WRT užduotims: aiškus teiginys (Point) → priežastinis mechanizmas (Explain) → konkretus pavyzdys su skaičiais (Evidence) → išvada, susieta su klausimu (Link)."
+    },
+    {
+      "category": "Olimpiados ir iGeo",
+      "abbr": "GIS / OSINT",
+      "full_lt": "Geografinės informacinės sistemos ir Atvirųjų šaltinių žvalgyba",
+      "full_en": "Geographic Information Systems / Open-Source Intelligence",
+      "explanation": "GIS (Geoportal.lt, QGIS, Google Earth) leidžia analizuoti erdvinius duomenų sluoksnius, o OSINT — greitai nustatyti vietoves ir faktus iš viešų nuotraukų, palydovų ir duomenų bazių."
+    },
+    {
+      "category": "Olimpiados ir iGeo",
+      "abbr": "SRS / SM-2",
+      "full_lt": "Intervalinio kartojimo sistema (SuperMemo-2 algoritmas)",
+      "full_en": "Spaced Repetition System",
+      "explanation": "Mokymosi metodas, automatiškai parenkantis optimalius kortelių kartojimo intervalus (1 d. → 6 d. → 15 d. → …), kad 800+ pasaulio objektų būtų įsiminti minimaliu laiku."
+    }
+  ],
   "lithuania_geology": [
     {
       "structure": "Baltijos sineklizė",
       "location": "Vakarų Lietuva",
-      "details": "Giliai nugrimzdęs kristalinis pamatas (>2 km nuosėdinė danga); <strong>Kambro</strong> naftos telkiniai."
+      "details": "Giliai nugrimzdęs kristalinis pamatas (daugiau nei 2 km storio nuosėdinė danga); čia slūgso <strong>Kambro</strong> periodo naftos telkiniai."
     },
     {
       "structure": "Mozūrijos–Baltarusijos anteklizė",
-      "location": "Pietryčių / Pietų Lietuva",
-      "details": "Prekambrinis kristalinis pamatas arčiausiai paviršiaus (≈ 220 m gylyje); Varėnos geležies rūda (neeksploatuojama)."
+      "location": "Pietryčių ir Pietų Lietuva",
+      "details": "Prekambrinis kristalinis pamatas pakilęs arčiausiai paviršiaus (apie 220 m gylyje); čia glūdi neeksploatuojama Varėnos geležies rūda."
     },
     {
       "structure": "Devonas",
       "location": "Šiaurės Lietuva (Biržai, Pasvalys)",
-      "details": "Dolomitai ir gipsas; intensyvus <strong>karstinis regionas</strong> (>4000 smegduobių: Kirkilai, Karvės ola)."
+      "details": "Dolomitai ir lengvai tirpstantis gipsas; suformuotas aktyvus <strong>karstinis regionas</strong> su daugiau nei 4 000 smegduobių (Kirkilų ežerėliai, Karvės ola)."
     },
     {
       "structure": "Permas ir Triasas",
       "location": "Šiaurės Vakarai (Akmenės kraštas)",
-      "details": "<strong>Permo</strong> klintys (Naujosios Akmenės cementas) ir <strong>Šaltiškių Triaso</strong> molio karjeras (seniausias kasamas molis LT)."
+      "details": "<strong>Permo</strong> klintys (naudojamos Naujosios Akmenės cemento gamyklai) ir <strong>Šaltiškių Triaso</strong> molio karjeras (seniausias Lietuvoje kasamas molis)."
     },
     {
       "structure": "Jura ir Kvarteras",
-      "location": "Papilė / Visa Lietuva",
-      "details": "<strong>Juros</strong> atodangos Papilėje (amonitai, belemnitai). <strong>Kvarteras:</strong> Medininkų (priešpaskutinis, senesnis reljefas) vs. <strong>Nemuno</strong> (paskutinis, ≈ 14–15 tūkst. m., Baltijos/Žemaičių aukštumos, Pietryčių zandras)."
+      "location": "Papilė ir visa Lietuva",
+      "details": "<strong>Juros</strong> periodo atodangos Papilėje prie Ventos (su suakmenėjusiais amonitais ir belemnitais). <strong>Kvarteras:</strong> Medininkų (priešpaskutinis, senesnis ir nuolaidesnis reljefas) prieš <strong>Nemuno</strong> apledėjimą (paskutinis, prieš ~14–15 tūkst. metų, suformavęs Baltijos ir Žemaičių aukštumas bei Pietryčių smėlingą zandrą)."
     }
   ],
   "lithuania_hills": [
-    { "hill": "Aukštojas", "height": "293,84 m", "note": "Medininkų aukštuma — aukščiausias Lietuvos taškas (vardas nuo 2005 m.)." },
-    { "hill": "Kruopynė (Žybartonių k.)", "height": "293,57 m", "note": "Medininkų aukštuma." },
-    { "hill": "Juozapinės kalnas", "height": "292,83 m", "note": "Medininkų aukštuma (anksčiau klaidingai laikytas aukščiausiu)." },
+    { "hill": "Aukštojas", "height": "293,84 m", "note": "Medininkų aukštuma — oficialiai aukščiausias Lietuvos taškas (vardas suteiktas 2005 m.)." },
+    { "hill": "Kruopynė (Žybartonių kalva)", "height": "293,57 m", "note": "Medininkų aukštuma — antroji pagal aukštį kalva Lietuvoje." },
+    { "hill": "Juozapinės kalnas", "height": "292,83 m", "note": "Medininkų aukštuma (anksčiau klaidingai laikytas aukščiausiu Lietuvos tašku)." },
     { "hill": "Nevaišių kalnas", "height": "≈ 289,7 m", "note": "Švenčionių aukštuma." },
-    { "hill": "Dunojaus / Pavištyčio", "height": "284,75 / 282,43 m", "note": "Sūduvos (Baltijos) aukštumos." },
-    { "hill": "Gedanonių / Piliakalnio (Žiezdrių)", "height": "≈ 257 / 247,39 m", "note": "Dzūkų aukštuma / Aukštaičių aukštuma." },
+    { "hill": "Dunojaus / Pavištyčio kalva", "height": "284,75 / 282,43 m", "note": "Sūduvos (Baltijos) aukštumos." },
+    { "hill": "Gedanonių / Piliakalnio (Žiezdrių)", "height": "≈ 257 / 247,39 m", "note": "Dzūkų aukštuma ir Aukštaičių aukštuma." },
     { "hill": "Medvėgalis / Šatrija", "height": "234,64 / 229,11 m", "note": "Žemaičių aukštuma." }
   ],
   "lithuania_records": [
     {
       "category": "Ežerai",
       "objects": "Drūkšiai · Tauragnas · Asveja · Šventas",
-      "details": "Didžiausias 4480 ha · Giliausias 62,5 m · Ilgiausias 21,9 km (Sartai 14,8 km) · Didžiausias nenuotakus 4,4 km²."
+      "details": "Didžiausias — Drūkšiai (4 480 ha) · Giliausias — Tauragnas (62,5 m) · Ilgiausias — Asveja (21,9 km; ilgiausia kranto linija — Sartai) · Didžiausias nenuotakus — Šventas (4,4 km²)."
     },
     {
       "category": "Rieduliai",
       "objects": "Barstyčių (Puokės) · Puntukas",
-      "details": "Didžiausias LT (Skuodo r., 1957 m.) · Antras pagal dydį (Anykščiai, rapakivio granitas)."
+      "details": "Barstyčių akmuo — didžiausias Lietuvoje (Skuodo r., atkastas 1957 m.) · Puntukas — antras pagal dydį (Anykščių šilelis, rapakivio granitas)."
     },
     {
       "category": "5 Nacionaliniai parkai",
-      "objects": "Aukštaitijos · Dzūkijos · Žemaitijos · Kuršių nerijos · Trakų",
-      "details": "Centrai: Palūšė (1974 m., seniausias) · Marcinkonys (Čepkeliai) · Plateliai · Nida · Trakai (visi keturi įkurti 1991 m.)."
+      "objects": "Aukštaitijos · Dzūkijos · Žemaitijos · Kuršių nerijos · Trakų istorinis",
+      "details": "Centrai: Palūšė (įkurtas 1974 m., seniausias Lietuvoje) · Marcinkonys (Čepkeliai) · Plateliai · Nida · Trakai (visi keturi įkurti 1991 m.)."
     },
     {
-      "category": "5 UNESCO objektai",
-      "objects": "Vilnius · Kuršių nerija · Kernavė · Struvės lankas · Kaunas",
-      "details": "Metai: 1994 · 2000 (su Rusija) · 2004 · 2005 (10 šalių) · <strong>2023 Modernistinis Kaunas</strong> (1919–1939)."
+      "category": "5 UNESCO pasaulio paveldo objektai",
+      "objects": "Vilnius · Kuršių nerija · Kernavė · Struvės geodezinis lankas · Kaunas",
+      "details": "Įtraukimo metai: 1994 · 2000 (bendras su Rusija) · 2004 · 2005 (10 valstybių) · <strong>2023 m. Modernistinis Kaunas</strong> (1919–1939 m. tarpukario architektūra)."
     },
     {
-      "category": "Energetika ir ūkis",
-      "objects": "BRELL · SGD · Jungtys · Pramonė",
-      "details": "<strong>2025-02-09</strong> sinchronizacija su Kontinentine Europa (atsijungta nuo BRELL) · SGD „Independence“ (2014) · NordBalt (700 MW) ir LitPol Link (500 MW) 2015 · Kruonio HAE (900 MW) · Ignalinos AE uždaryta 2009-12-31 · Mažeikių NPZ, Achema, Naujoji Akmenė."
+      "category": "Energetika ir pramonė",
+      "objects": "BRELL atsijungimas · SGD · Elektros jungtys · Kruonio HAE",
+      "details": "<strong>2025 m. vasario 9 d.</strong> Baltijos šalių elektros tinklų sinchronizacija su Kontinentine Europa (galutinai atsijungta nuo BRELL žiedo) · Klaipėdos suskystintųjų gamtinių dujų (SGD) terminalas „Independence“ (2014 m.) · NordBalt (700 MW) ir LitPol Link (500 MW) jungtys (2015 m.) · Kruonio hidroakumuliacinė elektrinė (HAE, 900 MW) · Ignalinos atominė elektrinė (AE) uždaryta 2009-12-31 · Pagrindiniai pramonės gigantai: „Orlen Lietuva“ (Mažeikiai), „Achema“ (Jonava), „Akmenės cementas“."
     }
   ],
   "books_matrix": [
     {
-      "source": "IB Study Guide (Nagle & Cooke, Oxford 2012)",
-      "chapters": "Kompaktiški 1–2 psl. konspektai + paruošti <em>Case Studies</em> su skaičiais: Core (1–4 sk., p. 6–48), Freshwater & Oceans (5–6 sk., p. 51–79), Extreme & Hazards (7–8 sk., p. 80–102), Urban & Global Interactions (11, 13–14 sk.), Essay & Markschemes (p. 187–201).",
-      "stage": "I etapas (1–14 sk.) + II etapas (esė p. 187–201)"
+      "source": "IB Study Guide — Garrett Nagle & Briony Cooke (Oxford, 2012) · SKELETAS",
+      "chapters": "Greita 1–2 psl. temų apžvalga ir kompaktiški <em>Case Studies</em>: <strong>1–4 sk.</strong> Core (p. 6–48), <strong>5–6 sk.</strong> Freshwater &amp; Oceans (p. 51–79), <strong>7–8 sk.</strong> Extreme &amp; Hazards (p. 80–102), <strong>10 sk.</strong> Food &amp; Health (p. 118–126), <strong>11 sk.</strong> Urban (p. 131), <strong>13–14 sk.</strong> Global interactions (p. 149), <strong>16 sk.</strong> Cultural geography (p. 169–174), <strong>Esė ir komandiniai žodžiai</strong> (p. 187–201).",
+      "stage": "Greitas skeletas 1, 3, 4 ir 5 etapuose"
+    },
+    {
+      "source": "IB Course Companion 2nd Ed. — Nagle & Cooke (Oxford, 2017) · PAGRINDINIS VADOVĖLIS",
+      "chapters": "Pilnas pagrindinis vadovėlis su 100+ modernių <em>Case Studies</em> (tikslūs spausdinti psl.): <strong>Option A Freshwater</strong> (p. 2–51: Nilas/GERD p. 36–37, 41; Kinija p. 37–38; Asuanas p. 39–41) · <strong>Option B Oceans</strong> (p. 52–106: Sent Lusija p. 83–85; Bangladešas p. 87–89; Pietų Kinijos jūra ir Arktis p. 102–104) · <strong>Option C Extreme</strong> (p. 107–163: Gorneris p. 119; Grenlandija p. 136; Jamalas p. 148–149; Sachara ir Sahelis p. 154–157) · <strong>Option D Hazards</strong> (p. 164–212: Nepalas p. 175; Haitis p. 188–189; Kraistčerčas p. 190–191; Sinabungas p. 193) · <strong>Option E Tourism</strong> (p. 213–265) · <strong>Option F Food &amp; Health</strong> (p. 266–330: Keiptaunas p. 292; Brazilija p. 313; Etiopija p. 318–319) · <strong>Option G Urban</strong> (p. 331–387: Keiptaunas p. 351; Šanchajus p. 352–356; Detroitas p. 358; Seulas p. 363; Delis p. 364; Meksikas p. 366–367; Barselona p. 372–373; Masdaras p. 379; Songdo p. 383–384) · <strong>Unit 1 Population</strong> (p. 388–425: Kinija p. 391–393, 412–413; PAR p. 393–394; Sirija p. 407–408; Japonija p. 410–412; Rusija p. 413–414; Etiopija p. 421) · <strong>Unit 2 Climate</strong> (p. 426–468) · <strong>Unit 3 Resources</strong> (p. 469–515) · <strong>Units 4–6 Global Interactions</strong> (p. 516–647: Kinija p. 522–523; Tata ir Apple p. 547–551; Fair Trade Gana p. 579–580; Rana Plaza p. 581; Tibetas p. 588; Seulas p. 594; Apple Airija p. 622–623; Maquiladoras p. 634).",
+      "stage": "Pagrindinis pilnas vadovėlis 1, 3 ir 4 etapuose"
+    },
+    {
+      "source": "IB Course Companion 1st Ed. — Nagle & Cooke (Oxford, 2011) · TIK 5 ETAPE",
+      "chapters": "Naudoti <strong>tik 19–21 skyriams (p. 400–437)</strong>: <em>Essay writing</em> (esė struktūra, planavimas, vertinimo kriterijai) ir <em>Skills for fieldwork</em> (lauko tyrimų metodika, atranka, duomenų pateikimas), kad ankstesniuose etapuose nesidubliuotų su 2017 m. leidimu.",
+      "stage": "Tik 5 etapas (Kov. 15 – Geg. · t14 ir t15)"
     },
     {
       "source": "David Waugh — Geografija I dalis (LT)",
-      "chapters": "Fizinė geografija ir tiksli lietuviška terminija: Plokščių tektonika ir pavojai (1 sk., p. 8–37; reakcija p. 32), Dūlėjimas/šlaitai (p. 51), Upės (3 sk., p. 58–103), Apledėjimas (4 sk., p. 104), Periglacialas (5 sk., p. 132–141), Krantai (6 sk., p. 142), Orai ir klimatas (9 sk., p. 210), Dirvožemiai (10 sk., p. 266).",
+      "chapters": "Fizinė geografija ir tiksli lietuviška olimpiadinė terminija: Plokščių tektonika ir pavojai (1 sk., p. 8–37; Parko reakcijos kreivė p. 32), Dūlėjimas ir šlaitai (p. 51), Upės (3 sk., p. 58–103), Apledėjimas (4 sk., p. 104), Periglacialas (5 sk., p. 132–141), Krantai (6 sk., p. 142), Orai ir klimatas (9 sk., p. 210), Dirvožemiai (10 sk., p. 266).",
       "stage": "3 etapas (Sausis) + Schemų dirbtuvė"
     },
     {
       "source": "David Waugh — Geografija II dalis (LT)",
-      "chapters": "Visuomeninė geografija lietuviškai: Gyventojai (1 sk., p. 6), Gyvenvietės ir Christaller (2 sk., p. 52, 76), Urbanizacija (3 sk., p. 84–101), Žemės ūkis ir Von Thünen (4 sk., p. 124, 135), Energijos ištekliai (6 sk., p. 192), Pramonė (7 sk., p. 212), Plėtra (10 sk., p. 288).",
+      "chapters": "Visuomeninė geografija lietuviška terminija: Gyventojai (1 sk., p. 6), Gyvenvietės ir Christalleris (2 sk., p. 52, 76), Urbanizacija (3 sk., p. 84–101), Žemės ūkis ir Von Thünenas (4 sk., p. 124, 135), Energijos ištekliai (6 sk., p. 192), Pramonė (7 sk., p. 212), Plėtra (10 sk., p. 288).",
       "stage": "1 ir 3 etapai (Gruodis–Sausis)"
     },
     {
-      "source": "Rubenstein — Cultural Landscape (13th ed., 2020)",
-      "chapters": "Gili žmogaus geografija: GIS ir žemėlapiai (p. 8), Population (2 sk., p. 46), Migration (3 sk., p. 78), Development (10 sk., p. 352), Industry & Energy (11 sk., p. 386), Services & Urban (12–13 sk., p. 432).",
-      "stage": "Gilesniems paaiškinimams po IB Guide"
+      "source": "Rubenstein — The Cultural Landscape (13th ed., 2020) · PAPILDOMAM GILINIMUISI",
+      "chapters": "Neprivalomas papildomas gilinimasis po IB vadovėlių: GIS ir žemėlapiai (p. 8), Population (2 sk., p. 46), Migration (3 sk., p. 78), Development (10 sk., p. 352), Industry &amp; Energy (11 sk., p. 386), Services &amp; Urban (12–13 sk., p. 432).",
+      "stage": "Pasirinktinai papildomam gilinimuisi"
     },
     {
-      "source": "TOPO I ir TOPO II (R. Šalna)",
-      "chapters": "800+ geografinių objektų užduočių ir atsakymų žemėlapiuose. TOPO I — pasaulis (Azija, Afrika, Amerikos, jūros, sąsiauriai); TOPO II — Europa ir Lietuva (p. 47–56).",
-      "stage": "Kasdieniam 15 min. apšilimui"
+      "source": "TOPO I ir TOPO II (R. Šalna) + Gaublys",
+      "chapters": "800+ geografinių objektų užduočių ir atsakymų žemėlapiuose: TOPO I — pasaulis (žemynai, jūros, sąsiauriai, srovės), TOPO II — Europa ir Lietuva (p. 47–56). <em>Gaublys</em> — Lietuvos mokyklinės programos kontekstui.",
+      "stage": "Kasdieniam 15 min. apšilimui + 8 užduotis (Lietuva)"
     },
     {
-      "source": "Gaublys (Gamtinė / Visuomeninė)",
-      "chapters": "Lietuvos mokyklinės programos kontekstas ir Lietuvos pavyzdžiai.",
-      "stage": "8 užduotis (Lietuvos geografija)"
-    },
-    {
-      "source": "2026 m. Savivaldybių ir Šalies etapo užduotys",
-      "chapters": "Realus I etapo etalonas: Teorinės 60 tšk. (Grenlandija, Igvasu, Baltijos uostų lentelė), Žemėlapio 20 tšk., Praktinė 10 tšk. (Olando kepurė). Šalies II etapas: Teorinė (×1,63), Aplinkos tyrimas (×1,26), Vaizdinė (×0,66), Geo tyrimai internete (×0,47).",
-      "stage": "9 užduotis (Vasario 8–14 d.) + 5 etapas"
+      "source": "2026 m. LitGeo ir iGeo etaloninės užduotys",
+      "chapters": "Savivaldybių I etapas (Grenlandija, Igvasu, Baltijos uostai, Tenerifė, Olando kepurė), Šalies II etapas (Teorinė ×1,63, Aplinkos tyrimas ×1,26, Vaizdinė ×0,66, Geo tyrimai internete ×0,47) ir iGeo 2026 Stambulas (WRT 40 %, MMT 20 %, FWE 40 %).",
+      "stage": "9 užduotis (Vas. 8–14) + 5 etapas"
     }
   ]
 }

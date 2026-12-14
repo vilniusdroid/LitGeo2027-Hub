@@ -1019,6 +1019,66 @@ table.tbl td:first-child { font-weight: 600; color: var(--ink); }
 }
 .toast.show { opacity: 1; transform: translateY(0); }
 
+/* ── GLOSSARY (TAB 5) ── */
+.gloss-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.gloss-cats { display: flex; gap: 6px; flex-wrap: wrap; }
+.gloss-pill {
+  background: var(--surface);
+  color: var(--mid);
+  border: 1px solid var(--border2);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.gloss-pill:hover { border-color: var(--teal); color: var(--ink); }
+.gloss-pill.active {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #ffffff;
+}
+.gloss-filter {
+  min-width: 240px;
+  flex: 1;
+  max-width: 360px;
+  padding: 7px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border2);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+}
+.gloss-abbr {
+  display: inline-block;
+  font-family: 'DM Mono', monospace;
+  font-weight: 700;
+  font-size: 12.5px;
+  color: var(--red);
+  background: var(--red-d);
+  padding: 2px 7px;
+  border-radius: 5px;
+}
+.gloss-cat-sub {
+  font-size: 10.5px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.gloss-en {
+  font-size: 11.5px;
+  color: var(--muted);
+  font-style: italic;
+}
+
 /* ── RESPONSIVE (GALAXY S26 & IPAD FRIENDLY) ── */
 @media (max-width: 900px) {
   .topbar, .header, .progress-strip { padding-left: 14px; padding-right: 14px; }

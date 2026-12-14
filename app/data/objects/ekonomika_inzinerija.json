@@ -372,7 +372,7 @@
     "facts": [
       "Kasama nuo 1906 m.; išgauta daugiau vario nei bet kurioje kitoje pasaulio kasykloje (taip pat aukso ir molibdeno).",
       "2013 m. čia įvyko didžiausia nevulkaninė nuošliauža šiuolaikinėje Š. Amerikos istorijoje (išvengta aukų dėl radarų stebėsenos).",
-      "Priklauso Rio Tinto korporacijai."
+      "Eksploatuojama tarptautinės kasybos korporacijos „Rio Tinto“; 2013 m. kasyklos šlaite įvyko viena didžiausių technogeninių nuošliaužų istorijoje (~65 mln. m³ uolienų)."
     ],
     "tags": [
       "kasykla",
@@ -616,7 +616,7 @@
     "image": "images/objects/ekonomika_inzinerija_028_antverpeno_briuges_uostas.webp",
     "clue": "Antras didžiausias Europos uostas (Šeldės estuarijoje, 88 km nuo jūros!) ir didžiausias Europos chemijos pramonės bei automobilių perkrovimo klasteris.",
     "facts": [
-      "2022 m. susijungė Antverpeno ir Zebriugės (SGD terminalas!) uostai.",
+      "2022 m. susijungė Antverpeno ir Zebriugės (suskystintųjų gamtinių dujų, SGD, terminalas!) uostai.",
       "Pagrindiniai Europos vartai prekybai su Šiaurės Amerika ir Vakarų Afrika.",
       "Gilus įsiterpimas į žemyną mažina sausumos transporto kaštus į Prancūziją ir Vokietiją."
     ],
@@ -857,7 +857,7 @@
     "lat": 51.389,
     "lng": 30.0994,
     "image": "images/objects/ekonomika_inzinerija_039_cernobylio_draudziamoji_zona.webp",
-    "clue": "30 km spindulio apleista zona aplink 1986 m. sprogusią AE (su Pripetės miestu-vaiduokliu) ir 2016 m. uždėtu Naujuoju saugiuoju gaubtu.",
+    "clue": "30 km spindulio apleista zona aplink 1986 m. sprogusią atominę elektrinę (AE) (su Pripetės miestu-vaiduokliu) ir 2016 m. uždėtu Naujuoju saugiuoju gaubtu.",
     "facts": [
       "1986 m. balandžio 26 d. katastrofa paskleidė radioaktyvius debesis per Baltarusiją, Ukrainą, Lietuvą ir Skandinaviją.",
       "Netikėtas ekologinis efektas: be žmonių zona tapo vienu didžiausių Europos laukinės gamtos (vilkų, Prževalskio arklių) rezervatų.",
@@ -1283,7 +1283,7 @@
     "clue": "Dykumose kuriami gigavatiniai (3–5+ GW) saulės elektrinių megakompleksai — nuo Dubajaus saulės bokšto (262 m) iki Vakarų Kinijos Gobio/Tenggerio dykumų „Saulės jūrų“.",
     "facts": [
       "Kinija 2024 m. įrengė daugiau naujų saulės ir vėjo pajėgumų nei visas likęs pasaulis kartu sudėjus!",
-      "JAE investuoja į saulės ir branduolinę (Barakah AE) energetiką, kad sutaupytų dujas eksportui ir pasiektų Net Zero 2050.",
+      "JAE investuoja į saulės ir branduolinę (Barakah atominė elektrinė) energetiką, kad sutaupytų dujas eksportui ir pasiektų Net Zero 2050.",
       "Rodo dykumų virsmą naujaisiais XXI a. energijos centrais."
     ],
     "tags": [
@@ -1302,7 +1302,7 @@
     "lat": 46.08,
     "lng": 7.4,
     "image": "images/objects/ekonomika_inzinerija_060_didziosios_diksanso_grande_dixence_ir_guri_uzt.webp",
-    "clue": "Grande Dixence (285 m) — aukščiausia pasaulyje gravitacinė užtvanka Šveicarijos Alpėse (surenka 35 ledynų tirpsmo vandenį per 100 km tunelių!); Guri (10,2 GW) — pagrindinė Venesuelos HE.",
+    "clue": "Grande Dixence (285 m) — aukščiausia pasaulyje gravitacinė užtvanka Šveicarijos Alpėse (surenka 35 ledynų tirpsmo vandenį per 100 km tunelių!); Guri (10,2 GW) — pagrindinė Venesuelos hidroelektrinė (HE).",
     "facts": [
       "Šveicarijos hidroakumuliacinės ir aukštikalnių HE veikia kaip „Europos elektros baterija“.",
       "Tirpstant Alpių ledynams keičiasi sezoninis vandens prietakos grafikas.",

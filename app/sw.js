@@ -1,4 +1,4 @@
-const CACHE_NAME = 'litgeo-2027-hub-v2';
+const CACHE_NAME = 'litgeo-2027-hub-v3';
 const CORE_ASSETS = [
   './',
   './index.html',

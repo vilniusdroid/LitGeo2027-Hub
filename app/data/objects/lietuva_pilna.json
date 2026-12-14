@@ -13,7 +13,7 @@
     "clue": "98 km ilgio smėlio nerija (LT 52 km), suformuota išilginės nešmenų pernašos ir vėjo — 2000 m. UNESCO pasaulio paveldas su aukščiausiomis Šiaurės Europos pustomomis kopomis.",
     "facts": [
       "Parnidžio kopa (52 m) ir Naglių gamtinio rezervato Pilkosios (Mirusios) kopos (užpustyti 4 kaimai!).",
-      "Kuršių nerijos NP įkurtas 1991 m., direkcijos centras — Nida.",
+      "Kuršių nerijos nacionalinis parkas įkurtas 1991 m., direkcijos centras — Nida.",
       "Skiria sūrią Baltijos jūrą nuo beveik gėlų Kuršių marių (įteka Nemunas)."
     ],
     "tags": [
@@ -326,7 +326,7 @@
     "lat": 55.3711,
     "lng": 25.9936,
     "image": "images/objects/lietuva_pilna_015_ladakalnis_ir_rambynas.webp",
-    "clue": "Ladakalnis (175 m) — garsiausia Aukštaitijos NP moreninė kalva, nuo kurios matyti 6 ežerai; Rambynas — Nemuno žemupio atodanginis skardis priešais Tilžę.",
+    "clue": "Ladakalnis (175 m) — garsiausia Aukštaitijos nacionalinio parko moreninė kalva, nuo kurios matyti 6 ežerai; Rambynas — Nemuno žemupio atodanginis skardis priešais Tilžę.",
     "facts": [
       "Ladakalnis (Šiliniškių gūbrys) — klasikinis Nemuno apledėjimo kalvoto ežeringo reljefo reginys.",
       "Rambyno kalnas (Mažoji Lietuva) — senovės skalvių šventvietė, dalį kurios XIX a. nuplovė Nemuno šoninė erozija.",
@@ -551,7 +551,7 @@
     "clue": "Vienintelė hidroakumuliacinė elektrinė Baltijos šalyse (4 agregatai × 225 MW = 900 MW; statomas 5-as 110 MW!), veikianti kaip milžiniška baterija tarp Nemuno (Kauno marių) ir dirbtinio aukštutinio baseino.",
     "facts": [
       "Naktį ar pučiant stipriam vėjui (kai elektra pigi) siurbia vandenį 100 m aukštyn; piko metu leidžia žemyn ir gamina elektrą per 2 min.!",
-      "Kritinis rezervas po 2025 m. vasario 9 d. sinchronizacijos su Kontinentine Europa (atsijungus nuo BRELL) ir plečiant vėjo/saulės energetiką.",
+      "Kritinis rezervas po 2025 m. vasario 9 d. sinchronizacijos su Kontinentine Europa (atsijungus nuo BRELL — Baltarusijos–Rusijos–Baltijos elektros žiedo) ir plečiant vėjo/saulės energetiką.",
       "Galingiausia veikianti elektrinė Lietuvoje (kartu su Elektrėnų bloku)."
     ],
     "tags": [
@@ -570,7 +570,7 @@
     "lat": 55.661,
     "lng": 21.132,
     "image": "images/objects/lietuva_pilna_026_klaipedos_sgd_terminalas_independence_ir_klaip.webp",
-    "clue": "Šiauriausias neužšąlantis rytinės Baltijos jūros giliavandenis uostas su 2014 m. atplaukusiu plaukiojančiu SGD terminalu „Independence“ (2024 m. išpirktas Lietuvos nuosavybėn!).",
+    "clue": "Šiauriausias neužšąlantis rytinės Baltijos jūros giliavandenis uostas su 2014 m. atplaukusiu plaukiojančiu suskystintųjų gamtinių dujų (SGD) terminalu „Independence“ (2024 m. išpirktas Lietuvos nuosavybėn!).",
     "facts": [
       "SGD terminalas leido Lietuvai 2022 m. balandį pirmajai ES visiškai atsisakyti rusiškų vamzdynų dujų!",
       "Per GIPL dujotiekį (nuo 2022 m.) dujos tiekiamos ir Lenkijai bei Latvijai/Estijai.",
@@ -686,7 +686,7 @@
     "facts": [
       "Liudija, kad Juros periode Lietuvos teritoriją dengė šilta tropinė jūra.",
       "Svarbus Lietuvos geologinio pjūvio (Devonas Biržuose → Permas/Triasas Akmenėje → Jura Papilėje → Kvarteras visoje LT) punktas!",
-      "Ventos regioninio parko perlas."
+      "Saugoma Ventos regioniniame parke — tai vienintelė vieta Lietuvoje, kur paviršiuje matomi Juros periodo (~160 mln. m.) jūriniai moliai su suakmenėjusiais amonitais."
     ],
     "tags": [
       "lietuva",
@@ -773,7 +773,7 @@
     "image": "images/objects/lietuva_pilna_035_kadagiu_slenis_arlaviskes_ir_kauno_marios.webp",
     "clue": "Stačiame Nemuno (Kauno marių) šlaite įsikūręs botaninis draustinis su gausiais paprastaisiais kadagiais ir vaizdinga atodanga virš didžiausio dirbtinio LT tvenkinio.",
     "facts": [
-      "Kauno marios (63,5 km²) susiformavo 1959 m. pastačius Kauno HE (101 MW) — užlieti 35 kaimai ir perkelta Rumšiškių bažnyčia.",
+      "Kauno marios (63,5 km²) susiformavo 1959 m. pastačius Kauno hidroelektrinę (HE) (101 MW) — užlieti 35 kaimai ir perkelta Rumšiškių bažnyčia.",
       "Netoli įsikūręs Lietuvos liaudies buities muziejus Rumšiškėse — vienas didžiausių po atviru dangumi Europoje.",
       "Klasikinis upės užtvenkimo ir etnografinio paveldo derinys."
     ],
@@ -883,7 +883,7 @@
     "image": "images/objects/lietuva_pilna_040_plateliu_ir_sartu_ezerai.webp",
     "clue": "Plateliai — didžiausias (12 km²) ir giliausias (49 m) Žemaitijos ežeras; Sartai (14,8 km) — ilgiausia kranto linija (~79 km!) pasižymintis šakotas rininis Lietuvos ežeras (Dusetų žirgų lenktynės).",
     "facts": [
-      "Platelių ežeras yra Žemaitijos NP širdis su 7 salomis ir Šaltojo karo muziejumi šalia.",
+      "Platelių ežeras yra Žemaitijos nacionalinio parko širdis su 7 salomis ir Šaltojo karo muziejumi šalia.",
       "Sartai turi net 6 ilgas rininės kilmės atšakas (per jį prateka Šventoji).",
       "Rodo ryškų skirtumą tarp Žemaičių ir Aukštaičių ežerynų."
     ],
@@ -1194,7 +1194,7 @@
     "facts": [
       "Elektrėnų marios tarnauja kaip aušinimo tvenkinys, o pats Elektrėnų miestas (kaip ir Visaginas) buvo pastatytas kaip energetikų gyvenvietė.",
       "Lietuva per 2022–2025 m. sparčiai padidino sausumos vėjo ir saulės elektrinių galią (>3 GW) ir kai kuriomis dienomis jau pasigamina >100 % savo elektros!",
-      "Kauno HE veikia kartu su aukščiau esančia Kruonio HAE."
+      "Kauno HE veikia kartu su aukščiau esančia Kruonio hidroakumuliacinė elektrinė (HAE)."
     ],
     "tags": [
       "lietuva",

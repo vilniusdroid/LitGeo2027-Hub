@@ -148,7 +148,7 @@
     "lat": 15.87,
     "lng": 100.9925,
     "image": "images/objects/salies26_07.webp",
-    "clue": "2026 Šalies #7: Pietryčių Azijos šalies gyventojų perėjimas nuo 2-osios DTM pakopos (1960 m. plačiabazė piramidė) per 3-iąją (1990 m.) į 4–5 pakopą (2020 m. senėjanti urnos forma).",
+    "clue": "2026 Šalies #7: Pietryčių Azijos šalies gyventojų perėjimas nuo 2-osios Demografinio perėjimo modelis (DTM) pakopos (1960 m. plačiabazė piramidė) per 3-iąją (1990 m.) į 4–5 pakopą (2020 m. senėjanti urnos forma).",
     "facts": [
       "1960 m. — 2 DTM pakopa (progresyvioji / trikampio piramidė); 1990 m. — 3 pakopa; 2020 m. — 4/5 pakopa (regresyvioji / siaurėjanti bazė).",
       "Pagrindinės rizikos per 10–20 m.: darbo jėgos trūkumas, sparti visuomenės senėjimo našta pensijų ir sveikatos sistemoms.",
@@ -242,7 +242,7 @@
     "image": "images/objects/salies26_11.webp",
     "clue": "2026 Šalies #11: Garsusis Pietų Patagonijos ledo lauko ledynas, dešimtmečius išlaikęs pusiausvyrą ir dažnai vadinamas „nesitraukiančiu ledynu“.",
     "facts": [
-      "Vieta: Argentina, Santa Kruso provincija, Patagonija (Los Glaciares NP, Argentino ežeras).",
+      "Vieta: Argentina, Santa Kruso provincija, Patagonija (Los Glaciares nacionalinis parkas, Argentino ežeras).",
       "Kodėl vadinamas „nesitraukiančiu“: jo liežuvis nuolat pasistumia į priekį ir net užtvenkia Brazo Rico kanalą, kol ledo užtvanka įspūdingai griūva.",
       "Kodėl nesitraukia (lyginant su kaimynais): labai didelis sniego kaupimasis Andų vakariniame šlaite (orografiniai krituliai) + staigus slėnio profilis ir sekli ežero atrama."
     ],
@@ -358,7 +358,7 @@
     "clue": "2026 Šalies #16: Geopolitinė / aplinkosauginė karikatūra, atskleidžianti Afrikos pažeidžiamumą (vandens stygius, klimato kaita, išteklių eksportas ar migracija).",
     "facts": [
       "Olimpiadinis karikatūrų skaitymo raktas: 1) įvardyk simbolius; 2) susiek su konkrečiu geografiniu reiškiniu (pvz., klimato neteisybė — Afrika išskiria <4 % CO₂, bet patiria didžiausias sausras).",
-      "Kitos dažnos Afrikos temos: „išteklių prakeikimas“ (žaliavų eksportas be pridėtinės vertės), Sahelio dykumėjimas, greičiausias gyventojų augimas (2 DTM pakopa).",
+      "Kitos dažnos Afrikos temos: „išteklių prakeikimas“ (žaliavų eksportas be pridėtinės vertės), Sahelio dykumėjimas, greičiausias gyventojų augimas (2 Demografinio perėjimo modelis (DTM) pakopa).",
       "Visada atsakyme nurodyk ir gamtines (sausras, menkas kritulių pasiskirstymas), ir socialines-ekonomines (menkas gebėjimas prisitaikyti, silpna infrastruktūra) priežastis."
     ],
     "tags": [

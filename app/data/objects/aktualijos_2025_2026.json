@@ -78,7 +78,7 @@
     "lat": 39.4699,
     "lng": -0.3763,
     "image": "images/objects/aktualijos_2025_2026_005_valensijos_dana_katastrofiniai_potvyniai_2024_.webp",
-    "clue": "2024 m. spalio 29 d. izoliuoto šalto aukštuminio ciklono (DANA / Gota Fría) liūtis virš rekordiškai šiltos Viduržemio jūros per 8 val. išpylė visų metų kritulių normą (>490 mm, >220 aukų).",
+    "clue": "2024 m. spalio 29 d. izoliuoto šalto aukštuminio ciklono (DANA (izoliuotas aukštuminis šalto oro židinys) / Gota Fría) liūtis virš rekordiškai šiltos Viduržemio jūros per 8 val. išpylė visų metų kritulių normą (>490 mm, >220 aukų).",
     "facts": [
       "Sausos upių vagos (ramblas) per minutes virto niokojančiomis purvo upėmis Valensijos priemiesčiuose (Paiporta).",
       "Urbanizuota, asfaltuota salpa (mažas pralaidumas → labai trumpas hidrografo lag time!) ir pavėluoti perspėjimai padidino aukų skaičių.",
@@ -261,7 +261,7 @@
     "lat": 15.5007,
     "lng": 32.5599,
     "image": "images/objects/aktualijos_2025_2026_013_sudano_ir_darfuro_humanitarine_krize_2023_2025.webp",
-    "clue": "Nuo 2023 m. balandžio vykstantis pilietinis karas tarp SAF ir RSF sukėlė didžiausią pasaulyje vidaus perkeltųjų asmenų (IDP >10–12 mln.) ir bado krizę.",
+    "clue": "Nuo 2023 m. balandžio vykstantis pilietinis karas tarp SAF ir RSF sukėlė didžiausią pasaulyje vidaus perkeltųjų asmenų (šalies viduje perkelti asmenys (IDP) >10–12 mln.) ir bado krizę.",
     "facts": [
       "Chartumas nuniokotas, faktine laikinąja sostine tapo Port Sudanas prie Raudonosios jūros.",
       "Darfūre kartojasi etninis smurtas ir masinė pabėgėlių banga į Čadą bei Pietų Sudaną.",
@@ -401,7 +401,7 @@
     "clue": "Žemiausios Ramiojo vandenyno atolų valstybės (vid. aukštis <2 m), tampančios klimato pabėgėlių ir „skaitmeninės valstybės“ (Digital Nation) pionierėmis.",
     "facts": [
       "2023 m. Australijos–Tuvalu Falepili sąjungos sutartis pirmą kartą pasaulyje sukūrė specialias klimato migracijos vizas Tuvalu piliečiams!",
-      "Tuvalu skaitmenizuoja visą teritoriją, kultūrą ir archyvus, kad išsaugotų valstybingumą ir EEZ net užlieta vandenyno.",
+      "Tuvalu skaitmenizuoja visą teritoriją, kultūrą ir archyvus, kad išsaugotų valstybingumą ir išskirtinę ekonominę zoną (EEZ, 200 jūrmylių) net užlieta vandenyno.",
       "Druskingo vandens skverbimasis į gėlo vandens lęšius naikina taro ir kokosų pasėlius dar prieš užliejimą."
     ],
     "tags": [
@@ -447,7 +447,7 @@
     "facts": [
       "Vadinamas vienu didžiausių „ekocidų“ XXI a. Europoje.",
       "Išdžiūvusiame tvenkinio dugne per metus netikėtai sužėlė didžiausias Europoje gluosnių miškas (Didžioji pieva / Velykyi Luh).",
-      "Smarkiai paveikė Zaporižios AE aušinimo tvenkinį."
+      "Smarkiai paveikė Zaporižios atominės elektrinės (AE) aušinimo tvenkinį."
     ],
     "tags": [
       "aktualijos",
@@ -470,7 +470,7 @@
     "facts": [
       "Balticconnector jungia Suomijos ir Estijos dujų tinklus; po 2023 m. inkaro incidento suremontuotas 2024 m. pavasarį.",
       "NATO 2025 m. pradėjo „Baltic Sentry“ misiją povandeniniams kabeliams saugoti.",
-      "Paskatino sparčią SGD terminalų (Inkoo, Klaipėda, Vokietija) plėtrą."
+      "Paskatino sparčią suskystintųjų gamtinių dujų (SGD) terminalų (Inkoo, Klaipėda, Vokietija) plėtrą."
     ],
     "tags": [
       "aktualijos",
@@ -717,7 +717,7 @@
     "lat": 12.0,
     "lng": -135.0,
     "image": "images/objects/aktualijos_2025_2026_033_giliajure_kasyba_clarion_clipperton_zona.webp",
-    "clue": "4000–5500 m gylyje esanti abisalinė lyguma, padengta polimetaliniais konkrecijų „akmenėliais“ (nikelis, kobaltas, manganas, varis) — aštriausių 2024–2025 m. UNCLOS/ISA debatų objektas.",
+    "clue": "4000–5500 m gylyje esanti abisalinė lyguma, padengta polimetaliniais konkrecijų „akmenėliais“ (nikelis, kobaltas, manganas, varis) — aštriausių 2024–2025 m. JT Jūrų teisės konvencija (UNCLOS)/ISA debatų objektas.",
     "facts": [
       "Tarptautinė jūros dugno organizacija (ISA) sprendžia, ar leisti komercinę kasybą tarptautiniuose vandenyse.",
       "Ekologai įspėja apie dar neištirtų giliavandenių ekosistemų sunaikinimą ir drumzlių debesis.",
@@ -900,7 +900,7 @@
     "image": "images/objects/aktualijos_2025_2026_041_kolorado_upes_susitarimo_krize_mydo_ir_pauelo_.webp",
     "clue": "25 metų megasausra JAV Pietvakariuose ir perteklinis vandens naudojimas (80 % žemės ūkiui — liucernai!) privertė 7 JAV valstijas derėtis dėl skubių vandens kvotų mažinimo po 2026 m.",
     "facts": [
-      "Pauelo ir Mydo tvenkiniai buvo nukritę žemiau 30 % talpos, grėsė „dead pool“ (nebegalėjimas sukti Hooverio HE turbinų!).",
+      "Pauelo ir Mydo tvenkiniai buvo nukritę žemiau 30 % talpos, grėsė „dead pool“ (nebegalėjimas sukti Hooverio hidroelektrinės (HE) turbinų!).",
       "Pavyzdinis fizinio vandens trūkumo turtingoje valstybėje (HIC) atvejis.",
       "Ryškiai matoma balta mineralų juosta („bathtub ring“) ant kanjono sienų."
     ],
@@ -966,7 +966,7 @@
     "lat": 38.0,
     "lng": 15.0,
     "image": "images/objects/aktualijos_2025_2026_046_vidurzemio_juros_jurines_karscio_bangos_2023_2.webp",
-    "clue": "Viduržemio jūra šyla 20 % greičiau nei pasaulinis vidurkis (2024 m. vasarą paviršiaus temp. pasiekė rekordinį +28,9 °C!), kurstydama „Medikanus“ (Viduržemio uraganus) ir DANA liūtis.",
+    "clue": "Viduržemio jūra šyla 20 % greičiau nei pasaulinis vidurkis (2024 m. vasarą paviršiaus temp. pasiekė rekordinį +28,9 °C!), kurstydama „Medikanus“ (Viduržemio uraganus) ir DANA (izoliuotas aukštuminis šalto oro židinys) liūtis.",
     "facts": [
       "Šiltas vanduo maitina staigias katastrofines liūtis (Libijos Dernos 2023 m., Graikijos Tesalijos 2023 m., Ispanijos Valensijos 2024 m. potvyniai!).",
       "Spartėja tropinių invazinių rūšių (liūtžuvių, pūsliažuvių) plitimas per Sueco kanalą.",
