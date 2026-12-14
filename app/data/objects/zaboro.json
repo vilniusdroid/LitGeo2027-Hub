@@ -1,0 +1,5391 @@
+[
+  {
+    "id": "zaboro_002",
+    "name": "Nikaragvos ežeras",
+    "wiki_query": "Lake Nicaragua",
+    "country": "Nikaragva",
+    "continent": "Šiaurės Amerika",
+    "category": "Ežerai ir upės",
+    "pack": "zaboro",
+    "lat": 11.61667,
+    "lng": -85.35,
+    "image": "images/zaboro/zaboro_002.webp",
+    "clue": "Ežerai ir upės (Nikaragva): Gėlavandenis ežeras, didžiausias Centrinėje Amerikoje",
+    "facts": [
+      "Gėlavandenis ežeras, didžiausias Centrinėje Amerikoje",
+      "Vandenyje gyvena bukasnukiai rykliai, atvykę iš Karibų jūros (vienintelis toks gėlavandenis ežeras)",
+      "Buvo planuojama pastatyti Nikaragvos kanalą pro šį ežerą (visą Tehaupanteko sąsmauka)",
+      "Šalia Managvos ežeras ir sostinė Managva su greta esančiu Masajos ugnk."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_2"
+    ],
+    "slide_num": 2
+  },
+  {
+    "id": "zaboro_003",
+    "name": "Tikalis",
+    "wiki_query": "Tikal",
+    "country": "Gvatemala",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 17.22194,
+    "lng": -89.62361,
+    "image": "images/zaboro/zaboro_003.webp",
+    "clue": "Architektūra ir UNESCO (Gvatemala): Senovinės majų civilizacijos miestas",
+    "facts": [
+      "Senovinės majų civilizacijos miestas",
+      "Iš Seibos medžio (Kapokmedžio) išgaudavo kapoką – lengvą pluoštą, naudotą rūbams.",
+      "1-oji Tikalio šventykla",
+      "Didžioji Jaguaro šventykla"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_3"
+    ],
+    "slide_num": 3
+  },
+  {
+    "id": "zaboro_004",
+    "name": "Senotas",
+    "wiki_query": "Cenote",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "zaboro",
+    "lat": 20.68771,
+    "lng": -88.56769,
+    "image": "images/zaboro/zaboro_004.webp",
+    "clue": "Geomorfologija (Meksika): Šulinio formos karstinė duobė vertikaliomis sienomis užpildyta vandeniu",
+    "facts": [
+      "Šulinio formos karstinė duobė vertikaliomis sienomis užpildyta vandeniu",
+      "Susidaro klintiniuose sluoksniuose, kai įgriuva povandeninio urvo skliautas",
+      "4 tipai: šulinio, cilindro, lėkštos, urvo",
+      "Senotai aptinkami Centrinėje Amerikoje (Jukatane, taip pat Karibų saluose)"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_4"
+    ],
+    "slide_num": 4
+  },
+  {
+    "id": "zaboro_005",
+    "name": "Keistas darinys: aplink Čiksulubo kraterį (Chicxulub Crater) sutankėjusi...",
+    "wiki_query": "Chicxulub crater",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "zaboro",
+    "lat": 21.4,
+    "lng": -89.5,
+    "image": "images/zaboro/zaboro_005.webp",
+    "clue": "Geomorfologija (Meksika): Haloklinas (Halocline) – tai vandens sluoksnis su ryškiu teigiamu druskingumo gradientu, kuris formuojasi dėl nevienodo vandens tankio.",
+    "facts": [
+      "Haloklinas (Halocline) – tai vandens sluoksnis su ryškiu teigiamu druskingumo gradientu, kuris formuojasi dėl nevienodo vandens tankio.",
+      "Ryškus Jakatano urvynuose netoli Karibų jūros, nes iš jūros patenka sūrus vanduo ir kaupiasi apačioje."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_5"
+    ],
+    "slide_num": 5
+  },
+  {
+    "id": "zaboro_006",
+    "name": "Čičen Ica",
+    "wiki_query": "Chichen Itza",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 20.68306,
+    "lng": -88.56861,
+    "image": "images/zaboro/zaboro_006.webp",
+    "clue": "Architektūra ir UNESCO (Meksika): Majų miestas.",
+    "facts": [
+      "Majų miestas.",
+      "Meksika, Jukatano provincija (Merida)",
+      "Karių šventykla, observatorija",
+      "Equinox - lygiadienis"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_6"
+    ],
+    "slide_num": 6
+  },
+  {
+    "id": "zaboro_007",
+    "name": "Didžioji žydroji skylė",
+    "wiki_query": "Great Blue Hole",
+    "country": "Belizas",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 17.31528,
+    "lng": -87.53444,
+    "image": "images/zaboro/zaboro_007.webp",
+    "clue": "Gamtos stebuklai (Belizas): Belizo barjerinis rifas",
+    "facts": [
+      "Belizo barjerinis rifas",
+      "Karstinė ertmė klintyje, susiformavo, kai jūros lygis buvo žemesnis (Kvartero ledynmečio periodu)"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_7"
+    ],
+    "slide_num": 7
+  },
+  {
+    "id": "zaboro_008",
+    "name": "Okliuzijos fronto formavimasis",
+    "wiki_query": "Occluded front",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Klimatas ir atmosfera",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_008.webp",
+    "clue": "Klimatas ir atmosfera (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #8).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #8)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_8"
+    ],
+    "slide_num": 8
+  },
+  {
+    "id": "zaboro_009",
+    "name": "Zaboro skaidrė #9 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_009.webp",
+    "clue": "Zaboro skaidrė #9 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_9"
+    ],
+    "slide_num": 9
+  },
+  {
+    "id": "zaboro_010",
+    "name": "Baltijos jūros gyvūnija jos raidos periodu",
+    "wiki_query": "Baltic Sea",
+    "country": "Baltijos regionas",
+    "continent": "Europa",
+    "category": "Jūros ir krantai",
+    "pack": "zaboro",
+    "lat": 58.0,
+    "lng": 20.0,
+    "image": "images/zaboro/zaboro_010.webp",
+    "clue": "Jūros ir krantai (Baltijos regionas): Raida:Baltijos ledyninis ežeras – Joldijos jūra – Anciliaus ežeras – Litorinos jūra – Baltijos jūra",
+    "facts": [
+      "Raida:Baltijos ledyninis ežeras – Joldijos jūra – Anciliaus ežeras – Litorinos jūra – Baltijos jūra",
+      "Joldijos jūra – druskingas, šaltas vanduo, Yoldia arctica",
+      "Anciliaus ežeras – gėlas, šiltesnis vanduo, Ancylus fliuviatilis",
+      "Litorinos jūra – druskingas, šaltesnis vanduo, Littorina littorea"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_10"
+    ],
+    "slide_num": 10
+  },
+  {
+    "id": "zaboro_011",
+    "name": "Gekonai",
+    "wiki_query": "Leopard gecko",
+    "country": "Pietvakarių Azija",
+    "continent": "Azija",
+    "category": "Biomai ir gamta",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_011.webp",
+    "clue": "Biomai ir gamta (Pietvakarių Azija): Šis objektas – driežų pobūrio šeima.",
+    "facts": [
+      "Gekonai – driežų pobūrio šeima.",
+      "Tai nedideli primityvūs gyvūnai, turintys dideles akis ir suaugusius į skaidrią membraną kaip gyvačių vokus.",
+      "Paplitę tropikuose ir subtropikuose.",
+      "Leopardinis gekonas– gyvūnas, priklausantis gekonų šeimai."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_11"
+    ],
+    "slide_num": 11
+  },
+  {
+    "id": "zaboro_012",
+    "name": "Darjeno sritis",
+    "wiki_query": "Darién Gap",
+    "country": "Panama / Kolumbija",
+    "continent": "Pietų Amerika",
+    "category": "Regionai ir ribos",
+    "pack": "zaboro",
+    "lat": 7.9,
+    "lng": -77.46,
+    "image": "images/zaboro/zaboro_012.webp",
+    "clue": "Regionai ir ribos (Panama / Kolumbija): A break (length of around 87 km) the Pan-American Highway consisting of a large swath of undeveloped swampland and forest within Panama's Darién Provinc...",
+    "facts": [
+      "A break (length of around 87 km) the Pan-American Highway consisting of a large swath of undeveloped swampland and forest within Panama's Darién Province in Central America and the northern portion of Colomb...",
+      "Roadbuilding through this area is expensive and the environmental cost is high.",
+      "Political consensus in favor of road construction has not emerged."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_12"
+    ],
+    "slide_num": 12
+  },
+  {
+    "id": "zaboro_013",
+    "name": "Afrika",
+    "wiki_query": "Cape Agulhas",
+    "country": "Afrika",
+    "continent": "Afrika",
+    "category": "Regionai ir ribos",
+    "pack": "zaboro",
+    "lat": -34.83322,
+    "lng": 20.0,
+    "image": "images/zaboro/zaboro_013.webp",
+    "clue": "Regionai ir ribos (Šis objektas): The most northerly point, Ras ben Sakka (Ras ben Sakos kyšulys) in Tunisia, at 37°21′ N, the more southerly point, Cape Agulhas (Adatos kyšulys) in South Afri...",
+    "facts": [
+      "The most northerly point, Ras ben Sakka (Ras ben Sakos kyšulys) in Tunisia, at 37°21′ N, the more southerly point, Cape Agulhas (Adatos kyšulys) in South Africa, 34°51′15″ S, is a distance approximately of 8...",
+      "Cap-Vert (Žaliasis kyšulys) (tačiau, tai didesnioji dalis – tikrasis kyšulys – Pointe des Almadies (Almadi kyšulys)), 17°31′13″W, the westernmost point, to Ras Hafun (Hafuno kyšulys) in Somalia, 51°27′52″ E,..."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_13"
+    ],
+    "slide_num": 13
+  },
+  {
+    "id": "zaboro_014",
+    "name": "Afrikos ežerai",
+    "wiki_query": "East African Rift",
+    "country": "Rytų Afrika",
+    "continent": "Afrika",
+    "category": "Geomorfologija",
+    "pack": "zaboro",
+    "lat": -3.0,
+    "lng": 35.5,
+    "image": "images/zaboro/zaboro_014.webp",
+    "clue": "Geomorfologija (Rytų Afrika): Susiformavo tektoninių lūžių vietose, Didžiajame riftiniame slėnyje.",
+    "facts": [
+      "Susiformavo tektoninių lūžių vietose, Didžiajame riftiniame slėnyje.",
+      "Veikiant žemės gelmių jėgoms dideli žemės paviršiuje esančių uolienų blokai nugrimzdo arba pakilo ir suformavo plokščiadugnius slėnius, kuriuos užpildė vanduo",
+      "Iškilo Rytų Afrikos plokščiakalnis, kuriame Viktorijos ežeras",
+      "Ant lūžio taip pat susidarė vulkaninės kilmė Etiopijos kalnynas"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_14"
+    ],
+    "slide_num": 14
+  },
+  {
+    "id": "zaboro_015",
+    "name": "Afrikos salos",
+    "wiki_query": "Sahara",
+    "country": "Šiaurės Afrika",
+    "continent": "Afrika",
+    "category": "Dykumos",
+    "pack": "zaboro",
+    "lat": 23.0,
+    "lng": 13.0,
+    "image": "images/zaboro/zaboro_015.webp",
+    "clue": "Dykumos (Šiaurės Afrika): Ištraukta iš Zaboro prezentacijos (skaidrė #15).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #15)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_15"
+    ],
+    "slide_num": 15
+  },
+  {
+    "id": "zaboro_016",
+    "name": "Zaboro skaidrė #16 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_016.webp",
+    "clue": "Zaboro skaidrė #16 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_16"
+    ],
+    "slide_num": 16
+  },
+  {
+    "id": "zaboro_017",
+    "name": "Gvinėjos įlankos salos",
+    "wiki_query": "Congo Basin",
+    "country": "Kongo DR",
+    "continent": "Afrika",
+    "category": "Biomai ir gamta",
+    "pack": "zaboro",
+    "lat": 0.0,
+    "lng": 22.0,
+    "image": "images/zaboro/zaboro_017.webp",
+    "clue": "Biomai ir gamta (Kongo DR): San Tomė ir Prinsipė – dviejų salų (Prinsipės ir San Tomės) valstybė Gvinėjos įlankoje.",
+    "facts": [
+      "San Tomė ir Prinsipė – dviejų salų (Prinsipės ir San Tomės) valstybė Gvinėjos įlankoje.",
+      "Valstybės aukščiausias taškas San Tomė (São Tomé) kalnas – 2024 metrai.",
+      "Šalis netoli pusiaujo, todėl čia vyrauja šiltas ir drėgnas – tropinis klimatas.",
+      "Kritulių iškrinta apie 1500 mm."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_17"
+    ],
+    "slide_num": 17
+  },
+  {
+    "id": "zaboro_018",
+    "name": "Žaliojo kyšulio salos",
+    "wiki_query": "Kalahari Desert",
+    "country": "Botsvana / Namibija",
+    "continent": "Afrika",
+    "category": "Dykumos",
+    "pack": "zaboro",
+    "lat": -23.0,
+    "lng": 22.0,
+    "image": "images/zaboro/zaboro_018.webp",
+    "clue": "Dykumos (Botsvana / Namibija): Žaliojo Kyšulio Respublika – salų valstybė Atlanto vandenyne, apie 500 km į vakarus nuo vakarinio Afrikos žemyno kyšulio, esančio Senegale",
+    "facts": [
+      "Žaliojo Kyšulio Respublika – salų valstybė Atlanto vandenyne, apie 500 km į vakarus nuo vakarinio Afrikos žemyno kyšulio, esančio Senegale",
+      "Žaliojo Kyšulio salos yra vulkaninės kilmės.",
+      "Pasiskirsčiusios į 2 grupes: Priešvėjines salas (šiaurinė grupė) ir Pavėjines salas (pietinė grupė)",
+      "Aukščiausia vieta – veikiantis Fogo ugnikalnis (2829 m, Fogo s.)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_18"
+    ],
+    "slide_num": 18
+  },
+  {
+    "id": "zaboro_019",
+    "name": "Kanarų salos",
+    "wiki_query": "Namib",
+    "country": "Namibija",
+    "continent": "Afrika",
+    "category": "Dykumos",
+    "pack": "zaboro",
+    "lat": -24.75194,
+    "lng": 15.27639,
+    "image": "images/zaboro/zaboro_019.webp",
+    "clue": "Dykumos (Namibija): The Canary Islands are a Spanish archipelago and the southernmost autonomous community of Spain located in the Atlantic Ocean, 100 kilometers west of Morocco at the closest...",
+    "facts": [
+      "The Canary Islands are a Spanish archipelago and the southernmost autonomous community of Spain located in the Atlantic Ocean, 100 kilometers west of Morocco at the closest point"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_19"
+    ],
+    "slide_num": 19
+  },
+  {
+    "id": "zaboro_020",
+    "name": "Nacionaliniai parkai Afrikoje",
+    "wiki_query": "Victoria Falls",
+    "country": "Zambija / Zimbabvė",
+    "continent": "Afrika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -17.92444,
+    "lng": 25.85667,
+    "image": "images/zaboro/zaboro_020.webp",
+    "clue": "Gamtos stebuklai (Zambija / Zimbabvė): Ištraukta iš Zaboro prezentacijos (skaidrė #20).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #20)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_20"
+    ],
+    "slide_num": 20
+  },
+  {
+    "id": "zaboro_021",
+    "name": "Virunga nacionalinis parkas",
+    "wiki_query": "Kilimanjaro",
+    "country": "Tanzanija",
+    "continent": "Afrika",
+    "category": "Kalnai ir ugnikalniai",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_021.webp",
+    "clue": "Kalnai ir ugnikalniai (Tanzanija): Virungos nacionalinis parkas – saugoma gamtos teritorija Kongo Demokratinės Respublikos rytuose, Šiaurės Kivu provincijoje, netoli Ruandos ir Ugandos sienų.",
+    "facts": [
+      "Virungos nacionalinis parkas – saugoma gamtos teritorija Kongo Demokratinės Respublikos rytuose, Šiaurės Kivu provincijoje, netoli Ruandos ir Ugandos sienų.",
+      "Įkurtas 1925 m.",
+      "ir apima 7800 km² teritoriją.Į naconalinio parko teritoriją patenka unikalūs Virungos ir Ruvenzorio kalnų masyvai su užgesusiais ir tebeaktyviais ugnikalniais (Niragongas, Njamuragira).",
+      "Čia galima išvysti įvairius biomus – savanas, retmiškius, kalnų džiungles, senecijų ir lobelijų sąžalynus aukštikalnėse."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_21"
+    ],
+    "slide_num": 21
+  },
+  {
+    "id": "zaboro_022",
+    "name": "Berberai ir Tuaregai",
+    "wiki_query": "Serengeti",
+    "country": "Tanzanija",
+    "continent": "Afrika",
+    "category": "Biomai ir gamta",
+    "pack": "zaboro",
+    "lat": -2.33083,
+    "lng": 34.83333,
+    "image": "images/zaboro/zaboro_022.webp",
+    "clue": "Biomai ir gamta (Tanzanija): Berbers are an ethnic group of several nations indigenous mostly to North Africa and some northern parts of Western Africa.",
+    "facts": [
+      "Berbers are an ethnic group of several nations indigenous mostly to North Africa and some northern parts of Western Africa.",
+      "A well known berber is french singer Edit Piaf!",
+      "The Tuareg people are a large Berber ethnic confederation.",
+      "They principally inhabit the Sahara in a vast area stretching from far south-western Libya to southern Algeria, Niger, Mali and Burkina Faso."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_22"
+    ],
+    "slide_num": 22
+  },
+  {
+    "id": "zaboro_023",
+    "name": "Masajai",
+    "wiki_query": "Maasai people",
+    "country": "Kenija / Tanzanija",
+    "continent": "Afrika",
+    "category": "Kultūra ir tautos",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_023.webp",
+    "clue": "Kultūra ir tautos (Kenija / Tanzanija): Pusiau klajokliška nilotų tauta, gyvenanti Rytų Afrikos savanose (Kenijoje ir Tanzanijoje)",
+    "facts": [
+      "Pusiau klajokliška nilotų tauta, gyvenanti Rytų Afrikos savanose (Kenijoje ir Tanzanijoje)",
+      "Žinomiausia dėl savo darbo turizmo sektoriuje"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_23"
+    ],
+    "slide_num": 23
+  },
+  {
+    "id": "zaboro_024",
+    "name": "Pigmėjai",
+    "wiki_query": "African Pygmies",
+    "country": "Kongo baseinas",
+    "continent": "Afrika",
+    "category": "Kultūra ir tautos",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_024.webp",
+    "clue": "Kultūra ir tautos (Kongo baseinas): Pygmy peoples are ethnic groups whose average height is unusually short.",
+    "facts": [
+      "Pygmy peoples are ethnic groups whose average height is unusually short.",
+      "The term pygmyism is used to describe the phenotype of endemic short stature (as opposed to disproportionate dwarfism occurring in isolated cases in a population) for populations in which adult men are on av...",
+      "The term is primarily associated with the African Pygmies, the hunter-gatherers of the Congo basin (comprising the Bambenga, Bambuti and Batwa)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_24"
+    ],
+    "slide_num": 24
+  },
+  {
+    "id": "zaboro_025",
+    "name": "Bantai",
+    "wiki_query": "Bantu peoples",
+    "country": "Subsacharos Afrika",
+    "continent": "Afrika",
+    "category": "Kultūra ir tautos",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_025.webp",
+    "clue": "Kultūra ir tautos (Subsacharos Afrika): Bantu people are the speakers of Bantu languages, comprising several hundred indigenous ethnic groups in sub-Saharan Africa, spread over a vast area fro...",
+    "facts": [
+      "Bantu people are the speakers of Bantu languages, comprising several hundred indigenous ethnic groups in sub-Saharan Africa, spread over a vast area from Central Africa across the African Great Lakes to Sout..."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_25"
+    ],
+    "slide_num": 25
+  },
+  {
+    "id": "zaboro_026",
+    "name": "Tutsiai",
+    "wiki_query": "Tutsi",
+    "country": "Ruanda / Burundis",
+    "continent": "Afrika",
+    "category": "Kultūra ir tautos",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_026.webp",
+    "clue": "Kultūra ir tautos (Ruanda / Burundis): Šis objektas yra etninė tauta centrinėje Afrikoje.",
+    "facts": [
+      "Tutsiai yra etninė tauta centrinėje Afrikoje.",
+      "Ši tauta gyvena Ruandoje, Burundyje ir Konge.",
+      "Jie yra antra pagal dydį etninė grupė Ruandoje ir Burundyje, po hutų.",
+      "Istoriškai tutsiai ir hutai dažnai kovodavo tarpusavyje."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_26"
+    ],
+    "slide_num": 26
+  },
+  {
+    "id": "zaboro_027",
+    "name": "Kailašo kalnas",
+    "wiki_query": "Mount Kailash",
+    "country": "Kinija (Tibetas)",
+    "continent": "Azija",
+    "category": "Kalnai ir ugnikalniai",
+    "pack": "zaboro",
+    "lat": 31.06667,
+    "lng": 81.3125,
+    "image": "images/zaboro/zaboro_027.webp",
+    "clue": "Kalnai ir ugnikalniai (Kinija (Tibetas)): Himalajų kalnas, pats aukščiausias Kailašo kalnagūbryje.",
+    "facts": [
+      "Himalajų kalnas, pats aukščiausias Kailašo kalnagūbryje.",
+      "Jis laikomas ilgiausių Azijos upių (Satledžo, Bramaputros) ištakomis ir yra keturių religijų (hinduizmo, budizmo, džainizmo, bon tikėjimo) šventa vieta.",
+      "Kalnas yra prie Rakšastalio ir Manasarovaro ežerų."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_27"
+    ],
+    "slide_num": 27
+  },
+  {
+    "id": "zaboro_028",
+    "name": "Didžioji Hasano II mečetė",
+    "wiki_query": "Hassan II Mosque",
+    "country": "Marokas",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 33.6085,
+    "lng": -7.6327,
+    "image": "images/zaboro/zaboro_028.webp",
+    "clue": "Architektūra ir UNESCO (Marokas): The Hassan II Mosque is a mosque in Casablanca, Morocco.",
+    "facts": [
+      "The Hassan II Mosque is a mosque in Casablanca, Morocco.",
+      "It is the largest mosque in Africa, and the 5th largest in the world (by area).",
+      "Its minaret is the world's tallest minaret at 210 metres."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_28"
+    ],
+    "slide_num": 28
+  },
+  {
+    "id": "zaboro_029",
+    "name": "Šiaurės Afrikos turizmas",
+    "wiki_query": "Agadir",
+    "country": "Marokas / Tunisas",
+    "continent": "Afrika",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 30.42139,
+    "lng": -9.58306,
+    "image": "images/zaboro/zaboro_029.webp",
+    "clue": "Miestai ir turizmas (Marokas / Tunisas): Morocco Agadir",
+    "facts": [
+      "Morocco Agadir",
+      "Tunis Hamamet"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_29"
+    ],
+    "slide_num": 29
+  },
+  {
+    "id": "zaboro_030",
+    "name": "Tunis Monastir",
+    "wiki_query": "Hurghada",
+    "country": "Egiptas / Tunisas",
+    "continent": "Afrika",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 27.25778,
+    "lng": 33.81167,
+    "image": "images/zaboro/zaboro_030.webp",
+    "clue": "Miestai ir turizmas (Egiptas / Tunisas): Egypt Hurghada",
+    "facts": [
+      "Egypt Hurghada",
+      "Egypt Sharm el Sheikh"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_30"
+    ],
+    "slide_num": 30
+  },
+  {
+    "id": "zaboro_031",
+    "name": "Jamusukro Taikos Mergelės bazilika",
+    "wiki_query": "Basilica of Our Lady of Peace",
+    "country": "Dramblio Kaulo Krantas",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 6.81111,
+    "lng": -5.29694,
+    "image": "images/zaboro/zaboro_031.webp",
+    "clue": "Architektūra ir UNESCO (Dramblio Kaulo Krantas): The Basilica of Our Lady of Peace (Basilique Notre-Dame de la Paix) is a Catholic minor basilica dedicated to Our Lady of Peace in Yamoussoukro...",
+    "facts": [
+      "The Basilica of Our Lady of Peace (Basilique Notre-Dame de la Paix) is a Catholic minor basilica dedicated to Our Lady of Peace in Yamoussoukro, the administrative capital of Côte d'Ivoire (Ivory Coast)",
+      "Guinness World Records lists it as the largest church in the world, having surpassed the previous record holder, St.",
+      "Peter's Basilica, upon completion."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_31"
+    ],
+    "slide_num": 31
+  },
+  {
+    "id": "zaboro_032",
+    "name": "Timbuktu",
+    "wiki_query": "Timbuktu",
+    "country": "Malis",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 16.77583,
+    "lng": -3.00944,
+    "image": "images/zaboro/zaboro_032.webp",
+    "clue": "Architektūra ir UNESCO (Malis): Šis objektas is an ancient city in Mali, situated 20 km north of the Niger River.",
+    "facts": [
+      "Timbuktu is an ancient city in Mali, situated 20 km north of the Niger River.",
+      "Starting out as a seasonal settlement, Timbuktu became a permanent settlement early in the 12th century.",
+      "After a shift in trading routes, Timbuktu flourished from the trade in salt, gold, ivory, and slaves."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_32"
+    ],
+    "slide_num": 32
+  },
+  {
+    "id": "zaboro_033",
+    "name": "Door of No Return, Ouidah",
+    "wiki_query": "Gate of No Return",
+    "country": "Beninas",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 5.10361,
+    "lng": -1.24111,
+    "image": "images/zaboro/zaboro_033.webp",
+    "clue": "Architektūra ir UNESCO (Beninas): The Door of No Return is a memorial arch in Ouidah, Benin.",
+    "facts": [
+      "The Door of No Return is a memorial arch in Ouidah, Benin.",
+      "The concrete and bronze arch, which stands on the beach, is a memorial to the enslaved Africans who were taken from the slave port of Ouidah to the Americas."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_33"
+    ],
+    "slide_num": 33
+  },
+  {
+    "id": "zaboro_034",
+    "name": "Fortai Ganoje",
+    "wiki_query": "Cape Coast Castle",
+    "country": "Gana",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 5.10361,
+    "lng": -1.24111,
+    "image": "images/zaboro/zaboro_034.webp",
+    "clue": "Architektūra ir UNESCO (Gana): Pastatyti europiečių kolonizatorių kaip prekybos postai.",
+    "facts": [
+      "Pastatyti europiečių kolonizatorių kaip prekybos postai.",
+      "Dauguma įtraukti į UNESCO pasaulio paveldo sąrašą."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_34"
+    ],
+    "slide_num": 34
+  },
+  {
+    "id": "zaboro_035",
+    "name": "Zanzibaras",
+    "wiki_query": "Stone Town",
+    "country": "Tanzanija (Zanzibaras)",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": -6.1624,
+    "lng": 39.1913,
+    "image": "images/zaboro/zaboro_035.webp",
+    "clue": "Architektūra ir UNESCO (Tanzanija (Šis objektas)): Zanzibar City is the capital and largest city of Zanzibar, in Tanzania.",
+    "facts": [
+      "Zanzibar City is the capital and largest city of Zanzibar, in Tanzania.",
+      "Zanzibar City comprises two main parts, Stone Town and Ng'ambo (literally: \"The Other Side\"); the two areas are historically divided by a creek, now marked by a large street called Creek Road.[2][3] Stone To..."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_35"
+    ],
+    "slide_num": 35
+  },
+  {
+    "id": "zaboro_036",
+    "name": "Lalibela",
+    "wiki_query": "Lalibela",
+    "country": "Etiopija",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 12.03167,
+    "lng": 39.04111,
+    "image": "images/zaboro/zaboro_036.webp",
+    "clue": "Architektūra ir UNESCO (Etiopija): Garsėja raudonuose vulkaninės kilmės Etiopijos uolose iškaltomis monolitinėmis bažnyčiomis.",
+    "facts": [
+      "Garsėja raudonuose vulkaninės kilmės Etiopijos uolose iškaltomis monolitinėmis bažnyčiomis."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_36"
+    ],
+    "slide_num": 36
+  },
+  {
+    "id": "zaboro_037",
+    "name": "Asalio ežeras",
+    "wiki_query": "Lake Assal",
+    "country": "Džibutis",
+    "continent": "Afrika",
+    "category": "Ežerai ir upės",
+    "pack": "zaboro",
+    "lat": 11.65,
+    "lng": 42.41667,
+    "image": "images/zaboro/zaboro_037.webp",
+    "clue": "Ežerai ir upės (Džibutis): Žemiausia Afrikos žemyno vieta ir laikomas vienu sūriausiu vandens telkinių, sūresniu net ir už Negyvąją jūrą.",
+    "facts": [
+      "Žemiausia Afrikos žemyno vieta ir laikomas vienu sūriausiu vandens telkinių, sūresniu net ir už Negyvąją jūrą.",
+      "Salt extraction by the Afar nomad tribes of camel drivers and Issas from Lake Assal's salt bank established the ancient caravan routes."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_37"
+    ],
+    "slide_num": 37
+  },
+  {
+    "id": "zaboro_038",
+    "name": "Apartheid",
+    "wiki_query": "Apartheid",
+    "country": "Pietų Afrikos Respublika",
+    "continent": "Afrika",
+    "category": "Visuomeninė geografija",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_038.webp",
+    "clue": "Visuomeninė geografija (Pietų Afrikos Respublika): Ištraukta iš Zaboro prezentacijos (skaidrė #38).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #38)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_38"
+    ],
+    "slide_num": 38
+  },
+  {
+    "id": "zaboro_039",
+    "name": "Didžioji Zimbabvė",
+    "wiki_query": "Great Zimbabwe",
+    "country": "Zimbabvė",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": -20.26667,
+    "lng": 30.93333,
+    "image": "images/zaboro/zaboro_039.webp",
+    "clue": "Architektūra ir UNESCO (Zimbabvė): Great Zimbabwe is a ruined city in the south-eastern hills of Zimbabwe near Lake Mutirikwe and the town of Masvingo.",
+    "facts": [
+      "Great Zimbabwe is a ruined city in the south-eastern hills of Zimbabwe near Lake Mutirikwe and the town of Masvingo.",
+      "It was the capital of the Kingdom of Zimbabwe during the country's Late Iron Age.",
+      "It is recognised as a World Heritage site by UNESCO."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_39"
+    ],
+    "slide_num": 39
+  },
+  {
+    "id": "zaboro_040",
+    "name": "Tsodilo",
+    "wiki_query": "Tsodilo",
+    "country": "Botsvana",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": -18.75,
+    "lng": 21.73333,
+    "image": "images/zaboro/zaboro_040.webp",
+    "clue": "Architektūra ir UNESCO (Botsvana): The Šis objektas Hills are a UNESCO World Heritage Site (WHS), consisting of rock art, rock shelters, depressions, and caves.",
+    "facts": [
+      "The Tsodilo Hills are a UNESCO World Heritage Site (WHS), consisting of rock art, rock shelters, depressions, and caves."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_40"
+    ],
+    "slide_num": 40
+  },
+  {
+    "id": "zaboro_041",
+    "name": "Tsingy (Cingių) de Bemaraha draustinis(Tsingy de Bemaraha Strict Nature...",
+    "wiki_query": "Tsingy de Bemaraha Strict Nature Reserve",
+    "country": "Madagaskaras",
+    "continent": "Afrika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -18.66667,
+    "lng": 44.75,
+    "image": "images/zaboro/zaboro_041.webp",
+    "clue": "Gamtos stebuklai (Madagaskaras): Tsingy de Bemaraha Strict Nature Reserve is a nature reserve located near the western coast of Madagascar in Melaky Region.",
+    "facts": [
+      "Tsingy de Bemaraha Strict Nature Reserve is a nature reserve located near the western coast of Madagascar in Melaky Region.",
+      "The area was listed as a UNESCO World Heritage Site in 1990 due to the unique geography, preserved mangrove forests, and wild bird and lemur populations.",
+      "It is characterised by needle-shaped limestone formations.",
+      "The incredibly sharp limestone formations can cut through equipment and flesh easily, which makes traversing them extremely difficult."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_41"
+    ],
+    "slide_num": 41
+  },
+  {
+    "id": "zaboro_042",
+    "name": "Vale de Mė gamtos rezervatas",
+    "wiki_query": "Vallée de Mai",
+    "country": "Seišeliai",
+    "continent": "Afrika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -4.32917,
+    "lng": 55.7375,
+    "image": "images/zaboro/zaboro_042.webp",
+    "clue": "Gamtos stebuklai (Seišeliai): Vallée de Mai Nature Reserve (\"May Valley\") is a nature park and UNESCO World Heritage Site on the island of Praslin, Seychelles.",
+    "facts": [
+      "Vallée de Mai Nature Reserve (\"May Valley\") is a nature park and UNESCO World Heritage Site on the island of Praslin, Seychelles.",
+      "It consists of a well-preserved palm forest, flagship species made up of the island endemic coco de mer, as well as five other endemic palms."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_42"
+    ],
+    "slide_num": 42
+  },
+  {
+    "id": "zaboro_043",
+    "name": "Boa gyvatė",
+    "wiki_query": "Boa constrictor",
+    "country": "Pietų Amerika",
+    "continent": "Pietų Amerika",
+    "category": "Biomai ir gamta",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_043.webp",
+    "clue": "Biomai ir gamta (Pietų Amerika): Ištraukta iš Zaboro prezentacijos (skaidrė #43).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #43)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_43"
+    ],
+    "slide_num": 43
+  },
+  {
+    "id": "zaboro_044",
+    "name": "Hormūzo sąsiauris",
+    "wiki_query": "Strait of Hormuz",
+    "country": "Iranas / Omanas",
+    "continent": "Azija",
+    "category": "Jūros ir krantai",
+    "pack": "zaboro",
+    "lat": 26.6,
+    "lng": 56.5,
+    "image": "images/zaboro/zaboro_044.webp",
+    "clue": "Jūros ir krantai (Iranas / Omanas): Ištraukta iš Zaboro prezentacijos (skaidrė #44).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #44)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_44"
+    ],
+    "slide_num": 44
+  },
+  {
+    "id": "zaboro_045",
+    "name": "Pintas kanalas",
+    "wiki_query": "Braided river",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Geomorfologija",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_045.webp",
+    "clue": "Geomorfologija (Pasaulis): Braided channels are common to rivers that flood in spring to snow melt, when discharge grops the loads are deposited.",
+    "facts": [
+      "Braided channels are common to rivers that flood in spring to snow melt, when discharge grops the loads are deposited."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_45"
+    ],
+    "slide_num": 45
+  },
+  {
+    "id": "zaboro_046",
+    "name": "Toro šulinys",
+    "wiki_query": "Thor's Well",
+    "country": "JAV (Oregonas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 44.2872,
+    "lng": -124.114,
+    "image": "images/zaboro/zaboro_046.webp",
+    "clue": "Gamtos stebuklai (JAV (Oregonas)): Dauba, įkurią suteka Ramiojo vandenyno vanduo.",
+    "facts": [
+      "Dauba, įkurią suteka Ramiojo vandenyno vanduo.",
+      "Sudaryta iš magminių uolienų (bazalto), kurias vanduo per ilgą laiką išgremžė, suformavo daubą ir požeminius tunelius."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_46"
+    ],
+    "slide_num": 46
+  },
+  {
+    "id": "zaboro_047",
+    "name": "Naruto vandens sukūriai",
+    "wiki_query": "Naruto whirlpools",
+    "country": "Japonija",
+    "continent": "Azija",
+    "category": "Jūros ir krantai",
+    "pack": "zaboro",
+    "lat": 34.23833,
+    "lng": 134.65139,
+    "image": "images/zaboro/zaboro_047.webp",
+    "clue": "Jūros ir krantai (Japonija): The Naruto whirlpools are tidal whirlpools in the Naruto Strait, Japan",
+    "facts": [
+      "The Naruto whirlpools are tidal whirlpools in the Naruto Strait, Japan",
+      "The strait is one of the connections between the Pacific Ocean and the Inland Sea, a body of water separating Honshū and Shikoku, two of the main islands of Japan.",
+      "The tide moves large amounts of water into the Inland Sea twice a day and also removes large amounts of water twice a day.",
+      "With a range of up to 1.7 m the tide creates a difference in the water level of up to 1.5 m between the Inland Sea and the Pacific."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_47"
+    ],
+    "slide_num": 47
+  },
+  {
+    "id": "zaboro_048",
+    "name": "Fėjų baseinai",
+    "wiki_query": "Isle of Skye",
+    "country": "Jungtinė Karalystė (Škotija)",
+    "continent": "Europa",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 57.3,
+    "lng": -6.35,
+    "image": "images/zaboro/zaboro_048.webp",
+    "clue": "Gamtos stebuklai (Jungtinė Karalystė (Škotija)): Škotija, Isle of Skye, Skajaus sala",
+    "facts": [
+      "Škotija, Isle of Skye, Skajaus sala"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_48"
+    ],
+    "slide_num": 48
+  },
+  {
+    "id": "zaboro_049",
+    "name": "Kraujo krioklys",
+    "wiki_query": "Blood Falls",
+    "country": "Antarktida",
+    "continent": "Antarktida",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -77.71667,
+    "lng": 162.26667,
+    "image": "images/zaboro/zaboro_049.webp",
+    "clue": "Gamtos stebuklai (Antarktida): Šis objektas – kraujo raudonio įšalęs krioklys, esantis viename iš rytų Antarktidos slėnių, Viktorijos žemėje, Teiloro ledyne.",
+    "facts": [
+      "Kraujo krioklys – kraujo raudonio įšalęs krioklys, esantis viename iš rytų Antarktidos slėnių, Viktorijos žemėje, Teiloro ledyne.",
+      "Krioklio spalvą lemia geležies oksido turintis sūrus vanduo.",
+      "Krioklys garsėja ne vien savo spalva, bet ir čia ekstremaliomis sąlygomis išgyvenančiais gyvais mikroorganizmais.",
+      "Nedidelė versmė, kuri ir sudaro „kraujo krioklius“, iš poledinio ežero, nepažeisdama jo ekosistemos, išteka įskilimo ledyne dėka."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_49"
+    ],
+    "slide_num": 49
+  },
+  {
+    "id": "zaboro_050",
+    "name": "Kava Idžen ežeras",
+    "wiki_query": "Ijen",
+    "country": "Indonezija (Java)",
+    "continent": "Azija",
+    "category": "Kalnai ir ugnikalniai",
+    "pack": "zaboro",
+    "lat": -8.06278,
+    "lng": 114.26194,
+    "image": "images/zaboro/zaboro_050.webp",
+    "clue": "Kalnai ir ugnikalniai (Indonezija (Java)): Indonezijos Kava Idženo ugnikalnio krateryje telkšo kilometro pločio mėlynos spalvos ežeras.",
+    "facts": [
+      "Indonezijos Kava Idženo ugnikalnio krateryje telkšo kilometro pločio mėlynos spalvos ežeras.",
+      "Ryškią jo spalvą lemia sieros ir keleto kitų ištirpusių metalų kiekiai",
+      "Map of Ijen Crater, where sulfur is mined",
+      "Indonezija, Java"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_50"
+    ],
+    "slide_num": 50
+  },
+  {
+    "id": "zaboro_051",
+    "name": "Paro Takcangas",
+    "wiki_query": "Paro Taktsang",
+    "country": "Butanas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 27.49191,
+    "lng": 89.36349,
+    "image": "images/zaboro/zaboro_051.webp",
+    "clue": "Architektūra ir UNESCO (Butanas): Šis objektas - vienas žinomiausių vienuolynų Butane.",
+    "facts": [
+      "Paro Takcangas - vienas žinomiausių vienuolynų Butane.",
+      "Jis buvo pastatyta ties Takcang Senge Samdup urvu kur, kaip tikima, VIII a.",
+      "meditavo Guru Padmasambava.",
+      "Ši vieta yra žymiausia iš kitų trylikos takcangų - vietų Tibete ir Butane, kur guru meditavo."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_51"
+    ],
+    "slide_num": 51
+  },
+  {
+    "id": "zaboro_052",
+    "name": "Petra",
+    "wiki_query": "Petra",
+    "country": "Jordanija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_052.webp",
+    "clue": "Architektūra ir UNESCO (Jordanija): Šis objektas, originally known to its inhabitants as Raqmu, is a historical and archaeological city in southern Jordan.",
+    "facts": [
+      "Petra, originally known to its inhabitants as Raqmu, is a historical and archaeological city in southern Jordan.",
+      "Petra – archeologinė vietovė Jordanijoje, garsėjanti akmens statulomis, išskaptuotomis smiltainio uolose apie 200 m.",
+      "Tai pamirštas nabatėjų miestas, dar vadinamas raudonąja dykumų rože.",
+      "Uolose iškalti nuostabūs rūmai ir labai daug laiptuotų takų, vedančių į aukštus statinius."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_52"
+    ],
+    "slide_num": 52
+  },
+  {
+    "id": "zaboro_053",
+    "name": "Hambach surface mine",
+    "wiki_query": "Hambach surface mine",
+    "country": "Vokietija",
+    "continent": "Europa",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "zaboro",
+    "lat": 50.91083,
+    "lng": 6.50278,
+    "image": "images/zaboro/zaboro_053.webp",
+    "clue": "Ekonomika ir inžinerija (Vokietija): The Tagebau Hambach is a large open-pit coal mine (German: Tagebau) in Niederzier and Elsdorf, North Rhine–Westphalia, Germany.",
+    "facts": [
+      "The Tagebau Hambach is a large open-pit coal mine (German: Tagebau) in Niederzier and Elsdorf, North Rhine–Westphalia, Germany.",
+      "It is operated by RWE and used for mining lignite.",
+      "Bagger 293 is a giant bucket-wheel excavator made by the German industrial company and used in Hambarch surface mine.",
+      "Lignite, often referred to as brown coal, is a soft, brown, combustible, sedimentary rock formed from naturally compressed peat."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_53"
+    ],
+    "slide_num": 53
+  },
+  {
+    "id": "zaboro_054",
+    "name": "Sukinda",
+    "wiki_query": "Sukinda",
+    "country": "Indija (Odiša)",
+    "continent": "Azija",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "zaboro",
+    "lat": 20.96667,
+    "lng": 85.91667,
+    "image": "images/zaboro/zaboro_054.webp",
+    "clue": "Ekonomika ir inžinerija (Indija (Odiša)): Šis objektas is a town in Jajpur district, Odisha, India.",
+    "facts": [
+      "Sukinda is a town in Jajpur district, Odisha, India.",
+      "Odisha accounts for about 98% of the total proved chromite (chromium ore) reserves of the country, of which about 97% occur in the Sukinda Valley.",
+      "In September 2007, the Blacksmith Institute listed Sukinda as one of the 10 most polluted places in the world."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_54"
+    ],
+    "slide_num": 54
+  },
+  {
+    "id": "zaboro_055",
+    "name": "„Pasaulio salos“",
+    "wiki_query": "The World (archipelago)",
+    "country": "JAE (Dubajus)",
+    "continent": "Azija",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "zaboro",
+    "lat": 25.21667,
+    "lng": 55.16667,
+    "image": "images/zaboro/zaboro_055.webp",
+    "clue": "Ekonomika ir inžinerija (JAE (Dubajus)): Ištraukta iš Zaboro prezentacijos (skaidrė #55).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #55)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_55"
+    ],
+    "slide_num": 55
+  },
+  {
+    "id": "zaboro_056",
+    "name": "Zaboro skaidrė #56 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_056.webp",
+    "clue": "Zaboro skaidrė #56 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_56"
+    ],
+    "slide_num": 56
+  },
+  {
+    "id": "zaboro_057",
+    "name": "Samarkandas",
+    "wiki_query": "Samarkand",
+    "country": "Uzbekistanas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 39.65472,
+    "lng": 66.97583,
+    "image": "images/zaboro/zaboro_057.webp",
+    "clue": "Architektūra ir UNESCO (Uzbekistanas): Šis objektas – trečiasis pagal dydį Uzbekistano miestas ir Samarkando provincijos sostinė.",
+    "facts": [
+      "Samarkandas – trečiasis pagal dydį Uzbekistano miestas ir Samarkando provincijos sostinė.",
+      "Miestas įsikūręs Azijos Šilko kelio tarp Kinijos ir vakarų viduryje.",
+      "2001 m., po keleto nutrūkusių bandymų, UNESCO įtraukė šį 2700 metų senumo miestą į Pasaulio paveldo sąrašą – „Samarkandas – kultūrų kryžkelė“",
+      "Bibi Khanym mečetė"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_57"
+    ],
+    "slide_num": 57
+  },
+  {
+    "id": "zaboro_058",
+    "name": "Persepolis",
+    "wiki_query": "Persepolis",
+    "country": "Iranas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 29.935,
+    "lng": 52.89,
+    "image": "images/zaboro/zaboro_058.webp",
+    "clue": "Architektūra ir UNESCO (Iranas): Šis objektas was the ceremonial capital of the Achaemenid Empire (ca.",
+    "facts": [
+      "Persepolis was the ceremonial capital of the Achaemenid Empire (ca.",
+      "550–330 BCE).",
+      "It is situated 60 km northeast of the city of Shiraz in Fars Province, Iran."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_58"
+    ],
+    "slide_num": 58
+  },
+  {
+    "id": "zaboro_059",
+    "name": "Džamo minaretas",
+    "wiki_query": "Minaret of Jam",
+    "country": "Afganistanas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 34.39656,
+    "lng": 64.51606,
+    "image": "images/zaboro/zaboro_059.webp",
+    "clue": "Architektūra ir UNESCO (Afganistanas): Šis objektas – 65 metrų aukščio minaretas Afganistane prie Hari Rud upės, UNESCO pasaulio paveldo objektas.",
+    "facts": [
+      "Džamo minaretas – 65 metrų aukščio minaretas Afganistane prie Hari Rud upės, UNESCO pasaulio paveldo objektas.",
+      "Paminklas pastatytas tarp XI ir XIII amžių, tačiau kadangi jis stovi kalnų apsuptame slėnyje, ilgą laiką buvo pamirštas, ir iš naujo atrastas tik 1886 metais.",
+      "Antras pagal aukštį plytinis minaretas"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_59"
+    ],
+    "slide_num": 59
+  },
+  {
+    "id": "zaboro_060",
+    "name": "Mo‘ynoq town and Aral sea",
+    "wiki_query": "Moynaq",
+    "country": "Uzbekistanas",
+    "continent": "Azija",
+    "category": "Aplinkos problemos",
+    "pack": "zaboro",
+    "lat": 43.76667,
+    "lng": 59.03333,
+    "image": "images/zaboro/zaboro_060.webp",
+    "clue": "Aplinkos problemos (Uzbekistanas): Mo‘ynoq, also spelled as Muynak and Moynaq, is a city in northern Karakalpakstan in western Uzbekistan.",
+    "facts": [
+      "Mo‘ynoq, also spelled as Muynak and Moynaq, is a city in northern Karakalpakstan in western Uzbekistan.",
+      "Formerly a sea port, now home to only a few thousand residents at most, Mo‘ynoq's population has been declining precipitously since the 1980s due to the recession of the Aral Sea (Kazachstan – Uzbekistan).",
+      "Turano žemuma"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_60"
+    ],
+    "slide_num": 60
+  },
+  {
+    "id": "zaboro_061",
+    "name": "Neutraliteto arka",
+    "wiki_query": "Neutrality Monument",
+    "country": "Turkmėnistanas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 37.8822,
+    "lng": 58.3333,
+    "image": "images/zaboro/zaboro_061.webp",
+    "clue": "Architektūra ir UNESCO (Turkmėnistanas): Monument of Neutrality () was a monument located in Ashgabat, Turkmenistan.",
+    "facts": [
+      "Monument of Neutrality () was a monument located in Ashgabat, Turkmenistan.",
+      "The three-legged arch, which became known locally as \"The Tripod\", was 75 metres tall and was built in 1998 on the orders of Turkmenistan's President Saparmurat Niyazov to commemorate the country's official...",
+      "It cost $12 million to construct.",
+      "The monument was topped by a 12-metre tall gold-plated statue of Niyazov which rotated to always face the sun."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_61"
+    ],
+    "slide_num": 61
+  },
+  {
+    "id": "zaboro_062",
+    "name": "Chodža Achmedo Jasavio mauzoliejus",
+    "wiki_query": "Mausoleum of Khoja Ahmed Yasawi",
+    "country": "Kazachstanas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 43.29778,
+    "lng": 68.27083,
+    "image": "images/zaboro/zaboro_062.webp",
+    "clue": "Architektūra ir UNESCO (Kazachstanas): The Mausoleum of Khawaja Ahmed Yasawi is a mausoleum in the city of Turkestan, in southern Kazakhstan.",
+    "facts": [
+      "The Mausoleum of Khawaja Ahmed Yasawi is a mausoleum in the city of Turkestan, in southern Kazakhstan."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_62"
+    ],
+    "slide_num": 62
+  },
+  {
+    "id": "zaboro_063",
+    "name": "Tamgaly",
+    "wiki_query": "Tamgaly",
+    "country": "Kazachstanas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 43.80333,
+    "lng": 75.535,
+    "image": "images/zaboro/zaboro_063.webp",
+    "clue": "Architektūra ir UNESCO (Kazachstanas): Šis objektas is a petroglyph site in the Zhetysu of Kazakhstan.",
+    "facts": [
+      "Tamgaly is a petroglyph site in the Zhetysu of Kazakhstan.",
+      "Tamgaly became a UNESCO World Heritage Site in 2004."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_63"
+    ],
+    "slide_num": 63
+  },
+  {
+    "id": "zaboro_064",
+    "name": "Ysyk Kiol ežeras",
+    "wiki_query": "Issyk-Kul",
+    "country": "Kirgizija",
+    "continent": "Azija",
+    "category": "Ežerai ir upės",
+    "pack": "zaboro",
+    "lat": 42.41667,
+    "lng": 77.25,
+    "image": "images/zaboro/zaboro_064.webp",
+    "clue": "Ežerai ir upės (Kirgizija): Issyk-Kul is an endorheic lake in the northern Tian Shan mountains in eastern Kyrgyzstan.",
+    "facts": [
+      "Issyk-Kul is an endorheic lake in the northern Tian Shan mountains in eastern Kyrgyzstan.",
+      "It is the seventh deepest lake in the world, the tenth largest lake in the world by volume (though not in surface area), and the second largest saline lake after the Caspian Sea.",
+      "Issyk-Kul means \"warm lake\" in the Kyrgyz language; although it is surrounded by snow-capped peaks, it never freezes."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_64"
+    ],
+    "slide_num": 64
+  },
+  {
+    "id": "zaboro_065",
+    "name": "Nur Sultanas",
+    "wiki_query": "Astana",
+    "country": "Kazachstanas",
+    "continent": "Azija",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 51.13333,
+    "lng": 71.43333,
+    "image": "images/zaboro/zaboro_065.webp",
+    "clue": "Miestai ir turizmas (Kazachstanas): Kazahstano sostinė",
+    "facts": [
+      "Kazahstano sostinė"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_65"
+    ],
+    "slide_num": 65
+  },
+  {
+    "id": "zaboro_066",
+    "name": "Ašchabadas",
+    "wiki_query": "Ashgabat",
+    "country": "Turkmėnistanas",
+    "continent": "Azija",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 37.9375,
+    "lng": 58.38,
+    "image": "images/zaboro/zaboro_066.webp",
+    "clue": "Miestai ir turizmas (Turkmėnistanas): Šis objektas – Turkmėnijos sostinė ir didžiausias miestas.",
+    "facts": [
+      "Ašchabadas – Turkmėnijos sostinė ir didžiausias miestas."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_66"
+    ],
+    "slide_num": 66
+  },
+  {
+    "id": "zaboro_067",
+    "name": "Taškentas",
+    "wiki_query": "Tashkent",
+    "country": "Uzbekistanas",
+    "continent": "Azija",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 41.31111,
+    "lng": 69.27972,
+    "image": "images/zaboro/zaboro_067.webp",
+    "clue": "Miestai ir turizmas (Uzbekistanas): Šis objektas – miestas rytų Uzbekijoje, sostinė ir didžiausias miestas šalyje.",
+    "facts": [
+      "Taškentas – miestas rytų Uzbekijoje, sostinė ir didžiausias miestas šalyje."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_67"
+    ],
+    "slide_num": 67
+  },
+  {
+    "id": "zaboro_068",
+    "name": "Biškekas",
+    "wiki_query": "Bishkek",
+    "country": "Kirgizija",
+    "continent": "Azija",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 42.87472,
+    "lng": 74.61222,
+    "image": "images/zaboro/zaboro_068.webp",
+    "clue": "Miestai ir turizmas (Kirgizija): Šis objektas – miestas Kirgizijos šiaurinėje dalyje, šalies sostinė ir didžiausias miestas.",
+    "facts": [
+      "Biškekas – miestas Kirgizijos šiaurinėje dalyje, šalies sostinė ir didžiausias miestas.",
+      "Išsidėstęs Kirgizijos kalnagūbrio šiaurinėje papėdėje, Čujaus slėnyje."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_68"
+    ],
+    "slide_num": 68
+  },
+  {
+    "id": "zaboro_069",
+    "name": "Dušnabė",
+    "wiki_query": "Dushanbe",
+    "country": "Tadžikistanas",
+    "continent": "Azija",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 38.53667,
+    "lng": 68.78,
+    "image": "images/zaboro/zaboro_069.webp",
+    "clue": "Miestai ir turizmas (Tadžikistanas): Dušanbė – Tadžikijos sostinė ir didžiausias miestas.",
+    "facts": [
+      "Dušanbė – Tadžikijos sostinė ir didžiausias miestas.",
+      "Metalo apdirbimas, mašinų gamyba, lengvoji, maisto, statybinių medžiagų pramonė."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_69"
+    ],
+    "slide_num": 69
+  },
+  {
+    "id": "zaboro_070",
+    "name": "Water footprint",
+    "wiki_query": "Water footprint",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Visuomeninė geografija",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_070.webp",
+    "clue": "Visuomeninė geografija (Pasaulis): The Šis objektas shows the extent of water use in relation to consumption by people.",
+    "facts": [
+      "The water footprint shows the extent of water use in relation to consumption by people.",
+      "The water footprint of an individual, community or business is defined as the total volume of fresh water used to produce the goods and services consumed by the individual or community or produced by the bus..."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_70"
+    ],
+    "slide_num": 70
+  },
+  {
+    "id": "zaboro_071",
+    "name": "Multiple nuclei model",
+    "wiki_query": "Multiple nuclei model",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_071.webp",
+    "clue": "Miestai ir turizmas (Pasaulis): The Šis objektas is an economical model created by Chauncy Harris and Edward Ullman.",
+    "facts": [
+      "The multiple nuclei model is an economical model created by Chauncy Harris and Edward Ullman.",
+      "Dallas, Los Angeles"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_71"
+    ],
+    "slide_num": 71
+  },
+  {
+    "id": "zaboro_072",
+    "name": "Concentric ring model",
+    "wiki_query": "Concentric zone model",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_072.webp",
+    "clue": "Miestai ir turizmas (Pasaulis): The concentric zone model, also known as the Burgess model.",
+    "facts": [
+      "The concentric zone model, also known as the Burgess model.",
+      "Older, Smaller-Area, Compact Cities like London, Chicago"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_72"
+    ],
+    "slide_num": 72
+  },
+  {
+    "id": "zaboro_073",
+    "name": "Sector model",
+    "wiki_query": "Sector model",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_073.webp",
+    "clue": "Miestai ir turizmas (Pasaulis): The Šis objektas, also known as the Hoyt model, is a model of urban land use proposed in 1939 by land economist Homer Hoyt.",
+    "facts": [
+      "The sector model, also known as the Hoyt model, is a model of urban land use proposed in 1939 by land economist Homer Hoyt.",
+      "It is a modification of the concentric zone model of city development.",
+      "The benefits of the application of this model include the fact it allows for an outward progression of growth.",
+      "Cities growing in the era of rapid transportation systems technology, pre-WWII"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_73"
+    ],
+    "slide_num": 73
+  },
+  {
+    "id": "zaboro_074",
+    "name": "Zaboro skaidrė #74 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_074.webp",
+    "clue": "Zaboro skaidrė #74 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_74"
+    ],
+    "slide_num": 74
+  },
+  {
+    "id": "zaboro_075",
+    "name": "Lumbinis",
+    "wiki_query": "Lumbini",
+    "country": "Nepalas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_075.webp",
+    "clue": "Architektūra ir UNESCO (Nepalas): Lumbini is a Buddhist pilgrimage site in the Rupandehi District of Province No.",
+    "facts": [
+      "Lumbini is a Buddhist pilgrimage site in the Rupandehi District of Province No.",
+      "It is the place where, according to Buddhist tradition, Queen Mahamayadevi gave birth to Siddhartha Gautama in 563 BCE."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_75"
+    ],
+    "slide_num": 75
+  },
+  {
+    "id": "zaboro_076",
+    "name": "Sundarbans",
+    "wiki_query": "Sundarbans",
+    "country": "Bangladešas / Indija",
+    "continent": "Azija",
+    "category": "Biomai ir gamta",
+    "pack": "zaboro",
+    "lat": 21.75,
+    "lng": 88.75,
+    "image": "images/zaboro/zaboro_076.webp",
+    "clue": "Biomai ir gamta (Bangladešas / Indija): The Šis objektas is a mangrove area in the delta formed by the confluence of Ganges, Brahmaputra and Meghna Rivers in the Bay of Bengal.",
+    "facts": [
+      "The Sundarbans is a mangrove area in the delta formed by the confluence of Ganges, Brahmaputra and Meghna Rivers in the Bay of Bengal.",
+      "It spans from the Hooghly River in India's state of West Bengal to the Baleswar River in Bangladesh"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_76"
+    ],
+    "slide_num": 76
+  },
+  {
+    "id": "zaboro_077",
+    "name": "Agros fortas",
+    "wiki_query": "Agra Fort",
+    "country": "Indija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 27.17954,
+    "lng": 78.0211,
+    "image": "images/zaboro/zaboro_077.webp",
+    "clue": "Architektūra ir UNESCO (Indija): Šis objektas yra XVI amžiaus statinių kompleksas Agroje Indijoje.",
+    "facts": [
+      "Agros fortas yra XVI amžiaus statinių kompleksas Agroje Indijoje.",
+      "1983 metais paskelbtas UNESCO pasaulio paveldo objektu.",
+      "Jį statyti pradėjo Mogolų imperijos valdovas Akbaras Didysis, perkėlęs sostinę iš Delio."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_77"
+    ],
+    "slide_num": 77
+  },
+  {
+    "id": "zaboro_078",
+    "name": "Tadž Mahalas",
+    "wiki_query": "Taj Mahal",
+    "country": "Indija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 27.175,
+    "lng": 78.0419,
+    "image": "images/zaboro/zaboro_078.webp",
+    "clue": "Architektūra ir UNESCO (Indija): Agra, Indija",
+    "facts": [
+      "Agra, Indija"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_78"
+    ],
+    "slide_num": 78
+  },
+  {
+    "id": "zaboro_079",
+    "name": "Sigirija",
+    "wiki_query": "Sigiriya",
+    "country": "Šri Lanka",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 7.95694,
+    "lng": 80.75972,
+    "image": "images/zaboro/zaboro_079.webp",
+    "clue": "Architektūra ir UNESCO (Šri Lanka): Šis objektas − buvęs pirmo tūkstantmečio Azijos miestas, įsikūręs 370 metrų aukštyje (1193 m virš jūros lygio), 165 km nuo Šri Lankos sostinės Kolombo.",
+    "facts": [
+      "Sigirija − buvęs pirmo tūkstantmečio Azijos miestas, įsikūręs 370 metrų aukštyje (1193 m virš jūros lygio), 165 km nuo Šri Lankos sostinės Kolombo.",
+      "Sigirija − tai gigantiška monolitinė uola, ant kurios viršūnės pastatyta tvirtovė.",
+      "Sigirija išvertus iš sinhalų kalbos reiškia Liūto nasrai („sinha“ − liūtas, „girija“ − nasrai).",
+      "Sigirija buvo taip pavadinta, kadangi vienintelis kelias, vedantis į šį miestą buvo iškalti liūto nasrai."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_79"
+    ],
+    "slide_num": 79
+  },
+  {
+    "id": "zaboro_080",
+    "name": "Maldyvai",
+    "wiki_query": "Maldives",
+    "country": "Maldyvai",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": 4.18,
+    "lng": 73.51,
+    "image": "images/zaboro/zaboro_080.webp",
+    "clue": "Salos ir archipelagai (Šis objektas): The Maldives is a small country in South Asia, located in the Arabian Sea of the Indian Ocean.",
+    "facts": [
+      "The Maldives is a small country in South Asia, located in the Arabian Sea of the Indian Ocean.",
+      "It lies southwest of Sri Lanka and India, about 1,000 kilometres from the Asian continent.",
+      "The chain of 26 atolls stretches from Ihavandhippolhu Atoll in the north to Addu Atoll in the south."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_80"
+    ],
+    "slide_num": 80
+  },
+  {
+    "id": "zaboro_081",
+    "name": "Adžantos olos",
+    "wiki_query": "Ajanta Caves",
+    "country": "Indija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 20.55333,
+    "lng": 75.70028,
+    "image": "images/zaboro/zaboro_081.webp",
+    "clue": "Architektūra ir UNESCO (Indija): The Ajanta Caves are 30 (approximately) rock-cut Buddhist cave monuments which date from the 2nd century BCE to about 480 CE in Aurangabad district of Maharash...",
+    "facts": [
+      "The Ajanta Caves are 30 (approximately) rock-cut Buddhist cave monuments which date from the 2nd century BCE to about 480 CE in Aurangabad district of Maharashtra state of India.",
+      "The caves include paintings and rock-cut sculptures described as among the finest surviving examples of ancient Indian art, particularly expressive paintings that present emotion through gesture, pose and form."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_81"
+    ],
+    "slide_num": 81
+  },
+  {
+    "id": "zaboro_082",
+    "name": "Džamu ir Kašmyras",
+    "wiki_query": "Jammu and Kashmir",
+    "country": "Indija / Pakistanas / Kinija",
+    "continent": "Azija",
+    "category": "Regionai ir ribos",
+    "pack": "zaboro",
+    "lat": 33.09,
+    "lng": 74.79,
+    "image": "images/zaboro/zaboro_082.webp",
+    "clue": "Regionai ir ribos (Indija / Pakistanas / Kinija): Jammu and Kashmir is a large region in the southern portion of Kashmir which is administered by India.",
+    "facts": [
+      "Jammu and Kashmir is a large region in the southern portion of Kashmir which is administered by India.",
+      "It is located mostly in the Himalayan mountains, and shares borders with the Indian states of Himachal Pradesh and Punjab to the south.",
+      "The Line of Control separates it from the Pakistani territories the west and north respectively, and a Line of Actual Control separates it from the Chinese territory in the east.",
+      "A part of the former princely state of Jammu and Kashmir, the region is the subject of a territorial conflict among India, Pakistan and China."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_82"
+    ],
+    "slide_num": 82
+  },
+  {
+    "id": "zaboro_083",
+    "name": "Laharas",
+    "wiki_query": "Lahar",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Kalnai ir ugnikalniai",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_083.webp",
+    "clue": "Kalnai ir ugnikalniai (Pasaulis): A lahar is a violent type of mudflow or debris flow composed of a slurry of pyroclastic material, rocky debris and water.",
+    "facts": [
+      "A lahar is a violent type of mudflow or debris flow composed of a slurry of pyroclastic material, rocky debris and water.",
+      "The material flows down from a volcano, typically along a river valley.",
+      "Notable lahars include those at Mount Pinatubo and Nevado del Ruiz, the latter of which covered entire towns and killed thousands of people."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_83"
+    ],
+    "slide_num": 83
+  },
+  {
+    "id": "zaboro_084",
+    "name": "In 1985, the volcano Nevado del Ruiz erupted in central Colombia. As pyr...",
+    "wiki_query": "Nevado del Ruiz",
+    "country": "Kolumbija",
+    "continent": "Pietų Amerika",
+    "category": "Kalnai ir ugnikalniai",
+    "pack": "zaboro",
+    "lat": 4.8925,
+    "lng": -75.32333,
+    "image": "images/zaboro/zaboro_084.webp",
+    "clue": "Kalnai ir ugnikalniai (Kolumbija): The 1991 eruption of Mount Pinatubo caused lahars: the first eruption itself killed six people, but the lahar killed more than 1500.",
+    "facts": [
+      "The 1991 eruption of Mount Pinatubo caused lahars: the first eruption itself killed six people, but the lahar killed more than 1500.",
+      "The eye of Typhoon Yunya passed over the volcano during its eruption on June 15, 1991.",
+      "The rain from the typhoon triggered the flow of volcanic ash, boulders, and water down the rivers surrounding the volcano.",
+      "In Pampanga, Angeles City and neighbouring cities and towns were damaged by the volcano's lahar."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_84"
+    ],
+    "slide_num": 84
+  },
+  {
+    "id": "zaboro_085",
+    "name": "Kata Tjuta",
+    "wiki_query": "Kata Tjuta",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -25.3,
+    "lng": 130.73333,
+    "image": "images/zaboro/zaboro_085.webp",
+    "clue": "Gamtos stebuklai (Australija): Kata Tjuṯapronunciation, also known as the Olgas, is a group of large, domed rock formations or bornhardts (a dome-shaped, steep-sided, bald rock outcropping at...",
+    "facts": [
+      "Kata Tjuṯapronunciation, also known as the Olgas, is a group of large, domed rock formations or bornhardts (a dome-shaped, steep-sided, bald rock outcropping at least 30 metres in height and several hundred...",
+      "Uluru, also known as Ayers Rock, located 25 km to the east, and Kata Tjuṯa form the two major landmarks within the Uluru-Kata Tjuṯa National Park.",
+      "The park is considered sacred to the Aboriginal people of Australia.",
+      "The 36 domes that make up Kata Tjuṯa cover an area of 21.68 km2 , are composed of conglomerate, a sedimentary rock consisting of cobbles and boulders of varying rock types including granite and basalt, cemen..."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_85"
+    ],
+    "slide_num": 85
+  },
+  {
+    "id": "zaboro_086",
+    "name": "Zaboro skaidrė #86 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_086.webp",
+    "clue": "Zaboro skaidrė #86 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_86"
+    ],
+    "slide_num": 86
+  },
+  {
+    "id": "zaboro_087",
+    "name": "Zaboro skaidrė #87 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_087.webp",
+    "clue": "Zaboro skaidrė #87 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_87"
+    ],
+    "slide_num": 87
+  },
+  {
+    "id": "zaboro_088",
+    "name": "Zaboro skaidrė #88 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_088.webp",
+    "clue": "Zaboro skaidrė #88 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_88"
+    ],
+    "slide_num": 88
+  },
+  {
+    "id": "zaboro_089",
+    "name": "Zaboro skaidrė #89 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_089.webp",
+    "clue": "Zaboro skaidrė #89 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_89"
+    ],
+    "slide_num": 89
+  },
+  {
+    "id": "zaboro_090",
+    "name": "Zaboro skaidrė #90 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_090.webp",
+    "clue": "Zaboro skaidrė #90 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_90"
+    ],
+    "slide_num": 90
+  },
+  {
+    "id": "zaboro_091",
+    "name": "Zaboro skaidrė #91 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_091.webp",
+    "clue": "Zaboro skaidrė #91 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_91"
+    ],
+    "slide_num": 91
+  },
+  {
+    "id": "zaboro_092",
+    "name": "Zaboro skaidrė #92 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_092.webp",
+    "clue": "Zaboro skaidrė #92 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_92"
+    ],
+    "slide_num": 92
+  },
+  {
+    "id": "zaboro_093",
+    "name": "Zaboro skaidrė #93 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_093.webp",
+    "clue": "Zaboro skaidrė #93 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_93"
+    ],
+    "slide_num": 93
+  },
+  {
+    "id": "zaboro_094",
+    "name": "Zaboro skaidrė #94 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_094.webp",
+    "clue": "Zaboro skaidrė #94 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_94"
+    ],
+    "slide_num": 94
+  },
+  {
+    "id": "zaboro_095",
+    "name": "Zaboro skaidrė #95 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_095.webp",
+    "clue": "Zaboro skaidrė #95 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_95"
+    ],
+    "slide_num": 95
+  },
+  {
+    "id": "zaboro_096",
+    "name": "Skaičiuoji terasas nuo jauniausios iki seniausios",
+    "wiki_query": "",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_096.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #96).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #96)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_96"
+    ],
+    "slide_num": 96
+  },
+  {
+    "id": "zaboro_097",
+    "name": "Zaboro skaidrė #97 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_097.webp",
+    "clue": "Zaboro skaidrė #97 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_97"
+    ],
+    "slide_num": 97
+  },
+  {
+    "id": "zaboro_098",
+    "name": "Zaboro skaidrė #98 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_098.webp",
+    "clue": "Zaboro skaidrė #98 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_98"
+    ],
+    "slide_num": 98
+  },
+  {
+    "id": "zaboro_099",
+    "name": "Zaboro skaidrė #99 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_099.webp",
+    "clue": "Zaboro skaidrė #99 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_99"
+    ],
+    "slide_num": 99
+  },
+  {
+    "id": "zaboro_100",
+    "name": "Zaboro skaidrė #100 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_100.webp",
+    "clue": "Zaboro skaidrė #100 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_100"
+    ],
+    "slide_num": 100
+  },
+  {
+    "id": "zaboro_101",
+    "name": "Zaboro skaidrė #101 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_101.webp",
+    "clue": "Zaboro skaidrė #101 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_101"
+    ],
+    "slide_num": 101
+  },
+  {
+    "id": "zaboro_102",
+    "name": "Zaboro skaidrė #102 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_102.webp",
+    "clue": "Zaboro skaidrė #102 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_102"
+    ],
+    "slide_num": 102
+  },
+  {
+    "id": "zaboro_103",
+    "name": "Zaboro skaidrė #103 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_103.webp",
+    "clue": "Zaboro skaidrė #103 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_103"
+    ],
+    "slide_num": 103
+  },
+  {
+    "id": "zaboro_104",
+    "name": "Zaboro skaidrė #104 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_104.webp",
+    "clue": "Zaboro skaidrė #104 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_104"
+    ],
+    "slide_num": 104
+  },
+  {
+    "id": "zaboro_105",
+    "name": "Zaboro skaidrė #105 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_105.webp",
+    "clue": "Zaboro skaidrė #105 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_105"
+    ],
+    "slide_num": 105
+  },
+  {
+    "id": "zaboro_106",
+    "name": "Zaboro skaidrė #106 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_106.webp",
+    "clue": "Zaboro skaidrė #106 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_106"
+    ],
+    "slide_num": 106
+  },
+  {
+    "id": "zaboro_107",
+    "name": "Zaboro skaidrė #107 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_107.webp",
+    "clue": "Zaboro skaidrė #107 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_107"
+    ],
+    "slide_num": 107
+  },
+  {
+    "id": "zaboro_108",
+    "name": "Zaboro skaidrė #108 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_108.webp",
+    "clue": "Zaboro skaidrė #108 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_108"
+    ],
+    "slide_num": 108
+  },
+  {
+    "id": "zaboro_109",
+    "name": "Zaboro skaidrė #109 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_109.webp",
+    "clue": "Zaboro skaidrė #109 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_109"
+    ],
+    "slide_num": 109
+  },
+  {
+    "id": "zaboro_110",
+    "name": "Zaboro skaidrė #110 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_110.webp",
+    "clue": "Zaboro skaidrė #110 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_110"
+    ],
+    "slide_num": 110
+  },
+  {
+    "id": "zaboro_111",
+    "name": "Zaboro skaidrė #111 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_111.webp",
+    "clue": "Zaboro skaidrė #111 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_111"
+    ],
+    "slide_num": 111
+  },
+  {
+    "id": "zaboro_112",
+    "name": "Zaboro skaidrė #112 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_112.webp",
+    "clue": "Zaboro skaidrė #112 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_112"
+    ],
+    "slide_num": 112
+  },
+  {
+    "id": "zaboro_113",
+    "name": "Zaboro skaidrė #113 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_113.webp",
+    "clue": "Zaboro skaidrė #113 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_113"
+    ],
+    "slide_num": 113
+  },
+  {
+    "id": "zaboro_114",
+    "name": "Zaboro skaidrė #114 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_114.webp",
+    "clue": "Zaboro skaidrė #114 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_114"
+    ],
+    "slide_num": 114
+  },
+  {
+    "id": "zaboro_115",
+    "name": "Zaboro skaidrė #115 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_115.webp",
+    "clue": "Zaboro skaidrė #115 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_115"
+    ],
+    "slide_num": 115
+  },
+  {
+    "id": "zaboro_116",
+    "name": "Zaboro skaidrė #116 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_116.webp",
+    "clue": "Zaboro skaidrė #116 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_116"
+    ],
+    "slide_num": 116
+  },
+  {
+    "id": "zaboro_117",
+    "name": "Firebreak",
+    "wiki_query": "Firebreak",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Aplinkos problemos",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_117.webp",
+    "clue": "Aplinkos problemos (Pasaulis): A Šis objektas is a gap in vegetation or other combustible material that acts as a barrier to slow or stop the progress of a bushfire or wildfire.",
+    "facts": [
+      "A firebreak is a gap in vegetation or other combustible material that acts as a barrier to slow or stop the progress of a bushfire or wildfire.",
+      "A firebreak may occur naturally where there is a lack of vegetation or \"fuel\", such as a river, lake or canyon.",
+      "Firebreaks may also be man-made, and many of these also serve as roads, such as a logging road, four-wheel drive trail, secondary road, or a highway."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_117"
+    ],
+    "slide_num": 117
+  },
+  {
+    "id": "zaboro_118",
+    "name": "Windbreak",
+    "wiki_query": "Windbreak",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Aplinkos problemos",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_118.webp",
+    "clue": "Aplinkos problemos (Pasaulis): A Šis objektas (shelterbelt) is a planting usually made up of one or more rows of trees or shrubs planted in such a manner as to provide shelter from the wind an...",
+    "facts": [
+      "A windbreak (shelterbelt) is a planting usually made up of one or more rows of trees or shrubs planted in such a manner as to provide shelter from the wind and to protect soil from erosion.",
+      "They are commonly planted in hedgerows around the edges of fields on farms.",
+      "If designed properly, windbreaks around a home can reduce the cost of heating and cooling and save energy."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_118"
+    ],
+    "slide_num": 118
+  },
+  {
+    "id": "zaboro_119",
+    "name": "SSGG analizė",
+    "wiki_query": "SWOT",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_119.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #119).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #119)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_119"
+    ],
+    "slide_num": 119
+  },
+  {
+    "id": "zaboro_120",
+    "name": "Zaboro skaidrė #120 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_120.webp",
+    "clue": "Zaboro skaidrė #120 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_120"
+    ],
+    "slide_num": 120
+  },
+  {
+    "id": "zaboro_121",
+    "name": "Zaboro skaidrė #121 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_121.webp",
+    "clue": "Zaboro skaidrė #121 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_121"
+    ],
+    "slide_num": 121
+  },
+  {
+    "id": "zaboro_122",
+    "name": "Glacioisostasy",
+    "wiki_query": "Post-glacial rebound",
+    "country": "Skandinavija / Kanada",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_122.webp",
+    "clue": "Geomorfologija (Skandinavija / Kanada): Post-glacial rebound (also called isostatic rebound or crustal rebound) is the rise of land masses after the lifting of the huge weight of ice sheets du...",
+    "facts": [
+      "Post-glacial rebound (also called isostatic rebound or crustal rebound) is the rise of land masses after the lifting of the huge weight of ice sheets during the last glacial period, which had caused isostati...",
+      "Post-glacial rebound and isostatic depression are phases of glacial isostasy (glacial isostatic adjustment, glacioisostasy), the deformation of the Earth's crust in response to changes in ice mass distribution."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_122"
+    ],
+    "slide_num": 122
+  },
+  {
+    "id": "zaboro_123",
+    "name": "Zaboro skaidrė #123 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_123.webp",
+    "clue": "Zaboro skaidrė #123 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_123"
+    ],
+    "slide_num": 123
+  },
+  {
+    "id": "zaboro_124",
+    "name": "Gustnado",
+    "wiki_query": "Gustnado",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Klimatas ir atmosfera",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_124.webp",
+    "clue": "Klimatas ir atmosfera (Pasaulis): A Šis objektas is a short-lived, shallow surface-based vortex which forms within the downburst emanating from a thunderstorm.",
+    "facts": [
+      "A gustnado is a short-lived, shallow surface-based vortex which forms within the downburst emanating from a thunderstorm.",
+      "The name is a portmanteau by elision of \"gust front tornado\", as gustnadoes form due to non-tornadic straight-line wind features in the downdraft (outflow), specifically within the gust front of strong thund...",
+      "Gustnadoes tend to be noticed when the vortices loft sufficient debris or form condensation cloud to be visible although it is the wind that makes the gustnado, similarly to tornadoes."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_124"
+    ],
+    "slide_num": 124
+  },
+  {
+    "id": "zaboro_125",
+    "name": "Zaboro skaidrė #125 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_125.webp",
+    "clue": "Zaboro skaidrė #125 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_125"
+    ],
+    "slide_num": 125
+  },
+  {
+    "id": "zaboro_126",
+    "name": "Hail",
+    "wiki_query": "Hail",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Klimatas ir atmosfera",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_126.webp",
+    "clue": "Klimatas ir atmosfera (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #126).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #126)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_126"
+    ],
+    "slide_num": 126
+  },
+  {
+    "id": "zaboro_127",
+    "name": "Malaria",
+    "wiki_query": "Malaria",
+    "country": "Atogrąžų regionai",
+    "continent": "Afrika",
+    "category": "Visuomeninė geografija",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_127.webp",
+    "clue": "Visuomeninė geografija (Atogrąžų regionai): Ištraukta iš Zaboro prezentacijos (skaidrė #127).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #127)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_127"
+    ],
+    "slide_num": 127
+  },
+  {
+    "id": "zaboro_128",
+    "name": "Zaboro skaidrė #128 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_128.webp",
+    "clue": "Zaboro skaidrė #128 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_128"
+    ],
+    "slide_num": 128
+  },
+  {
+    "id": "zaboro_129",
+    "name": "ASEAN",
+    "wiki_query": "ASEAN",
+    "country": "Pietryčių Azija",
+    "continent": "Azija",
+    "category": "Visuomeninė geografija",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_129.webp",
+    "clue": "Visuomeninė geografija (Pietryčių Azija): Ištraukta iš Zaboro prezentacijos (skaidrė #129).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #129)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_129"
+    ],
+    "slide_num": 129
+  },
+  {
+    "id": "zaboro_130",
+    "name": "Convestion and Advection",
+    "wiki_query": "Convestion and Advection",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_130.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #130).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #130)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_130"
+    ],
+    "slide_num": 130
+  },
+  {
+    "id": "zaboro_131",
+    "name": "Zaboro skaidrė #131 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_131.webp",
+    "clue": "Zaboro skaidrė #131 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_131"
+    ],
+    "slide_num": 131
+  },
+  {
+    "id": "zaboro_132",
+    "name": "Cities density map",
+    "wiki_query": "Cities density map",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_132.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #132).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #132)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_132"
+    ],
+    "slide_num": 132
+  },
+  {
+    "id": "zaboro_133",
+    "name": "Fototarša",
+    "wiki_query": "Light pollution",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Aplinkos problemos",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_133.webp",
+    "clue": "Aplinkos problemos (Pasaulis): Šviesos tarša arba Šis objektas – pernelyg didelis ar įkyrus dirbtinio apšvietimo naudojimas.",
+    "facts": [
+      "Šviesos tarša arba fototarša – pernelyg didelis ar įkyrus dirbtinio apšvietimo naudojimas.",
+      "Šviesos tarša itin pasižymi dideli miestai: čia šviesą skleidžia pastatų apšvietimas, gatvių apšvietimo žibintai, šviečiančios reklamos, ofisai, gamyklos, prekyvietės, stadionai.",
+      "Dėl šviesos taršos praktiškai neįmanoma stebėti naktinio dangaus, ji daro neigiamą poveikį ekosistemoms, žmonių sveikatai.",
+      "Debesuotu oru virš miestų susiformuoja šviesos skraistė."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_133"
+    ],
+    "slide_num": 133
+  },
+  {
+    "id": "zaboro_134",
+    "name": "Urban Heat Island Effect",
+    "wiki_query": "Urban heat island",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_134.webp",
+    "clue": "Miestai ir turizmas (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #134).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #134)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_134"
+    ],
+    "slide_num": 134
+  },
+  {
+    "id": "zaboro_135",
+    "name": "Zaboro skaidrė #135 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_135.webp",
+    "clue": "Zaboro skaidrė #135 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_135"
+    ],
+    "slide_num": 135
+  },
+  {
+    "id": "zaboro_136",
+    "name": "Coastal landforms",
+    "wiki_query": "Coastal landforms",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_136.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #136).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #136)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_136"
+    ],
+    "slide_num": 136
+  },
+  {
+    "id": "zaboro_137",
+    "name": "Zaboro skaidrė #137 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_137.webp",
+    "clue": "Zaboro skaidrė #137 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_137"
+    ],
+    "slide_num": 137
+  },
+  {
+    "id": "zaboro_138",
+    "name": "Haboob",
+    "wiki_query": "Haboob",
+    "country": "Sachara / JAV",
+    "continent": "Afrika",
+    "category": "Klimatas ir atmosfera",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_138.webp",
+    "clue": "Klimatas ir atmosfera (Sachara / JAV): A Šis objektas (lit.",
+    "facts": [
+      "A haboob (lit.",
+      "'blasting/drifting') is a type of intense dust storm carried on an atmospheric gravity current, also known as a weather front.",
+      "Haboobs occur regularly in dry land area regions throughout the world.",
+      "A haboob moves across the Llano Estacado toward Yellow House Canyon, near the residential community of Ransom Canyon, Texas (18 June 2009)"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_138"
+    ],
+    "slide_num": 138
+  },
+  {
+    "id": "zaboro_139",
+    "name": "Volcano types",
+    "wiki_query": "Volcano types",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_139.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #139).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #139)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_139"
+    ],
+    "slide_num": 139
+  },
+  {
+    "id": "zaboro_140",
+    "name": "Family planning",
+    "wiki_query": "Family planning",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_140.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #140).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #140)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_140"
+    ],
+    "slide_num": 140
+  },
+  {
+    "id": "zaboro_141",
+    "name": "Belize Barrier Reef",
+    "wiki_query": "Belize Barrier Reef",
+    "country": "Belizas",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 17.31556,
+    "lng": -87.53444,
+    "image": "images/zaboro/zaboro_141.webp",
+    "clue": "Gamtos stebuklai (Belizas): The Šis objektas is a series of coral reefs straddling the coast of Belize, roughly 300 meters offshore in the north and 40 kilometers in the south within the count...",
+    "facts": [
+      "The Belize Barrier Reef is a series of coral reefs straddling the coast of Belize, roughly 300 meters offshore in the north and 40 kilometers in the south within the country limits.",
+      "The Belize Barrier Reef is a 300-kilometer long section of the 900-kilometer Mesoamerican Barrier Reef System, which is continuous from Cancún on the north-eastern tip of the Yucatán Peninsula through the Ri...",
+      "(Australia's Great Barrier Reef is now ranked second only because of the coral bleaching that has occurred.) It is Belize's top tourist destination, popular for scuba diving and snorkeling and attracting alm...",
+      "It is also vital to the country's fishing industry."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_141"
+    ],
+    "slide_num": 141
+  },
+  {
+    "id": "zaboro_142",
+    "name": "Lietuvos upės",
+    "wiki_query": "Nemunas",
+    "country": "Lietuva",
+    "continent": "Europa",
+    "category": "Lietuva",
+    "pack": "zaboro",
+    "lat": 55.33667,
+    "lng": 21.24722,
+    "image": "images/zaboro/zaboro_142.webp",
+    "clue": "Lietuva (Lietuva): Pagal nuotėkio režimą Šis objektas skirstomos į tris tipus:",
+    "facts": [
+      "Pagal nuotėkio režimą Lietuvos upės skirstomos į tris tipus:",
+      "Vakarų Lietuvos upės",
+      "Vidurio Lietuvos upės",
+      "Pietryčių Lietuvos upės"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_142"
+    ],
+    "slide_num": 142
+  },
+  {
+    "id": "zaboro_144",
+    "name": "Vakarų Lietuvos upės",
+    "wiki_query": "Minija",
+    "country": "Lietuva",
+    "continent": "Europa",
+    "category": "Lietuva",
+    "pack": "zaboro",
+    "lat": 55.3469,
+    "lng": 21.2925,
+    "image": "images/zaboro/zaboro_144.webp",
+    "clue": "Lietuva (Lietuva): Vakarų Lietuvos upėms (Akmena, Minija, Jūra) būdingas nepastoviausias metinis nuotėkis.",
+    "facts": [
+      "Vakarų Lietuvos upėms (Akmena, Minija, Jūra) būdingas nepastoviausias metinis nuotėkis.",
+      "Čia gausiai lyja rudenį, o kartais ir žiemą, todėl tuo laiku čia dažni poplūdžiai.",
+      "Kartais jie būna didesni net už pavasario potvynius."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_144"
+    ],
+    "slide_num": 144
+  },
+  {
+    "id": "zaboro_145",
+    "name": "Vidurio Lietuvos upės",
+    "wiki_query": "Nevėžis",
+    "country": "Lietuva",
+    "continent": "Europa",
+    "category": "Lietuva",
+    "pack": "zaboro",
+    "lat": 54.9319,
+    "lng": 23.7546,
+    "image": "images/zaboro/zaboro_145.webp",
+    "clue": "Lietuva (Lietuva): Šis objektas (Nevėžis, Nemunėlis, Dubysa) mažiausiai maitinamos požeminių vandenų, nes vyrauja molio dirvos.",
+    "facts": [
+      "Vidurio Lietuvos upės (Nevėžis, Nemunėlis, Dubysa) mažiausiai maitinamos požeminių vandenų, nes vyrauja molio dirvos.",
+      "Didesnė dalis ištirpusio sniego vandens nuteka į upes, jos pavasarį labai patvinsta.",
+      "Vasaros metu vidurio Lietuvoje kritulių iškrinta nedaug, upės požeminiu vandeniu maitinamos negausiai, todėl labai nusenka."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_145"
+    ],
+    "slide_num": 145
+  },
+  {
+    "id": "zaboro_146",
+    "name": "Pietryčių Lietuvos upės",
+    "wiki_query": "Merkys",
+    "country": "Lietuva",
+    "continent": "Europa",
+    "category": "Lietuva",
+    "pack": "zaboro",
+    "lat": 54.15639,
+    "lng": 24.18528,
+    "image": "images/zaboro/zaboro_146.webp",
+    "clue": "Lietuva (Lietuva): Pietryčių Lietuvos (Merkys, Strėva, Verknė, Žeimena) paviršius gana margas, nes gausu aukštumų, lygumų, plynaukščių, daug ežerų ir miškų, kurie reguliuoja upių vandens kiekį.",
+    "facts": [
+      "Pietryčių Lietuvos (Merkys, Strėva, Verknė, Žeimena) paviršius gana margas, nes gausu aukštumų, lygumų, plynaukščių, daug ežerų ir miškų, kurie reguliuoja upių vandens kiekį.",
+      "Upes gausiai maitina požeminis vanduo.",
+      "Šio krašto upių metinis nuotėkis pastoviausias – ir pavasarį, ir vasarą jos nuplukdo beveik vienodą vandens kiekį."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_146"
+    ],
+    "slide_num": 146
+  },
+  {
+    "id": "zaboro_147",
+    "name": "Point Nemo",
+    "wiki_query": "Point Nemo",
+    "country": "Ramusis vandenynas",
+    "continent": "Okeanija",
+    "category": "Jūros ir krantai",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_147.webp",
+    "clue": "Jūros ir krantai (Ramusis vandenynas): The most remote location on Earth has many names: It's called Šis objektas (Latin for 'no one') and the Oceanic Pole of Inaccessibility.",
+    "facts": [
+      "The most remote location on Earth has many names: It's called Point Nemo (Latin for 'no one') and the Oceanic Pole of Inaccessibility.",
+      "Most precisely, its exact coordinates are 48 degrees 52.6 minutes south latitude and 123 degrees 23.6 minutes west longitude.",
+      "The spot is about 2,250 km from any spot of land - and the perfect place to dump dead or dying spacecraft, which is why it's home to what NASA calls its \"spacecraft cemetery.\""
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_147"
+    ],
+    "slide_num": 147
+  },
+  {
+    "id": "zaboro_148",
+    "name": "Zaboro skaidrė #148 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_148.webp",
+    "clue": "Zaboro skaidrė #148 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_148"
+    ],
+    "slide_num": 148
+  },
+  {
+    "id": "zaboro_149",
+    "name": "Kumtag Desert",
+    "wiki_query": "Kumtag Desert",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Dykumos",
+    "pack": "zaboro",
+    "lat": 39.8,
+    "lng": 92.2,
+    "image": "images/zaboro/zaboro_149.webp",
+    "clue": "Dykumos (Kinija): The Šis objektas is an arid landform in northwestern China, which was proclaimed as a national park in the year 2002.",
+    "facts": [
+      "The Kumtag Desert is an arid landform in northwestern China, which was proclaimed as a national park in the year 2002.",
+      "Tai Taklamakano dykumos dalis, esanti į rytus nuo Lobnoro dykumos.",
+      "Kumtago dykuma yra kitoje Kara-košuno ežero pusėje ir į šiaurės rytus driekiasi iki Sa-chow miesto apylinkių ir Karanoro ežero.",
+      "The Kumtag Desert is expanding and threatening to engulf previously productive lands with its arid wasteland character."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_149"
+    ],
+    "slide_num": 149
+  },
+  {
+    "id": "zaboro_150",
+    "name": "Pressure Belts and Wind Systems",
+    "wiki_query": "Pressure Belts and Wind Systems",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_150.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #150).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #150)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_150"
+    ],
+    "slide_num": 150
+  },
+  {
+    "id": "zaboro_151",
+    "name": "Zaboro skaidrė #151 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_151.webp",
+    "clue": "Zaboro skaidrė #151 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_151"
+    ],
+    "slide_num": 151
+  },
+  {
+    "id": "zaboro_152",
+    "name": "The Climate Change Response (Zero Carbon) Amendment Bill will:",
+    "wiki_query": "The Climate Change Response (Zero Carbon) Amendment Bill will:",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_152.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Create a target of reducing all greenhouse gases, except biogenic methane, to net zero by 2050",
+    "facts": [
+      "Create a target of reducing all greenhouse gases, except biogenic methane, to net zero by 2050",
+      "Create a separate target to reduce emissions of biogenic methane by 10% by 2030, and 24-47% by 2050 (relative to 2017 levels)",
+      "Establish a new, independent climate commission to provide emissions budgets, expert advice, and monitoring to help keep successive governments on track",
+      "Require government to implement policies for climate change risk assessment, a national adaptation plan, and progress reporting on implementation of the plan."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_152"
+    ],
+    "slide_num": 152
+  },
+  {
+    "id": "zaboro_153",
+    "name": "Mount Ararat",
+    "wiki_query": "Mount Ararat",
+    "country": "Turkija",
+    "continent": "Azija",
+    "category": "Kalnai ir ugnikalniai",
+    "pack": "zaboro",
+    "lat": 39.7019,
+    "lng": 44.2983,
+    "image": "images/zaboro/zaboro_153.webp",
+    "clue": "Kalnai ir ugnikalniai (Turkija): Šis objektas is a snow-capped and dormant compound volcano in the extreme east of Turkey.",
+    "facts": [
+      "Mount Ararat is a snow-capped and dormant compound volcano in the extreme east of Turkey.",
+      "It consists of two major volcanic cones: Greater Ararat and Little Ararat.",
+      "Greater Ararat is the highest peak in Turkey and the Armenian plateau with an elevation of 5,137 m; Little Ararat's elevation is 3,896 m.",
+      "Little Ararat (left) and Greater Ararat (right); View from Yerevan, Armenia"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_153"
+    ],
+    "slide_num": 153
+  },
+  {
+    "id": "zaboro_154",
+    "name": "Pamukkale",
+    "wiki_query": "Pamukkale",
+    "country": "Turkija",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 37.92389,
+    "lng": 29.12333,
+    "image": "images/zaboro/zaboro_154.webp",
+    "clue": "Gamtos stebuklai (Turkija): Pamukalė – mineralinės versmės pietvakarių Turkijoje, Denizlio provincijoje, Didžiojo Mendereso slėnyje, prie senovinio Hierapolio miesto griuvėsių.",
+    "facts": [
+      "Pamukalė – mineralinės versmės pietvakarių Turkijoje, Denizlio provincijoje, Didžiojo Mendereso slėnyje, prie senovinio Hierapolio miesto griuvėsių.",
+      "Mineralinis vanduo, turintis daug druskų, teka kalnų šlaitais žemyn, apnešdamas uolas kalkių sluoksniu.",
+      "Laikui bėgant susiformavo kalkių terasos, baseinai, sienos.",
+      "Pamukalės vandenyse senovėje maudydavosi graikų ir romėnų didikai, imperatoriai."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_154"
+    ],
+    "slide_num": 154
+  },
+  {
+    "id": "zaboro_155",
+    "name": "Circumnavigations",
+    "wiki_query": "Circumnavigations",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_155.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Circumnavigation is the complete navigation around an entire island, continent, or astronomical body (e.g.",
+    "facts": [
+      "Circumnavigation is the complete navigation around an entire island, continent, or astronomical body (e.g.",
+      "a planet or moon).",
+      "This article focuses on the circumnavigation of Earth.",
+      "The first circumnavigation of Earth was the Magellan-Elcano expedition, which sailed from Seville, Spain in 1519 and returned in 1522, after crossing the Atlantic, Pacific, and Indian oceans."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_155"
+    ],
+    "slide_num": 155
+  },
+  {
+    "id": "zaboro_156",
+    "name": "Official development assistance (in absolute terms) contributed by the t...",
+    "wiki_query": "Official development assistance (in absolute terms) contributed by the t...",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_156.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): European Union – $86.66 billion",
+    "facts": [
+      "European Union – $86.66 billion",
+      "United States – $31.55 billion",
+      "United Kingdom – $17.88 billion",
+      "Germany – $14.06 billion"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_156"
+    ],
+    "slide_num": 156
+  },
+  {
+    "id": "zaboro_157",
+    "name": "International Aid",
+    "wiki_query": "International Aid",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_157.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): In international relations, aid (Šis objektas) is – from the perspective of governments – a voluntary transfer of resources from one country to another.",
+    "facts": [
+      "In international relations, aid (international aid) is – from the perspective of governments – a voluntary transfer of resources from one country to another.",
+      "Aid may serve one or more functions: it may be given as a signal of diplomatic approval, or to strengthen a military ally, to reward a government for behaviour desired by the donor, to extend the donor's cul...",
+      "Countries may provide aid for further diplomatic reasons.",
+      "Humanitarian and altruistic purposes are often reasons for foreign assistance"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_157"
+    ],
+    "slide_num": 157
+  },
+  {
+    "id": "zaboro_158",
+    "name": "Kiparisas",
+    "wiki_query": "Cupressus",
+    "country": "Viduržemio regionas",
+    "continent": "Europa",
+    "category": "Biomai ir gamta",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_158.webp",
+    "clue": "Biomai ir gamta (Viduržemio regionas): Šis objektas – pušūnų skyriaus, kiparisinių šeimos plikasėklių augalų gentis.",
+    "facts": [
+      "Kiparisas – pušūnų skyriaus, kiparisinių šeimos plikasėklių augalų gentis.",
+      "Auga daugiausia šiaurės pusrutulio šiltojo klimato srityse – Šiaurės Amerikos, Azijos, Afrikos žemynuose.",
+      "Kiparisų gentyje žemi, vidutiniai ir labai aukšti, nuo 5 iki 95 m aukščio visžaliai krūmai arba medžiai."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_158"
+    ],
+    "slide_num": 158
+  },
+  {
+    "id": "zaboro_159",
+    "name": "Eucalyptus",
+    "wiki_query": "Eucalyptus",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Biomai ir gamta",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_159.webp",
+    "clue": "Biomai ir gamta (Australija): Eukaliptas – magnolijainių (Magnoliopsida) klasės mirtinių (Myrtaceae) šeimos augalų gentis.",
+    "facts": [
+      "Eukaliptas – magnolijainių (Magnoliopsida) klasės mirtinių (Myrtaceae) šeimos augalų gentis.",
+      "Most species of Eucalyptus are native to Australia, and every state and territory has representative species.",
+      "About three-quarters of Australian forests are eucalypt forests.",
+      "Wildfire is a feature of the Australian landscape and many eucalypt species are adapted to fire, and resprout after fire or have seeds which survive fire."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_159"
+    ],
+    "slide_num": 159
+  },
+  {
+    "id": "zaboro_160",
+    "name": "Zaboro skaidrė #160 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_160.webp",
+    "clue": "Zaboro skaidrė #160 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_160"
+    ],
+    "slide_num": 160
+  },
+  {
+    "id": "zaboro_161",
+    "name": "Gallery forest",
+    "wiki_query": "Gallery forest",
+    "country": "Savana / Tropikai",
+    "continent": "Afrika",
+    "category": "Biomai ir gamta",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_161.webp",
+    "clue": "Biomai ir gamta (Savana / Tropikai): Šis objektass are forests that form as corridors along rivers or wetlands and project into landscapes that are otherwise only sparsely treed such as savann...",
+    "facts": [
+      "Gallery forests are forests that form as corridors along rivers or wetlands and project into landscapes that are otherwise only sparsely treed such as savannas, grasslands, or deserts.",
+      "Gallery forests are able to exist where the surrounding landscape does not support forests for a number of reasons.",
+      "The riparian zones in which they grow offer greater protection from fire which would kill tree seedlings.",
+      "In addition, the alluvial soils of the gallery habitat are often of higher fertility and have better drainage than the soils of the surrounding landscape with a more reliable water supply at depth."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_161"
+    ],
+    "slide_num": 161
+  },
+  {
+    "id": "zaboro_162",
+    "name": "Zaboro skaidrė #162 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_162.webp",
+    "clue": "Zaboro skaidrė #162 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_162"
+    ],
+    "slide_num": 162
+  },
+  {
+    "id": "zaboro_163",
+    "name": "Cape Town",
+    "wiki_query": "Cape Town",
+    "country": "Pietų Afrikos Respublika",
+    "continent": "Afrika",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": -33.92528,
+    "lng": 18.42389,
+    "image": "images/zaboro/zaboro_163.webp",
+    "clue": "Miestai ir turizmas (Pietų Afrikos Respublika): Šis objektas is the oldest city in South Africa, colloquially named the Mother City.",
+    "facts": [
+      "Cape Town is the oldest city in South Africa, colloquially named the Mother City.",
+      "It is the legislative capital of South Africa and primate city of the Western Cape province.",
+      "It forms part of the City of Cape Town metropolitan municipality."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_163"
+    ],
+    "slide_num": 163
+  },
+  {
+    "id": "zaboro_165",
+    "name": "Novokuznetsk",
+    "wiki_query": "Novokuznetsk",
+    "country": "Rusija (Kuzbasas)",
+    "continent": "Azija",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "zaboro",
+    "lat": 53.76667,
+    "lng": 87.13333,
+    "image": "images/zaboro/zaboro_165.webp",
+    "clue": "Ekonomika ir inžinerija (Rusija (Kuzbasas)): Šis objektas is a city in Kemerovo Oblast in south-western Siberia, Russia.",
+    "facts": [
+      "Novokuznetsk is a city in Kemerovo Oblast in south-western Siberia, Russia.",
+      "Novokuznetsk is a heavily industrial city and is located in the heart of the Kuzbass region.",
+      "Factories in the city include: West-Siberian Metal Plant, Novokuznetsk Iron and Steel Plant"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_165"
+    ],
+    "slide_num": 165
+  },
+  {
+    "id": "zaboro_166",
+    "name": "Rust Belt",
+    "wiki_query": "Rust Belt",
+    "country": "JAV",
+    "continent": "Šiaurės Amerika",
+    "category": "Regionai ir ribos",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_166.webp",
+    "clue": "Regionai ir ribos (JAV): The Šis objektas is a term, sometimes considered pejorative, for an informal region of the United States that experienced industrial decline starting around 1980.",
+    "facts": [
+      "The Rust Belt is a term, sometimes considered pejorative, for an informal region of the United States that experienced industrial decline starting around 1980.",
+      "It is made up mostly of places in the Midwest and Great Lakes, though definitions vary.",
+      "Rust refers to the deindustrialization, or economic decline, population loss, and urban decay due to the shrinking of its once-powerful industrial sector.",
+      "Change in total number of manufacturing jobs in metropolitan areas, 1954–2002 (figures for New England are from 1958)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_166"
+    ],
+    "slide_num": 166
+  },
+  {
+    "id": "zaboro_167",
+    "name": "Zaboro skaidrė #167 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_167.webp",
+    "clue": "Zaboro skaidrė #167 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_167"
+    ],
+    "slide_num": 167
+  },
+  {
+    "id": "zaboro_168",
+    "name": "Terakotinė armija",
+    "wiki_query": "Terracotta Army",
+    "country": "Kinija (Sianas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 34.385,
+    "lng": 109.27306,
+    "image": "images/zaboro/zaboro_168.webp",
+    "clue": "Architektūra ir UNESCO (Kinija (Sianas)): Šis objektas – Čin Ši Huango, pirmojo Kinijos imperatoriaus, terakotiniai kariai ir arkliai.",
+    "facts": [
+      "Terakotinė armija – Čin Ši Huango, pirmojo Kinijos imperatoriaus, terakotiniai kariai ir arkliai.",
+      "darbininkai, kasdami šulinį viename iš ūkių tarp Li kalno ir Vei upės, netoli Šensi provincijos sostinės Siano, aptiko molines senovės karių galvas.",
+      "Netrukus atvykę mokslininkai rado tvarkingai eilėmis išrikiuotą didžiulę molio kariauną.",
+      "Terakotinės figūros datuojamos 210 m."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_168"
+    ],
+    "slide_num": 168
+  },
+  {
+    "id": "zaboro_169",
+    "name": "Zaboro skaidrė #169 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_169.webp",
+    "clue": "Zaboro skaidrė #169 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_169"
+    ],
+    "slide_num": 169
+  },
+  {
+    "id": "zaboro_170",
+    "name": "Zaboro skaidrė #170 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_170.webp",
+    "clue": "Zaboro skaidrė #170 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_170"
+    ],
+    "slide_num": 170
+  },
+  {
+    "id": "zaboro_171",
+    "name": "Didžioji kinų siena",
+    "wiki_query": "Great Wall of China",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 40.43139,
+    "lng": 116.56444,
+    "image": "images/zaboro/zaboro_171.webp",
+    "clue": "Architektūra ir UNESCO (Kinija): The Great Wall of China is the collective name of a series of fortification systems generally built across the historical northern borders of China to protect...",
+    "facts": [
+      "The Great Wall of China is the collective name of a series of fortification systems generally built across the historical northern borders of China to protect and consolidate territories of Chinese states an...",
+      "The entire wall with all of its branches measures out to be 21,196 km"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_171"
+    ],
+    "slide_num": 171
+  },
+  {
+    "id": "zaboro_172",
+    "name": "Potala Palace",
+    "wiki_query": "Potala Palace",
+    "country": "Kinija (Tibetas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 29.65778,
+    "lng": 91.11694,
+    "image": "images/zaboro/zaboro_172.webp",
+    "clue": "Architektūra ir UNESCO (Kinija (Tibetas)): The Šis objektas in Lhasa, Tibet Autonomous Region, China was the residence of the Dalai Lama until the 14th Dalai Lama fled to India during the 1959...",
+    "facts": [
+      "The Potala Palace in Lhasa, Tibet Autonomous Region, China was the residence of the Dalai Lama until the 14th Dalai Lama fled to India during the 1959 Chinese invasion.",
+      "It is now a museum and World Heritage Site."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_172"
+    ],
+    "slide_num": 172
+  },
+  {
+    "id": "zaboro_173",
+    "name": "Huangshan",
+    "wiki_query": "Huangshan",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 30.125,
+    "lng": 118.16667,
+    "image": "images/zaboro/zaboro_173.webp",
+    "clue": "Gamtos stebuklai (Kinija): Šis objektas (Yellow Mountain) is a mountain range in southern Anhui province in eastern China.",
+    "facts": [
+      "Huangshan (Yellow Mountain) is a mountain range in southern Anhui province in eastern China.",
+      "Vegetation on the range is thickest below 1,100 meters with trees growing up to the treeline at 1,800 meters",
+      "The area is well known for its scenery, sunsets, peculiarly-shaped granite peaks, Huangshan pine trees, hot springs, winter snow, and views of the clouds from above.",
+      "Huangshan is a frequent subject of traditional Chinese paintings and literature, as well as modern photography."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_173"
+    ],
+    "slide_num": 173
+  },
+  {
+    "id": "zaboro_174",
+    "name": "Leshan Giant Buddha",
+    "wiki_query": "Leshan Giant Buddha",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 29.552,
+    "lng": 103.766,
+    "image": "images/zaboro/zaboro_174.webp",
+    "clue": "Architektūra ir UNESCO (Kinija): The Šis objektas is a 71-metre tall stone statue, built between 713 and 803 (during the Tang dynasty), depicting Maitreya.",
+    "facts": [
+      "The Leshan Giant Buddha is a 71-metre tall stone statue, built between 713 and 803 (during the Tang dynasty), depicting Maitreya.",
+      "It is carved out of a cliff face of Cretaceous red bed sandstones that lies at the confluence of the Min River and Dadu River in the southern part of Sichuan province in China, near the city of Leshan.",
+      "The stone sculpture faces Mount Emei, with the rivers flowing below its feet.",
+      "It is the largest and tallest stone Buddha statue in the world and it is by far the tallest pre-modern statue in the world."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_174"
+    ],
+    "slide_num": 174
+  },
+  {
+    "id": "zaboro_175",
+    "name": "Čiufu",
+    "wiki_query": "Qufu",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 35.5819,
+    "lng": 116.9862,
+    "image": "images/zaboro/zaboro_175.webp",
+    "clue": "Architektūra ir UNESCO (Kinija): Qufu is best known as the hometown of Confucius, who is traditionally believed to have been born at nearby Mount Ni.",
+    "facts": [
+      "Qufu is best known as the hometown of Confucius, who is traditionally believed to have been born at nearby Mount Ni.",
+      "The city contains numerous historic palaces, temples and cemeteries.",
+      "The three most famous cultural sites of the city, collectively known as San Kong, are the Temple of Confucius, the Cemetery of Confucius, and the Kong Family Mansion.",
+      "Together, these three sites have been listed as a UNESCO World Heritage Site since 1994."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_175"
+    ],
+    "slide_num": 175
+  },
+  {
+    "id": "zaboro_176",
+    "name": "Itsukušima",
+    "wiki_query": "Itsukushima Shrine",
+    "country": "Japonija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 34.27556,
+    "lng": 132.30778,
+    "image": "images/zaboro/zaboro_176.webp",
+    "clue": "Architektūra ir UNESCO (Japonija): Itsukushima is an island in the western part of the Inland Sea of Japan, located in the northwest of Hiroshima Bay.",
+    "facts": [
+      "Itsukushima is an island in the western part of the Inland Sea of Japan, located in the northwest of Hiroshima Bay.",
+      "Itsukushima is famous for the Itsukushima Shrine, a UNESCO World Heritage Site.",
+      "Šintoistų šventykla"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_176"
+    ],
+    "slide_num": 176
+  },
+  {
+    "id": "zaboro_177",
+    "name": "Himedzi",
+    "wiki_query": "Himeji Castle",
+    "country": "Japonija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 34.83944,
+    "lng": 134.69389,
+    "image": "images/zaboro/zaboro_177.webp",
+    "clue": "Architektūra ir UNESCO (Japonija): Baltojo garnio pilis (Himedži pilis) – viena iš lankomiausių Japonijos pilių pastatytų XVII a.",
+    "facts": [
+      "Baltojo garnio pilis (Himedži pilis) – viena iš lankomiausių Japonijos pilių pastatytų XVII a.",
+      "Himedžio mieste.",
+      "Per savo istoriją pilis nebuvo sugriauta, dėl šios priežasties iki mūsų dienų išliko autentiška pilies architektūra.",
+      "Himedži pilis yra įtraukta į UNESCO paveldo sąrašą"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_177"
+    ],
+    "slide_num": 177
+  },
+  {
+    "id": "zaboro_178",
+    "name": "Kurilų salos",
+    "wiki_query": "Kuril Islands",
+    "country": "Rusija / Japonija",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": 47.0,
+    "lng": 152.1,
+    "image": "images/zaboro/zaboro_178.webp",
+    "clue": "Salos ir archipelagai (Rusija / Japonija): Ištraukta iš Zaboro prezentacijos (skaidrė #178).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #178)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_178"
+    ],
+    "slide_num": 178
+  },
+  {
+    "id": "zaboro_179",
+    "name": "Zaboro skaidrė #179 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_179.webp",
+    "clue": "Zaboro skaidrė #179 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_179"
+    ],
+    "slide_num": 179
+  },
+  {
+    "id": "zaboro_180",
+    "name": "Taikos memorialas",
+    "wiki_query": "Hiroshima Peace Memorial",
+    "country": "Japonija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 34.39556,
+    "lng": 132.45361,
+    "image": "images/zaboro/zaboro_180.webp",
+    "clue": "Architektūra ir UNESCO (Japonija): The Hiroshima Peace Memorial, originally the Hiroshima Prefectural Industrial Promotion Hall, and now commonly called the Genbaku Dome, Atomic Bomb Dome or A...",
+    "facts": [
+      "The Hiroshima Peace Memorial, originally the Hiroshima Prefectural Industrial Promotion Hall, and now commonly called the Genbaku Dome, Atomic Bomb Dome or A-Bomb Dome, is part of the Hiroshima Peace Memoria...",
+      "The ruin of the hall serves as a memorial to the people who were killed in the atomic bombing of Hiroshima on 6 August 1945.",
+      "Over 70,000 people were killed instantly, and another 70,000 suffered fatal injuries from the radiation."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_180"
+    ],
+    "slide_num": 180
+  },
+  {
+    "id": "zaboro_181",
+    "name": "River Incision",
+    "wiki_query": "River incision",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Geomorfologija",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_181.webp",
+    "clue": "Geomorfologija (Pasaulis): Šis objektas is the narrow erosion caused by a river or stream that is far from its base level.",
+    "facts": [
+      "River incision is the narrow erosion caused by a river or stream that is far from its base level.",
+      "River incision is common after tectonic uplift of the landscape.",
+      "Incision by multiple rivers result in a dissected landscape, for example a dissected plateau.",
+      "River Incision is the natural process by which a river cuts downward into its bed, deepening the active channel."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_181"
+    ],
+    "slide_num": 181
+  },
+  {
+    "id": "zaboro_182",
+    "name": "Zaboro skaidrė #182 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_182.webp",
+    "clue": "Zaboro skaidrė #182 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_182"
+    ],
+    "slide_num": 182
+  },
+  {
+    "id": "zaboro_183",
+    "name": "Tokyo major districts",
+    "wiki_query": "Tokyo",
+    "country": "Japonija",
+    "continent": "Azija",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 35.68972,
+    "lng": 139.69222,
+    "image": "images/zaboro/zaboro_183.webp",
+    "clue": "Miestai ir turizmas (Japonija): Ištraukta iš Zaboro prezentacijos (skaidrė #183).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #183)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_183"
+    ],
+    "slide_num": 183
+  },
+  {
+    "id": "zaboro_184",
+    "name": "Restoration Ecology",
+    "wiki_query": "Restoration Ecology",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_184.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Kissimmee River, Florida",
+    "facts": [
+      "Kissimmee River, Florida",
+      "Succulent Karoo, South Africa",
+      "Maungatautari, New Zealand",
+      "Coastal Japan"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_184"
+    ],
+    "slide_num": 184
+  },
+  {
+    "id": "zaboro_185",
+    "name": "Zaboro skaidrė #185 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_185.webp",
+    "clue": "Zaboro skaidrė #185 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_185"
+    ],
+    "slide_num": 185
+  },
+  {
+    "id": "zaboro_186",
+    "name": "Zaboro skaidrė #186 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_186.webp",
+    "clue": "Zaboro skaidrė #186 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_186"
+    ],
+    "slide_num": 186
+  },
+  {
+    "id": "zaboro_187",
+    "name": "Valley of the Whales",
+    "wiki_query": "Wadi al Hitan",
+    "country": "Egiptas",
+    "continent": "Afrika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 29.33333,
+    "lng": 30.18333,
+    "image": "images/zaboro/zaboro_187.webp",
+    "clue": "Gamtos stebuklai (Egiptas): Wadi Al-Hitanis a paleontological site in the Faiyum Governorate of Egypt, some 150 km southwest of Cairo.",
+    "facts": [
+      "Wadi Al-Hitanis a paleontological site in the Faiyum Governorate of Egypt, some 150 km southwest of Cairo.",
+      "It was designated a UNESCO World Heritage Site in July 2005 for its hundreds of fossils of some of the earliest forms of whale, the archaeoceti (a now extinct sub-order of whales).",
+      "The site reveals evidence for the explanation of one of the greatest mysteries of the evolution of whales: the emergence of the whale as an ocean-going mammal from a previous life as a land-based animal.",
+      "No other place in the world yields the number, concentration and quality of such fossils, as is their accessibility and setting in an attractive and protected landscape."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_187"
+    ],
+    "slide_num": 187
+  },
+  {
+    "id": "zaboro_188",
+    "name": "Komodo national park",
+    "wiki_query": "Komodo National Park",
+    "country": "Indonezija",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -8.54333,
+    "lng": 119.48944,
+    "image": "images/zaboro/zaboro_188.webp",
+    "clue": "Gamtos stebuklai (Indonezija): Šis objektas is a national park in Indonesia located within the Lesser Sunda Islands in the border region between the provinces of East Nusa Tenggara and West Nu...",
+    "facts": [
+      "Komodo National Park is a national park in Indonesia located within the Lesser Sunda Islands in the border region between the provinces of East Nusa Tenggara and West Nusa Tenggara.",
+      "The park includes the three larger islands Komodo, Padar and Rinca, and 26 smaller ones, with a total area of 1,733 km2 (603 km2 of it land).",
+      "The national park was founded in 1980 to protect the Komodo dragon, the world's largest lizard.",
+      "Later it was dedicated to protecting other species, including marine species."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_188"
+    ],
+    "slide_num": 188
+  },
+  {
+    "id": "zaboro_189",
+    "name": "Ankor Vatas",
+    "wiki_query": "Angkor Wat",
+    "country": "Kambodža",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 13.4125,
+    "lng": 103.86667,
+    "image": "images/zaboro/zaboro_189.webp",
+    "clue": "Architektūra ir UNESCO (Kambodža): Šis objektas – didžiulis hinduistų šventyklos kompleksas Ankoro mieste Šiaurės Vakarų Kambodžoje, pastatytas khmerų karalių iniciatyva IX–XV amžiuje.",
+    "facts": [
+      "Ankor Vatas – didžiulis hinduistų šventyklos kompleksas Ankoro mieste Šiaurės Vakarų Kambodžoje, pastatytas khmerų karalių iniciatyva IX–XV amžiuje.",
+      "Ankor Vatas drauge su kitomis Ankoro šventyklomis įtrauktas į UNESCO Pasaulio paveldo sąrašą.",
+      "Šventykla vaizduojama ant Kambodžos vėliavos ir yra pagrindinis šalies simbolis.",
+      "Bayon, Ta Prohm"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_189"
+    ],
+    "slide_num": 189
+  },
+  {
+    "id": "zaboro_190",
+    "name": "Lost City and alkaline vents",
+    "wiki_query": "Lost City Hydrothermal Field",
+    "country": "Atlanto vandenynas",
+    "continent": "Pasaulis",
+    "category": "Jūros ir krantai",
+    "pack": "zaboro",
+    "lat": 30.11667,
+    "lng": -42.11667,
+    "image": "images/zaboro/zaboro_190.webp",
+    "clue": "Jūros ir krantai (Atlanto vandenynas): Ištraukta iš Zaboro prezentacijos (skaidrė #190).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #190)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_190"
+    ],
+    "slide_num": 190
+  },
+  {
+    "id": "zaboro_191",
+    "name": "Palau",
+    "wiki_query": "Palau",
+    "country": "Palau",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": 7.5,
+    "lng": 134.5,
+    "image": "images/zaboro/zaboro_191.webp",
+    "clue": "Salos ir archipelagai (Šis objektas): Šis objektas – salų valstybė vakarų Ramiajame vandenyne.",
+    "facts": [
+      "Palau – salų valstybė vakarų Ramiajame vandenyne.",
+      "Sostinė – Melekeokas.",
+      "Ši šalis yra viena iš jauniausių ir viena iš mažiausių pasaulio valstybių.",
+      "The country contains approximately 340 islands, forming the western chain of the Caroline Islands in Micronesia, and has an area of 466 square kilometers."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_191"
+    ],
+    "slide_num": 191
+  },
+  {
+    "id": "zaboro_192",
+    "name": "Borobuduras",
+    "wiki_query": "Borobudur",
+    "country": "Indonezija (Java)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": -7.608,
+    "lng": 110.204,
+    "image": "images/zaboro/zaboro_192.webp",
+    "clue": "Architektūra ir UNESCO (Indonezija (Java)): Borobudur is a 9th-century Mahayana Buddhist temple in Magelang Regency, not far from the town of Muntilan, in Central Java, Indonesia.",
+    "facts": [
+      "Borobudur is a 9th-century Mahayana Buddhist temple in Magelang Regency, not far from the town of Muntilan, in Central Java, Indonesia.",
+      "It is the world's largest Buddhist temple.",
+      "The temple consists of nine stacked platforms, six square and three circular, topped by a central dome.",
+      "It is decorated with 2,672 relief panels and 504 Buddha statues."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_192"
+    ],
+    "slide_num": 192
+  },
+  {
+    "id": "zaboro_193",
+    "name": "Halongo įlanka",
+    "wiki_query": "Hạ Long Bay",
+    "country": "Vietnamas",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 20.9,
+    "lng": 107.2,
+    "image": "images/zaboro/zaboro_193.webp",
+    "clue": "Gamtos stebuklai (Vietnamas): Šis objektas – tai įspūdingas „Nusileidžiančiojo drakono“ užutėkis, esantis į rytus nuo Vietnamo sostinės Hanojaus.",
+    "facts": [
+      "Halongo įlanka – tai įspūdingas „Nusileidžiančiojo drakono“ užutėkis, esantis į rytus nuo Vietnamo sostinės Hanojaus.",
+      "Legenda pasakoja, jog Ha Long įlanką sukūrė drakonas, skridęs virš įlankos.",
+      "Toje vietoje, kur jo uodega paliesdavo vandenį, atsirasdavo sala.",
+      "Per 3000 salų ir įvairių formų uolų, kyšančių iš vandens, išsibarstę po visą įlanką, kuri yra įtraukta į UNESCO Pasaulio paveldo sąrašą."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_193"
+    ],
+    "slide_num": 193
+  },
+  {
+    "id": "zaboro_194",
+    "name": "Priešistroiniai žemynai",
+    "wiki_query": "",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_194.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Pangėja – prieš 280 mln.",
+    "facts": [
+      "Pangėja – prieš 280 mln.",
+      "metų, dinozaurai",
+      "Rodinija – prieš 1 mlrd.",
+      "metų, pirmoji daugialąstė gyvybė, suvešėjo augalai, atsirado gyvūnai"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_194"
+    ],
+    "slide_num": 194
+  },
+  {
+    "id": "zaboro_195",
+    "name": "Saint Kitts And Nevis",
+    "wiki_query": "Saint Kitts and Nevis",
+    "country": "Sent Kitsas ir Nevis",
+    "continent": "Šiaurės Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": 17.33333,
+    "lng": -62.75,
+    "image": "images/zaboro/zaboro_195.webp",
+    "clue": "Salos ir archipelagai (Sent Kitsas ir Nevis): Ištraukta iš Zaboro prezentacijos (skaidrė #195).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #195)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_195"
+    ],
+    "slide_num": 195
+  },
+  {
+    "id": "zaboro_196",
+    "name": "Mouton",
+    "wiki_query": "Mouton",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Zaboro skaidrės",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_196.webp",
+    "clue": "Zaboro skaidrės (Pasaulis): Ištraukta iš Zaboro prezentacijos (skaidrė #196).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #196)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_196"
+    ],
+    "slide_num": 196
+  },
+  {
+    "id": "zaboro_197",
+    "name": "JAE, Dubajus",
+    "wiki_query": "Burj Khalifa",
+    "country": "JAE (Dubajus)",
+    "continent": "Azija",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 25.1972,
+    "lng": 55.2742,
+    "image": "images/zaboro/zaboro_197.webp",
+    "clue": "Miestai ir turizmas (JAE (Dubajus)): Burj al Arab (321 m)",
+    "facts": [
+      "Burj al Arab (321 m)",
+      "Burj Khalifa (828 m)",
+      "JW Marriott Marquis Dubai (355 m)"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_197"
+    ],
+    "slide_num": 197
+  },
+  {
+    "id": "zaboro_198",
+    "name": "Tyras",
+    "wiki_query": "Tyre, Lebanon",
+    "country": "Libanas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 33.27083,
+    "lng": 35.19611,
+    "image": "images/zaboro/zaboro_198.webp",
+    "clue": "Architektūra ir UNESCO (Libanas): Šis objektas (arba Suras) – miestas Libano Pietų gubernijoje, 80 km į pietus nuo Beiruto.",
+    "facts": [
+      "Tyras (arba Suras) – miestas Libano Pietų gubernijoje, 80 km į pietus nuo Beiruto.",
+      "135,2 tūkst.",
+      "gyventojų (2007; spėjama, kad dėl Izraelio-Libano konflikto jame liko 10 proc.",
+      "Tyras išsidėstęs ant Viduržemio jūr"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_198"
+    ],
+    "slide_num": 198
+  },
+  {
+    "id": "zaboro_199",
+    "name": "Cappadocia",
+    "wiki_query": "Cappadocia",
+    "country": "Turkija",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 38.61833,
+    "lng": 34.86722,
+    "image": "images/zaboro/zaboro_199.webp",
+    "clue": "Gamtos stebuklai (Turkija): Šis objektas is a historical region in Central Anatolia, largely in the Nevşehir, Kayseri, Kırşehir, Aksaray, and Niğde Provinces in Turkey.",
+    "facts": [
+      "Cappadocia is a historical region in Central Anatolia, largely in the Nevşehir, Kayseri, Kırşehir, Aksaray, and Niğde Provinces in Turkey.",
+      "Cappadocia lies in central Anatolia, in the heartland of what is now Turkey.",
+      "The relief consists of a high plateau over 1000 m in altitude that is pierced by volcanic peaks, with Mount Erciyes (ancient Argaeus) near Kayseri (ancient Caesarea) being the tallest at 3916 m.",
+      "Rainfall is sparse and the region is largely semi-arid."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_199"
+    ],
+    "slide_num": 199
+  },
+  {
+    "id": "zaboro_200",
+    "name": "Naskos linijos",
+    "wiki_query": "Nazca Lines",
+    "country": "Peru",
+    "continent": "Pietų Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": -14.6975,
+    "lng": -75.135,
+    "image": "images/zaboro/zaboro_200.webp",
+    "clue": "Architektūra ir UNESCO (Peru): The Nazca Lines are a group of very large geoglyphs formed by depressions or shallow incisions made in the soil of the Nazca Desert in southern Peru.[1] They wer...",
+    "facts": [
+      "The Nazca Lines are a group of very large geoglyphs formed by depressions or shallow incisions made in the soil of the Nazca Desert in southern Peru.[1] They were created between 500 BC and 500 AD."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_200"
+    ],
+    "slide_num": 200
+  },
+  {
+    "id": "zaboro_201",
+    "name": "Kopakabana",
+    "wiki_query": "Copacabana, Rio de Janeiro",
+    "country": "Brazilija",
+    "continent": "Pietų Amerika",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": -22.96694,
+    "lng": -43.18056,
+    "image": "images/zaboro/zaboro_201.webp",
+    "clue": "Miestai ir turizmas (Brazilija): Šis objektas – pietinė Brazilijos didmiesčio Rio de Žaneiro dalis su savo žymiuoju paplūdimiu (jo ilgis 4 km).",
+    "facts": [
+      "Kopakabana – pietinė Brazilijos didmiesčio Rio de Žaneiro dalis su savo žymiuoju paplūdimiu (jo ilgis 4 km)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_201"
+    ],
+    "slide_num": 201
+  },
+  {
+    "id": "zaboro_202",
+    "name": "Velykų sala",
+    "wiki_query": "Easter Island",
+    "country": "Čilė",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": -27.12,
+    "lng": -109.35,
+    "image": "images/zaboro/zaboro_202.webp",
+    "clue": "Salos ir archipelagai (Čilė): Šis objektas arba Rapanujis – sala pietinėje Ramiojo vandenyno dalyje, priklausanti Čilei (sudaro Valparaiso regiono komuną).",
+    "facts": [
+      "Velykų sala arba Rapanujis – sala pietinėje Ramiojo vandenyno dalyje, priklausanti Čilei (sudaro Valparaiso regiono komuną).",
+      "Administracinis centras – Hanga Roa.",
+      "Salos plotas – 163,6 km², gyventojų – 3 791.",
+      "Artimiausia gyvenama sala – už 2000 km vakaruose esantis Pitkernas."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_202"
+    ],
+    "slide_num": 202
+  },
+  {
+    "id": "zaboro_203",
+    "name": "Čukikamata",
+    "wiki_query": "Chuquicamata",
+    "country": "Čilė",
+    "continent": "Pietų Amerika",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "zaboro",
+    "lat": -22.30546,
+    "lng": -68.90224,
+    "image": "images/zaboro/zaboro_203.webp",
+    "clue": "Ekonomika ir inžinerija (Čilė): Šis objektas – miestelis ir vario rūdos kasykla, esanti šiaurės Čilėje, Antofagastos regione, 15 km į šiaurę nuo Kalamos.",
+    "facts": [
+      "Čukikamata – miestelis ir vario rūdos kasykla, esanti šiaurės Čilėje, Antofagastos regione, 15 km į šiaurę nuo Kalamos.",
+      "Kasyklą valdo bendrovė „Codelco“.",
+      "Kasykla yra atvirasis karjeras, kurio pavidalas elipsiškas, gylis siekia 1250 m, ilgis – 4,3 km, plotis – 3 km, plotas – 800 ha.",
+      "Tai pirmas pagal tūrį ir antras pagal gylį (po Bingamo kasyklos JAV) karjeras pasaulyje."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_203"
+    ],
+    "slide_num": 203
+  },
+  {
+    "id": "zaboro_204",
+    "name": "Potosi",
+    "wiki_query": "Potosí",
+    "country": "Bolivija",
+    "continent": "Pietų Amerika",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "zaboro",
+    "lat": -19.58917,
+    "lng": -65.75333,
+    "image": "images/zaboro/zaboro_204.webp",
+    "clue": "Ekonomika ir inžinerija (Bolivija): Šis objektas – miestas pietvakarių Bolivijoje, Šis objektas departamento sostinė.",
+    "facts": [
+      "Potosi – miestas pietvakarių Bolivijoje, Potosi departamento sostinė.",
+      "Miestas įsikūręs Cerro Rico kalno – sidabro telkinio – papėdėje.",
+      "Išsidėstęs 3976-4070 metrų aukštyje, Potosi yra antras tarp auksčiausiai įsikūrusių miestų pasaulyje po Peru miesto Sero de Pasko ir kartu pagal gyventojų skaičių yra aukščiausiai esantis tokio dydžio miestas.",
+      "Potosi miestas įtrauktas į UNESCO pasaulio paveldo sąrašą."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_204"
+    ],
+    "slide_num": 204
+  },
+  {
+    "id": "zaboro_205",
+    "name": "Nahanio nacionalinis parkas",
+    "wiki_query": "Nahanni National Park Reserve",
+    "country": "Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 61.6,
+    "lng": -125.685,
+    "image": "images/zaboro/zaboro_205.webp",
+    "clue": "Gamtos stebuklai (Kanada): Šis objektas yra Kanadoje, Šiaurės Vakarų teritorijose, 500 km į vakarus nuo Jelounaifo.",
+    "facts": [
+      "Nahanio nacionalinis parkas yra Kanadoje, Šiaurės Vakarų teritorijose, 500 km į vakarus nuo Jelounaifo.",
+      "Plotas 4766 km².",
+      "Įkurtas 1976 m.",
+      "Parke saugoma Makenzio kalnų dalis."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_205"
+    ],
+    "slide_num": 205
+  },
+  {
+    "id": "zaboro_206",
+    "name": "Banfo nacionalinis parkas",
+    "wiki_query": "Banff National Park",
+    "country": "Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 51.5,
+    "lng": -116.0,
+    "image": "images/zaboro/zaboro_206.webp",
+    "clue": "Gamtos stebuklai (Kanada): Banfo nacionalinis – seniausias Kanados nacionalinis parkas, esantis Albertos provincijoje, Uoliniuose kalnuose, 120 km į vakarus nuo Kalgario.",
+    "facts": [
+      "Banfo nacionalinis – seniausias Kanados nacionalinis parkas, esantis Albertos provincijoje, Uoliniuose kalnuose, 120 km į vakarus nuo Kalgario.",
+      "Plotas 6641 km².",
+      "Įsteigtas 1885 m.",
+      "Ribojasi su Jaspero, Joho ir Kutenajaus nac."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_206"
+    ],
+    "slide_num": 206
+  },
+  {
+    "id": "zaboro_207",
+    "name": "Gros Morno nacionalinis parkas",
+    "wiki_query": "Gros Morne National Park",
+    "country": "Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 49.68944,
+    "lng": -57.73806,
+    "image": "images/zaboro/zaboro_207.webp",
+    "clue": "Gamtos stebuklai (Kanada): Gros Morne National Park is a world heritage site located on the west coast of Newfoundland.",
+    "facts": [
+      "Gros Morne National Park is a world heritage site located on the west coast of Newfoundland.",
+      "At 1,805 km2, it is the second largest national park in Atlantic Canada; it is surpassed by Torngat Mountains National Park, which is 9,700 km2.",
+      "The park takes its name from Newfoundland's second-highest mountain peak (at 806 m) located within the park.",
+      "Its French meaning is \"large mountain standing alone,\" or more literally \"great sombre.\" Gros Morne is a member of the Long Range Mountains, an outlying range of the Appalachian Mountains, stretching the len..."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_207"
+    ],
+    "slide_num": 207
+  },
+  {
+    "id": "zaboro_208",
+    "name": "Zaboro skaidrė #208 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_208.webp",
+    "clue": "Zaboro skaidrė #208 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_208"
+    ],
+    "slide_num": 208
+  },
+  {
+    "id": "zaboro_209",
+    "name": "Kenajaus fjordų nacionalinis parkas",
+    "wiki_query": "Kenai Fjords National Park",
+    "country": "JAV (Aliaska)",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 59.91778,
+    "lng": -149.9875,
+    "image": "images/zaboro/zaboro_209.webp",
+    "clue": "Gamtos stebuklai (JAV (Aliaska)): Šis objektas (angl.",
+    "facts": [
+      "Kenajaus fjordų nacionalinis parkas (angl.",
+      "Kenai Fjords National Park) yra JAV, Aliaskoje, Kenajaus puiasalyje, netoli Sjuardo miesto.",
+      "Įkurtas 1980 m.",
+      "Parke saugomi tipiški Aliaskos peizažai: Kenajaus kalnai, Hardingo ledo laukas (~30 ledynų), ežerai, fiordai."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_209"
+    ],
+    "slide_num": 209
+  },
+  {
+    "id": "zaboro_210",
+    "name": "Sekvojos nacionalinis parkas",
+    "wiki_query": "Sequoia National Park",
+    "country": "JAV (Kalifornija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 36.56472,
+    "lng": -118.77278,
+    "image": "images/zaboro/zaboro_210.webp",
+    "clue": "Gamtos stebuklai (JAV (Kalifornija)): Šis objektas (angl.",
+    "facts": [
+      "Sekvojos nacionalinis parkas (angl.",
+      "Sequoia National Park) yra JAV, Kalifornijoje, Siera Nevados kalnuose.",
+      "Jo plotas 1635 km² (palyginimui toks pat plotu kaip Radviliškio rajono savivaldybė (1635 km²)).",
+      "Nacionalinis parkas šiaurėje ribojasi su Karalių kanjono nacionaliniu parku."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_210"
+    ],
+    "slide_num": 210
+  },
+  {
+    "id": "zaboro_211",
+    "name": "Zaboro skaidrė #211 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_211.webp",
+    "clue": "Zaboro skaidrė #211 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_211"
+    ],
+    "slide_num": 211
+  },
+  {
+    "id": "zaboro_212",
+    "name": "El Vizcaíno Biosphere Reserv",
+    "wiki_query": "El Vizcaíno Biosphere Reserve",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 27.79222,
+    "lng": -114.22778,
+    "image": "images/zaboro/zaboro_212.webp",
+    "clue": "Gamtos stebuklai (Meksika): The Šis objektase, created in 1988, is located in Mulegé Municipality in northern Baja California Sur, at the center of the Baja California Peninsula between the Pa...",
+    "facts": [
+      "The El Vizcaíno Biosphere Reserve, created in 1988, is located in Mulegé Municipality in northern Baja California Sur, at the center of the Baja California Peninsula between the Pacific Ocean and the Gulf of...",
+      "With a landmass of over 24,930 square km it is the largest wildlife refuge in Mexico and borders on the northern edge of the Valle de los Cirios Protected Area of Flora and Fauna"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_212"
+    ],
+    "slide_num": 212
+  },
+  {
+    "id": "zaboro_213",
+    "name": "Vario kanjonas",
+    "wiki_query": "Copper Canyon",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 27.51611,
+    "lng": -107.76583,
+    "image": "images/zaboro/zaboro_213.webp",
+    "clue": "Gamtos stebuklai (Meksika): Šis objektas (isp.",
+    "facts": [
+      "Vario kanjonas (isp.",
+      "Barranca del Cobre) – šešių kanjonų grupė Meksikoje, Čihuahua valstijos pietvakariuose, Vakarų Siera Madrės kalnuose.",
+      "Šiuos kanjonus suformavo 6 upės, savo vandenis plukdančios į Rio Fuerte upę, kuri įteka į Kalifornijos įlanką.",
+      "Šiame Kanjone yra daug vaizdingų kalnų, uolų, tarpeklių bei slėnių."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_213"
+    ],
+    "slide_num": 213
+  },
+  {
+    "id": "zaboro_214",
+    "name": "Teotihuakanas",
+    "wiki_query": "Teotihuacan",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 19.6925,
+    "lng": -98.84389,
+    "image": "images/zaboro/zaboro_214.webp",
+    "clue": "Architektūra ir UNESCO (Meksika): Teotihuacan is an ancient Mesoamerican city located in a sub-valley of the Valley of Mexico, which is located in the State of Mexico 40 kilometres northeast o...",
+    "facts": [
+      "Teotihuacan is an ancient Mesoamerican city located in a sub-valley of the Valley of Mexico, which is located in the State of Mexico 40 kilometres northeast of modern-day Mexico City.",
+      "Teotihuacan is known today as the site of many of the most architecturally significant Mesoamerican pyramids built in the pre-Columbian Americas.",
+      "Mėnulio piramidė, Kecalkoatlio šventyklas, Saulės piramidė"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_214"
+    ],
+    "slide_num": 214
+  },
+  {
+    "id": "zaboro_215",
+    "name": "Zaboro skaidrė #215 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_215.webp",
+    "clue": "Zaboro skaidrė #215 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_215"
+    ],
+    "slide_num": 215
+  },
+  {
+    "id": "zaboro_216",
+    "name": "Tenočitlanas",
+    "wiki_query": "Tenochtitlan",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 19.43333,
+    "lng": -99.13333,
+    "image": "images/zaboro/zaboro_216.webp",
+    "clue": "Architektūra ir UNESCO (Meksika): Tenochtitlan was a large Mexica city-state in what is now the center of Mexico City.",
+    "facts": [
+      "Tenochtitlan was a large Mexica city-state in what is now the center of Mexico City.",
+      "The exact date of the founding of the city is unclear.",
+      "The date March 13, 1325 was chosen in 1925 to celebrate the 600 anniversary of the city.",
+      "The city was built on an island in what was then Lake Texcoco in the Valley of Mexico."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_216"
+    ],
+    "slide_num": 216
+  },
+  {
+    "id": "zaboro_217",
+    "name": "Kankunas",
+    "wiki_query": "Cancún",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Miestai ir turizmas",
+    "pack": "zaboro",
+    "lat": 21.16056,
+    "lng": -86.8475,
+    "image": "images/zaboro/zaboro_217.webp",
+    "clue": "Miestai ir turizmas (Meksika): Šis objektas (isp.",
+    "facts": [
+      "Kankunas (isp.",
+      "Cancún) – kurortinis miestas pietryčių Meksikoje, Kintana Roo valstijoje.",
+      "397,2 tūkst.",
+      "gyventojų (2000)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_217"
+    ],
+    "slide_num": 217
+  },
+  {
+    "id": "zaboro_218",
+    "name": "Kurasau",
+    "wiki_query": "Curaçao",
+    "country": "Kiurasao (Nyderlandai)",
+    "continent": "Šiaurės Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": 12.2,
+    "lng": -69.0,
+    "image": "images/zaboro/zaboro_218.webp",
+    "clue": "Salos ir archipelagai (Kiurasao (Nyderlandai)): Curaçao is a Lesser Antilles island in the southern Caribbean Sea and the Dutch Caribbean region, about 65 km (40 mi) north of the Venezuelan co...",
+    "facts": [
+      "Curaçao is a Lesser Antilles island in the southern Caribbean Sea and the Dutch Caribbean region, about 65 km (40 mi) north of the Venezuelan coast.",
+      "It is a constituent country (Dutch: land) of the Kingdom of the Netherlands."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_218"
+    ],
+    "slide_num": 218
+  },
+  {
+    "id": "zaboro_219",
+    "name": "Zaboro skaidrė #219 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_219.webp",
+    "clue": "Zaboro skaidrė #219 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_219"
+    ],
+    "slide_num": 219
+  },
+  {
+    "id": "zaboro_220",
+    "name": "Bikini atolas",
+    "wiki_query": "Bikini Atoll",
+    "country": "Maršalo Salos",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": 11.6,
+    "lng": 165.4,
+    "image": "images/zaboro/zaboro_220.webp",
+    "clue": "Salos ir archipelagai (Maršalo Salos): Bikini Atoll is a coral reef in the Marshall Islands consisting of 23 islands surrounding a 229.4-square-mile (594.1 km2) central lagoon.",
+    "facts": [
+      "Bikini Atoll is a coral reef in the Marshall Islands consisting of 23 islands surrounding a 229.4-square-mile (594.1 km2) central lagoon.",
+      "The atoll's inhabitants were relocated in 1946, after which the islands and lagoon were the site of 23 nuclear tests by the United States until 1958."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_220"
+    ],
+    "slide_num": 220
+  },
+  {
+    "id": "zaboro_221",
+    "name": "Kakadu Nacionalinis Parkas",
+    "wiki_query": "Kakadu National Park",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -13.1,
+    "lng": 132.6,
+    "image": "images/zaboro/zaboro_221.webp",
+    "clue": "Gamtos stebuklai (Australija): Kakadu National Park is a protected area in the Northern Territory of Australia, 171 km southeast of Darwin.",
+    "facts": [
+      "Kakadu National Park is a protected area in the Northern Territory of Australia, 171 km southeast of Darwin.",
+      "The park is located within the Alligator Rivers Region of the Northern Territory.",
+      "It covers an area of 19,804 km2 extending nearly 200 kilometres from north to south and over 100 kilometres from east to west.",
+      "It is the size of Slovenia, about one-third the size of Tasmania, and nearly half the size of Switzerland."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_221"
+    ],
+    "slide_num": 221
+  },
+  {
+    "id": "zaboro_222",
+    "name": "Bangos uola",
+    "wiki_query": "Wave Rock",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -32.44389,
+    "lng": 118.89828,
+    "image": "images/zaboro/zaboro_222.webp",
+    "clue": "Gamtos stebuklai (Australija): Šis objektas (angl.",
+    "facts": [
+      "Bangos uola (angl.",
+      "Wave Rock) yra natūraliai susiformavusi uola Australijoje, nutolusi 4 km į rytus nuo Haideno, Vakarinėje Australijoje.",
+      "Jos vardas atspindi jos formą - uola atrodo lyg didelė, lygi banga iš akmens.",
+      "Šis nuostabus gamtos kūrinys susikūrė dėka erozijos."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_222"
+    ],
+    "slide_num": 222
+  },
+  {
+    "id": "zaboro_223",
+    "name": "Naujosios Kaledonijos barjerinis rifas",
+    "wiki_query": "New Caledonia Barrier Reef",
+    "country": "Naujoji Kaledonija",
+    "continent": "Okeanija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -20.41194,
+    "lng": 164.56639,
+    "image": "images/zaboro/zaboro_223.webp",
+    "clue": "Gamtos stebuklai (Naujoji Kaledonija): Šis objektas – koralinių rifų sistema Ramiajame vandenyne, supanti Naujosios Kaledonijos, Pušų ir smulkias aplinkines salas.",
+    "facts": [
+      "Naujosios Kaledonijos barjerinis rifas – koralinių rifų sistema Ramiajame vandenyne, supanti Naujosios Kaledonijos, Pušų ir smulkias aplinkines salas.",
+      "Tai antras pagal dydį dvigubas rifas pasaulyje, po Didžiojo barjerinio rifo prie Australijos krantų."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_223"
+    ],
+    "slide_num": 223
+  },
+  {
+    "id": "zaboro_224",
+    "name": "Tongariro nacionalinis parkas",
+    "wiki_query": "Tongariro National Park",
+    "country": "Naujoji Zelandija",
+    "continent": "Okeanija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -39.29083,
+    "lng": 175.56222,
+    "image": "images/zaboro/zaboro_224.webp",
+    "clue": "Gamtos stebuklai (Naujoji Zelandija): Šis objektas (angl.",
+    "facts": [
+      "Tongariro nacionalinis parkas (angl.",
+      "Tongariro National Park) – nacionalinis parkas Naujojoje Zelandijoje, Šiaurės saloje.",
+      "Tai seniausias Naujosios Zelandijos ir 4 pagal senumą pasaulyje nacionalinis parkas, įkurtas 1894 m.",
+      "Parkas apima Ruapehu, Tongariro ir Ngauruhoės ugnikalnius ir jų apylinkes."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_224"
+    ],
+    "slide_num": 224
+  },
+  {
+    "id": "zaboro_225",
+    "name": "Zaboro skaidrė #225 (be teksto)",
+    "wiki_query": "",
+    "country": "Nenurodyta",
+    "continent": "Pasaulis",
+    "category": "Neatpažinta skaidrė",
+    "pack": "zaboro",
+    "lat": null,
+    "lng": null,
+    "image": "images/zaboro/zaboro_225.webp",
+    "clue": "Zaboro skaidrė #225 be teksto PPTX faile — atpažink iš nuotraukos ir spausk „Redaguoti“, kad įrašytum pavadinimą bei kabliuką.",
+    "facts": [
+      "Šioje PPTX skaidrėje nebuvo teksto dėžutės — naudok greitąjį redagavimą programėlėje."
+    ],
+    "tags": [
+      "zaboro",
+      "be_teksto",
+      "skaidre_225"
+    ],
+    "slide_num": 225
+  },
+  {
+    "id": "zaboro_226",
+    "name": "Sognės fjordas",
+    "wiki_query": "Sognefjord",
+    "country": "Norvegija",
+    "continent": "Europa",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 61.1,
+    "lng": 5.16667,
+    "image": "images/zaboro/zaboro_226.webp",
+    "clue": "Gamtos stebuklai (Norvegija): Šis objektas (norv.",
+    "facts": [
+      "Sognės fjordas (norv.",
+      "Sognefjorden) − didžiausias fjordas Norvegijoje ir antras pagal dydį pasaulyje, po Skorsbio fjordo.",
+      "Sognės fjordas yra tik vienas iš maždaug 200 didesnių fjordų išraizgiusių vakarinę Norvegijos pakrantę.",
+      "Tik plačiausioje vietoje siekiantis 5 km, Sognės fjordas − ilgiausias ir giliausias Norvegijoje, įsibrovęs į krašto gilumą 184 km."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_226"
+    ],
+    "slide_num": 226
+  },
+  {
+    "id": "zaboro_227",
+    "name": "Borgundo bažnyčia",
+    "wiki_query": "Borgund Stave Church",
+    "country": "Norvegija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 61.0472,
+    "lng": 7.8122,
+    "image": "images/zaboro/zaboro_227.webp",
+    "clue": "Architektūra ir UNESCO (Norvegija): Ištraukta iš Zaboro prezentacijos (skaidrė #227).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #227)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_227"
+    ],
+    "slide_num": 227
+  },
+  {
+    "id": "zaboro_228",
+    "name": "Noišvanšteinas",
+    "wiki_query": "Neuschwanstein Castle",
+    "country": "Vokietija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 47.5575,
+    "lng": 10.74944,
+    "image": "images/zaboro/zaboro_228.webp",
+    "clue": "Architektūra ir UNESCO (Vokietija): Šis objektas (vok.",
+    "facts": [
+      "Noišvanšteinas (vok.",
+      "Neuschwanstein) – pilis Bavarijoje, Vokietijoje.",
+      "Ją pastatyti sugalvojo Bavarijos karalius Liudvikas II.",
+      "į Bavarijos sostą sėdo aštuoniolikmetis Liudvikas II."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_228"
+    ],
+    "slide_num": 228
+  },
+  {
+    "id": "zaboro_229",
+    "name": "Kaprio sala",
+    "wiki_query": "Capri",
+    "country": "Italija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": 40.55,
+    "lng": 14.23333,
+    "image": "images/zaboro/zaboro_229.webp",
+    "clue": "Salos ir archipelagai (Italija): Isola di Capri) – Italijos sala, esanti tarp Neapolio ir Salerno įlankų.",
+    "facts": [
+      "Isola di Capri) – Italijos sala, esanti tarp Neapolio ir Salerno įlankų.",
+      "Salos pavadinimas kilęs iš graikų kalbos žodžio Capros, reiškiančio šernas.",
+      "Sala užima 10 km² ploto.",
+      "Daugiausiai sala susidariusi iš klinčių."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_229"
+    ],
+    "slide_num": 229
+  },
+  {
+    "id": "zaboro_230",
+    "name": "Santorinas",
+    "wiki_query": "Santorini",
+    "country": "Graikija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "zaboro",
+    "lat": 36.415,
+    "lng": 25.4325,
+    "image": "images/zaboro/zaboro_230.webp",
+    "clue": "Salos ir archipelagai (Graikija): Šis objektas (gr.",
+    "facts": [
+      "Santorinas (gr.",
+      "Σαντορίνη) – Graikijai priklausanti vulkaninės kilmės sala pietų Egėjo jūroje.",
+      "Sala priklauso Kikladų salų grupei.",
+      "Graikijoje Santorinas dar žinoma kaip Tira ir Tera."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_230"
+    ],
+    "slide_num": 230
+  },
+  {
+    "id": "zaboro_231",
+    "name": "Uolos kyšulys",
+    "wiki_query": "Cabo da Roca",
+    "country": "Portugalija",
+    "continent": "Europa",
+    "category": "Jūros ir krantai",
+    "pack": "zaboro",
+    "lat": 38.78083,
+    "lng": -9.50056,
+    "image": "images/zaboro/zaboro_231.webp",
+    "clue": "Jūros ir krantai (Portugalija): Šis objektas (portug.",
+    "facts": [
+      "Uolos kyšulys (portug.",
+      "Cabo da Roca) – tai Europos vakariausia vieta esanti Portugalijoje.",
+      "Uolos kyšulys yra Lisabonos ir Težo slėnio regione, Lisabonos apskrityje.",
+      "Vietovė yra 10 kilometrų nuo Sintros, 30 kilometrų nuo Lisabonos, 270 kilometrų nuo Porto ir 60 kilometrų nuo Setubalio."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_231"
+    ],
+    "slide_num": 231
+  },
+  {
+    "id": "zaboro_232",
+    "name": "Myriaus pilis",
+    "wiki_query": "Mir Castle Complex",
+    "country": "Baltarusija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 53.45124,
+    "lng": 26.473,
+    "image": "images/zaboro/zaboro_232.webp",
+    "clue": "Architektūra ir UNESCO (Baltarusija): Myriaus pilies kompleksas nuo 2000 metų yra UNESCO Pasaulio paveldo sąrašo objektas Baltarusijoje.",
+    "facts": [
+      "Myriaus pilies kompleksas nuo 2000 metų yra UNESCO Pasaulio paveldo sąrašo objektas Baltarusijoje.",
+      "Pilis stovi netoli Myriaus miesto, Kareličių rajone, Gardino srityje."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_232"
+    ],
+    "slide_num": 232
+  },
+  {
+    "id": "zaboro_233",
+    "name": "Belovežo giria",
+    "wiki_query": "Białowieża Forest",
+    "country": "Lenkija / Baltarusija",
+    "continent": "Europa",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 52.75,
+    "lng": 23.95,
+    "image": "images/zaboro/zaboro_233.webp",
+    "clue": "Gamtos stebuklai (Lenkija / Baltarusija): Šis objektas – didžiausias Europoje reliktinis lygumų miškas, išsidėstęs Lenkijoje ir Baltarusijoje.",
+    "facts": [
+      "Belovežo giria – didžiausias Europoje reliktinis lygumų miškas, išsidėstęs Lenkijoje ir Baltarusijoje.",
+      "Giria sudaro Belovežo nacionalinį parką, kuris 1992 m.",
+      "įtrauktas į UNESCO pasaulio paveldo sąrašą."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_233"
+    ],
+    "slide_num": 233
+  },
+  {
+    "id": "zaboro_234",
+    "name": "Kižų pogostas",
+    "wiki_query": "Kizhi Pogost",
+    "country": "Rusija (Karelija)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 62.06667,
+    "lng": 35.225,
+    "image": "images/zaboro/zaboro_234.webp",
+    "clue": "Architektūra ir UNESCO (Rusija (Karelija)): Šis objektas – istorinė vietovė Kižų saloje, Onegos ežere, Karelijoje, Rusijoje.",
+    "facts": [
+      "Kižų pogostas – istorinė vietovė Kižų saloje, Onegos ežere, Karelijoje, Rusijoje.",
+      "Joje pastatytas medinių cerkvių ir namų architektūros ansamblis, vienas pirmųjų Rusijoje muziejų po atviru dangumi.",
+      "Čia eksponuojami įvairūs karelų valstiečių namai, rakandai ir kiti statiniai.",
+      "Kižų šventorius buvo įtrauktas į UNESCO pasaulio paveldo sąrašą."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_234"
+    ],
+    "slide_num": 234
+  },
+  {
+    "id": "zaboro_235",
+    "name": "Kalmukija",
+    "wiki_query": "Kalmykia",
+    "country": "Rusija (Kalmukija)",
+    "continent": "Europa",
+    "category": "Regionai ir ribos",
+    "pack": "zaboro",
+    "lat": 46.56667,
+    "lng": 45.31667,
+    "image": "images/zaboro/zaboro_235.webp",
+    "clue": "Regionai ir ribos (Rusija (Šis objektas)): Kalmukijos Respublika – Rusijos Federacijos respublika, priklauso Pietų federalinei apygardai.",
+    "facts": [
+      "Kalmukijos Respublika – Rusijos Federacijos respublika, priklauso Pietų federalinei apygardai.",
+      "Sostinė – Elista.",
+      "Ribojasi su Stavropolio kraštu, Dagestano respublika, Volgogrado sritimi, Astrachanės sritimi ir Rostovo sritimi, bei prieina prie Kaspijos jūros.",
+      "Kalmukija yra vienintelis regionas Europoje, kur vyrauja budizmas."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_235"
+    ],
+    "slide_num": 235
+  },
+  {
+    "id": "zaboro_236",
+    "name": "Udačnaja",
+    "wiki_query": "Udachnaya pipe",
+    "country": "Rusija (Jakutija)",
+    "continent": "Azija",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "zaboro",
+    "lat": 66.43417,
+    "lng": 112.3175,
+    "image": "images/zaboro/zaboro_236.webp",
+    "clue": "Ekonomika ir inžinerija (Rusija (Jakutija)): The Udachnaya pipe is a diamond deposit in the Daldyn-Alakit kimberlite field in Sakha Republic, Russia.",
+    "facts": [
+      "The Udachnaya pipe is a diamond deposit in the Daldyn-Alakit kimberlite field in Sakha Republic, Russia.",
+      "It is an open-pit mine, and is located just outside the Arctic circle at 66°26′N 112°19′E."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_236"
+    ],
+    "slide_num": 236
+  },
+  {
+    "id": "zaboro_237",
+    "name": "Miros kasykla",
+    "wiki_query": "Mir mine",
+    "country": "Rusija (Jakutija)",
+    "continent": "Azija",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "zaboro",
+    "lat": 62.52583,
+    "lng": 113.98417,
+    "image": "images/zaboro/zaboro_237.webp",
+    "clue": "Ekonomika ir inžinerija (Rusija (Jakutija)): The Mir mine, also called the Mirny mine, is an open pit diamond mine located in Mirny, Sakha Republic, in the Siberian region of eastern Russia.",
+    "facts": [
+      "The Mir mine, also called the Mirny mine, is an open pit diamond mine located in Mirny, Sakha Republic, in the Siberian region of eastern Russia.",
+      "The mine is more than 525 meters deep (4th in the world), has a diameter of 1,200 m, and is one of the largest excavated holes in the world.",
+      "Open-pit mining began in 1957 and was discontinued in 2001.",
+      "Since 2009, it has been active as an underground diamond mine"
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_237"
+    ],
+    "slide_num": 237
+  },
+  {
+    "id": "zaboro_238",
+    "name": "Guilinas",
+    "wiki_query": "Guilin",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 25.275,
+    "lng": 110.296,
+    "image": "images/zaboro/zaboro_238.webp",
+    "clue": "Gamtos stebuklai (Kinija): Šis objektas – miestas pietų Kinijoje, Guangsi džuangų autonominėje srityje, prie Lidziango upės.",
+    "facts": [
+      "Guilinas – miestas pietų Kinijoje, Guangsi džuangų autonominėje srityje, prie Lidziango upės.",
+      "Sudaro prefektūrą (joje – 4,7 mln.",
+      "gyventojų, 2010 m.).",
+      "Yra geležinkelio stotis, oro uostas."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_238"
+    ],
+    "slide_num": 238
+  },
+  {
+    "id": "zaboro_239",
+    "name": "Fongniakebango nacionalinis parkas",
+    "wiki_query": "Phong Nha – Kẻ Bàng National Park",
+    "country": "Vietnamas",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": 17.53722,
+    "lng": 106.15139,
+    "image": "images/zaboro/zaboro_239.webp",
+    "clue": "Gamtos stebuklai (Vietnamas): Šis objektas – nacionalinis parkas centriniame Vietname, Kuangbinio provincijoje.",
+    "facts": [
+      "Fongniakebango nacionalinis parkas – nacionalinis parkas centriniame Vietname, Kuangbinio provincijoje.",
+      "Įkurtas 2001 m.",
+      "Saugo unikalų karstinį regiono peizažą – du didelius karstinius regionus su šimtais urvų ir grotų.",
+      "Parką dengia tankūs miškai, tarp kurių iškyla uolos."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_239"
+    ],
+    "slide_num": 239
+  },
+  {
+    "id": "zaboro_240",
+    "name": "Purnululu nacionalinis parkas",
+    "wiki_query": "Purnululu National Park",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Gamtos stebuklai",
+    "pack": "zaboro",
+    "lat": -17.46306,
+    "lng": 128.56417,
+    "image": "images/zaboro/zaboro_240.webp",
+    "clue": "Gamtos stebuklai (Australija): Šis objektas yra pasaulio paveldo objektas, Vakarų Australijoje, Australija.",
+    "facts": [
+      "Purnululu nacionalinis parkas yra pasaulio paveldo objektas, Vakarų Australijoje, Australija.",
+      "2054 km į šiaurės rytus nuo Perto.",
+      "Artimiausi didesnis miestas – Kununura šiaurėje ir Hals Krykas pietuose.",
+      "Purnululu vardą davė Australijos aborigenų bendruomenė – Kija."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_240"
+    ],
+    "slide_num": 240
+  },
+  {
+    "id": "zaboro_241",
+    "name": "Belemas",
+    "wiki_query": "Belém Tower",
+    "country": "Portugalija (Lisabona)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "zaboro",
+    "lat": 38.69167,
+    "lng": -9.21611,
+    "image": "images/zaboro/zaboro_241.webp",
+    "clue": "Architektūra ir UNESCO (Portugalija (Lisabona)): Ištraukta iš Zaboro prezentacijos (skaidrė #241).",
+    "facts": [
+      "Ištraukta iš Zaboro prezentacijos (skaidrė #241)."
+    ],
+    "tags": [
+      "zaboro",
+      "skaidre_241"
+    ],
+    "slide_num": 241
+  }
+]

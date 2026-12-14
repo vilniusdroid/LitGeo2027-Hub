@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1a1814">
+  <title>LitGeo 2027 Hub — Olimpiadinis Planas, SRS ir Žemėlapis</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-info">
+    <span class="hl">LitGeo 2027 Hub</span>
+    <span class="sep">·</span>
+    <span>2026 Gruod. 14 d. → I etapas: Kovo vid. → Šalies etapas ir iGeo Jelgavoje</span>
+    <span class="sep">·</span>
+    <span class="hl" id="offlineBadge">Offline PWA paruošta</span>
+  </div>
+  <div class="topbar-actions">
+    <button class="tb-btn" id="btnCacheOffline" title="Išsaugoti duomenis ir nuotraukas naršyklės talpykloje skrydžiui">✈️ Offline talpykla</button>
+    <button class="tb-btn" id="btnExportBackup" title="Atsisiųsti visą pažangą JSON failu">⬇ Eksportuoti JSON</button>
+    <button class="tb-btn" id="btnImportBackup" title="Įkelti išsaugotą pažangos kopiją">⬆ Importuoti JSON</button>
+    <input type="file" id="importFileInput" accept="application/json,.json" hidden>
+    <button class="tb-btn" id="btnThemeToggle" title="Šviesi / Tamsi tema">🌙 Tema</button>
+  </div>
+</div>
+
+<header class="header">
+  <div>
+    <div class="header-eye">Lietuvos Geografijos Olimpiada 2027 · Offline-First Studijų Sistema</div>
+    <h1>LitGeo 2027 <span>Hub</span></h1>
+    <div class="header-sub">
+      5 darbo zonos: 16 penkių dalių konspektų (startas gruod. 14 d.), <strong id="hdrObjCount">800+</strong> pasaulio objektų SM-2 SRS ir tuščio žemėlapio treniruoklis, visos ~195 sostinės + TOPO, 2026 m. etalonai su 10 schemų bei globali paieška.
+    </div>
+  </div>
+</header>
+
+<div class="progress-strip">
+  <div class="prog-item">
+    <span class="prog-label">Planas (16)</span>
+    <div class="prog-track"><div class="prog-fill" id="pPlanFill" style="background:var(--red)"></div></div>
+    <span class="prog-pct" id="pPlanPct" style="color:var(--red)">0%</span>
+  </div>
+  <div class="prog-item">
+    <span class="prog-label">Objektų SRS</span>
+    <div class="prog-track"><div class="prog-fill" id="pSrsFill" style="background:var(--amber)"></div></div>
+    <span class="prog-pct" id="pSrsPct" style="color:var(--amber)">0%</span>
+  </div>
+  <div class="prog-item">
+    <span class="prog-label">Sostinės &amp; TOPO ≥90%</span>
+    <div class="prog-track"><div class="prog-fill" id="pTrFill" style="background:var(--teal)"></div></div>
+    <span class="prog-pct" id="pTrPct" style="color:var(--teal)">0%</span>
+  </div>
+  <div class="prog-item">
+    <span class="prog-label">Schemos (10)</span>
+    <div class="prog-track"><div class="prog-fill" id="pScFill" style="background:var(--green)"></div></div>
+    <span class="prog-pct" id="pScPct" style="color:var(--green)">0%</span>
+  </div>
+</div>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Pagrindinė navigacija">
+    <div class="sb-label">5 Darbo Skirtukai</div>
+    <a class="nav-item active" data-tab="plan">📅 1. Planas ir teorija <span class="nav-badge" id="nb-plan">0/16</span></a>
+    <a class="nav-item" data-tab="objects">🌍 2. Objektai, SRS ir Žemėlapis <span class="nav-badge" id="nb-objects">0</span></a>
+    <a class="nav-item" data-tab="capitals">🗺️ 3. Sostinės ir TOPO <span class="nav-badge" id="nb-capitals">0/0</span></a>
+    <a class="nav-item" data-tab="exams">📝 4. Egzaminai ir Schemos <span class="nav-badge" id="nb-exams">0/10</span></a>
+    <a class="nav-item" data-tab="reference">📚 5. Žinynas ir Lietuva</a>
+    <div class="nav-div"></div>
+    <div class="sb-card">
+      <strong>Šalies etapo svoriai:</strong><br>
+      Teorinė: <strong>×1,63</strong><br>
+      Aplinkos tyrimai: <strong>×1,26</strong><br>
+      Vaizdinė: <strong>×0,66</strong> (tikslas 55+ tšk.)<br>
+      Geo internete: <strong>×0,47</strong>
+    </div>
+    <div class="sb-card">
+      <strong>Sinchronizacija:</strong><br>
+      Pažanga saugoma <code>localStorage</code> (<code>litgeo_2027_hub_v1</code>). Perkeldamas tarp Windows, Galaxy S26 ir iPad spausk <em>Eksportuoti / Importuoti JSON</em> viršuje.
+    </div>
+  </nav>
+
+  <main class="content">
+
+    <!-- ═══ TAB 1: PLANAS IR TEORIJA ═══ -->
+    <section class="sect active" id="tab-plan">
+      <div class="sect-title">Studijų planas ir teorija (2026 Gruod. 14 – 2027 Geg.)</div>
+      <div class="sect-sub">
+        Spustelėk bet kurią kortelę, kad atsidarytum 5 dalių olimpiadinį konspektą su tiksliais knygų puslapiais, IB <em>Case Studies</em> ir spąstais. Kvadratėlis kairėje keičia būseną: <strong>Nedaryta → Daroma (→) → Atlikta (✓)</strong>.
+      </div>
+      <div id="planContainer"></div>
+      <div class="gl">Asmeninės plano pastabos (saugoma automatiškai)</div>
+      <textarea id="note-plan" placeholder="Užsirašyk 2027 m. oficialią temą, silpniausias temas, simuliacijos rezultatus..."></textarea>
+    </section>
+
+    <!-- ═══ TAB 2: PASAULIO OBJEKTŲ ENCIKLOPEDIJA, SRS IR ŽEMĖLAPIS ═══ -->
+    <section class="sect" id="tab-objects">
+      <div class="sect-title">Pasaulio objektų enciklopedija, SRS ir Tuščias žemėlapis</div>
+      <div class="sect-sub">
+        Pagrindinis variklis šuoliui nuo 39,5 iki 55+ tšk. Šalies vaizdinėje užduotyje ir 20/20 Savivaldybių žemėlapio užduotyje. Modulinė sistema automatiškai užkrauna visus paketus iš <code>data/objects/manifest.json</code>.
+      </div>
+
+      <div class="mode-tabs" id="objModeTabs">
+        <button class="mode-tab active" data-mode="multimedia">🖼️ 1. Multimedija (SRS)</button>
+        <button class="mode-tab" data-mode="clues">💬 2. Užuominos (20 tšk.)</button>
+        <button class="mode-tab" data-mode="map">📍 3. Tuščias žemėlapis</button>
+        <button class="mode-tab" data-mode="encyclopedia">📖 4. Enciklopedija</button>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-field">
+          <label for="fPack">Rinkinys (Pack)</label>
+          <select id="fPack"><option value="">Visi rinkiniai</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="fCont">Žemynas</label>
+          <select id="fCont"><option value="">Visi žemynai</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="fCat">Kategorija</label>
+          <select id="fCat"><option value="">Visos kategorijos</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="fDailyLimit">Naujų kortelių limitas / d.</label>
+          <select id="fDailyLimit">
+            <option value="10">10 / d.</option>
+            <option value="20" selected>20 / d. (Rekomenduojama)</option>
+            <option value="35">35 / d.</option>
+            <option value="60">60 / d.</option>
+            <option value="9999">Neribota</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="srs-stats-row" id="srsStatsRow">
+        <div class="stat-box"><div class="stat-lbl">Atrinkta objektų</div><div class="stat-val" id="stFiltered">0</div></div>
+        <div class="stat-box"><div class="stat-lbl">Kartoti šiandien</div><div class="stat-val" id="stDue" style="color:var(--red)">0</div></div>
+        <div class="stat-box"><div class="stat-lbl">Naujos (šiandien)</div><div class="stat-val" id="stNew" style="color:var(--teal)">0</div></div>
+        <div class="stat-box"><div class="stat-lbl">Išmokta (SRS ≥ 2)</div><div class="stat-val" id="stLearned" style="color:var(--green)">0</div></div>
+      </div>
+
+      <div id="objWorkspace"></div>
+    </section>
+
+    <!-- ═══ TAB 3: SOSTINĖS IR TOPO NOMENKLATŪRA ═══ -->
+    <section class="sect" id="tab-capitals">
+      <div class="sect-title">Sostinės (~195) ir TOPO nomenklatūra</div>
+      <div class="sect-sub">
+        Visos pasaulio sostinės (su 2026 m. pokyčiais: <em>Ciudad de la Paz</em>, <em>The New Capital</em>) + TOPO I/II fiziniai rinkiniai ir visi v5 treniruoklio rinkiniai. Tikslas — kiekviename rinkinyje ≥ 90 %.
+      </div>
+
+      <div class="gl">1. Pasaulio sostinės ir 2026 m. spąstai</div>
+      <div class="deck-grid" id="dg-cap"></div>
+
+      <div class="gl">2. Vandenys ir TOPO I (jūros, sąsiauriai, srovės, įdubos, ežerai)</div>
+      <div class="deck-grid" id="dg-water"></div>
+
+      <div class="gl">3. Reljefas ir TOPO I/II (kalnai, upės, salos, pusiasaliai)</div>
+      <div class="deck-grid" id="dg-relief"></div>
+
+      <div class="gl">4. Vaizdinė terminija (reljefas, debesys, ugnikalniai, ledynai, dirvožemiai)</div>
+      <div class="deck-grid" id="dg-visual"></div>
+
+      <div class="gl">5. Lietuva ir TOPO II</div>
+      <div class="deck-grid" id="dg-lt"></div>
+
+      <div class="tbox">
+        <div class="thead">
+          <div class="tname" id="tname">Pasirink rinkinį aukščiau</div>
+          <div class="tctl">
+            <select id="tlimit" title="Laikas vienam klausimui">
+              <option value="20">20 s</option>
+              <option value="30" selected>30 s</option>
+              <option value="45">45 s</option>
+              <option value="60">60 s</option>
+            </select>
+            <div class="mode-sw">
+              <button class="mode-btn active" id="mFlash">Kortelės</button>
+              <button class="mode-btn" id="mQuiz">Testas + laikmatis</button>
+            </div>
+          </div>
+        </div>
+        <div id="tarea">
+          <div style="text-align:center;color:var(--muted);padding:48px 0;font-size:13px">↑ Pasirink bet kurį rinkinį aukščiau</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ TAB 4: 2027 EGZAMINAI, SCHEMOS IR LAUKO TYRIMAI ═══ -->
+    <section class="sect" id="tab-exams">
+      <div class="sect-title">2027 Egzaminai, 10 Schemų dirbtuvė ir Lauko tyrimai</div>
+      <div class="sect-sub">
+        Anotuotų schemų treniruoklis (10 tšk.), realūs 2026 m. Savivaldybių ir Šalies (Tauragės) etapų kontroliniai sąrašai pagal oficialius svorius bei paruoštas Vasario 2027 m. seminaro modulis (30 tšk.).
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px">
+        <div class="gl" style="margin:0;border:none;padding:0">1. Anotuotų schemų dirbtuvė (10 privalomų schemų · 10 tšk.)</div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button class="btn btn-teal btn-sm" id="btnRandSchema">🎲 Atsitiktinė schema (10 min.)</button>
+          <span class="timer-pill" id="schemaTimerPill" style="display:none">10:00</span>
+        </div>
+      </div>
+      <div id="randSchemaAlert"></div>
+      <div class="schema-grid" id="schemaGrid"></div>
+
+      <div class="gl">2. 2026 m. Savivaldybių ir Šalies (Tauragės) etapų kontroliniai sąrašai</div>
+      <div id="benchmarksContainer"></div>
+
+      <div class="gl">3. Vasario 2027 m. seminaro skaidrių modulis (30 tšk. testas)</div>
+      <div class="bm-card" id="seminarCard"></div>
+
+      <div class="gl">4. iGeo 2027 (Jelgava): Formato ir 12 kategorijų gidas, Kartografijos standartas ir 2026 m. etalonas</div>
+      <div id="igeoContainer"></div>
+    </section>
+
+    <!-- ═══ TAB 5: ŽINYNAS, LIETUVOS GEOLOGIJA IR KNYGŲ MATRICA ═══ -->
+    <section class="sect" id="tab-reference">
+      <div class="sect-title">Žinynas, Lietuvos geologija ir Knygų matrica</div>
+      <div class="sect-sub">
+        Globali paieška be lietuviškų raidžių skirtumų visuose 16 Pop-up konspektų, visuose ~800+ pasaulio objektų, ~195 sostinėse ir TOPO rinkiniuose.
+      </div>
+
+      <input type="text" class="search-big" id="globalSearchInput" placeholder="Ieškok bet ko: GERD, Ciudad, Liushi, Olando, tepui, Aukštojas, mammatus, BRELL, Pagramantis...">
+      <div style="margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap">
+        <select id="globalSearchScope">
+          <option value="">Viskas (Konspektai + 800+ Objektai + Sostinės + TOPO)</option>
+          <option value="popup">Tik 16 Pop-up konspektų</option>
+          <option value="objects">Tik Pasaulio objektai (2 skirtukas)</option>
+          <option value="cap">Tik Sostinės</option>
+          <option value="topo">Tik TOPO ir terminija</option>
+        </select>
+      </div>
+      <div id="globalSearchResults" style="margin-bottom:28px">
+        <div style="color:var(--muted);font-size:13px">Įvesk bent 2 raides paieškai pradėti.</div>
+      </div>
+
+      <div class="gl">Lietuvos geologija ir rekordai</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+        <button class="btn btn-teal btn-sm" onclick="app.goTrainerDeck('lt_relief')">▶ Treniruoti: Aukštumos</button>
+        <button class="btn btn-teal btn-sm" onclick="app.goTrainerDeck('lt_water')">▶ Vandenys ir pelkės</button>
+        <button class="btn btn-teal btn-sm" onclick="app.goTrainerDeck('lt_protected')">▶ Saugomos ter. ir UNESCO</button>
+        <button class="btn btn-teal btn-sm" onclick="app.goTrainerDeck('lt_economy')">▶ Ūkis ir energetika</button>
+      </div>
+
+      <div class="tbl-wrap"><table class="tbl" id="tblLtGeology"></table></div>
+      <div class="gl">Aukščiausios Lietuvos kalvos (m)</div>
+      <div class="tbl-wrap"><table class="tbl" id="tblLtHills"></table></div>
+      <div class="gl">Ežerai, rieduliai, 5 NP, 5 UNESCO ir energetika</div>
+      <div class="tbl-wrap"><table class="tbl" id="tblLtRecords"></table></div>
+
+      <div class="gl">Knygų matrica (tavo PDF biblioteka)</div>
+      <div class="tbl-wrap"><table class="tbl" id="tblBooksMatrix"></table></div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ═══ UNIVERSAL MODAL (POP-UP KONSPEKTAS / OBJEKTO PERŽIŪRA / REDAGAVIMAS) ═══ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div>
+        <div id="mTags" class="task-tags" style="margin-top:0"></div>
+        <div class="modal-title" id="mTitle"></div>
+      </div>
+      <button class="modal-close" id="btnModalClose" aria-label="Uždaryti">✕</button>
+    </div>
+    <div class="modal-body" id="mBody"></div>
+    <div class="modal-footer" id="mFooter"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="./app.js"></script>
+</body>
+</html>

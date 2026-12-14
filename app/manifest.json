@@ -1,0 +1,19 @@
+{
+  "name": "LitGeo 2027 Hub — Olimpiadinis Planas, SRS ir Žemėlapis",
+  "short_name": "LitGeo 2027",
+  "description": "Offline-first Lietuvos geografijos olimpiados (LitGeo 2027 / iGeo) pasiruošimo sistema: 16 konspektų, 800+ pasaulio objektų SRS, tuščias žemėlapis, 195 sostinės ir 2026 m. etalonai.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2eb",
+  "theme_color": "#1a1814",
+  "lang": "lt",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "schemas": [
+    {
+      "id": "sc1",
+      "title": "1. Abrazinio kranto atsitraukimas",
+      "ref": "Kaip 2026 m. Olando kepurė (10 tšk.)",
+      "pts": [
+        "I etapas: bangų mūša (abrazija) skardžio papėdėje + sniego tirpsmo ir gruntinio vandens infiltracija iš viršaus.",
+        "II etapas: išplauta bangų mūšos niša (įduba), nestabili viršutinė nuogulų masė.",
+        "III etapas: skardžio griūtis (gravitacijos rodyklė žemyn), nuogulų/sąnašų krūva paplūdimyje ir priekrantėje.",
+        "IV etapas: bangos išneša sąnašas (išilginė pernaša), susiformuoja banginė platforma, kranto linija pasislenka į sausumą."
+      ]
+    },
+    {
+      "id": "sc2",
+      "title": "2. Krioklio atsitraukimas ir tarpeklis",
+      "ref": "Kaip 2026 m. Igvasu / Niagara (Waugh I)",
+      "pts": [
+        "Viršuje — kieta, atspari uoliena (pvz., bazaltas, klintis); apačioje — minkšta (molis, smiltainis, skalūnas).",
+        "Krintantis vanduo hidrauliniu smūgiu ir abrazija išgraužia išplovos duburį (plunge pool) ir paplauna minkštą uolieną.",
+        "Pakibusi kieta uoliena netenka atramos ir nulūžta (parodyti uolų nuolaužas apačioje).",
+        "Krioklys pamažu traukiasi prieš srovę, palikdamas statų tarpeklį (gorge)."
+      ]
+    },
+    {
+      "id": "sc3",
+      "title": "3. Meandros ir senvagės (oxbow lake) susidarymas",
+      "ref": "Upės vidurupis / žemupis",
+      "pts": [
+        "Išorinis krantas: greitesnė srovė (talvegas), šoninė erozija, status ardomasis krantas.",
+        "Vidinis krantas: lėtesnė srovė, akumuliacija, lėkštas smėlio pusiasalis (point bar).",
+        "Meandros kaklas (neck) siaurėja dėl abipusės erozijos.",
+        "Per potvynį upė pragraužia kaklą tiesiai, senoji kilpa užnešama sąnašomis ir tampa senvage (oxbow lake)."
+      ]
+    },
+    {
+      "id": "sc4",
+      "title": "4. Orografiniai krituliai ir lietaus šešėlis",
+      "ref": "Klimatologija (Andai, Tenerifė, Skandinavija)",
+      "pts": [
+        "Priešvėjinis šlaitas: drėgnas jūrinis oras (pvz., pasatai) priverstas kilti virš kalnų.",
+        "Adiabatinis vėsimas (~1 °C / 100 m sausam, ~0,6 °C drėgnam) → rasos taškas → kondensacija, debesys ir gausūs krituliai.",
+        "Užvėjinis šlaitas: sausas oras leidžiasi, adiabatiškai šyla (feno efektas).",
+        "Lietaus šešėlio zona (sausa stepė ar dykuma, pvz., Patagonija, Atakama, pietų Tenerifė)."
+      ]
+    },
+    {
+      "id": "sc5",
+      "title": "5. Subdukcijos zona",
+      "ref": "Plokščių tektonika (Andai, Japonija)",
+      "pts": [
+        "Sunkesnė bazaltinė vandenyninė plokštė nyra po lengvesne granitine žemynine plokšte.",
+        "Sandūroje — giliavandenė įduba (lovys) ir akrecinė prizmė.",
+        "Išilgai nyrant plokštei — Wadati–Benioff žemės drebėjimų židinių zona (nuo seklių iki gilių).",
+        "Vandens išsiskyrimas → dalinis mantijos lydymasis → magmos kilimas → stratovulkanų lankas / kalnynas."
+      ]
+    },
+    {
+      "id": "sc6",
+      "title": "6. Ledyno reljefas (erozinis + akumuliacinis)",
+      "ref": "Alpinis ir žemyninis apledėjimas",
+      "pts": [
+        "Kalnų (erozinis): karas (cirkas) su ežerėliu, aštri aretė, piramidinis karlingas, U formos trogas, kabantis slėnis.",
+        "Lygumų (akumuliacinis ledyno pakraštys): galinė morena (nerūšiuota), drumlinai (pailgi pagal tėkmę).",
+        "Fliuvioglacialinis (tirpsmo vandenys, rūšiuota): vingiuotas ozas, kamas, ledyno katilas (kettle) ir platus smėlingas zandras."
+      ]
+    },
+    {
+      "id": "sc7",
+      "title": "7. Miesto šilumos sala (UHI) ir Bid-rent profilis",
+      "ref": "Urbanizacija (IB / Waugh II / 2026 Tauragė)",
+      "pts": [
+        "Horizontali ašis: Kaimas → Priemiesčiai → Gyvenamoji zona → Pramonė → CBD (centras) → Priemiesčiai → Kaimas.",
+        "UHI temperatūros kreivė: staigus pikas (+2…+5 °C) virš CBD (asfaltas, betonas, mažas albedo, šilumos išskyrimas), mažas nuosmukis virš miesto parko.",
+        "Bid-rent kreivės: prekyba/biurai (stačiausia, aukščiausia CBD), pramonė (vidutinė), gyvenamieji namai (lėkščiausia)."
+      ]
+    },
+    {
+      "id": "sc8",
+      "title": "8. Demografinio perėjimo modelis (DTM 1–5 etapai)",
+      "ref": "Demografija (IB Core / 2026 Tailandas)",
+      "pts": [
+        "Vertikali ašis: ‰ (gimstamumas/mirtingumas); horizontali ašis: laikas / 5 etapai.",
+        "3 kreivės: CBR (gimstamumas), CDR (mirtingumas) ir bendras gyventojų skaičius (S formos kreivė, 5 et. pradeda leistis).",
+        "Užbrūkšniuotas natūralus prieaugis (tarp CBR ir CDR): didžiausias 2 et. pabaigoje, neigiamas 5 et.",
+        "Prie kiekvieno etapo prirašyti po 1 šalies pavyzdį (pvz., 2 Nigeris, 3 Indija, 4 JAV, 5 Japonija/Lietuva/Tailandas)."
+      ]
+    },
+    {
+      "id": "sc9",
+      "title": "9. Audros hidrografas (Miesto vs. Miško baseinas)",
+      "ref": "Hidrologija (IB Freshwater / 2024 Valensija)",
+      "pts": [
+        "Ašys: kairėje debitas Q (m³/s), apačioje laikas (val.), kairėje viršuje — kritulių stulpelinė diagrama (mm).",
+        "Pažymėti: piko kritulius, piko debitą, delsos laiką (Lag time), kilimo šaką (Rising limb), kritimo šaką ir požeminį nuotėkį (Baseflow).",
+        "Palyginti 2 kreives: urbanizuotas/molingas baseinas (staigi aukšta viršūnė, trumpas lag time) vs. miškingas/smėlingas (žemesnė, ilgesnis lag time)."
+      ]
+    },
+    {
+      "id": "sc10",
+      "title": "10. Išilginė nešmenų pernaša ir nerijos formavimasis",
+      "ref": "Krantų dinamika (Kuršių nerija / Spurn Head / Tombolas)",
+      "pts": [
+        "Vyraujančio vėjo kryptis ir įstrižas bangos užbėgimas (swash) į krantą.",
+        "Statmenas gravitacinis bangos atsitraukimas (backwash) žemyn į jūrą — „pjūklinė“ smėlio dalelių kelionė palei krantą.",
+        "Kranto krypties pasikeitimas ties įlanka → nešmenų sėdimas → auganti nerija (spit) su užlenktu galu (recurve) ir už jos susiformavusia lagūna / druskinga pelke."
+      ]
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "bm_muni",
+      "badge": "I ETAPAS · VASARIO 8–14 SIMULIACIJA",
+      "title": "2026 m. Savivaldybių etapo etalonas (90 tšk. + 30 tšk. testas)",
+      "subtitle": "Kalibruota pagal realius 2026 m. kovo 17 d. (XXXVIII olimpiados „Turizmas pasaulyje“) PDF failus.",
+      "weights": "Teorinės 60 tšk. (4×15) · Žemėlapis 20 tšk. (10+10) · Praktinė schema 10 tšk. · Seminaro Google Forms testas 30 tšk.",
+      "items": [
+        { "id": "m1", "text": "1 užduotis (15 tšk. — Grenlandija): antroji pasaulio sala (Naujoji Gvinėja), didžiausias NP, sostinė Nukas, Arkties gyvūnų atpažinimas iš nuotraukų, tundros biomas, inuitai, vikingai X a., iškasenos (retieji žemių metalai, cinkas, geležis), turizmo veiklos." },
+        { "id": "m2", "text": "2 užduotis (15 tšk. — Igvasu kriokliai): Argentina/Brazilija, krioklių susidarymo mechanizmas (kieta vs. minkšta uoliena), tvari infrastruktūra (pakelti takai, elektrinis traukinukas), klimato kaitos poveikis, 3 ekonominės naudos, tarpvalstybinio UNESCO valdymo + ir −." },
+        { "id": "m3", "text": "3 užduotis (15 tšk. — Baltijos kruizinių uostų lentelė): sezoniškumas vasarą, kodėl Ventspilyje 0 kruizų (pramoninis krovinių uostas, nėra terminalo/traukos), kodėl Gdanske mažiau nei Helsinkyje/Stokholme, Helsinkis↔Talinas keltų fenomenas, Kopenhagos užmiesčio ekskursijos, 2 pasiūlymai Klaipėdai." },
+        { "id": "m4", "text": "4 užduotis (15 tšk. — Tenerifė ir Teidė): Ispanija, patrauklumo priežastys, Kalima (Sacharos dulkės!), karštojo taško (hotspot) vulkanizmas plokštės viduryje, 2 ugnikalnio pavojai, pasatai + orografiniai krituliai šiauriniame šlaite vs. sausi pietūs." },
+        { "id": "m5", "text": "Žemėlapio užduotis (20 tšk.): 20 trumpų užuominų (Venecija, Maču Pikču, Didysis barjerinis rifas, Barselona, Santorinas, Galapagai, Ankor Vatas, Uluru, Islandija, Maljorka, Kilimandžaras, Jeloustounas, Maldyvai ir kt.) + skaičių įrašymas (tuščių apskritimų DAUGIAU nei objektų!)." },
+        { "id": "m6", "text": "Praktinių gebėjimų užduotis (10 tšk.): per 15 min. ranka nubraižyti Olando kepurės abrazinio kranto atsitraukimo etapus su bangų mūša, sąnašomis, jėgų rodyklėmis ir legenda." }
+      ]
+    },
+    {
+      "id": "bm_nat_theory",
+      "badge": "II ETAPAS · DIDŽIAUSIAS SVORIS ×1,63",
+      "title": "Šalies etapo Teorinė užduotis (×1,63) ir Esė kalibravimas",
+      "subtitle": "Parengta pagal realią 2026 m. gegužės 4–6 d. Tauragės šalies finalo Teorinę užduotį (66 tšk.).",
+      "weights": "Svorio koeficientas: ×1,63 (Nr. 1 prioritetas bendroje šalies įskaitoje!)",
+      "items": [
+        { "id": "nt1", "text": "1 užd. (15 tšk. — Viduržemio regionas / Benidormas): Mursijos klimatogramos (17,6 °C, 312 mm) skaitymas (2 palankūs + 2 nepalankūs veiksniai), vertikalaus užstatymo (dangoraižių) argumentai, 1962 vs. 2020 m. žemėnaudos pokyčių palyginimas, 2+ ir 2− masinio turizmo efektai." },
+        { "id": "nt2", "text": "2 užd. (16 tšk. — Turizmas Indokinijoje): 5 kultūrinių objektų (Ankor Vatas, Baganas, Petronas bokštai, Smaragdinė Buda, Švedagono pagoda) susiejimas su nuotraukomis, žemėlapiu ir miestais; 2024 m. turistų lyderiai (Tailandas 35,5 mln., Malaizija 25,5 mln.); Mianmaro atsilikimo ir 2025 m. pasienio konflikto priežastys; Maya Bay (Phi Phi) atkūrimo priemonės." },
+        { "id": "nt3", "text": "3 užd. (13 tšk. — Šiuolaikinė vergovė turizme): sąvoka, 2 rūšys (priverstinis darbas, prekyba žmonėmis/skolų vergovė), 2 priežastys (skurdas, silpna teisė/migracija), 2 turizmo sąsajos (statybos, viešbučiai, sezoniniai migrantai)." },
+        { "id": "nt4", "text": "4 užd. (12 tšk. — Turizmo CO₂ pėdsakas): pagrindinis šaltinis (aviacija/transportas), 3 individualios mažinimo priemonės, grafiko analizė (2020 m. COVID-19 kritimas, vidaus vs. tarptautinių skrydžių dalis, vasaros sezoniškumo pikai)." },
+        { "id": "nt5", "text": "5 užd. (10 tšk. — ESĖ: „Gamtiniai ištekliai kaip geopolitinės galios įrankis XXI a.“): 2 min. planas + PEEL pastraipos su 4–5 konkrečiais Case Studies (pvz., GERD Nilas, Kinijos retieji žemių metalai, Kongo DR kobaltas, Ličio trikampis, ES BRELL/SGD atsijungimas, Hormuzas/OPEC+)." }
+      ]
+    },
+    {
+      "id": "bm_nat_field",
+      "badge": "II ETAPAS · ANTRAS SVORIS ×1,26",
+      "title": "Šalies etapo Aplinkos tyrimas / Lauko užduotis (×1,26)",
+      "subtitle": "Parengta pagal realų 2026 m. Tauragės–Panemunės–Pagramančio lauko tyrimo sąsiuvinį (20 psl.).",
+      "weights": "Svorio koeficientas: ×1,26 — antras svarbiausias blokas! Reikia tvarkingo kartografavimo, legendos, eskizo ir skaičiavimų.",
+      "items": [
+        { "id": "nf1", "text": "Miesto centro kartografavimas (Tauragė): ant kartoschemos tiksliai sužymėti išmaniojo/tvaraus miesto sprendimus, miesto šilumos salos (UHI) taškus (asfaltuotos aikštės be medžių!), patogias automobiliams paslaugas, EV įkrovimo stoteles, paveldo objektus + VISADA sudaryti aiškią LEGENDĄ!" },
+        { "id": "nf2", "text": "Mažiausio LT miesto ir pasienio tyrimas (Panemunė): atstumo/tilto ilgio vertinimas (Karalienės Luizės tiltas pagal 1:6000 mastelį), sodybų funkcinis/būklės kartografavimas, Nemuno pavasario potvynių (ledonešio sangrūdų) mėnesiai ir priežastys, pasienio punkto uždarymo po 2022 m. 3 pokyčiai." },
+        { "id": "nf3", "text": "Akinė panoraminė nuotrauka (Field sketch, 6 tšk.): lauko piešinys linijomis ir spalvomis nuo apžvalgos aikštelės su PRIVALOMAIS elementais — pavadinimas, stebėjimo kryptis/azimutas, pirmas/vidurinis/tolimasis planas ir anotaciniai užrašai!" },
+        { "id": "nf4", "text": "Pakelės objektų stebėjimas važiuojant autobusu: budriai fiksuoti vėjo parkus, tiltus per senvages, karjerus, kapines, bažnyčias ir pramonės/infrastruktūros objektus maršruto schemoje su išnašomis." },
+        { "id": "nf5", "text": "Gamtinės vietovės matavimai ir profilis (Pagramantis, 16 tšk.): upių santakos kryptys, santykinis aukštis (upė → bokšto viršus), tėkmės greičio matavimas (plūdė: v = s / t m/s) ir nutekėjimo laiko skaičiavimas (t = L / v), 210° azimuto reljefo profilio braižymas pagal izohipses!" },
+        { "id": "nf6", "text": "Atodangos stratigrafija ir 3D žemėlapio analizė mokykloje (17 tšk.): atodangos sluoksnių rikiavimas nuo seniausio apačioje iki jauniausio viršuje (Žemaitijos → Medininkų → Grūdos → Baltijos morena → varvos), smėlio tarpsluoksnių reikšmė ledynmečių rekonstrukcijai, 6 objektų susiejimas 3D žemėlapyje." }
+      ]
+    },
+    {
+      "id": "bm_nat_net",
+      "badge": "II ETAPAS · SVORIS ×0,47",
+      "title": "Geo tyrimai internete (×0,47) — OSINT ir GIS įgūdžiai",
+      "subtitle": "Kalibruota pagal realią 2026 m. Tauragės „Geografinių tyrimų internete“ užduotį (10 užduočių, 57 tšk.).",
+      "weights": "Svorio koeficientas: ×0,47 — čia taškus lemia greita atvirkštinė vaizdų paieška, Google Earth/Maps ir statistikos bazės!",
+      "items": [
+        { "id": "nn1", "text": "Pasienių ir išskirtinių pastatų atpažinimas (1–5 užd.): naudok Google Lens / vaizdo paiešką ir Google Maps (pvz., trijų valstybių sankirtos, pasienio pastatai kaip Haskell biblioteka / Baarle-Nassau, pasienio lynų keltas Limite Zero tarp Ispanijos ir Portugalijos per Gvadianą)." },
+        { "id": "nn2", "text": "Gamtinių ir kultūrinių objektų OSINT (6–9 užd.): greitai atpažink iš detalių — potvynių banga „žygiuojančio arklio greičiu“ (Mon Sen Mišelis / Fandžio įlanka), uola virš fjordo (Preikestolen / Trolltunga), odos raugykla be restoranų (Šuaros raugykla Fese!), švytinčios lubos urve (Waitomo urvai, NZ)." },
+        { "id": "nn3", "text": "Skaitmeninės koordinatės ir atstumai: Google Maps dešiniu pelės mygtuku → kopijuoti tikslias koordinates (dešimtainiu formatu pvz. 38.2608° S, 175.1035° E); atstumas iki pusiaujo = platuma (°) × 111,1 km arba „Measure distance“ įrankiu!" },
+        { "id": "nn4", "text": "Pasaulio statistikos lentelės ir maršrutai (10 užd., 10 tšk.): ACI Top 5 judriausi pasaulio oro uostai 2025 m. (Atlanta, Dubajus, Dalasas, Tokijas Haneda, Londonas Heathrow) + tolimiausi tiesioginiai skrydžiai (flightconnections.com / gcmap.com)." },
+        { "id": "nn5", "text": "Privalomos naršyklės žymos: Geoportal.lt (Lietuvos ortofoto/reljefas), Google Earth Web, OpenStreetMap, Our World in Data, Eurostat, Valstybės duomenų agentūra (OSP), World Bank Data, Sentinel Hub." }
+      ]
+    }
+  ],
+  "seminar_2027": {
+    "title": "Vasario 2027 m. seminaro skaidrių modulis (30 tšk. testas)",
+    "status": "Paruošta pildymui 2027 m. vasarį (kai mokytoja atsiųs oficialias skaidres)",
+    "topic": "Oficiali 2027 m. LitGeo tema (įrašyk čia arba įkelk klausimus)",
+    "questions": []
+  },
+  "igeo_2027": {
+    "format_summary": {
+      "title": "iGeo 2027 (Jelgava) — Oficialus formato ir 12 kategorijų gidas",
+      "subtitle": "Parengta pagal oficialias iGeo Test Guidelines (revised 2025). Visos užduotys anglų k.; ne anglakalbiai mokiniai gauna papildomą laiką (+20–30 min.) ir gali naudotis patvirtintu tik tekstiniu dvikalbiu žodynu.",
+      "parts": [
+        {
+          "code": "WRT · 40 %",
+          "name": "Written Response Test",
+          "details": "6 konkrečių problemų (issue-based) skyriai × 15 tšk. = 90 tšk. (po 3–7 klausimus su šaltiniais: žemėlapiais, grafikais, statistika). Laikas: 180 min. + 10 min. skaitymui (ne anglakalbiams). Rašyti tik mėlynu/juodu tušinuku!"
+        },
+        {
+          "code": "MMT · 20 %",
+          "name": "Multimedia Test",
+          "details": "40 klausimų su 4 atsakymų variantais (po 1–2 min./klausimui). Kiekvienas klausimas remiasi šaltiniu (nuotrauka, žemėlapiu, grafiku, video ar garso įrašu). Tikrinami geografiniai įgūdžiai ir pritaikymas, o ne izoliuoti faktai."
+        },
+        {
+          "code": "FWE · 40 %",
+          "name": "Fieldwork Exercise",
+          "details": "3 nuoseklūs etapai: 1) Vietovės kartografavimas (Mapping) → 2) Erdvinės problemos analizė (Spatial Analysis) → 3) Problemos sprendimo erdvinis planas / žemėlapis (Spatial Plan). Paaiškinime grafika (schemos, žemėlapiai, grafikai) VERTINAMA LABIAU nei ilgi tekstai!"
+        }
+      ],
+      "skills": [
+        "13. Žemėlapių įgūdžiai (skaityti, analizuoti, interpretuoti ir braižyti žemėlapius)",
+        "14. Tyrimo ir problemų sprendimo įgūdžiai (inquiry & problem-solving)",
+        "15. Grafikos įgūdžiai (graphicacy — vaizdų, grafikų, nuotraukų, statistikos analizė ir kūrimas)"
+      ],
+      "categories": [
+        { "num": 1, "en": "Climate and climate change", "lt": "Klimatas ir klimato kaita", "plan_ref": "3 sav. (t6), 5 et. (t14)", "task_id": "t6" },
+        { "num": 2, "en": "Hazards and hazard management", "lt": "Gamtiniai pavojai ir jų valdymas", "plan_ref": "3 sav. (t6), Schemos #5", "task_id": "t6" },
+        { "num": 3, "en": "Resources and resource management", "lt": "Ištekliai ir jų valdymas", "plan_ref": "1 sav. B (t4), 5 et. (t14)", "task_id": "t4" },
+        { "num": 4, "en": "Environmental geography and sustainable development", "lt": "Aplinkos geografija ir darnus vystymasis", "plan_ref": "1 sav. B (t4), 2 sav. (t5)", "task_id": "t4" },
+        { "num": 5, "en": "Landforms, landscapes and land use", "lt": "Reljefo formos, kraštovaizdžiai ir žemėnauda", "plan_ref": "2–3 sav. (t5, t6), Schemos #1–6", "task_id": "t5" },
+        { "num": 6, "en": "Agricultural geography and food problems", "lt": "Žemės ūkio geografija ir maisto problemos", "plan_ref": "4 sav. (t7) + 5 et. (t14) · IB Ch. 10 (p. 118–126)", "task_id": "t7" },
+        { "num": 7, "en": "Population and population change", "lt": "Gyventojai ir demografiniai pokyčiai", "plan_ref": "1 et. (t1), Schema #8 (DTM)", "task_id": "t1" },
+        { "num": 8, "en": "Economic geography and globalization", "lt": "Ekonominė geografija ir globalizacija", "plan_ref": "4 sav. (t7), Ekonomikos paketas", "task_id": "t7" },
+        { "num": 9, "en": "Development geography and spatial inequality", "lt": "Raidos geografija ir erdvinė nelygybė", "plan_ref": "1 sav. A (t2), 4 et. (t12)", "task_id": "t2" },
+        { "num": 10, "en": "Urban geography, urban renewal and urban planning", "lt": "Miestų geografija, atnaujinimas ir planavimas", "plan_ref": "4 sav. (t7), 5 et. (t15), Schema #7", "task_id": "t7" },
+        { "num": 11, "en": "Tourism and tourism management", "lt": "Turizmas ir jo valdymas", "plan_ref": "6 sav. (t9) — visas 2026 m. etalonas", "task_id": "t9" },
+        { "num": 12, "en": "Cultural geography and regional identities", "lt": "Kultūrinė geografija ir regioninės tapatybės", "plan_ref": "4 sav. (t7) + 5 et. (t14) · IB Ch. 16 (p. 169–174)", "task_id": "t7" }
+      ]
+    },
+    "cartography": {
+      "badge": "KARTOGRAFIJOS STANDARTAS · LT LAUKO TYRIMUI + iGeo FWE",
+      "title": "iGeo Kartografijos standartas (Cartography Guidelines)",
+      "subtitle": "Privalomos taisyklės tiek Lietuvos šalies etapo lauko tyrimui (×1,26) ir 10 tšk. schemoms, tiek iGeo FWE erdviniam planui (kur vien už konvencijas skiriama 5/10 tšk.!).",
+      "weights": "Įrankiai į egzaminą: juodas/mėlynas rašiklis + spalvoti pieštukai + liniuotė!",
+      "items": [
+        { "id": "cg1", "text": "Pavadinimas (Title): aiškus ir aprašomasis — privalo nurodyti KAS vaizduojama, KUR (vietovė) ir KADA (metai / duomenų data)." },
+        { "id": "cg2", "text": "Sutartiniai ženklai ir Legenda (Map Key): visi žemėlapyje panaudoti taškiniai, linijiniai ir plotiniai simboliai (J. Bertin principai) privalo būti sugrupuoti ir paaiškinti legendoje. Jei prašoma „descriptive key“ — prie kiekvieno ženklo pridėk 1 sakinį apie jo erdvinį pasiskirstymą." },
+        { "id": "cg3", "text": "Mastelis ir Orientacija (Scale & North Arrow): linijinis mastelis (bar scale) arba apytikslis santykis (pvz., „Scale: 1:5,000 approx.“) + Šiaurės rodyklė (ypač kritiška, jei Šiaurė nėra lapo viršuje!)." },
+        { "id": "cg4", "text": "Spalvų konvencijos (atsinešk spalvotus pieštukus!): vanduo — mėlyna; augalija/parkai — žalia; užstatytos teritorijos — rožinė/ruda/pilka; neįvardyti taškai — juodi; transporto linijos — raudonos/pilkos/juodos, bet NE per storos, kad neužgožtų žemėlapio." },
+        { "id": "cg5", "text": "Užrašai ir Anotacijos (Text & Annotations): rašyk įskaitomai juoda spalva; anotacijos — tai trumpi aiškinamieji sakiniai (ne vien pavadinimai!), kuriuos galima surašyti šoniniuose tekstiniuose langeliuose (callout boxes) su rodyklėmis į tikslią vietą žemėlapyje." },
+        { "id": "cg6", "text": "Kompozicija, Generalizacija ir Rėmelis: atrink tik esminius objektus (generalizuok), sudėliok pavadinimą, legendą ir mastelį subalansuotai, naudok rėmelį (border), nurodyk šaltinį/datą ir NEPALIK tuščių baltų plotų („no white space“) erdviniame plane!" },
+        { "id": "cg7", "text": "Pagalbinės diagramos (Map Support): žemėlapį stiprink grafiniais priedais — skerspjūviais (cross-sections), blokdiagramomis, stulpelinėmis/skritulinėmis diagramomis, laiko grafikais ir gyventojų piramidėmis (iGeo grafika visada svarbesnė už ilgus tekstus!)." }
+      ]
+    },
+    "benchmark_2026": {
+      "badge": "5 ETAPAS (KOV.–GEG.) · iGeo 2026 STAMBULAS ETALONAS",
+      "title": "iGeo 2026 Etalonas: WRT (90 tšk.) ir FWE (98 tšk.) analizė",
+      "subtitle": "Ištraukta tiesiogiai iš realių 22-osios iGeo 2026 m. rugpjūčio (Stambulas, Turkija) užduočių ir oficialių vertinimo instrukcijų (Marking Schemes).",
+      "weights": "WRT: 6×15 tšk. (90 tšk. → 40 %) · FWE: Ex.1 (48 tšk.) + Ex.2 (50 tšk.) → 40 %",
+      "items": [
+        { "id": "ig_rules", "text": "WRT auksinės vertinimo taisyklės: 1) Pirmųjų N taisyklė — jei prašo 2 priežasčių, o parašai 3, vertinamos TIK pirmos 2! 2) Rašyti tik mėlynu/juodu tušinuku (be pieštuko), visus atsakymus tik atsakymų sąsiuvinyje (Resource Booklet nevertinamas). 3) Komandiniai žodžiai: Describe (tik faktai, be aiškinimo), Explain (priežastis/mechanizmas), Evaluate/Discuss (būtini IR už, IR prieš argumentai + subalansuota išvada per skirtingus erdvės ir laiko mastelius!)." },
+        { "id": "ig_wrt_a", "text": "WRT Section A (15 tšk. — Miesto liūčių potvyniai / Pluvial flooding): kombinuoto 2 ašių hidrografo braižymas (1982 vs. 2003, Dardenne Creek; −1 tšk. be liniuotės, −1 tšk. jei Y ašis ne nuo 0, −0,5 tšk. už tuščią ašies perteklių!), delsos laiko skaičiavimas (15 val. → 7 val., pikas ×3), hidrologinio ciklo pokyčiai, Sponge City / SuDS vertinimas (ekstremalioms liūtims reikia DERINTI minkštąją + kietąją inžineriją!)." },
+        { "id": "ig_wrt_b", "text": "WRT Section B (15 tšk. — Žemės ūkis ir dirvožemio degradacija): gamtinės vs. antropogeninės priežastys, praktinis sprendimas (privalo tiesiogiai sietis su 1b! Bendros frazės „įvesti įstatymus“ = 0 tšk.), sprendimo ribotumai, regioniniai žemėlapio dėsningumai (tik 1 šalies paminėjimas = 0 tšk.!), poveikis maisto saugumui ir teiginio „Food lies at the heart of the world's environmental issues“ vertinimas." },
+        { "id": "ig_wrt_c", "text": "WRT Section C (15 tšk. — Gamtiniai ištekliai): Resource rent % BVP vs. BVP augimas („Išteklių prakeikimas“ / Resource Curse), lateritinio boksito kasybos aplinkosauginis ir socialinis poveikis, svorį prarandančios aliuminio pramonės paradoksas (4–5 kg boksito → 1 kg Al, bet lydyklos stovi ne prie kasyklų, o prie pigios hidro/geoterminės elektros!), McKelvey diagramos „Reserves“ užtušavimas ir 3 būdai išplėsti atsargas." },
+        { "id": "ig_wrt_d", "text": "WRT Section D (15 tšk. — Arkties ledas): ledo skydų (ištisinė linija) vs. ledo kepurių (punktyras) žymėjimas žemėlapyje, abliacijos procesai, Grenlandijos Camp Summit sniego perskaičiavimas (mm → cm) ir kodėl ledo storis neauga (firnifikacija/suslėgimas + šoninis ledyno tekėjimas), 2025 m. rugsėjo ledo prognozė, 2 Arkties laivybos kelių (NSR, NWP) žymėjimas skirtingomis spalvomis + 3 kitos ekonominės veiklos." },
+        { "id": "ig_wrt_e", "text": "WRT Section E (15 tšk. — Koraliniai rifai ir turizmo valdymas): rifo tipo atpažinimas, susidarymo aprašymas ir anotuota schema, aeronuotraukos žemėnaudos žymėjimas, vertinimas ar trumpa COVID-19 turizmo pauzė atstatė rifus (prieš-Covid / Covid / po-Covid degradacijos priežastys) + 2 ekoturizmo valdymo strategijos." },
+        { "id": "ig_wrt_f", "text": "WRT Section F (15 tšk. — Duomenų centrai ir AI infrastruktūra): pasaulinis AI duomenų centrų pasiskirstymas (2025 m. birželis), Dublino Grange Castle žemėnaudos pokyčiai (2012–2025), 3 lokalizacijos veiksniai (pigi/žalia elektra, vėsus klimatas/aušinimas, šviesolaidžiai/mokesčiai), 2 naudos ir 2 trūkumai vietos bendruomenei, AI kaip naujos pasaulinės erdvinės nelygybės šaltinio diskusija (PRIVALOMI argumentai UŽ ir PRIEŠ!)." },
+        { "id": "ig_fwe_1", "text": "FWE Exercise 1 — Lauko darbas Stambule (2 val. 30 min. + 10 min. skaitymui, 48 tšk., 8 užd.): 10 žemėnaudos taškų (3 tšk.); Į Rytus nukreiptas transporto eskizas nuo Haliç tilto (6 tšk.: viešasis/keltai, keliai, pėstieji, mazgai, Rytų kryptis, estetika); kranto inžinerija (4 tšk.); apleistos pramoninės teritorijos / brownfields (3 tšk. — jei paminėsi tik + arba tik − = 0 tšk.!); 5 taršos rūšių lentelė (5 tšk.); 3 prieinamumo kliūčių neįgaliesiems anotuotas žemėlapis (12 tšk. = vieta+aprašymas+poveikis+sprendimas); turizmo vs. vietos paslaugų lentelė (6 tšk.); Bosforo dvisluoksnė srovė (9 tšk.: N/NE→S/SW, jūros lygio + druskingumo 18‰ vs. 38‰ gradientas, social./ekon./aplink. ± matrica)." },
+        { "id": "ig_fwe_2", "text": "FWE Exercise 2 — Analizė ir Erdvinis planas (1 val. 50 min. ne anglakalbiams, 50 tšk., 6 užd.): topografinis žemėlapis (5 tšk.: po 2 viršūnes/gūbrius/slėnius/balnus + tikslus 160 m taškas be paklaidos!); 1918 vs. šiandien žemėnaudos kaita (4 tšk.); Aukso rago aglomeracijos ekonomika vs. Bosforo pakrantės regeneracija (6 tšk.); gentrifikacijos palyginimo matrica (6 tšk.); žemės drebėjimo pasirengimas ir anotuotas evakuacijos planas (14 tšk.: 3 priemonės + evakuacijos kryptys aukštyn į plynaukštę, susirinkimo aikštės, cunamio/supiltinio grunto rizika); Brownfield pertvarkymo erdvinis planas (15 tšk. = 10 tšk. žemėlapiui [1 pavadinimas, 1 legenda, 1 mastelis+Šiaurė, 1 visa teritorija be baltų plotų, 1 estetika, 5 pavadinti objektai] + 5 tšk. realistiškam, ekonomiškai pagrįstam aprašymui)." }
+      ]
+    }
+  }
+}

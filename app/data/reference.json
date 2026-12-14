@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "lithuania_geology": [
+    {
+      "structure": "Baltijos sineklizė",
+      "location": "Vakarų Lietuva",
+      "details": "Giliai nugrimzdęs kristalinis pamatas (>2 km nuosėdinė danga); <strong>Kambro</strong> naftos telkiniai."
+    },
+    {
+      "structure": "Mozūrijos–Baltarusijos anteklizė",
+      "location": "Pietryčių / Pietų Lietuva",
+      "details": "Prekambrinis kristalinis pamatas arčiausiai paviršiaus (≈ 220 m gylyje); Varėnos geležies rūda (neeksploatuojama)."
+    },
+    {
+      "structure": "Devonas",
+      "location": "Šiaurės Lietuva (Biržai, Pasvalys)",
+      "details": "Dolomitai ir gipsas; intensyvus <strong>karstinis regionas</strong> (>4000 smegduobių: Kirkilai, Karvės ola)."
+    },
+    {
+      "structure": "Permas ir Triasas",
+      "location": "Šiaurės Vakarai (Akmenės kraštas)",
+      "details": "<strong>Permo</strong> klintys (Naujosios Akmenės cementas) ir <strong>Šaltiškių Triaso</strong> molio karjeras (seniausias kasamas molis LT)."
+    },
+    {
+      "structure": "Jura ir Kvarteras",
+      "location": "Papilė / Visa Lietuva",
+      "details": "<strong>Juros</strong> atodangos Papilėje (amonitai, belemnitai). <strong>Kvarteras:</strong> Medininkų (priešpaskutinis, senesnis reljefas) vs. <strong>Nemuno</strong> (paskutinis, ≈ 14–15 tūkst. m., Baltijos/Žemaičių aukštumos, Pietryčių zandras)."
+    }
+  ],
+  "lithuania_hills": [
+    { "hill": "Aukštojas", "height": "293,84 m", "note": "Medininkų aukštuma — aukščiausias Lietuvos taškas (vardas nuo 2005 m.)." },
+    { "hill": "Kruopynė (Žybartonių k.)", "height": "293,57 m", "note": "Medininkų aukštuma." },
+    { "hill": "Juozapinės kalnas", "height": "292,83 m", "note": "Medininkų aukštuma (anksčiau klaidingai laikytas aukščiausiu)." },
+    { "hill": "Nevaišių kalnas", "height": "≈ 289,7 m", "note": "Švenčionių aukštuma." },
+    { "hill": "Dunojaus / Pavištyčio", "height": "284,75 / 282,43 m", "note": "Sūduvos (Baltijos) aukštumos." },
+    { "hill": "Gedanonių / Piliakalnio (Žiezdrių)", "height": "≈ 257 / 247,39 m", "note": "Dzūkų aukštuma / Aukštaičių aukštuma." },
+    { "hill": "Medvėgalis / Šatrija", "height": "234,64 / 229,11 m", "note": "Žemaičių aukštuma." }
+  ],
+  "lithuania_records": [
+    {
+      "category": "Ežerai",
+      "objects": "Drūkšiai · Tauragnas · Asveja · Šventas",
+      "details": "Didžiausias 4480 ha · Giliausias 62,5 m · Ilgiausias 21,9 km (Sartai 14,8 km) · Didžiausias nenuotakus 4,4 km²."
+    },
+    {
+      "category": "Rieduliai",
+      "objects": "Barstyčių (Puokės) · Puntukas",
+      "details": "Didžiausias LT (Skuodo r., 1957 m.) · Antras pagal dydį (Anykščiai, rapakivio granitas)."
+    },
+    {
+      "category": "5 Nacionaliniai parkai",
+      "objects": "Aukštaitijos · Dzūkijos · Žemaitijos · Kuršių nerijos · Trakų",
+      "details": "Centrai: Palūšė (1974 m., seniausias) · Marcinkonys (Čepkeliai) · Plateliai · Nida · Trakai (visi keturi įkurti 1991 m.)."
+    },
+    {
+      "category": "5 UNESCO objektai",
+      "objects": "Vilnius · Kuršių nerija · Kernavė · Struvės lankas · Kaunas",
+      "details": "Metai: 1994 · 2000 (su Rusija) · 2004 · 2005 (10 šalių) · <strong>2023 Modernistinis Kaunas</strong> (1919–1939)."
+    },
+    {
+      "category": "Energetika ir ūkis",
+      "objects": "BRELL · SGD · Jungtys · Pramonė",
+      "details": "<strong>2025-02-09</strong> sinchronizacija su Kontinentine Europa (atsijungta nuo BRELL) · SGD „Independence“ (2014) · NordBalt (700 MW) ir LitPol Link (500 MW) 2015 · Kruonio HAE (900 MW) · Ignalinos AE uždaryta 2009-12-31 · Mažeikių NPZ, Achema, Naujoji Akmenė."
+    }
+  ],
+  "books_matrix": [
+    {
+      "source": "IB Study Guide (Nagle & Cooke, Oxford 2012)",
+      "chapters": "Kompaktiški 1–2 psl. konspektai + paruošti <em>Case Studies</em> su skaičiais: Core (1–4 sk., p. 6–48), Freshwater & Oceans (5–6 sk., p. 51–79), Extreme & Hazards (7–8 sk., p. 80–102), Urban & Global Interactions (11, 13–14 sk.), Essay & Markschemes (p. 187–201).",
+      "stage": "I etapas (1–14 sk.) + II etapas (esė p. 187–201)"
+    },
+    {
+      "source": "David Waugh — Geografija I dalis (LT)",
+      "chapters": "Fizinė geografija ir tiksli lietuviška terminija: Plokščių tektonika ir pavojai (1 sk., p. 8–37; reakcija p. 32), Dūlėjimas/šlaitai (p. 51), Upės (3 sk., p. 58–103), Apledėjimas (4 sk., p. 104), Periglacialas (5 sk., p. 132–141), Krantai (6 sk., p. 142), Orai ir klimatas (9 sk., p. 210), Dirvožemiai (10 sk., p. 266).",
+      "stage": "3 etapas (Sausis) + Schemų dirbtuvė"
+    },
+    {
+      "source": "David Waugh — Geografija II dalis (LT)",
+      "chapters": "Visuomeninė geografija lietuviškai: Gyventojai (1 sk., p. 6), Gyvenvietės ir Christaller (2 sk., p. 52, 76), Urbanizacija (3 sk., p. 84–101), Žemės ūkis ir Von Thünen (4 sk., p. 124, 135), Energijos ištekliai (6 sk., p. 192), Pramonė (7 sk., p. 212), Plėtra (10 sk., p. 288).",
+      "stage": "1 ir 3 etapai (Gruodis–Sausis)"
+    },
+    {
+      "source": "Rubenstein — Cultural Landscape (13th ed., 2020)",
+      "chapters": "Gili žmogaus geografija: GIS ir žemėlapiai (p. 8), Population (2 sk., p. 46), Migration (3 sk., p. 78), Development (10 sk., p. 352), Industry & Energy (11 sk., p. 386), Services & Urban (12–13 sk., p. 432).",
+      "stage": "Gilesniems paaiškinimams po IB Guide"
+    },
+    {
+      "source": "TOPO I ir TOPO II (R. Šalna)",
+      "chapters": "800+ geografinių objektų užduočių ir atsakymų žemėlapiuose. TOPO I — pasaulis (Azija, Afrika, Amerikos, jūros, sąsiauriai); TOPO II — Europa ir Lietuva (p. 47–56).",
+      "stage": "Kasdieniam 15 min. apšilimui"
+    },
+    {
+      "source": "Gaublys (Gamtinė / Visuomeninė)",
+      "chapters": "Lietuvos mokyklinės programos kontekstas ir Lietuvos pavyzdžiai.",
+      "stage": "8 užduotis (Lietuvos geografija)"
+    },
+    {
+      "source": "2026 m. Savivaldybių ir Šalies etapo užduotys",
+      "chapters": "Realus I etapo etalonas: Teorinės 60 tšk. (Grenlandija, Igvasu, Baltijos uostų lentelė), Žemėlapio 20 tšk., Praktinė 10 tšk. (Olando kepurė). Šalies II etapas: Teorinė (×1,63), Aplinkos tyrimas (×1,26), Vaizdinė (×0,66), Geo tyrimai internete (×0,47).",
+      "stage": "9 užduotis (Vasario 8–14 d.) + 5 etapas"
+    }
+  ]
+}

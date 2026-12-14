@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "calendar_range": "2026 m. gruodžio 14 d. – 2027 m. gegužė",
+  "stages": [
+    {
+      "id": "s1",
+      "cls": "",
+      "title": "ETAPAS 1: 3 d. startas iki skrydžio",
+      "dates": "Gruod. 14–16",
+      "desc": "Pirmadienio startas prieš kelionę į Ispaniją: susitvarkyk gyventojų ir demografijos pagrindus (IB Study Guide 1 sk., Rubenstein 2–3 sk.) bei užrakink Azijos sostines ir greitą Europos patikrą.",
+      "tasks": ["t1"]
+    },
+    {
+      "id": "s2",
+      "cls": "spain",
+      "title": "ETAPAS 2: ☀️ Ispanijos kišeninis režimas (18 d.)",
+      "dates": "Gruod. 17 – Saus. 3",
+      "desc": "Jokių vadovėlių ir jokio streso. Kasdien 15–20 min. telefone/iPad'e: Zaboro ir pasaulio objektų SRS (2 skirtukas) + Afrikos ir Okeanijos sostinės bei strateginiai sąsiauriai.",
+      "tasks": ["t3"]
+    },
+    {
+      "id": "s3",
+      "cls": "",
+      "title": "ETAPAS 3: Sausio–Vasario bazė (6 savaitės)",
+      "dates": "Saus. 4 – Vas. 14",
+      "desc": "Sistemingas 6 savaičių teorijos, IB Case Studies, ranka braižomų schemų, Lietuvos geografijos ir 2026 m. Savivaldybių etapo simuliacijos blokas.",
+      "tasks": ["t2", "t4", "t5", "t6", "t7", "t8", "t9"]
+    },
+    {
+      "id": "s4",
+      "cls": "stage4",
+      "title": "ETAPAS 4: 🔥 Savivaldybių (I) etapo šturmas (4 savaitės)",
+      "dates": "Vas. 15 – Kov. 14",
+      "desc": "Oficiali 2027 m. tema: 30 tšk. vasario seminaro skaidrių testas + 20 tšk. teminis kontūrinis žemėlapis + 60 tšk. regionų pjūviai + 10 tšk. anotuota schema.",
+      "tasks": ["t10", "t11", "t12", "t13"]
+    },
+    {
+      "id": "s5",
+      "cls": "stage5",
+      "title": "ETAPAS 5: 🏆 Šalies etapas ir iGeo Jelgavoje",
+      "dates": "Kov. 15 – Geg. vid.",
+      "desc": "Oficialių svorių prioritetas: Teorinė (×1,63), Aplinkos tyrimas (×1,26), Vaizdinė (×0,66), Geo tyrimai internete (×0,47). Esė, topografija/azimutai, lauko tyrimai ir angliškos iGeo užduotys.",
+      "tasks": ["t14", "t15", "t16"]
+    }
+  ],
+  "tasks": {
+    "t1": {
+      "title": "1. Gyventojai ir demografija (DTM, piramidės, migracijos srautai)",
+      "short": "Gruod. 14–16 · CBR, CDR, NIR, TFR, Lee ir Ravenstein modeliai, Refugee vs IDP. Sprintas: Azijos sostinės + greita Europos patikra.",
+      "tags": [["Gruod. 14–16", "t-sprint"], ["IB Core", "t-ib"], ["Visuomeninė", "t-soc"]],
+      "books": "<strong>IB Study Guide (2012):</strong> 1 sk. „Populations in transition“, p. 6–21.<br><strong>Rubenstein (13th ed.):</strong> 2–3 sk. (Population p. 46, Migration p. 78).<br><strong>Waugh II (LT):</strong> 1 sk. „Gyventojai“, p. 6.<br><strong>TOPO I:</strong> Azijos politinis žemėlapis + Europos patikra.",
+      "core": [
+        "<strong>Demografiniai rodikliai:</strong> CBR ir CDR matuojami ‰, o <strong>NIR = (CBR − CDR) / 10</strong> išreiškiamas %. Padvigubėjimo laikas ≈ 70 / NIR (%). Pakeitimo TFR ≈ 2,1.",
+        "<strong>DTM (1–5 etapai):</strong> 2 et. krenta CDR (medicina, higiena); 3 et. krenta CBR (urbanizacija, moterų švietimas); 5 et. CBR < CDR (Japonija, P. Korėja, Lietuva).",
+        "<strong>Migracijos modeliai:</strong> Lee (1966) stūmos/traukos veiksniai + tarpinės kliūtys (<em>intervening obstacles</em>); Ravenstein dėsniai (trumpas atstumas, etapinė migracija, priešsrautas).",
+        "<strong>Statusas:</strong> <em>Refugee</em> (1951 m. konvencija, už sienos) vs. <em>Asylum seeker</em> vs. <em>IDP</em> (šalies viduje). <em>Brain drain</em> vs. <em>Remittances</em>."
+      ],
+      "cases": [
+        "<strong>Japonija & P. Korėja (5 et.):</strong> Japonijoje 65+ sudaro ≈ 29 %; P. Korėjoje TFR ≈ 0,7–0,75. <strong>Nigeris (2 et.):</strong> TFR ≈ 6–7.",
+        "<strong>Sirija & Rohingja:</strong> Sirija ≈ 6,5 mln. pabėgėlių užsienyje; Rohingja ≈ 1 mln. Cox’s Bazaro stovyklose Bangladeše.",
+        "<strong>Persijos įlanka (JAE / Kataras):</strong> užsieniečiai darbo migrantai sudaro ≈ 85–90 % gyventojų (ryški vyrų 20–45 m. persvara piramidėje)."
+      ],
+      "diag": "Gyventojų piramidžių skaitymas (I etapo 1–3 tšk. klausimai): plačiabazė = 2 et. (Nigeris), apversta = 5 et. (Japonija/Lietuva), asimetriška vyrų pusė = JAE/Kataras. Starto sprintas: išlaikyti Azijos sostines ir greitą Europos patikrą ≥ 90 %.",
+      "traps": "NIR yra procentai, ne promilės! „Klimato pabėgėlis“ neturi oficialaus teisinio statuso pagal 1951 m. Ženevos konvenciją. Azijoje nepainiok: Mianmaras → Nepjido, JAE → Abu Dabis, Turkija → Ankara.",
+      "decks": ["cap_asia", "cap_europe"]
+    },
+    "t3": {
+      "title": "2. ☀️ Kišeninis režimas be vadovėlių (Ispanija, 18 d.)",
+      "short": "Gruod. 17 – Saus. 3 · Kasdien 15–20 min. Zaboro / pasaulio objektų SRS + Afrikos ir Okeanijos sostinės.",
+      "tags": [["Gruod. 17 – Saus. 3", "t-sprint"], ["Atostogos", "t-ib"]],
+      "books": "<strong>Įrankiai šiame Hub'e (100 % offline):</strong> 2 skirtukas „🌍 Objektai ir SRS“ (Zaboro + pasaulio objektai) ir 3 skirtukas „🗺️ Sostinės ir TOPO“ (Afrika, Okeanija, Spąstai, sąsiauriai).",
+      "core": [
+        "<strong>Jokių sunkių knygų:</strong> tik 15–20 min. per dieną (skrydyje, kelionėje, prie kavos ar vakare — veikia visiškai be interneto!).",
+        "<strong>Zaboro ir objektų SRS:</strong> po 15–20 naujų kortelių per dieną per SM-2 algoritmą; vertink sąžiningai: Nežinau (1 min) / Sunkiai / Gerai / Lengvai.",
+        "<strong>Afrikos ir Okeanijos sostinės:</strong> užrakink visas Afrikos ir Okeanijos sostines bei 2026 m. pokyčius ≥ 90 %, pridėk po 1 strateginių sąsiaurių testą."
+      ],
+      "cases": [
+        "<strong>Strateginiai „butelio kakleliai“:</strong> Hormuzas (≈ 20 % naftos), Malaka (Azijos prekyba), Bab el Mandebas (Raudonoji jūra), Lomboko sąsiauris (Voleso linija).",
+        "<strong>2026 m. sostinių spąstai:</strong> Pusiaujo Gvinėja → Ciudad de la Paz (nuo 2026-01-02), Egiptas → The New Capital, Burundis → Gitega, Tanzanija → Dodoma."
+      ],
+      "diag": "Žiūrėdamas į nežinomą Zaboro nuotrauką, pirma spėk klimato juostą (augalija, stogai, dirvožemio spalva) ir kultūrinį regioną, tik tada atversk atsakymą ir įrašyk savo „kabliuką“.",
+      "traps": "Nebandyk vieną dieną sukalinėti 100 naujų kortelių — geriau kasdien stabiliai 15–20 min., kad grįžęs sausio 4 d. turėtum tvirtą SRS bazę.",
+      "decks": ["cap_africa", "cap_oceania", "cap_traps", "straits_strategic"]
+    },
+    "t2": {
+      "title": "3. 1 sav. (A): Raidos nelygybė ir statistinių lentelių analizė",
+      "short": "Saus. 4–10 · IB Guide 2 sk. (HDI/IHDI, Gini, MPI, Rostow vs Wallerstein) + lentelių analizė + Š./P. Amerikos sostinės.",
+      "tags": [["Saus. 4–10", "t-sprint"], ["IB Core", "t-ib"], ["Visuomeninė", "t-soc"]],
+      "books": "<strong>IB Study Guide (2012):</strong> 2 sk. „Disparities in wealth and development“, p. 22–31.<br><strong>Waugh II (LT):</strong> 10 sk. „Pasaulio šalių socialinė ekonominė plėtra“, p. 288.<br><strong>Rubenstein (13th ed.):</strong> 10 sk. Development, p. 352.<br><strong>TOPO I:</strong> Šiaurės ir Pietų Amerika.",
+      "core": [
+        "<strong>HDI ir nelygybė:</strong> HDI = sveikata (gyvenimo trukmė) + švietimas + BNP/gyv. (PPP). <strong>IHDI</strong> koreguoja pagal nelygybę. <strong>Gini</strong> (0–1) ir Lorenzo kreivė; <strong>MPI</strong> (daugiamatis skurdas).",
+        "<strong>Teorijos:</strong> Rostow 5 augimo etapai vs. Wallerstein pasaulio sistemų teorija (<em>Core – Semi-periphery – Periphery</em>).",
+        "<strong>Pagalba vs. Prekyba:</strong> <em>Tied aid</em> (susieta pagalba), <em>Fair Trade</em> (sąžininga prekyba), mikrokreditai, skolos nurašymas (HIPC)."
+      ],
+      "cases": [
+        "<strong>Botsvana vs. Kongo DR:</strong> Botsvana per 50/50 bendrovę <em>Debswana</em> deimantų pajamas investavo į švietimą ir sveikatą; Kongo DR (≈ 70 % kobalto) kenčia nuo „išteklių prakeikimo“.",
+        "<strong>Bangladešas:</strong> drabužių eksportas ≈ 80 %; <em>Rana Plaza</em> 2013 m. (1134 žuvo); <em>Grameen Bank</em> mikrokreditai."
+      ],
+      "diag": "Statistinių lentelių analizė (kaip 2026 m. Baltijos uostų užduotyje): lygindamas šalis visada nurodyk 1) didžiausią/mažiausią reikšmę su tiksliu skaičiumi, 2) skirtumą (kartais arba %), 3) 2 geografines priežastis. Savaitės tikslas: Š./P. Amerikos sostinės → visas pasaulis ≥ 90 %!",
+      "traps": "Afrikos ir pasaulio 2026 m. spąstai: Pusiaujo Gvinėja → <strong>Ciudad de la Paz</strong> (nuo 2026-01-02, ne Malabo!), Egiptas → <strong>The New Capital</strong> (ne Kairas), Burundis → Gitega, Tanzanija → Dodoma, Bolivija → Sukrė (konst.) ir La Pasas (vyriausybės).",
+      "decks": ["cap_namerica", "cap_samerica", "cap_traps"]
+    },
+    "t4": {
+      "title": "4. 1 sav. (B): Ištekliai, energija, dirvožemiai ir vandens pėdsakas",
+      "short": "Saus. 4–10 · IB Guide 3–4 sk., Waugh II 6 sk., Waugh I 10 sk. Dirvožemiai, vandens pėdsakas, kritiniai mineralai.",
+      "tags": [["Saus. 4–10", "t-sprint"], ["IB Core", "t-ib"], ["Fizinė/Ekon.", "t-phys"]],
+      "books": "<strong>IB Study Guide (2012):</strong> 3–4 sk., p. 32–48.<br><strong>Waugh II (LT):</strong> 6 sk. „Energijos ištekliai“, p. 192.<br><strong>Waugh I (LT):</strong> 10 sk. „Dirvožemiai“, p. 266.",
+      "core": [
+        "<strong>Vandens stresas (Falkenmark):</strong> <1700 m³/žm./m. stresas, <1000 trūkumas, <500 absoliutus. <strong>Fizinis</strong> (Artimieji Rytai) vs. <strong>Ekonominis</strong> (Subsacharos Afrika). Virtualus vanduo: 1 kg jautienos ≈ 15 000 l.",
+        "<strong>Malthus vs. Boserup:</strong> Malthus (resursų riba ir krizė) vs. Boserup (poreikis skatina technologines inovacijas). Ekologinis pėdsakas (gha).",
+        "<strong>Dirvožemiai ir degradacija:</strong> Podzolis (taiga, baltas E horizontas), Juodžemis (stepė), Lateritas (atogrąžos, raudonas, nederlingas po miško kirtimo), druskėjimas dėl drėkinimo."
+      ],
+      "cases": [
+        "<strong>Aralo jūra:</strong> prarado ≈ 90 % ploto nuo 1960 m. dėl Amudarjos ir Sirdarjos nukreipimo medvilnei.",
+        "<strong>Kritiniai mineralai:</strong> Ličio trikampis (Čilė, Argentina, Bolivija; didžiausia gavyba Australijoje), kobaltas (Kongo DR ≈ 70 %), retieji žemių metalai (Kinija)."
+      ],
+      "diag": "Praktika 1 savaitei: 1) išnagrinėk 1 statistinę energijos balanso ar vandens naudojimo lentelę (IB p. 40–45); 2) pasitikrink dirvožemių ir strateginių išteklių rinkinius bei žymėk kritinių mineralų vietoves Tuščio žemėlapio treniruoklyje.",
+      "traps": "Atogrąžų miškai vešlūs, bet jų dirvožemis (lateritas) nederlingas — maistinės medžiagos yra pačioje biomasėje! Fosilinis kuras sudaro ≈ 80 % pirminės energijos (nepainiok su vien elektra).",
+      "decks": ["soils", "strategic_objects"]
+    },
+    "t5": {
+      "title": "5. 2 sav.: Upės, krantai ir vandenynai (hidrografai, potvyniai, abrazija)",
+      "short": "Saus. 11–17 · IB Guide 5–6 sk., Waugh I 3 ir 6 sk. Praktika: 3 schemos ranka + TOPO I jūros/upės.",
+      "tags": [["Saus. 11–17", "t-sprint"], ["IB Option", "t-ib"], ["Schemos", "t-phys"]],
+      "books": "<strong>IB Study Guide (2012):</strong> 5–6 sk. (Freshwater & Oceans), p. 51–79.<br><strong>Waugh I (LT):</strong> 3 sk. „Upės“ (p. 58–103), 6 sk. „Krantai“ (p. 142).<br><strong>TOPO I:</strong> jūros, įlankos, sąsiauriai, srovės, upės.",
+      "core": [
+        "<strong>Audros hidrografas:</strong> <em>Lag time</em> (delsos laikas), <em>Rising limb</em>, <em>Baseflow</em>. Trumpas delsos laikas = miestas, molis, statūs šlaitai. <strong>Hjulström kreivė:</strong> molį eroduoti reikia didesnio greičio nei smėlį dėl kohezijos.",
+        "<strong>Krantų dinamika:</strong> abrazinis krantas (bangų mūšos niša → griūtis → banginė platforma), išilginė nešmenų pernaša (<em>longshore drift</em> → nerijos, Kuršių nerija). Rija vs. Fiordas vs. Dalmatinis krantas.",
+        "<strong>Vandenynai:</strong> šaltos srovės + <em>upwelling</em> → pakrančių dykumos (Atakama, Namibas). UNCLOS: 12 jūrmylių teritoriniai vandenys, 200 jūrmylių EEZ."
+      ],
+      "cases": [
+        "<strong>GERD (Mėlynasis Nilas, Etiopija):</strong> 5,15 GW galia, 74 mlrd. m³; Egiptas 97 % gėlo vandens gauna iš Nilo.",
+        "<strong>Trijų Tarpeklių HE (Jangdzė):</strong> 22,5 GW, perkelta ≈ 1,3 mln. žmonių. <strong>Bangladešas:</strong> Gango–Brahmaputros delta, musonai + sniego tirpsmas + ciklonų patvankos."
+      ],
+      "diag": "<strong>Braižymas ranka (Schemų dirbtuvė #1, #2, #3):</strong> nubraižyk 1) abrazinio kranto atsitraukimą (kaip 2026 m. Olando kepurė), 2) krioklio atsitraukimą (kaip Igvasu), 3) meandros ir senvagės susidarymą.",
+      "traps": "Eustatiniai svyravimai = pasaulinis vandens tūrio pokytis; Izostatiniai = Žemės plutos kilimas/leidimasis (Skandinavija kyla po ledynmečio).",
+      "decks": ["rivers_continents", "currents_trenches", "lakes_bays", "seas_arctic_asia"]
+    },
+    "t6": {
+      "title": "6. 3 sav.: Ledynai, dykumos, tektonika ir geofiziniai pavojai",
+      "short": "Saus. 18–24 · IB Guide 7–8 sk., Waugh I 1, 4–5, 9 sk. Praktika: 3 schemos ranka + ugnikalniai ir kalnai.",
+      "tags": [["Saus. 18–24", "t-sprint"], ["IB Option", "t-ib"], ["Schemos", "t-phys"]],
+      "books": "<strong>IB Study Guide (2012):</strong> 7–8 sk. (Extreme environments & Hazards), p. 80–102.<br><strong>Waugh I (LT):</strong> 1 sk. Plokščių tektonika (p. 8–37, reakcija į pavojų p. 32), Dūlėjimas/šlaitai (p. 51), Apledėjimas (4 sk., p. 104), Periglacialas (5 sk., p. 132–141), Klimatas (9 sk., p. 210).",
+      "core": [
+        "<strong>Ledynai ir periglacialas:</strong> egzaracija (karas, aretė, karlingas, trogas) vs. akumuliacija (morena, drumlinas) vs. fliuvioglacialas (ozas, kamas, zandras). Periglacialas: amžinasis įšalas, <em>pingo</em>, poligoninis gruntas, solifliukcija.",
+        "<strong>Dykumos ir atmosfera:</strong> barchanai (ragai pavėjui), jardangai, vadės, plajos. Hadley/Ferrel/Polar, ITCZ, <strong>ENSO</strong> (El Niño: sausros Australijoje/Indonezijoje, liūtys Peru), <strong>NAO</strong> (Lietuvos žiemos), Köppen (LT = Dfb).",
+        "<strong>Pavojai:</strong> Rizika = (Pavojus × Pažeidžiamumas) / Gebėjimas susidoroti. <strong>Park</strong> atsako kreivė (Waugh I p. 32) ir <strong>PAR</strong> modelis."
+      ],
+      "cases": [
+        "<strong>Haitis 2010 vs. Čilė 2010:</strong> Mw 7,0 (>200 000 aukų) vs. Mw 8,8 (≈ 525 aukos dėl statybos kodų).",
+        "<strong>Nargis 2008 vs. Fani 2019:</strong> Mianmaras (≈ 138 000 aukų) vs. Odisha, Indija (evakuota 1,2 mln., tik ≈ 64 aukos).",
+        "<strong>Trans-Aliaskos naftotiekis:</strong> pakeltas ant polių su <em>thermosyphons</em>, kad neištirpdytų permafrosto."
+      ],
+      "diag": "<strong>Braižymas ranka (Schemų dirbtuvė #4, #5, #6):</strong> 1) orografiniai krituliai ir lietaus šešėlis, 2) subdukcijos zona (Wadati-Benioff), 3) ledyno erozinis ir akumuliacinis reljefas. Pažymėk Kunluno aukščiausią viršūnę — <strong>Liushi Shan (7167 m)</strong>!",
+      "traps": "Magnitudė (Mw) ≠ Intensyvumas (Mercalli). Ozas ir zandras yra tirpsmo vandenų (rūšiuoti), o morena ir drumlinas — tiesiogiai ledyno (nerūšiuoti). Kunluno kalnų aukščiausia viršūnė yra Liushi Shan (7167 m), NE Aksai Činas!",
+      "decks": ["glacial", "advanced_landforms", "clouds", "volcanoes", "mountains_continents"]
+    },
+    "t7": {
+      "title": "7. 4 sav.: Miestai, pramonė, žemės ūkis, maisto problemos, kultūra ir globalizacija",
+      "short": "Saus. 25–31 · IB Guide 10–11, 13–14, 16 sk., Waugh II 2–4, 7 sk., Rubenstein 11–12 sk. + 2 schemos ranka + regionų pjūviai.",
+      "tags": [["Saus. 25–31", "t-sprint"], ["IB HL/Opt", "t-ib"], ["Visuomeninė", "t-soc"]],
+      "books": "<strong>IB Study Guide (2012):</strong> 10 sk. (Food & Health / Žemės ūkis ir maisto problemos, p. 118–126), 11 sk. (Urban, p. 131), 13–14 sk. (Global interactions, p. 149), 16 sk. (Cultural geography & regional identities / Sociocultural exchanges, p. 169–174).<br><strong>Waugh II (LT):</strong> Gyvenvietės ir Christaller (2 sk., p. 52, 76), Urbanizacija (3 sk., p. 84–101), Žemės ūkis ir Von Thünen (4 sk., p. 124, 135), Pramonė (7 sk., p. 212).<br><strong>Rubenstein (13th ed.):</strong> 11–12 sk. (Industry & Services, p. 386–432).",
+      "core": [
+        "<strong>Miestų modeliai:</strong> Burgess (koncentriniai žiedai), Hoyt (sektoriai), Harris–Ullman (daugelio branduolių), Christaller (šešiakampiai, slenkstis ir spindulys), Bid-rent. <strong>UHI</strong> (miesto šilumos sala +2…+5 °C).",
+        "<strong>Žemės ūkis, maisto problemos ir pramonė (iGeo Kat. 6):</strong> <strong>Von Thünen</strong> (žemės ūkio žiedai) vs. <strong>Weber</strong> (pramonė prie žaliavos); maisto nesaugumas, dirvožemio degradacija, žalioji revoliucija vs. tvari agromiškininkystė (<em>IB Ch. 10, p. 118–126</em>).",
+        "<strong>Globalizacija ir kultūrinė geografija (iGeo Kat. 12):</strong> laiko–erdvės susitraukimas, TNK, SEZ (Šendženas), <em>maquiladoras</em>; kultūrinė difuzija, kultūrinis imperializmas vs. glokalizacija ir regioninių tapatybių išsaugojimas (<em>IB Ch. 16, p. 169–174</em>)."
+      ],
+      "cases": [
+        "<strong>Medeljinas (Kolumbija):</strong> <em>Metrocable</em> keltuvai sujungė kalnų lūšnynus su centru, žmogžudysčių sumažėjo >90 %.",
+        "<strong>Dharavi (Mumbajus):</strong> ≈ 1 mln. žm. 2,1 km² plote, neformali perdirbimo ekonomika ≈ 1 mlrd. USD/m. <strong>Šendženas:</strong> nuo 30 tūkst. (1980 m.) iki >17 mln. per SEZ."
+      ],
+      "diag": "<strong>Braižymas ranka (Schemų dirbtuvė #7, #8):</strong> nubraižyk Miesto šilumos salos (UHI) + Bid-rent profilį bei DTM 1–5 etapų grafiką. Peržiūrėk pasaulio miestų ir tradicinės architektūros paketus.",
+      "traps": "Nepainiok <em>Weberio</em> (pramonė) su <em>Von Thūnenu</em> (žemės ūkis), o <em>Urbanization rate</em> (% dalis) su <em>Urban growth</em> (absoliutus augimas).",
+      "decks": ["traditional_architecture"]
+    },
+    "t8": {
+      "title": "8. 5 sav.: Lietuvos ir Europos fizinė/visuomeninė geografija",
+      "short": "Vas. 1–7 · TOPO II (p. 47–56), Baltijos sineklizė, Devonas/Permas/Triasas/Jura, 2025-02-09 BRELL sinchronizacija, UNESCO.",
+      "tags": [["Vas. 1–7", "t-sprint"], ["Lietuva", "t-lt"]],
+      "books": "<strong>TOPO II (R. Šalna):</strong> Europos fizinė geografija + p. 47–56 (Lietuvos paviršius, vandenys, saugomos teritorijos).<br><strong>Gaublys</strong> + šio Hub'o 5 skirtukas „📚 Žinynas ir Lietuva“.",
+      "core": [
+        "<strong>Tektonika ir geologija:</strong> Rytų Europos platforma — vakaruose <strong>Baltijos sineklizė</strong> (Kambro nafta), pietryčiuose <strong>Mozūrijos–Baltarusijos anteklizė</strong>. Biržų Devono gipsas/karstas, Akmenės Permo klintys ir Šaltiškių Triaso molis, Papilės Juros atodangos.",
+        "<strong>Reljefas ir vandenys:</strong> Medininkų (senesnis, Aukštojas 293,84 m) vs. Nemuno apledėjimas. Drūkšiai (4480 ha), Tauragnas (62,5 m), Asveja (21,9 km), Čepkeliai, Žuvintas (1937 m.).",
+        "<strong>Energetika ir UNESCO:</strong> <strong>2025-02-09</strong> sinchronizacija su Kontinentine Europa (atsijungta nuo BRELL), SGD „Independence“ (2014), NordBalt/LitPol Link (2015), Kruonio HAE (900 MW). 5 UNESCO (įsk. 2023 m. Modernistinis Kaunas)."
+      ],
+      "cases": [
+        "<strong>Energetinė transformacija (2009–2025):</strong> nuo Ignalinos AE uždarymo (2009-12-31) per SGD terminalą ir jungtis iki visiško atsijungimo nuo BRELL 2025-02-09."
+      ],
+      "diag": "Atlik visus Lietuvos TOPO II puslapius (47–56 psl.), pereik <code>lietuva_pilna</code> paketą SRS treniruoklyje ir išlaikyk visus 4 Lietuvos rinkinius ≥ 90 %.",
+      "traps": "Aukščiausias LT taškas — <strong>Aukštojas (293,84 m)</strong>, antras — Kruopynė (293,57 m), o nebe Juozapinės kalnas (292,83 m)!",
+      "decks": ["lt_relief", "lt_water", "lt_protected", "lt_economy"]
+    },
+    "t9": {
+      "title": "9. 6 sav.: 2026 m. Savivaldybių etapo užduočių simuliacija su laikmačiu",
+      "short": "Vas. 8–14 · Realių 2026 m. užduočių sprendimas su laikmačiu (Teorinės 60 + Žemėlapis 20 + Praktinė 10 tšk.).",
+      "tags": [["Vas. 8–14", "t-sprint"], ["Simuliacija", "t-lt"]],
+      "books": "<strong>Tavo šaltiniai:</strong> <code>Teorines-uzduotys_2026 savivaldybes.pdf</code>, <code>Zemelapio-uzduotis_2026.pdf</code>, <code>Praktiniu-gebejimu-uzduotis_2026 (1).pdf</code> + 4 skirtukas „📝 Egzaminai ir Schemos“.",
+      "core": [
+        "<strong>Teorinės užduotys (60 tšk. = 4×15 tšk.):</strong> išspręsk Grenlandijos (gamta, gyvūnai, iškasenos, tauta), Igvasu krioklių (erozija, Itaipu HE, pasienio UNESCO) ir Baltijos jūros uostų lentelės užduotis.",
+        "<strong>Praktinė užduotis (10 tšk.):</strong> per 15 min. ranka nubraižyk Olando kepurės abrazinio kranto atsitraukimo etapus su bangų mūša, gruntiniu vandeniu ir jėgų rodyklėmis.",
+        "<strong>Žemėlapio užduotis (20 tšk.):</strong> pasitikrink greitį atpažįstant 20 objektų iš trumpų užuominų ir žymint juos kontūriniame žemėlapyje."
+      ],
+      "cases": [
+        "<strong>Tikslas:</strong> pajusti realų savivaldybių etapo atsakymų ilgį (1–3 punktai, jokių ilgų esė!) ir pamatyti, kiek taškų surenki dar net nežinodamas 2027 m. temos."
+      ],
+      "diag": "Po simuliacijos įvertink, kur praradai daugiausiai taškų: ar ant lentelių skaičių, ar ant schemos anotacijų, ar ant kontūrinio žemėlapio.",
+      "traps": "Žemėlapio užduotyje tuščių apskritimų būna <strong>daugiau</strong> nei objektų lentelėje — neskubėk ir tikrink koordinates pagal kaimyninius objektus.",
+      "decks": []
+    },
+    "t10": {
+      "title": "10. 🔥 30 tšk. Google Forms testas (Vasario 2027 m. seminaro skaidrės)",
+      "short": "Vas. 15 – Kov. 14 · Oficialios 2027 m. temos mokytojų seminaro skaidrių iškalimas ir savikontrolės testas.",
+      "tags": [["I Etapas · 30 tšk.", "t-lt"], ["Seminaras", "t-sprint"]],
+      "books": "<strong>Pagrindinis šaltinis:</strong> 2027 m. vasario mėn. mokytojų seminaro skaidrės apie oficialią LitGeo temą (gauk per mokytoją!) + 4 skirtuko Seminaro modulis.",
+      "core": [
+        "<strong>Kodėl tai kritiškai svarbu:</strong> 30 taškų Google Forms testas savivaldybių etape sudaromas tiesiogiai iš šių skaidrių.",
+        "<strong>Darbo metodas:</strong> iš kiekvienos skaidrės išsirašyk: 1) naujus terminus, 2) konkrečius paminėtus skaičius ir metus, 3) paminėtus pasaulio ir Lietuvos objektus.",
+        "<strong>Kartojimas:</strong> peržiūrėk savo išrašą 3 kartus — vasario pabaigoje, kovo 1 savaitę ir 2 dienas prieš I etapą."
+      ],
+      "cases": [
+        "<strong>Strategija:</strong> šioje dalyje realu surinkti 27–30/30 tšk. — tai sukuria milžinišką atsargą prieš likusias užduotis."
+      ],
+      "diag": "Atkreipk dėmesį į skaidrėse esančias diagramas, žemėlapius ir nuotraukas — dažnai Google Forms klausime įdedama ta pati arba labai panaši iliustracija.",
+      "traps": "Nepraleisk smulkių prierašų po grafikais ir šaltinių pavadinimų skaidrėse.",
+      "decks": []
+    },
+    "t11": {
+      "title": "11. 🔥 20 tšk. Teminis kontūrinis žemėlapis",
+      "short": "40–50 su 2027 m. tema susijusių pasaulio vietovių žymėjimas tuščiame žemėlapyje.",
+      "tags": [["I Etapas · 20 tšk.", "t-lt"], ["Žemėlapis", "t-sprint"]],
+      "books": "<strong>TOPO I ir TOPO II</strong> + 2 skirtuko „Tuščias žemėlapis“ (offline pinpoint treniruoklis) + seminaro skaidrių vietovės.",
+      "core": [
+        "<strong>Sąrašo sudarymas:</strong> kai tik paskelbs 2027 m. temą, susidaryk 40–50 svarbiausių su ja susijusių objektų (pvz., GERD, Salar de Uyuni, Kongo DR kobalto juosta, Aralas, Tuvalu, Maldyvai, Dharavi, Medeljinas, Šendženas, LLDC šalys).",
+        "<strong>Treniruotė:</strong> 10 tšk. skiriama už objekto atpažinimą iš 2 sakinių užuominos, 10 tšk. — už tikslų skaičiaus įrašymą žemėlapyje."
+      ],
+      "cases": [
+        "<strong>Kasdienis pratimas:</strong> 20 min. per dieną — naudok šios programėlės „Užuominos“ ir „Tuščias žemėlapis“ režimus (tikslas: <300 km paklaida)."
+      ],
+      "diag": "Mokykis ne tik šalį, bet ir <strong>tikslią vietą šalies viduje</strong> (pvz., šiaurės Čilė vs. pietų Čilė; Rytų Kinija vs. Vakarų Kinija).",
+      "traps": "Daugelis žino objekto pavadinimą, bet praranda 10 tšk. žemėlapyje, nes supainioja gretimus taškus (pvz., Boliviją su Peru ar Malį su Nigeriu).",
+      "decks": []
+    },
+    "t12": {
+      "title": "12. 🔥 60 tšk. Kompleksiniai regionų pjūviai (4×15 tšk.)",
+      "short": "Oficialios 2027 m. temos regionų pjūviai: gamta + ekonomika + statistika.",
+      "tags": [["I Etapas · 60 tšk.", "t-lt"], ["IB Case Studies", "t-ib"]],
+      "books": "<strong>IB Study Guide (2012):</strong> p. 22–48, 80–102.<br><strong>2026 m. Teorinių užduočių pavyzdys</strong> (Grenlandija, Igvasu, Baltijos uostai).",
+      "core": [
+        "<strong>Kaip atrodo 15 tšk. blokas:</strong> vienas regionas ar objektas nagrinėjamas kompleksiškai — fizinė geografija (reljefas, klimatas, biomas) + ištekliai/ūkis + gyventojai/problemos + 1 grafikas/lentelė.",
+        "<strong>6 pagrindiniai pjūviai:</strong> 1) Determinizmas vs. Posibilizmas (Nyderlandai vs. Bangladešas); 2) 32 LLDC sausumos šalys (Bolivija, Etiopija); 3) Sahelio dykumėjimas; 4) Andų Ličio trikampis; 5) Nilo baseinas (GERD); 6) Arkties jūrų kelias ir Grenlandija."
+      ],
+      "cases": [
+        "<strong>Atsakymo formatas I etape:</strong> už 2 tšk. rašyk 2 aiškius, skirtingus priežastinius punktus; už 3 tšk. — 3 punktus. Nerašyk „vandens“, rašyk terminais ir skaičiais."
+      ],
+      "diag": "Treniruokis atpažinti regioninius gyvūnus, biomus ir tradicinę architektūrą iš nuotraukų — 2026 m. Grenlandijos užduotyje reikėjo atpažinti Arkties gyvūnus iš nuotraukų.",
+      "traps": "Nepraleisk gamtinės geografijos klausimų socialinėje temoje — net „galimybių“ temoje bus klausimų apie klimatą, sroves, uolienas ar dirvožemį.",
+      "decks": []
+    },
+    "t13": {
+      "title": "13. 🔥 10 tšk. Praktinių gebėjimų šlifavimas (Schemos)",
+      "short": "10 min. anotuotų schemų testas ranka su rodyklėmis, etapais ir sutartiniais ženklais.",
+      "tags": [["I Etapas · 10 tšk.", "t-lt"], ["Schemos", "t-phys"]],
+      "books": "<strong>Šios programėlės 4 skirtukas:</strong> „📝 Egzaminai ir Schemos“ (10 anotuotų schemų dirbtuvė).",
+      "core": [
+        "<strong>Vertinimo kriterijai (10 tšk.):</strong> 1) aiškus pavadinimas ir tvarkingi etapai (pvz., I → II → III); 2) teisingos <strong>veikiančių jėgų rodyklės</strong> (bangos, vėjas, gravitacija, tektonika); 3) tikslūs lietuviški terminai ant brėžinio; 4) sutartinių ženklų paaiškinimas (legenda).",
+        "<strong>Treniruotė:</strong> kovo pradžioje išsitrauk 2 atsitiktines schemas iš dirbtuvės ir nubraižyk jas per 10 min. be jokių užrašų."
+      ],
+      "cases": [
+        "<strong>2026 m. Olando kepurės pamoka:</strong> taškai skiriami ne už meninį grožį, o už parodytą <em>procesą</em> (sniego tirpsmas → gruntinio vandens infiltracija → šlaito išplovimas + bangų abrazija → griūtis)."
+      ],
+      "diag": "Visada pasitikrink: ar ant tavo schemos yra bent 5–6 konkretūs anotaciniai užrašai ir aiški legenda?",
+      "traps": "Niekada nepalik „pliko“ piešinio be rodyklių ir paaiškinimų — be anotacijų schema surenka tik 2–3 taškus iš 10.",
+      "decks": []
+    },
+    "t14": {
+      "title": "14. 🏆 Šalies teorinė dalis (×1,63), Esė ir iGeo WRT (40 %)",
+      "short": "Kov. 15 – Geg. vid. · Didžiausio svorio dalis (×1,63)! IB Guide p. 187–201, PEEL, iGeo 2026 WRT etalonas + IB Ch. 10 (maistas) ir Ch. 16 (kultūra).",
+      "tags": [["II Etapas · ×1,63", "t-soc"], ["IB Esė / iGeo WRT", "t-ib"]],
+      "books": "<strong>IB Study Guide (2012):</strong> Essay-writing & Command Words (p. 187–201), 10 sk. Agricultural geography & food problems (p. 118–126), 16 sk. Cultural geography & regional identities (p. 169–174).<br><strong>2026 m. etalonai:</strong> <code>Teorinės užduotys_2026 salies.pdf</code> + 4 skirtuko <strong>iGeo 2026 Etalonas (WRT &amp; FWE)</strong>.",
+      "core": [
+        "<strong>Oficialių svorių prioritetas:</strong> Teorinė užduotis turi didžiausią koeficientą (<strong>×1,63</strong>), o iGeo Jelgavoje WRT sudaro <strong>40 %</strong> (6×15 tšk. problemų skyriai).",
+        "<strong>IB &amp; iGeo komandiniai žodžiai:</strong> <em>Describe</em> (tik faktai su skaičiais, be aiškinimo), <em>Explain</em> (priežastis/procesas), <em>Compare</em> (abiem objektams kartu), <em>Evaluate / Discuss</em> (būtini IR už, IR prieš argumentai per skirtingus erdvės/laiko mastelius + išvada).",
+        "<strong>Auksinė pastraipos formulė (PEEL) + 2 iGeo papildomos temos:</strong> Point → Explain → Evidence (2–3 skaičiai) → Link. Prieš iGeo atranką būtinai užtvirtink <strong>Žemės ūkio ir maisto problemas (IB Ch. 10, p. 118–126)</strong> bei <strong>Kultūrinę geografiją ir regionines tapatybes (IB Ch. 16, p. 169–174)</strong>."
+      ],
+      "cases": [
+        "<strong>Palyginimų poros (aukščiausiems balams):</strong> Nyderlandai vs. Bangladešas; Haitis vs. Čilė 2010; Nargis 2008 vs. Fani 2019; Botsvana vs. Kongo DR."
+      ],
+      "diag": "Prieš rašydamas ilgą atsakymą šalies etape, 2 minutes pasidaryk 3 punktų planą su konkrečiais vietovardžiais ir skaičiais.",
+      "traps": "Nerašyk bendrų frazių („tai labai blogai ekonomikai“) — kiekvieną teiginį paremk konkrečiu pavyzdžiu, mechanizmu ir skaičiumi.",
+      "decks": []
+    },
+    "t15": {
+      "title": "15. 🏆 Aplinkos tyrimas (×1,26), Topografija, GIS ir Geo tyrimai internete (×0,47)",
+      "short": "Antras pagal svorį blokas (×1,26)! Lauko tyrimų metodika, azimutai, profiliai, GIS ir internetinių šaltinių paieškos gudrybės.",
+      "tags": [["II Etapas · ×1,26", "t-soc"], ["Praktika / GIS", "t-phys"]],
+      "books": "<strong>Waugh (EN/LT):</strong> Framework 9 (GIS), atrankos metodai (Waugh I p. 161), standartinė paklaida (Waugh II p. 184).<br><strong>Rubenstein (13th ed.):</strong> GIS & Maps, p. 8.<br><strong>2026 m. etalonas:</strong> <code>Aplinkos tyrimai_2026.pdf</code> ir <code>Geo tyrimai internete_2026.pdf</code>.",
+      "core": [
+        "<strong>Aplinkos tyrimas (×1,26):</strong> antra pagal svorį šalies etapo dalis! Struktūra: tyrimo tikslas/hipotezė → atranka (<em>random, systematic, stratified</em>) → lauko kartografavimas/matavimai → schema/grafikas → išvados ir vertinimas/siūlymai.",
+        "<strong>Topografija ir skaičiavimai:</strong> mastelio keitimas (1:50 000 → 1 cm = 500 m), nuolydis (Δh / L), azimutas (0°–360° nuo Šiaurės pagal laikrodžio rodyklę), vietinis laikas (15° ilgumos = 1 val.), reljefo profilio braižymas pagal izohipses.",
+        "<strong>Geo tyrimai internete (×0,47):</strong> greitas darbas su Geoportal.lt, Google Earth / Sentinel Hub, Our World in Data, Eurostat, OSP (Valstybės duomenų agentūra) ir OpenStreetMap."
+      ],
+      "cases": [
+        "<strong>Šalies etapo lauko užduotis:</strong> praktinis vietovės tyrimas mieste ar gamtoje (žemėnaudos kartografavimas, urbanistinis/aplinkos vertinimas, funkcinis zonavimas, SWOT ir rekomendacijos) — būtina tvarkinga legenda ir lauko eskizas."
+      ],
+      "diag": "Izohipsių žemėlapyje: tankios izohipsės = status šlaitas; V raidės smaigalys rodo į <strong>aukštupį</strong> (prieš upės tėkmę). Treniruokis 4 skirtuko Aplinkos tyrimų ir Interneto tyrimų kontroliniais sąrašais.",
+      "traps": "Skaičiuodamas nuolydį ar plotą pagal mastelį, visada susivienodink vienetus (metrus su metrais, o plotui mastelį kelk kvadratu!). Lauko tyrime nepalik eskizo be Šiaurės rodyklės, mastelio ir legendos.",
+      "decks": []
+    },
+    "t16": {
+      "title": "16. 🏆 Vaizdinė dalis (×0,66) ir iGeo 2027 (Jelgava) WRT / MMT / FWE simuliacija",
+      "short": "Šuolis nuo 39,5 iki 55+ tšk.! 30 s/skaidrei SRS + 4 skirtuko iGeo 2026 (Stambulas) WRT/FWE etalonas ir Kartografijos standartas.",
+      "tags": [["II Etapas · ×0,66", "t-soc"], ["iGeo Jelgava", "t-sprint"]],
+      "books": "<strong>Šio Hub'o 2 ir 4 skirtukai:</strong> <code>salies_vaizdine_2026</code> + <code>zaboro</code> + 8 paketai (838 objektai) + 4 skirtuko <strong>iGeo Kartografijos standartas</strong> ir <strong>iGeo 2026 Etalonas (WRT &amp; FWE)</strong> + IB Ch. 10 (p. 118–126) &amp; Ch. 16 (p. 169–174).",
+      "core": [
+        "<strong>Šalies etapo vaizdinė dalis (×0,66):</strong> 30 s per skaidrę multimedijos testas — gamtos, miestų, ūkio, kultūros, žemėlapių ir palydovinių vaizdų atpažinimas. Tikslas: pakelti rezultatą nuo 39,5 iki 55+ taškų!",
+        "<strong>iGeo Jelgavoje (2027) pasiruošimas:</strong> išspręsk bent 3 senus angliškus iGeo Multimedia testus (po 40 klausimų su nuotraukomis, grafikais ir žemėlapiais) — Lietuvos sudarytojai tiesiogiai remiasi ta pačia logika."
+      ],
+      "cases": [
+        "<strong>Aklas testas (30 s/skaidrei):</strong> 2 skirtuke įjunk Multimedijos režimą su 30 s laikmačiu, pirma išanalizuok <code>salies_vaizdine_2026</code> paketą, tada šlifuok sunkiausias SRS korteles iki >85 % tikslumo."
+      ],
+      "diag": "Jei skaidrės visiškai neatpažįsti per 10 s, nepalik tuščio langelio — įvertink augaliją, stogus, reljefą, dirvožemio spalvą ir įrašyk labiausiai tikėtiną regioną, procesą arba šalį.",
+      "traps": "Paskutinėmis dienomis prieš šalies etapą nebekalk naujų temų — šlifuok tik SRS „Sunkiai / Nežinau“ korteles ir silpniausius Treniruoklio rinkinius.",
+      "decks": ["advanced_landforms", "strategic_objects", "traditional_architecture", "clouds", "volcanoes", "glacial", "soils"]
+    }
+  }
+}

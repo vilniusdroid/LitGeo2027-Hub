@@ -1,0 +1,1578 @@
+[
+  {
+    "id": "geomorfologija_klimatas_001_tepui_roraimos_kalnas",
+    "name": "Tepui (Roraimos kalnas)",
+    "wiki_query": "Mount Roraima",
+    "country": "Venesuela / Brazilija / Gajana",
+    "continent": "Pietų Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 5.1433,
+    "lng": -60.7625,
+    "image": "images/objects/geomorfologija_klimatas_001_tepui_roraimos_kalnas.webp",
+    "clue": "Izoliuotas prekambro kvarcinio smiltainio stalakalnis su vertikaliomis 400 m sienomis ir „prarastojo pasaulio“ endemine flora viršūnėje.",
+    "facts": [
+      "Vienos seniausių Žemės nuosėdinių uolienų (~2 mlrd. metų, Gvianos skydas).",
+      "Trijų valstybių sandūros taškas; įkvėpė A. Konano Doilio „Prarastąjį pasaulį“.",
+      "Dėl atskirties viršūnėje >30 % augalų yra endeminiai (pvz., vabzdžiaėdžiai augalai)."
+    ],
+    "tags": [
+      "tepui",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_002_pingo_tuktoyaktuk",
+    "name": "Pingo (Tuktoyaktuk)",
+    "wiki_query": "Pingo",
+    "country": "Kanada (ŠV teritorijos)",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 69.406,
+    "lng": -133.08,
+    "image": "images/objects/geomorfologija_klimatas_002_pingo_tuktoyaktuk.webp",
+    "clue": "Kūgio ar kupolo formos kalva (iki 50–70 m aukščio) amžinojo įšalo tundroje, kurios viduje auga gryno ledo šerdis.",
+    "facts": [
+      "Susidaro hidrostatiniam slėgiui išstumiant gruntinį vandenį užšąlančiame buvusių ežerų dugne (closed-system pingo).",
+      "Makenzio upės deltoje (Kanada) susitelkę >1350 pingo — ketvirtadalis visų pasaulio pingo!",
+      "Ledo šerdžiai ištirpus dėl klimato šiltėjimo, viršūnėje atsiveria įgriuvos krateris."
+    ],
+    "tags": [
+      "periglacialas",
+      "pingo"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_003_jardangai_yardang",
+    "name": "Jardangai (Yardang)",
+    "wiki_query": "Yardang",
+    "country": "Kinija / Iranas / Egiptas",
+    "continent": "Azija",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 40.5,
+    "lng": 93.0,
+    "image": "images/objects/geomorfologija_klimatas_003_jardangai_yardang.webp",
+    "clue": "Vėjo korazijos (smėlio „švitrinimo“) išskaptuotos lygiagrečios aptakios uolienų keteros sausuose ežerų dugnuose, orientuotos pagal vyraujančio vėjo kryptį.",
+    "facts": [
+      "Pavadinimas kilęs iš uigūrų kalbos (Tarimo baseinas, Lobnoro dykuma).",
+      "Formuojasi minkštuose nuosėdiniuose sluoksniuose (molis, smiltainis) ten, kur vėjas pučia viena kryptimi.",
+      "Aptinkami ne tik Žemėje, bet ir Marso dykumose!"
+    ],
+    "tags": [
+      "dykuma",
+      "eolines"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_004_danxia_reljefas_zhangye",
+    "name": "Danxia reljefas (Zhangye)",
+    "wiki_query": "Zhangye National Geopark",
+    "country": "Kinija (Gansu)",
+    "continent": "Azija",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 38.918,
+    "lng": 100.068,
+    "image": "images/objects/geomorfologija_klimatas_004_danxia_reljefas_zhangye.webp",
+    "clue": "„Vaivorykštės kalnai“ — ryškiai daugiaspalviai (raudoni, geltoni, žali) kreidos smiltainio ir aleurolito sluoksniai, pakreipti tektonikos ir išraižyti erozijos.",
+    "facts": [
+      "Skirtingas spalvas lemia skirtingi geležies ir kitų mineralų oksidai nuosėdose.",
+      "Himalajų kolizija pakėlė ir sulankstė horizontalius sluoksnius į stačias banguotas keteras.",
+      "Kinijos Danxia kompleksas įtrauktas į UNESCO pasaulio paveldą."
+    ],
+    "tags": [
+      "reljefas",
+      "unesco",
+      "kinija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_005_rijos_pakrante_galisija",
+    "name": "Rijos pakrantė (Galisija)",
+    "wiki_query": "Ria",
+    "country": "Ispanija (Galisija)",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 42.4,
+    "lng": -8.8,
+    "image": "images/objects/geomorfologija_klimatas_005_rijos_pakrante_galisija.webp",
+    "clue": "Paskendę neledyniniai V formos upių slėniai, išsidėstę statmenai pakrantei ir suformuojantys giliai įsiterpusias šakotas įlankas.",
+    "facts": [
+      "Susidarė pakilus pasaulinio vandenyno lygiui po ledynmečio (eustatinis kranto užliejimas).",
+      "Skirtingai nuo fjordo, rija gilėja tolygiai link jūros ir neturi povandeninio slenksčio ties žiotimis.",
+      "Galisijos Rías Baixas — svarbiausias Europos midijų ir jūros gėrybių akvakultūros rajonas."
+    ],
+    "tags": [
+      "krantas",
+      "rija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_006_geirangerio_fjordas_fjordas",
+    "name": "Geirangerio fjordas (Fjordas)",
+    "wiki_query": "Geirangerfjord",
+    "country": "Norvegija",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 62.1049,
+    "lng": 7.0941,
+    "image": "images/objects/geomorfologija_klimatas_006_geirangerio_fjordas_fjordas.webp",
+    "clue": "Gilus, siauras stačiašlaitis U formos ledyninis slėnis, užlietas jūros, su kabančiųjų slėnių kriokliais („Septynios seserys“) ir seklia žiočių morena.",
+    "facts": [
+      "Skirtingai nuo rijos, fjordas viduryje yra gilesnis nei ties išėjimu į jūrą (ten ledynas paliko uolinį/moreninį slenkstį).",
+      "UNESCO paveldas; nuo 2026 m. Norvegija riboja taršių kruizinių laivų įplaukimą (tik nulinės emisijos).",
+      "Status šlaitai kelia pavojingų uolų griūčių ir vietinių cunamių grėsmę (Åkerneset kalnas)."
+    ],
+    "tags": [
+      "fjordas",
+      "ledynas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_007_dalmatiskoji_pakrante",
+    "name": "Dalmatiškoji pakrantė",
+    "wiki_query": "Dalmatia",
+    "country": "Kroatija",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 43.8,
+    "lng": 15.5,
+    "image": "images/objects/geomorfologija_klimatas_007_dalmatiskoji_pakrante.webp",
+    "clue": "Paskendusių klostinių kalnagūbrių pakrantė, kurioje šimtai ilgų siaurų salų ir sąsiaurių driekiasi lygiagrečiai kranto linijai (konkordantinė pakrantė).",
+    "facts": [
+      "Antiklinalės (kalnagūbrių viršūnės) išliko kaip salos (Hvaras, Bračas, Kornatai), o sinklinalės virto sąsiauriais.",
+      "Susiformavo poledynmečiu pakilus Adrijos jūros lygiui.",
+      "Klasikinis geomorfologinis kranto tipas, pavadintas Dalmatijos regiono vardu."
+    ],
+    "tags": [
+      "krantas",
+      "europa"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_008_barchanas_barchan_dune",
+    "name": "Barchanas (Barchan dune)",
+    "wiki_query": "Barchan",
+    "country": "Marokas / Peru / Namibija",
+    "continent": "Afrika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 27.1,
+    "lng": -13.2,
+    "image": "images/objects/geomorfologija_klimatas_008_barchanas_barchan_dune.webp",
+    "clue": "Pusmėnulio formos judri smėlio kopa, kurios aštrūs „ragai“ visada nukreipti PAVĖJUI (vėjo pūtimo kryptimi!).",
+    "facts": [
+      "Susidaro ten, kur smėlio kiekis ribotas, o vėjas pučia pastovia viena kryptimi.",
+      "Priešvėjinis šlaitas lėkštas (10–15°), pavėjinis (slydimo šlaitas) status (~32–34°).",
+      "SPĄSTAI: parabolinės kopos (pajūryje su augalija) ragai nukreipti PRIEŠ vėją — nesupainiok su barchanu!"
+    ],
+    "tags": [
+      "kopos",
+      "eolines",
+      "spastai"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_009_zvaigzdines_kopos_erg_chebbi",
+    "name": "Žvaigždinės kopos (Erg Chebbi)",
+    "wiki_query": "Erg Chebbi",
+    "country": "Marokas",
+    "continent": "Afrika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 31.1667,
+    "lng": -3.9667,
+    "image": "images/objects/geomorfologija_klimatas_009_zvaigzdines_kopos_erg_chebbi.webp",
+    "clue": "Piramidinės kelių keterų kopos, susiformuojančios ten, kur sezoniniai vėjai pučia iš 3 ar daugiau skirtingų krypčių.",
+    "facts": [
+      "Gali pasiekti 150–300 m aukštį ir beveik nejuda horizontaliai (skirtingai nuo barchanų).",
+      "Erg Chebbi (Merzouga) — populiariausias Sacharos smėlio kopų laukas Maroke.",
+      "Pietryčių Marokas, netoli Alžyro sienos."
+    ],
+    "tags": [
+      "kopos",
+      "dykuma"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_010_drumlinas",
+    "name": "Drumlinas",
+    "wiki_query": "Drumlin",
+    "country": "Airija / Kanada / Lietuva",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 53.85,
+    "lng": -9.55,
+    "image": "images/objects/geomorfologija_klimatas_010_drumlinas.webp",
+    "clue": "Pailga, lašo formos nerūšiuotos morenos kalva (dažnai grupuota į „kiaušinių krepšelio“ laukus), suformuota po judančiu žemyniniu ledynu.",
+    "facts": [
+      "Status, bukas galas (stoss) atsuktas į kryptį, iš kurios atslinko ledynas; ilga, lėkšta uodega rodo ledyno judėjimo kryptį!",
+      "Lietuvoje drumlinų laukai aptinkami Zarasų ir Ignalinos apylinkėse.",
+      "Svarbus indikatorius rekonstruojant paskutinio ledynmečio tėkmės kryptis."
+    ],
+    "tags": [
+      "ledynas",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_011_karas_cirkas_ir_arete",
+    "name": "Karas (Cirkas) ir Aretė",
+    "wiki_query": "Cirque",
+    "country": "Šveicarija / Škotija / Norvegija",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 46.54,
+    "lng": 7.98,
+    "image": "images/objects/geomorfologija_klimatas_011_karas_cirkas_ir_arete.webp",
+    "clue": "Amfiteatro formos uolinis dubuo kalno šlaite, kuriame gimsta kalnų ledynas; tarp dviejų karų lieka aštri uolų ketera — aretė.",
+    "facts": [
+      "Po ledyno ištirpimo karo dugne dažnai telkšo apvalus ežerėlis (tarnas).",
+      "Ledynas įsirėžia dviem procesais: plėšimu (plucking) ir šlifavimu (abrasion).",
+      "Trijų ar daugiau karų sankirtoje susidaro piramidinė viršūnė — karlingas (pvz., Materhornas)."
+    ],
+    "tags": [
+      "ledynas",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_012_materhornas_karlingas",
+    "name": "Materhornas (Karlingas)",
+    "wiki_query": "Matterhorn",
+    "country": "Šveicarija / Italija",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 45.9766,
+    "lng": 7.6586,
+    "image": "images/objects/geomorfologija_klimatas_012_materhornas_karlingas.webp",
+    "clue": "Ikoniška 4478 m aukščio piramidinė viršūnė (karlingas / glacial horn), išskobta keturių skirtingomis kryptimis besileidusių karų ledynų.",
+    "facts": [
+      "Stūkso Peninų Alpėse virš Cermato (be automobilių kurorto).",
+      "Klasikinis vadovėlinis ledyninės egzaracijos viršūnės pavyzdys.",
+      "Šveicarijos simbolis, vaizduojamas ant „Toblerone“ pakuotės."
+    ],
+    "tags": [
+      "ledynas",
+      "karlingas",
+      "alpes"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_013_ozas_esker",
+    "name": "Ozas (Esker)",
+    "wiki_query": "Esker",
+    "country": "Suomija / Švedija / Lietuva",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 61.8,
+    "lng": 29.32,
+    "image": "images/objects/geomorfologija_klimatas_013_ozas_esker.webp",
+    "clue": "Ilgas, vingiuotas smėlio ir žvyro pylimėlis, suklotas poledyninės upės tunelyje ledyno tirpimo metu (fliuvioglacialinė forma).",
+    "facts": [
+      "Skirtingai nuo morenos, ozo medžiaga yra vandens išrūšiuota ir sluoksniuota!",
+      "Suomijoje (Punkaharju) ir Lietuvoje (Šeškinės, Kulionių, Šilėnų ozai) ant ozų dažnai tiesiami keliai.",
+      "Rodo buvusio poledyninio vandens nutekėjimo kryptį."
+    ],
+    "tags": [
+      "ledynas",
+      "fliuvioglacialas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_014_dvylika_apastalu_juros_stulpai_sea_stacks",
+    "name": "Dvylika apaštalų (Jūros stulpai / Sea stacks)",
+    "wiki_query": "The Twelve Apostles (Victoria)",
+    "country": "Australija (Viktorija)",
+    "continent": "Okeanija",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": -38.6659,
+    "lng": 143.1051,
+    "image": "images/objects/geomorfologija_klimatas_014_dvylika_apastalu_juros_stulpai_sea_stacks.webp",
+    "clue": "Atsparios klinties bokštai jūroje ties Didžiuoju Vandenyno keliu — klasikinis kranto abrazijos grandinės (plyšys → ola → arka → stulpas → kelmas) rezultatas.",
+    "facts": [
+      "Bangų erozija (hidraulinis smūgis + abrazija) išgraužia uoloje arką, kurios skliautui įgriuvus lieka vienišas stulpas.",
+      "2005 m. vienas 50 m aukščio stulpas sugriuvo akyse — gyvas procesų dinamiškumo įrodymas.",
+      "Panašūs garsūs pavyzdžiai: Old Man of Hoy (Škotija), Étretat arkos (Prancūzija)."
+    ],
+    "tags": [
+      "krantas",
+      "abrazija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_015_tombolas_chesil_beach",
+    "name": "Tombolas (Chesil Beach)",
+    "wiki_query": "Chesil Beach",
+    "country": "Jungtinė Karalystė (Dorsetas)",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 50.616,
+    "lng": -2.517,
+    "image": "images/objects/geomorfologija_klimatas_015_tombolas_chesil_beach.webp",
+    "clue": "29 km ilgio gargždo nerija (tombolas), išilginės nešmenų pernašos (longshore drift) dėka sujungusi Portlando salą su žemynu.",
+    "facts": [
+      "Gargždo dydis nuosekliai didėja iš vakarų į rytus (nuo žirnio iki bulvės dydžio) dėl bangų rūšiavimo.",
+      "Už tombolo susiformavo apsaugota Fleet lagūna (UNESCO Juros periodo krantas).",
+      "Tombolas = nerija, jungianti salą su krantu (dar garsus pavyzdys — Monte Argentario Italijoje)."
+    ],
+    "tags": [
+      "krantas",
+      "tombolas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_016_uluru_inselbergas",
+    "name": "Uluru (Inselbergas)",
+    "wiki_query": "Uluru",
+    "country": "Australija (Šiaurės teritorija)",
+    "continent": "Okeanija",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": -25.3444,
+    "lng": 131.0369,
+    "image": "images/objects/geomorfologija_klimatas_016_uluru_inselbergas.webp",
+    "clue": "348 m aukščio vienišas raudono arkozinio smiltainio monolitas (inselbergas) dykumos lygumoje — šventa Anangu aborigenų vieta.",
+    "facts": [
+      "Nuo 2019 m. spalio kopti į viršūnę visiškai uždrausta gerbiant aborigenų kultūrą.",
+      "Didžioji dalis uolos (~2,5 km) slypi po žeme; raudoną spalvą lemia paviršinė geležies oksidacija.",
+      "2026 m. LitGeo savivaldybių žemėlapio užduoties #8 objektas."
+    ],
+    "tags": [
+      "monolitas",
+      "unesco",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_017_braiso_kanjonas_hoodoo_uolos",
+    "name": "Braiso kanjonas (Hoodoo uolos)",
+    "wiki_query": "Bryce Canyon National Park",
+    "country": "JAV (Juta)",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 37.593,
+    "lng": -112.1871,
+    "image": "images/objects/geomorfologija_klimatas_017_braiso_kanjonas_hoodoo_uolos.webp",
+    "clue": "Ne tikras kanjonas, o aukštikalnių (~2400–2700 m) erozinis amfiteatras su tankiausia pasaulyje uolų bokštelių (hoodoos) koncentracija.",
+    "facts": [
+      "Pagrindinis procesas — šalčio dūlėjimas (freeze-thaw): čia vyksta >170 užšalimo–atšilimo ciklų per metus!",
+      "Kietesnio dolomito/klinties „kepurėlės“ apsaugo minkštesnį uolienos stiebą nuo lietaus išplovimo.",
+      "Spalvas lemia skirtingi geležies ir mangano mineralai."
+    ],
+    "tags": [
+      "dulejimas",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_018_lioso_plynaukste",
+    "name": "Lioso plynaukštė",
+    "wiki_query": "Loess Plateau",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 36.5,
+    "lng": 109.5,
+    "image": "images/objects/geomorfologija_klimatas_018_lioso_plynaukste.webp",
+    "clue": "Didžiausia pasaulyje vėjo suneštų dulkių (lioso) storymė (iki 300 m storio), išraižyta gilių raguvų ir aprūpinanti Geltonąją upę dumblu.",
+    "facts": [
+      "Išskirtinis tradicinis būstas — į lioso šlaitus iškasti urviniai namai jaodongai (yaodong).",
+      "Sėkmingiausias pasaulyje erozijos stabdymo ir apželdinimo (terasavimo) projektas per pastaruosius 30 m.",
+      "Derlinga, bet be augalijos itin lengvai išplaunama liūčių."
+    ],
+    "tags": [
+      "liosas",
+      "erozija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_019_hierve_el_agua_travertino_suakmenejes_krioklys",
+    "name": "Hierve el Agua (Travertino „suakmenėjęs krioklys“)",
+    "wiki_query": "Hierve el Agua",
+    "country": "Meksika (Oachaka)",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 16.8658,
+    "lng": -96.2761,
+    "image": "images/objects/geomorfologija_klimatas_019_hierve_el_agua_travertino_suakmenejes_krioklys.webp",
+    "clue": "Du uolų skardžiai, per tūkstančius metų apaugę balto kalcio karbonato (travertino) nuosėdomis iš mineralinių šaltinių, primenantys sustingusį krioklį.",
+    "facts": [
+      "Panašus cheminio nusėdimo mechanizmas kaip Pamukalėje (Turkija) ar Mammoth Hot Springs (Jeloustounas).",
+      "Sapotekai čia dar prieš 2500 m. įrengė sudėtingą drėkinimo kanalų sistemą.",
+      "Už 70 km nuo Oachakos miesto Pietų Meksikoje."
+    ],
+    "tags": [
+      "travertinas",
+      "karstas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_020_aliuvinis_kugis_badwater_mirties_slenis",
+    "name": "Aliuvinis kūgis (Badwater / Mirties slėnis)",
+    "wiki_query": "Alluvial fan",
+    "country": "JAV (Kalifornija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 36.3,
+    "lng": -116.85,
+    "image": "images/objects/geomorfologija_klimatas_020_aliuvinis_kugis_badwater_mirties_slenis.webp",
+    "clue": "Vėduoklės formos sąnašų kūgis kalnų papėdėje, kur staiga iš siauro kanjono į plačią lygumą išbėgęs potvynio srautas praranda greitį ir numeta nešmenis.",
+    "facts": [
+      "Būdingiausi sausringuose kalnuotuose regionuose (Mirties slėnis, Atakama, Centrinė Azija).",
+      "Rupiausi akmenys nusėda kūgio viršūnėje (prie tarpeklio), smulkiausias smėlis ir molis — pakraščiuose.",
+      "Keliems kūgiams susiliejus susidaro vientisa sąnašų juosta — bajada."
+    ],
+    "tags": [
+      "erozija",
+      "akumuliacija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_021_meandra_ir_senvage_oxbow_lake",
+    "name": "Meandra ir Senvagė (Oxbow lake)",
+    "wiki_query": "Oxbow lake",
+    "country": "JAV (Misisipės žemupis)",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 33.4,
+    "lng": -91.1,
+    "image": "images/objects/geomorfologija_klimatas_021_meandra_ir_senvage_oxbow_lake.webp",
+    "clue": "Pusmėnulio formos ežeras upės salpoje, atsirandantis upei per potvynį pragraužus siaurą meandros kaklą ir atskyrus senąją kilpą.",
+    "facts": [
+      "Išoriniame krante vyksta šoninė erozija (status krantas), vidiniame — akumuliacija (lėkštas smėlio pusiasalis).",
+      "Viena iš 10 privalomų LitGeo ranka braižomų schemų (Schemų dirbtuvė #3).",
+      "Daug ryškių senvagių matoma Nemuno žemupyje, Misisipėje ir Amazonės intakuose."
+    ],
+    "tags": [
+      "upes",
+      "schema"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_022_milzinu_kelias_giant_s_causeway_stulpinis_baza",
+    "name": "Milžinų kelias (Giant's Causeway — stulpinis bazaltas)",
+    "wiki_query": "Giant's Causeway",
+    "country": "Jungtinė Karalystė (Š. Airija)",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 55.2408,
+    "lng": -6.5116,
+    "image": "images/objects/geomorfologija_klimatas_022_milzinu_kelias_giant_s_causeway_stulpinis_baza.webp",
+    "clue": "~40 000 idealiai susiglaudusių šešiakampių bazalto kolonų, susiformavusių lėtai vėstant ir traukiantis senovinės lavos srautui.",
+    "facts": [
+      "Paleogeno (~60 mln. m.) vulkanizmas atsidarant Šiaurės Atlantui; UNESCO paveldas.",
+      "Šešiakampė forma geometriškai efektyviausiai išsklaido susitraukimo įtampą vėstant lavai.",
+      "Panašūs stulpinio bazalto pavyzdžiai: Fingalo ola (Škotija), Reynisfjara (Islandija), Devils Tower (JAV)."
+    ],
+    "tags": [
+      "bazaltas",
+      "unesco",
+      "vulkanizmas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_023_lenticularis_lesiniai_debesys",
+    "name": "Lenticularis (Lęšiniai debesys)",
+    "wiki_query": "Lenticular cloud",
+    "country": "Kalnuoti regionai (Fudžis, Rainier, Andai)",
+    "continent": "Pasaulis",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 46.8523,
+    "lng": -121.7603,
+    "image": "images/objects/geomorfologija_klimatas_023_lenticularis_lesiniai_debesys.webp",
+    "clue": "Nejudantys, lygūs skraidančios lėkštės formos debesys virš kalnų viršūnių, susidarantys drėgno oro stovinčios bangos (orografinės bangos) keteroje.",
+    "facts": [
+      "Dažnai painiojami su NSO; nors vėjas stiprus, pats debesis „stovi“ vietoje, nes drėgmė kondensuojasi tik ties bangos viršūne.",
+      "Rodo stiprią kalnų turbulenciją ir rotorius (pavojinga mažajai aviacijai, bet mėgstama sklandytojų).",
+      "Lot. Altocumulus lenticularis."
+    ],
+    "tags": [
+      "debesys",
+      "atmosfera"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_024_mammatus_debesys",
+    "name": "Mammatus debesys",
+    "wiki_query": "Mammatus cloud",
+    "country": "JAV Didžiosios lygumos / Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 39.0,
+    "lng": -98.0,
+    "image": "images/objects/geomorfologija_klimatas_024_mammatus_debesys.webp",
+    "clue": "Įspūdingi kabantys maišelių formos debesų išsikišimai apatinėje audros debesies (Cumulonimbus priekalo) pusėje.",
+    "facts": [
+      "Susidaro dėl šalto, drėgno oro leidimosi žemyn ir sublimacijos/garavimo stiprioje konvekcinėje audroje.",
+      "Patikimas labai stiprios perkūnijos, krušos ar tornadų artumo ženklas.",
+      "Pavadinimas iš lot. mamma (krūtis / maišelis)."
+    ],
+    "tags": [
+      "debesys",
+      "audra"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_025_cumulonimbus_incus_audros_priekalas",
+    "name": "Cumulonimbus incus (Audros priekalas)",
+    "wiki_query": "Cumulonimbus incus",
+    "country": "Tropikai ir vidutinės platumos",
+    "continent": "Pasaulis",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 35.0,
+    "lng": -97.5,
+    "image": "images/objects/geomorfologija_klimatas_025_cumulonimbus_incus_audros_priekalas.webp",
+    "clue": "Galingiausias vertikalios raidos audros debesis, kurio viršūnė atsimušusi į tropopauzę (10–16 km aukštyje) išsiplečia į plokščią „priekalą“.",
+    "facts": [
+      "Sukelia liūtis, žaibus, krušą, škvalus ir tornadus.",
+      "Priekalas sudarytas iš ledo kristalų (cirrus tipo), nes tropopauzėje temperatūra nustoja kristi ir stabdo kilimą.",
+      "Pagrindinis energijos variklis — latentinė (slaptoji) kondensacijos šiluma."
+    ],
+    "tags": [
+      "debesys",
+      "audra"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_026_sidabriskieji_debesys_noctilucent_nlc",
+    "name": "Sidabriškieji debesys (Noctilucent / NLC)",
+    "wiki_query": "Noctilucent cloud",
+    "country": "Aukštosios platumos (50–70° š. pl., Lietuva)",
+    "continent": "Europa",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 55.2,
+    "lng": 24.0,
+    "image": "images/objects/geomorfologija_klimatas_026_sidabriskieji_debesys_noctilucent_nlc.webp",
+    "clue": "Aukščiausi Žemės debesys (~80–85 km aukštyje, mezosferoje!), švytintys elektrine mėlyna spalva vasaros sutemose, kai Saulė jau po horizontu.",
+    "facts": [
+      "Susidaro iš mikroskopinių ledo kristalų ant meteorų dulkių itin šaltoje vasaros mezosferoje (−120 °C).",
+      "Puikiai matomi ir Lietuvoje birželio–liepos naktimis šiauriniame horizonte.",
+      "Jų dažnėjimas siejamas su metano (vandens garų) augimu viršutinėje atmosferoje."
+    ],
+    "tags": [
+      "debesys",
+      "mezosfera"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_027_cirrus_ir_cirrostratus_halo",
+    "name": "Cirrus ir Cirrostratus (Halo)",
+    "wiki_query": "Cirrus cloud",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 54.7,
+    "lng": 25.3,
+    "image": "images/objects/geomorfologija_klimatas_027_cirrus_ir_cirrostratus_halo.webp",
+    "clue": "Aukštieji (>6 km) ledo kristalų debesys: plaukuoti Cirrus („arklio uodegos“) ir pieno šydo Cirrostratus, sukeliantys 22° šviesos žiedą (halo) aplink Saulę.",
+    "facts": [
+      "Dažnai praneša apie artėjantį šiltąjį atmosferos frontą (krituliai per 12–24 val.).",
+      "Nesukelia kritulių, pasiekiančių žemę.",
+      "Ledo kristalai laužia šviesą 22° kampu, sukurdami halo efektą."
+    ],
+    "tags": [
+      "debesys",
+      "frontas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_028_arcus_lentynos_volo_debesis",
+    "name": "Arcus (Lentynos / Volo debesis)",
+    "wiki_query": "Arcus cloud",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 41.5,
+    "lng": -93.6,
+    "image": "images/objects/geomorfologija_klimatas_028_arcus_lentynos_volo_debesis.webp",
+    "clue": "Žemas, tamsus horizontalus „lentynos“ (shelf cloud) arba atskiro vamzdžio (roll cloud) debesis prieš pat stipraus škvalo frontą.",
+    "facts": [
+      "Susidaro šaltam audros gūsių srautui (gust front) pakeliant šiltą drėgną orą aukštyn.",
+      "Perspėja apie staigų vėjo sustiprėjimą ir temperatūros kritimą per kelias minutes.",
+      "Australijoje garsus rytinis „Morning Glory“ volo debesis (Karpentarijos įlanka)."
+    ],
+    "tags": [
+      "debesys",
+      "audra"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_029_virga",
+    "name": "Virga",
+    "wiki_query": "Virga",
+    "country": "Sausringi regionai (JAV Vakarai, Australija)",
+    "continent": "Pasaulis",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 36.2,
+    "lng": -115.1,
+    "image": "images/objects/geomorfologija_klimatas_029_virga.webp",
+    "clue": "Tamsios kritulių juostos po debesimi, kurios visiškai išgaruoja sausame ore dar nepasiekusios žemės paviršiaus.",
+    "facts": [
+      "Garavimas staigiai atvėsina orą, todėl gali sukelti pavojingus sausus vėjo smūgius (dry microburst) lėktuvams.",
+      "Dažnas reiškinys dykumose ir virš karštų stepių.",
+      "Iš tolo primena po debesimi kabančią užuolaidą ar medūzos čiuptuvus."
+    ],
+    "tags": [
+      "debesys",
+      "atmosfera"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_030_kelvino_helmholco_bangu_debesys",
+    "name": "Kelvino–Helmholco bangų debesys",
+    "wiki_query": "Kelvin–Helmholtz instability",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 40.0,
+    "lng": -105.3,
+    "image": "images/objects/geomorfologija_klimatas_030_kelvino_helmholco_bangu_debesys.webp",
+    "clue": "Reti, trumpalaikiai lūžtančių vandenyno bangų formos debesys, susidarantys dviejų skirtingo greičio ir tankio oro sluoksnių riboje (vėjo šlytis).",
+    "facts": [
+      "Viršutinis oro sluoksnis juda greičiau ir yra šiltesnis nei apatinis — susisuka sūkuriai.",
+      "Trunka vos kelias minutes ir rodo stiprią atmosferos turbulenciją.",
+      "Lot. Fluctus."
+    ],
+    "tags": [
+      "debesys",
+      "atmosfera"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_031_pahoehoe_ir_a_a_lava",
+    "name": "Pahoehoe ir ʻAʻā lava",
+    "wiki_query": "Lava",
+    "country": "JAV (Havajai)",
+    "continent": "Okeanija",
+    "category": "Vulkaninės formos",
+    "pack": "geomorfologija_klimatas",
+    "lat": 19.35,
+    "lng": -155.1,
+    "image": "images/objects/geomorfologija_klimatas_031_pahoehoe_ir_a_a_lava.webp",
+    "clue": "Du bazaltinės lavos paviršiaus tipai: lygi „virvėta“ pahoehoe (karštesnė, skystesnė) ir aštri, šlakiška, trupanti ʻaʻā (vėsesnė, klampesnė).",
+    "facts": [
+      "Tas pats lavos srautas tekėdamas ir vėsdamas dažnai virsta iš pahoehoe į ʻaʻā (bet niekada atvirkščiai!).",
+      "Abu terminai kilę iš havajiečių kalbos ir naudojami tarptautinėje geologijoje.",
+      "Skysta bazaltinė lava formuoja skydinius ugnikalnius ir lavos tunelius."
+    ],
+    "tags": [
+      "lava",
+      "vulkanizmas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_032_kraterio_ezeras_kaldera",
+    "name": "Kraterio ežeras (Kaldera)",
+    "wiki_query": "Crater Lake",
+    "country": "JAV (Oregonas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Vulkaninės formos",
+    "pack": "geomorfologija_klimatas",
+    "lat": 42.9446,
+    "lng": -122.109,
+    "image": "images/objects/geomorfologija_klimatas_032_kraterio_ezeras_kaldera.webp",
+    "clue": "Giliausias JAV ežeras (594 m), užpildęs prieš 7700 m. sprogusio ir įgriuvusio Mazamos ugnikalnio kalderą.",
+    "facts": [
+      "Kaldera susidaro ištuštėjus magmos kamerai ir ugnikalnio viršūnei sukritus vidun (skirtingai nei mažesnis krateris).",
+      "Neturi jokių įtekančių ar ištekančių upių — tik lietus/sniegas, todėl vanduo vienas skaidriausių pasaulyje.",
+      "Viduryje iškilo jaunesnis šlako kūgis — Wizard Island."
+    ],
+    "tags": [
+      "kaldera",
+      "ezeras"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_033_eifelio_maarai_maar",
+    "name": "Eifelio maarai (Maar)",
+    "wiki_query": "Maar",
+    "country": "Vokietija (Eifelis)",
+    "continent": "Europa",
+    "category": "Vulkaninės formos",
+    "pack": "geomorfologija_klimatas",
+    "lat": 50.18,
+    "lng": 6.85,
+    "image": "images/objects/geomorfologija_klimatas_033_eifelio_maarai_maar.webp",
+    "clue": "Plokšti, apvalūs freatomagminio sprogimo krateriai (dažnai užpildyti ežerais), susidarantys kylančiai magmai staigiai susidūrus su požeminiu vandeniu.",
+    "facts": [
+      "Neturi aukšto vulkaninio kūgio — tik žemą tufų pylimą aplink įdubą.",
+      "Dauner Maare Eifelio kalnuose (Vokietija) — klasikinis šios formos etalonas.",
+      "Pats terminas „maaras“ kilęs iš Vokietijos Eifelio regiono tarmės."
+    ],
+    "tags": [
+      "maaras",
+      "vulkanizmas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_034_geizeris_strokuras_old_faithful",
+    "name": "Geizeris (Strokuras / Old Faithful)",
+    "wiki_query": "Strokkur",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Vulkaninės formos",
+    "pack": "geomorfologija_klimatas",
+    "lat": 64.3104,
+    "lng": -20.3007,
+    "image": "images/objects/geomorfologija_klimatas_034_geizeris_strokuras_old_faithful.webp",
+    "clue": "Periodiškai karšto vandens ir garų stulpą iššaunanti geoterminė versmė, veikianti dėl požeminių kanalų perkaitimo po slėgiu.",
+    "facts": [
+      "Trys būtinos sąlygos: 1) magminis šilumos šaltinis, 2) gausus požeminis vanduo, 3) sandari silicio (geizerito) kanalų sistema.",
+      "Strokuras Islandijoje iššauna kas 6–10 min. iki 20–30 m aukščio; netoli — pats Geysir, davęs vardą visiems geizeriams.",
+      "Didžiausi pasaulio geizerių laukai: Jeloustounas, Islandija, Kamčiatka, El Tatio (Čilė), Rotorua (NZ)."
+    ],
+    "tags": [
+      "geizeris",
+      "geotermija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_035_podzolis_jaurinis_dirvozemis",
+    "name": "Podzolis (Jaurinis dirvožemis)",
+    "wiki_query": "Podzol",
+    "country": "Taigos zona (Skandinavija, Kanada, Rusija)",
+    "continent": "Europa",
+    "category": "Dirvožemiai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 62.0,
+    "lng": 26.0,
+    "image": "images/objects/geomorfologija_klimatas_035_podzolis_jaurinis_dirvozemis.webp",
+    "clue": "Tipiškas spygliuočių taigos dirvožemis su ryškiu pelenų baltumo išplautu E horizontu virš tamsiai rusvo geležies/humuso B horizonto.",
+    "facts": [
+      "Spygliuočių paklotė sukuria rūgštų (pH 3,5–5) dirvožemį, todėl intensyviai išplaunamos maistinės medžiagos.",
+      "Nederlingas žemės ūkiui be kalkinimo ir tręšimo.",
+      "Pavadinimas iš rusų k. (po pelenais) — lengviausiai atpažįstamas dirvožemio profilis nuotraukoje!"
+    ],
+    "tags": [
+      "dirvozemiai",
+      "taiga"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_036_juodzemis_cernozemas",
+    "name": "Juodžemis (Černozemas)",
+    "wiki_query": "Chernozem",
+    "country": "Ukraina / Stepių zona",
+    "continent": "Europa",
+    "category": "Dirvožemiai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 49.0,
+    "lng": 32.0,
+    "image": "images/objects/geomorfologija_klimatas_036_juodzemis_cernozemas.webp",
+    "clue": "Derlingiausias pasaulio dirvožemis su labai storu (60–120 cm) juodu humuso A horizontu, susiformavęs vidutinių platumų stepėse ant lioso.",
+    "facts": [
+      "Vasaros sausra riboja išplovimą, o kasmet pūvantys žolių šaknynai kaupia 6–15 % humuso.",
+      "Ukrainos, Rusijos pietų, Argentinos pampų ir Š. Amerikos prerijų „duonos krepšių“ pagrindas.",
+      "Neutrali reakcija, puiki grūdiška struktūra."
+    ],
+    "tags": [
+      "dirvozemiai",
+      "stepe"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_037_lateritas_feralsolis",
+    "name": "Lateritas / Feralsolis",
+    "wiki_query": "Laterite",
+    "country": "Atogrąžų miškai (Amazonija, Kongas, Indonezija)",
+    "continent": "Pietų Amerika",
+    "category": "Dirvožemiai",
+    "pack": "geomorfologija_klimatas",
+    "lat": -3.5,
+    "lng": -62.0,
+    "image": "images/objects/geomorfologija_klimatas_037_lateritas_feralsolis.webp",
+    "clue": "Giliai išdūlėjęs plytų raudonumo atogrąžų dirvožemis, turtingas geležies ir aliuminio oksidų, tačiau stebėtinai nederlingas iškirtus mišką.",
+    "facts": [
+      "SPĄSTAI: vešlios džiunglės klesti dėl greito biologinio rato (maistinės medžiagos yra medžiuose, o ne dirvoje!).",
+      "Iškirtus mišką liūtys per 2–3 metus išplauna likusį humusą, o dirva sukietėja kaip plyta.",
+      "Boksito (aliuminio rūdos) šaltinis."
+    ],
+    "tags": [
+      "dirvozemiai",
+      "spastai"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_038_andosolis_vulkaninis_dirvozemis",
+    "name": "Andosolis (Vulkaninis dirvožemis)",
+    "wiki_query": "Andosol",
+    "country": "Java / Japonija / Islandija / Italija",
+    "continent": "Azija",
+    "category": "Dirvožemiai",
+    "pack": "geomorfologija_klimatas",
+    "lat": -7.5,
+    "lng": 110.2,
+    "image": "images/objects/geomorfologija_klimatas_038_andosolis_vulkaninis_dirvozemis.webp",
+    "clue": "Tamsus, purus, itin derlingas dirvožemis, susiformavęs ant vulkaninių pelenų ir tufų — paaiškina, kodėl milijonai žmonių gyvena prie aktyvių ugnikalnių!",
+    "facts": [
+      "Puikiai sulaiko drėgmę ir fosforą, lengvai įdirbamas.",
+      "Javoje leidžia nuimti 2–3 ryžių derlius per metus; Italijoje (Etna/Vezuvijus) — garsieji vynuogynai.",
+      "Pavadinimas iš japonų k. an-do („tamsus dirvožemis“)."
+    ],
+    "tags": [
+      "dirvozemiai",
+      "vulkanizmas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_039_terra_rossa",
+    "name": "Terra rossa",
+    "wiki_query": "Terra rossa (soil)",
+    "country": "Viduržemio jūros regionas (Kroatija, Graikija, Italija)",
+    "continent": "Europa",
+    "category": "Dirvožemiai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 45.2,
+    "lng": 13.8,
+    "image": "images/objects/geomorfologija_klimatas_039_terra_rossa.webp",
+    "clue": "Ryškiai raudonas molingas dirvožemis, susiformuojantis ant kietų klintinių (karstinių) uolienų Viduržemio klimato zonoje.",
+    "facts": [
+      "Klintims tirpstant lieka netirpus geležies oksidų turtingas molio likutis.",
+      "Gerai drenuojamas — idealus alyvmedžiams ir vynuogynams (pvz., Istrijos pusiasalyje).",
+      "Itališkai reiškia „raudonoji žemė“."
+    ],
+    "tags": [
+      "dirvozemiai",
+      "karstas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_040_poligoninis_gruntas_amzinasis_isalas",
+    "name": "Poligoninis gruntas (Amžinasis įšalas)",
+    "wiki_query": "Patterned ground",
+    "country": "Svalbardas / Aliaska / Sibiras",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 78.2,
+    "lng": 15.8,
+    "image": "images/objects/geomorfologija_klimatas_040_poligoninis_gruntas_amzinasis_isalas.webp",
+    "clue": "Geometriniai akmenų žiedai ir daugiakampiai tundroje, susidarantys dėl sezoninio aktyviojo sluoksnio užšalimo–atšilimo (krioturbacijos) ir šalčio rūšiavimo.",
+    "facts": [
+      "Klasikinis periglacialinės (prieledyninės) aplinkos indikatorius.",
+      "Vanduo plečiasi šąldamas ir kelia akmenis į paviršių bei stumia į poligonų kraštus.",
+      "Tirpstant amžinajam įšalui (permafrostui), išsiskiria metanas ir deformuojasi Arkties pastatai bei keliai."
+    ],
+    "tags": [
+      "periglacialas",
+      "arktis"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_041_richat_struktura_sacharos_akis",
+    "name": "Richat struktūra („Sacharos akis“)",
+    "wiki_query": "Richat Structure",
+    "country": "Mauritanija",
+    "continent": "Afrika",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 21.124,
+    "lng": -11.402,
+    "image": "images/objects/geomorfologija_klimatas_041_richat_struktura_sacharos_akis.webp",
+    "clue": "40 km skersmens koncentrinių geologinių žiedų kupolas Sacharoje — vienas geriausiai iš kosmoso (TKS) matomų geologinių orientyrų Žemėje.",
+    "facts": [
+      "SPĄSTAI: tai NE meteorito krateris, o giliai eroduotas magminis kupolas (antiklinalė) su kietais kvarcito žiedais!",
+      "Astronautai nuo „Gemini“ laikų naudoja ją kaip orientyrą virš Sacharos.",
+      "Įsikūrusi Adraro plynaukštėje, Mauritanijoje."
+    ],
+    "tags": [
+      "palydovas",
+      "spastai",
+      "geologija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_042_nilo_delta_is_kosmoso",
+    "name": "Nilo delta iš kosmoso",
+    "wiki_query": "Nile Delta",
+    "country": "Egiptas",
+    "continent": "Afrika",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 30.9,
+    "lng": 31.1,
+    "image": "images/objects/geomorfologija_klimatas_042_nilo_delta_is_kosmoso.webp",
+    "clue": "Klasikinė trikampė (arkinė) žalia vėduoklė tarp geltonų Sacharos smėlynų — naktį švytinti ryškiau nei bet kuri kita Afrikos vieta.",
+    "facts": [
+      "~240 km pločio pakrantė nuo Aleksandrijos iki Port Saido; čia gyvena ~40 mln. žmonių.",
+      "Po Asuano užtvankos pastatymo (1970 m.) dumblas nebeateina → pakrantės erozija ir dirvožemio druskėjimas.",
+      "Dėl klimato kaitos 1 m jūros lygio kilimas užlietų didelę derlingiausios Egipto žemės dalį."
+    ],
+    "tags": [
+      "palydovas",
+      "delta"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_043_atakamos_licio_garinimo_tvenkiniai",
+    "name": "Atakamos ličio garinimo tvenkiniai",
+    "wiki_query": "Salar de Atacama",
+    "country": "Čilė",
+    "continent": "Pietų Amerika",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": -23.5,
+    "lng": -68.25,
+    "image": "images/objects/geomorfologija_klimatas_043_atakamos_licio_garinimo_tvenkiniai.webp",
+    "clue": "Ryškūs geometriniai turkio ir geltoni kvadratai dykumoje iš kosmoso — po druskos pluta išpumpuojamo ličio sūrymo saulės garinimo baseinai.",
+    "facts": [
+      "Čilė (Salar de Atacama) yra antra didžiausia pasaulio ličio gamintoja (po Australijos kietosios rūdos).",
+      "Saulės energija išgarina vandenį per 12–18 mėn., koncentruodama litį baterijoms.",
+      "Ekologinis konfliktas: vandens naudojimas sausringiausioje dykumoje kelia grėsmę flamingų lagūnoms."
+    ],
+    "tags": [
+      "palydovas",
+      "licis",
+      "aktualijos"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_044_didzioji_dirbtine_upe_libija",
+    "name": "Didžioji dirbtinė upė (Libija)",
+    "wiki_query": "Great Man-Made River",
+    "country": "Libija",
+    "continent": "Afrika",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 25.5,
+    "lng": 22.0,
+    "image": "images/objects/geomorfologija_klimatas_044_didzioji_dirbtine_upe_libija.webp",
+    "clue": "Didžiausias pasaulyje drėkinimo vamzdynų projektas (>2800 km), pumpuojantis senovinį neatsinaujinantį Nubijos smiltainio požeminį vandenį į pakrantės miestus.",
+    "facts": [
+      "Iš palydovo Kufros oazėje matomi šimtai žalių žiedinio drėkinimo (center-pivot) apskritimų viduryje Sacharos!",
+      "Nubijos vandeningasis sluoksnis susikaupė per paskutinį ledynmetį — tai „iškastinis vanduo“ (fossil water).",
+      "Aprūpina ~70 % Libijos gėlo vandens poreikio (Tripolį, Bengazį)."
+    ],
+    "tags": [
+      "palydovas",
+      "vanduo",
+      "afrika"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_045_betsibokos_estuarija_kraujuojantis_madagaskara",
+    "name": "Betsibokos estuarija („Kraujuojantis Madagaskaras“)",
+    "wiki_query": "Betsiboka River",
+    "country": "Madagaskaras",
+    "continent": "Afrika",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": -15.85,
+    "lng": 46.35,
+    "image": "images/objects/geomorfologija_klimatas_045_betsibokos_estuarija_kraujuojantis_madagaskara.webp",
+    "clue": "Ryškiai raudonos aštuonkojo pavidalo upės šakos iš kosmoso — dramatiškiausias pasaulyje miškų kirtimo sukeltos dirvožemio erozijos pavyzdys.",
+    "facts": [
+      "Iškirtus atogrąžų miškus, tropinės liūtys plauna geležies turtingą lateritinį dirvožemį į upę ir Mozambiko sąsiaurį.",
+      "Estuarija sparčiai seklėja, blokuodama Mahadžangos uostą ir dusindama koralinius rifus.",
+      "Dažnai rodoma tarptautinėse iGeo palydovinių nuotraukų užduotyse."
+    ],
+    "tags": [
+      "palydovas",
+      "erozija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_046_gango_brahmaputros_delta_sundarbanai_is_kosmos",
+    "name": "Gango–Brahmaputros delta (Sundarbanai) iš kosmoso",
+    "wiki_query": "Ganges Delta",
+    "country": "Bangladešas / Indija",
+    "continent": "Azija",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 22.0,
+    "lng": 89.5,
+    "image": "images/objects/geomorfologija_klimatas_046_gango_brahmaputros_delta_sundarbanai_is_kosmos.webp",
+    "clue": "Didžiausia pasaulio upės delta (~105 000 km²) su tamsiai žaliu Sundarbanų mangrovių skydo labirintu pakrantėje.",
+    "facts": [
+      "Mangrovės sugeria tropinių ciklonų bangų energiją ir saugo milijonus gyventojų.",
+      "Nuolat kintančios dumblo salos (chars), apgyvendintos neturtingiausių valstiečių.",
+      "Bengalijos tigro paskutinė didelė mangrovių buveinė."
+    ],
+    "tags": [
+      "palydovas",
+      "delta",
+      "unesco"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_047_almerijos_plastiko_jura",
+    "name": "Almerijos „Plastiko jūra“",
+    "wiki_query": "Intensive farming in Almería",
+    "country": "Ispanija (Andalūzija)",
+    "continent": "Europa",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 36.77,
+    "lng": -2.79,
+    "image": "images/objects/geomorfologija_klimatas_047_almerijos_plastiko_jura.webp",
+    "clue": "Didžiausia pasaulyje šiltnamių koncentracija (>40 000 ha), iš kosmoso matoma kaip akinamai balta dėmė, net sumažinanti vietinę temperatūrą dėl didelio albedo!",
+    "facts": [
+      "„Europos daržas“ — aprūpina Europą pomidorais, paprikomis ir agurkais žiemą.",
+      "Baltymas atspindi tiek saulės šviesos (albedo efektas), kad Almerijos vidutinė temperatūra šiek tiek nukrito, kai aplinkinė Ispanija šilo.",
+      "Aplinkosaugos problemos: plastiko atliekos, požeminio vandens išsekimas ir migrantų darbo sąlygos."
+    ],
+    "tags": [
+      "palydovas",
+      "albedo",
+      "zemes_ukis"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_048_karstinis_polje_livanjsko_popovo_polje",
+    "name": "Karstinis polje (Livanjsko / Popovo polje)",
+    "wiki_query": "Polje",
+    "country": "Bosnija ir Hercegovina / Kroatija",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 43.8,
+    "lng": 16.8,
+    "image": "images/objects/geomorfologija_klimatas_048_karstinis_polje_livanjsko_popovo_polje.webp",
+    "clue": "Didžiausia karstinio reljefo uždara plokščiadugnė įduba (iki dešimčių km ilgio) su derlingu dugnu ir požeminėmis vandens prarajomis (ponorais).",
+    "facts": [
+      "Lietinguoju sezonu polje dugnas dažnai užliejamas, o vasarą vanduo nuteka per ponorus į požemines upes.",
+      "Pavadinimas iš slavų k. (laukas) — naudojamas tarptautinėje geomorfologijoje.",
+      "Svarbiausia žemdirbystės žemė uolėtuose Dinarų kalnuose."
+    ],
+    "tags": [
+      "karstas",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_049_badlands_blogosios_zemes",
+    "name": "Badlands (Blogosios žemės)",
+    "wiki_query": "Badlands National Park",
+    "country": "JAV (Pietų Dakota)",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 43.855,
+    "lng": -102.339,
+    "image": "images/objects/geomorfologija_klimatas_049_badlands_blogosios_zemes.webp",
+    "clue": "Labai smarkiai tankių raguvų ir griovų išraižytas sausringos zonos minkštų molio ir smiltainio uolienų reljefas be augalijos dangos.",
+    "facts": [
+      "Formuojasi ten, kur retos, bet labai stiprios liūtys plauna nepralaidžius molio sluoksnius be augalų šaknų apsaugos.",
+      "Klasikinis erozinio reljefo terminas (dar garsūs Bardenas Reales Ispanijoje ir Drumheller Kanadoje).",
+      "Turtingas oligoceno žinduolių fosilijomis."
+    ],
+    "tags": [
+      "erozija",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_050_horstas_ir_grabenas_aukstutinio_reino_slenis",
+    "name": "Horstas ir Grabenas (Aukštutinio Reino slėnis)",
+    "wiki_query": "Upper Rhine Plain",
+    "country": "Vokietija / Prancūzija",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 48.2,
+    "lng": 7.6,
+    "image": "images/objects/geomorfologija_klimatas_050_horstas_ir_grabenas_aukstutinio_reino_slenis.webp",
+    "clue": "Klasikinis tektoninių lūžių profilis: įdubęs 300 km ilgio Reino grabenas tarp dviejų iškilusių kristalinių blokų (horstų) — Vogėzų ir Švarcvaldo.",
+    "facts": [
+      "Sukuriamas Žemės plutos tempimo (tensional) jėgų.",
+      "Grabeno dugne — švelnus, saulėtas mikroklimatas (Elzaso ir Badeno vynuogynai!) bei tankiausi transporto keliai.",
+      "Panašus profilis: Rytų Afrikos riftas, Jordano slėnis ir Baikalo įduba."
+    ],
+    "tags": [
+      "tektonika",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_051_kuesta_cuesta_niagara_escarpment",
+    "name": "Kuesta (Cuesta / Niagara Escarpment)",
+    "wiki_query": "Cuesta",
+    "country": "JAV / Kanada / Prancūzija",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 44.5,
+    "lng": -80.5,
+    "image": "images/objects/geomorfologija_klimatas_051_kuesta_cuesta_niagara_escarpment.webp",
+    "clue": "Asimetrinis kalnagūbris pasvirusiuose kietų ir minkštų nuosėdinių uolienų sluoksniuose: vienas šlaitas status (skardis / scarp), kitas lėkštas (dip slope).",
+    "facts": [
+      "Niagaros kuesta (Escarpment) eina 725 km per Didžiuosius ežerus — būtent nuo jos krenta Niagaros krioklys!",
+      "Paryžiaus baseinas Prancūzijoje apsuptas koncentrinių kuestų žiedų (Šampanės vynuogynai ant stačių šlaitų!).",
+      "Pavyzdys, kaip geologinė struktūra tiesiogiai lemia reljefą."
+    ],
+    "tags": [
+      "geologija",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_052_moreninis_ir_fliuvioglacialinis_kompleksas_kam",
+    "name": "Moreninis ir fliuvioglacialinis kompleksas (Kamas ir Katilas)",
+    "wiki_query": "Kettle (landform)",
+    "country": "JAV (Viskonsinas) / Lietuva",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 43.7,
+    "lng": -88.2,
+    "image": "images/objects/geomorfologija_klimatas_052_moreninis_ir_fliuvioglacialinis_kompleksas_kam.webp",
+    "clue": "Galinė morena, kamai (smėlio-žvyro kalvelės) ir ledyno katilai (kettle lakes) — ežerėliai, likę ištirpus į nuogulas įkastam atskilusiam ledo luitui.",
+    "facts": [
+      "Lietuvoje daugybė apvalių termokarstinių (ledyno katilų) ežerėlių Aukštaitijoje ir Dzūkijoje.",
+      "Viskonsino „Kettle Moraine“ — vadovėlinis šių formų regionas.",
+      "Skirk: morena nerūšiuota, o kamas/ozas/zandras — rūšiuoti tirpsmo vandenų!"
+    ],
+    "tags": [
+      "ledynas",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_053_nunatakas",
+    "name": "Nunatakas",
+    "wiki_query": "Nunatak",
+    "country": "Grenlandija / Antarktida",
+    "continent": "Šiaurės Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 66.5,
+    "lng": -45.0,
+    "image": "images/objects/geomorfologija_klimatas_053_nunatakas.webp",
+    "clue": "Plika uolėta kalno viršūnė, kyšanti virš aplinkinio ištisinio žemyninio ledyno skydo ar ledo lauko.",
+    "facts": [
+      "Žodis kilęs iš grenlandų (inuitų) kalbos; šaltas fizinis dūlėjimas paverčia viršūnę aštriu dantytu piku.",
+      "Ledynmečiais nunatakai veikė kaip „refugiumai“ (prieglobsčiai), kuriuose išgyveno retų augalų ir kerpių rūšys.",
+      "Svarbūs orientyrai keliautojams per ledo skydus."
+    ],
+    "tags": [
+      "ledynas",
+      "arktis"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_054_kabantis_slenis_hanging_valley",
+    "name": "Kabantis slėnis (Hanging valley)",
+    "wiki_query": "Hanging valley",
+    "country": "Šveicarija (Lauterbrunen) / JAV (Josemitis)",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 46.593,
+    "lng": 7.909,
+    "image": "images/objects/geomorfologija_klimatas_054_kabantis_slenis_hanging_valley.webp",
+    "clue": "Šalutinis mažesnio ledyno slėnis, pasibaigiantis aukštai ant pagrindinio gilaus U formos trogo sienos ir dažnai užsibaigiantis įspūdingu kriokliu.",
+    "facts": [
+      "Pagrindinis ledynas buvo daug storesnis ir sunkesnis, todėl išskobė gilesnį slėnį nei jo intakai.",
+      "Lauterbruneno slėnyje Šveicarijoje nuo kabančių slėnių krenta net 72 kriokliai (Staubbach, Trümmelbach)!",
+      "Klasikinis kalnų apledėjimo požymis."
+    ],
+    "tags": [
+      "ledynas",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_055_spurn_head_ir_nerija_spit",
+    "name": "Spurn Head ir Nerija (Spit)",
+    "wiki_query": "Spurn",
+    "country": "Jungtinė Karalystė (Jorkšyras)",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 53.575,
+    "lng": 0.111,
+    "image": "images/objects/geomorfologija_klimatas_055_spurn_head_ir_nerija_spit.webp",
+    "clue": "Klasikinė lenkta smėlio nerija (spit) su užlenktu galu (recurve), suformuota išilginės nešmenų pernašos (longshore drift) ten, kur pasikeičia kranto kryptis.",
+    "facts": [
+      "Už nerijos ramioje zonoje kaupiasi dumblas ir formuojasi druskingos pelkės (salt marsh).",
+      "Spurn Head 2013 m. audros metu buvo pralaužta ir tapo potvynių sala (dinamiškas krantas!).",
+      "Didžiausias Europos nerijų pavyzdys — mūsų Kuršių nerija (98 km)."
+    ],
+    "tags": [
+      "krantas",
+      "akumuliacija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_056_lavos_tunelis_kazumura_manjanggul",
+    "name": "Lavos tunelis (Kazumura / Manjanggul)",
+    "wiki_query": "Lava tube",
+    "country": "Pietų Korėja (Čedžu) / Havajai",
+    "continent": "Azija",
+    "category": "Vulkaninės formos",
+    "pack": "geomorfologija_klimatas",
+    "lat": 33.528,
+    "lng": 126.771,
+    "image": "images/objects/geomorfologija_klimatas_056_lavos_tunelis_kazumura_manjanggul.webp",
+    "clue": "Natūralus vamzdinis urvas, susidarantis skystos bazaltinės lavos upės paviršiui sustingus į kietą plutą, o karštai lavai viduje ištekėjus toliau.",
+    "facts": [
+      "Čedžu salos (P. Korėja) geomunoreumo lavos tuneliai (Manjanggul) — UNESCO pasaulio paveldas.",
+      "Kazumura urvas Havajuose tęsiasi >65 km!",
+      "Planuojami naudoti kaip natūralios radiacijos slėptuvės būsimoms bazėms Mėnulyje ir Marse!"
+    ],
+    "tags": [
+      "lava",
+      "urvas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_057_fumarolos_ir_solfataros_hverir_campi_flegrei",
+    "name": "Fumarolos ir Solfataros (Hverir / Campi Flegrei)",
+    "wiki_query": "Solfatara (volcano)",
+    "country": "Italija / Islandija",
+    "continent": "Europa",
+    "category": "Vulkaninės formos",
+    "pack": "geomorfologija_klimatas",
+    "lat": 40.827,
+    "lng": 14.139,
+    "image": "images/objects/geomorfologija_klimatas_057_fumarolos_ir_solfataros_hverir_campi_flegrei.webp",
+    "clue": "Žemės plutos plyšiai vulkaniniuose regionuose, pro kuriuos veržiasi karšti vandens garai, CO₂ ir sieros vandenilio (H₂S) dujos (solfataros).",
+    "facts": [
+      "Campi Flegrei („Degantys laukai“) prie Neapolio — aktyvi superugnikalnio kaldera, kur 2023–2025 m. vėl suaktyvėjo žemės kilimas (bradiseizmas) ir drebėjimai!",
+      "Hverir (Mývatn, Islandija) — burbuliuojantys purvo katilai ir ryškiai geltonos sieros sankaupos.",
+      "Svarbūs geoterminio aktyvumo indikatoriai."
+    ],
+    "tags": [
+      "vulkanizmas",
+      "geotermija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_058_palvazemis_luvisol_ir_vertisolis",
+    "name": "Palvažemis (Luvisol) ir Vertisolis",
+    "wiki_query": "Luvisol",
+    "country": "Lietuva / Vidurio Europa / Indija",
+    "continent": "Europa",
+    "category": "Dirvožemiai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 55.2,
+    "lng": 23.9,
+    "image": "images/objects/placeholder.svg",
+    "clue": "Palvažemis (Luvisol) — vyraujantis derlingas Lietuvos (ypač Vidurio žemumos) moreninio priemolio dirvožemis; Vertisolis — juodas besiplečiantis molio dirvožemis (Dekano medvilnė).",
+    "facts": [
+      "Palvažemyje molio dalelės mechaniškai išplaunamos iš A į B horizontą (iliuvinis molio horizontas).",
+      "Vertisoliai sausą sezoną giliai supleišėja (iki 1 m plyšiai), o šlapi išbrinksta — „savaime susiariantis“ dirvožemis!",
+      "Dažnas LitGeo dirvožemių atpažinimo palyginimas."
+    ],
+    "tags": [
+      "dirvozemiai",
+      "lietuva"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_059_nimbostratus_ir_stratus_frontiniai_debesys",
+    "name": "Nimbostratus ir Stratus (Frontiniai debesys)",
+    "wiki_query": "Nimbostratus cloud",
+    "country": "Vidutinės platumos / Lietuva",
+    "continent": "Europa",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 55.0,
+    "lng": 21.5,
+    "image": "images/objects/geomorfologija_klimatas_059_nimbostratus_ir_stratus_frontiniai_debesys.webp",
+    "clue": "Tamsiai pilkas, beformis, žemas vientisas debesų sluoksnis, atnešantis ilgalaikį tolygų lietų arba sniegą (būdingas šiltajam atmosferos frontui).",
+    "facts": [
+      "Skirtingai nuo Cumulonimbus, nesukelia žaibų ar trumpų liūčių — tik monotoniškus, ištisinius kritulius.",
+      "Paskutinė šiltojo fronto grandinės (Cirrus → Cirrostratus → Altostratus → Nimbostratus) pakopa.",
+      "Dažniausias Lietuvos rudeninio ir žieminio darganoto oro kaltininkas."
+    ],
+    "tags": [
+      "debesys",
+      "frontas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_060_palmiu_salos_palm_jumeirah_is_kosmoso",
+    "name": "Palmių salos (Palm Jumeirah) iš kosmoso",
+    "wiki_query": "Palm Jumeirah",
+    "country": "JAE (Dubajus)",
+    "continent": "Azija",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 25.1124,
+    "lng": 55.139,
+    "image": "images/objects/geomorfologija_klimatas_060_palmiu_salos_palm_jumeirah_is_kosmoso.webp",
+    "clue": "Dirbtinis palmės formos salynas Persijos įlankoje, supiltas iš >94 mln. m³ jūros dugno smėlio ir 7 mln. t uolų — prabangaus pajūrio turizmo ir pakrantės inžinerijos simbolis.",
+    "facts": [
+      "Prailgino Dubajaus paplūdimių liniją >70 km.",
+      "Ekologinė kaina: sunaikinti natūralūs jūros dugno koralai, sutrikdytos pakrantės srovės (teko iškasti pralaidas bangolaužyje vandens cirkuliacijai!).",
+      "Gretimas „Pasaulio salų“ (The World) projektas liko didžiąja dalimi neužstatytas."
+    ],
+    "tags": [
+      "palydovas",
+      "inzinerija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_061_saugomos_zonos_riba_egmont_taranaki_ugnikalnis",
+    "name": "Saugomos zonos riba (Egmont / Taranaki ugnikalnis iš kosmoso)",
+    "wiki_query": "Mount Taranaki",
+    "country": "Naujoji Zelandija",
+    "continent": "Okeanija",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": -39.296,
+    "lng": 174.064,
+    "image": "images/objects/geomorfologija_klimatas_061_saugomos_zonos_riba_egmont_taranaki_ugnikalnis.webp",
+    "clue": "Idealus tamsiai žalio miško apskritimas (9,6 km spindulio nacionalinio parko riba) viduryje šviesiai žalių žemės ūkio ganyklų — vienas garsiausių palydovinių vaizdų geografijoje!",
+    "facts": [
+      "1881 m. įstatymu paskelbtas tikslus 6 mylių spindulio draustinis aplink stratovulkaną.",
+      "Pavyzdys, kaip žmogaus politiniai/teisiniai sprendimai (saugomos teritorijos riba) tiesiogiai atsispindi kosminėse nuotraukose.",
+      "2017 m. kalnui suteiktos juridinio asmens teisės (maorių šventasis kalnas)."
+    ],
+    "tags": [
+      "palydovas",
+      "ugnikalnis"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_062_ledo_kalnas_a23a_ir_selfinio_ledyno_skilimas",
+    "name": "Ledo kalnas A23a ir Šelfinio ledyno skilimas",
+    "wiki_query": "Iceberg A23a",
+    "country": "Antarktida (Vedelio jūra / Pietų Džordžija)",
+    "continent": "Antarktida",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": -60.5,
+    "lng": -45.0,
+    "image": "images/objects/geomorfologija_klimatas_062_ledo_kalnas_a23a_ir_selfinio_ledyno_skilimas.webp",
+    "clue": "Didžiausias pastarųjų metų pasaulio ledkalnis (~3900 km² — dukart didesnis už Didįjį Londoną!), 1986 m. atskilęs nuo Filchnerio–Ronės šelfo ir 2023–2025 m. pradėjęs dreifuoti link Pietų Džordžijos.",
+    "facts": [
+      "30+ metų buvo įstrigęs ant jūros dugno seklumos, kol 2023 m. pagaliau išsilaisvino ir pateko į Antarkties žiedinę srovę.",
+      "Tirpstantys milžiniški ledkalniai praturtina vandenyną geležimi (skatina fitoplanktoną), bet gali užblokuoti pingvinų maitinimosi kelius.",
+      "Palydovinis šelfinių ledynų (Larsen, Brunt, Ronne) stebėjimas — svarbi klimato geografijos tema."
+    ],
+    "tags": [
+      "palydovas",
+      "antarktida",
+      "aktualijos"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_063_raudonasis_purvas_tailingu_tvenkiniai_kasybos_",
+    "name": "Raudonasis purvas / Tailingų tvenkiniai (Kasybos palydovai)",
+    "wiki_query": "Tailings dam",
+    "country": "Brazilija (Brumadinho) / Kanada",
+    "continent": "Pietų Amerika",
+    "category": "Palydoviniai vaizdai",
+    "pack": "geomorfologija_klimatas",
+    "lat": -20.12,
+    "lng": -44.12,
+    "image": "images/objects/geomorfologija_klimatas_063_raudonasis_purvas_tailingu_tvenkiniai_kasybos_.webp",
+    "clue": "Milžiniški nuodingų kasybos atliekų (tailings) tvenkiniai, ryškiai matomi iš kosmoso — jų pylimų pralaužimas (Brumadinho 2019, 270 aukų) yra viena didžiausių pramoninių katastrofų.",
+    "facts": [
+      "Kasyklų atliekose kaupiasi sunkieji metalai ir cheminiai reagentai (cianidas, gyvsidabris).",
+      "Pylimų griūtys dažniausiai įvyksta dėl „upstream“ konstrukcijos ir gausių liūčių.",
+      "Svarbi pramonės ekologijos ir palydovinės stebėsenos tema."
+    ],
+    "tags": [
+      "palydovas",
+      "kasykla"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_064_feno_fohn_chinook_efektas_ir_lietaus_seselis",
+    "name": "Feno (Föhn / Chinook) efektas ir Lietaus šešėlis",
+    "wiki_query": "Rain shadow",
+    "country": "Alpės / Uoliniai kalnai / Andai",
+    "continent": "Europa",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 47.2,
+    "lng": 11.4,
+    "image": "images/objects/geomorfologija_klimatas_064_feno_fohn_chinook_efektas_ir_lietaus_seselis.webp",
+    "clue": "Šiltas, sausas, gūsingas vėjas, besileidžiantis užvėjiniu kalnų šlaitu (adiabatiškai šylantis ~1 °C/100 m) — „sniego ėdikė“, galinti per kelias valandas pakelti temperatūrą +15…+20 °C!",
+    "facts": [
+      "Priešvėjiniame šlaite drėgnas oras vėsta lėčiau (0,6 °C/100 m po kondensacijos), išlyja, o leisdamasis sausas šyla greičiau (1 °C/100 m).",
+      "Alpių slėniuose spartina lavinų riziką ir pavasarinius potvynius; Kalifornijoje Santa Ana vėjai kursto megagaisrus.",
+      "Viena iš 10 privalomų LitGeo ranka braižomų schemų (Schemų dirbtuvė #4)!"
+    ],
+    "tags": [
+      "klimatas",
+      "schema"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_065_klintinio_karsto_bokstai_silin_akmens_miskas_s",
+    "name": "Klintinio karsto bokštai — Šilin akmens miškas (Shilin)",
+    "wiki_query": "Stone Forest",
+    "country": "Kinija (Junanas)",
+    "continent": "Azija",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 24.813,
+    "lng": 103.324,
+    "image": "images/objects/geomorfologija_klimatas_065_klintinio_karsto_bokstai_silin_akmens_miskas_s.webp",
+    "clue": "270 mln. m. permo klinčių dantytų uolų „miškas“ (UNESCO Pietų Kinijos karstas), suformuotas lietaus ir gruntinio vandens tirpimo palei vertikalius plyšius.",
+    "facts": [
+      "Vienas ryškiausių paviršinio karsto (karr / lapiaz) pavyzdžių pasaulyje.",
+      "Aukšti pilki klinties bokštai siekia iki 40 m aukščio.",
+      "Junano provincija garsėja didžiausia Kinijos etninių mažumų (Yi tautos) įvairove."
+    ],
+    "tags": [
+      "karstas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_066_kastelos_scheru_pakrante_suomijos_ir_svedijos_",
+    "name": "Kastelos / Šcherų pakrantė (Suomijos ir Švedijos archipelagai)",
+    "wiki_query": "Archipelago Sea",
+    "country": "Suomija / Švedija",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 60.2,
+    "lng": 21.5,
+    "image": "images/objects/geomorfologija_klimatas_066_kastelos_scheru_pakrante_suomijos_ir_svedijos_.webp",
+    "clue": "Didžiausias pasaulyje salų skaičiumi archipelagas (>40 000–50 000 žemų ledyno nušlifuotų granito salelių — šcherų) tarp Turku ir Alandų salų!",
+    "facts": [
+      "Susiformavo žemyniniam ledynui nuskutus Baltijos skydo uolas (avies kaktos / roches moutonnées), o dabar pakrantė nuolat KYLEJA dėl poledyninės izostazijos (~5–8 mm/m.)!",
+      "Alandų salos — autonominė demilitarizuota švedakalbė Suomijos provincija.",
+      "Klasikinis ledyninės šcherų pakrantės (skerry coast) pavyzdys."
+    ],
+    "tags": [
+      "krantas",
+      "ledynas",
+      "izostazija"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_067_atolas_kvadzaleinas_bikinis_maldyvai",
+    "name": "Atolas (Kvadžaleinas / Bikinis / Maldyvai)",
+    "wiki_query": "Atoll",
+    "country": "Maršalo Salos / Maldyvai",
+    "continent": "Okeanija",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 9.18,
+    "lng": 167.42,
+    "image": "images/objects/geomorfologija_klimatas_067_atolas_kvadzaleinas_bikinis_maldyvai.webp",
+    "clue": "Žiedo formos koralinio rifo salų grandinė aplink seklią lagūną — paskutinė Č. Darvino vulkaninės salos grimzdimo teorijos stadija (pakrantės rifas → barjerinis rifas → atolas).",
+    "facts": [
+      "Kvadžaleinas (Maršalo Salos) turi vieną didžiausių pasaulyje atolo lagūnų (~2174 km²).",
+      "Koralai auga tik šiltame (>20 °C), skaidriame, sekliame (<50 m) sūriame vandenyje — todėl vulkanui grimztant rifas kyla į viršų!",
+      "Labiausiai jūros lygio kilimo pažeidžiama sausumos forma Žemėje."
+    ],
+    "tags": [
+      "atolas",
+      "krantas"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_068_avies_kaktos_roches_moutonnees_ir_ledyniniai_b",
+    "name": "Avies kaktos (Roches moutonnées) ir Ledyniniai brėžiai",
+    "wiki_query": "Roche moutonnée",
+    "country": "Škotija / Skandinavija / Kanada",
+    "continent": "Europa",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": 60.5,
+    "lng": 8.5,
+    "image": "images/objects/geomorfologija_klimatas_068_avies_kaktos_roches_moutonnees_ir_ledyniniai_b.webp",
+    "clue": "Asimetrinės kietos uolienos kalvos, suformuotos slenkančio ledyno: lygus, nupoliruotas (abrazija) šlaitas į ledyno atėjimo pusę ir nuskeltas, status (plėšimas / plucking) šlaitas — į judėjimo pusę!",
+    "facts": [
+      "SPĄSTAI: priešingai nei drumline (kur status galas į atėjimo pusę), avies kaktoje lėkštas glotnus šlaitas yra atėjimo pusėje, o status — pasitraukimo pusėje!",
+      "Ant paviršiaus dažnai matomi lygiagretūs ledyniniai rėžiai (striations).",
+      "Patikimas paleoglaciloginis kompasas."
+    ],
+    "tags": [
+      "ledynas",
+      "spastai"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_069_giliavandene_iduba_marianu_lovys_challenger_de",
+    "name": "Giliavandenė įduba — Marianų lovys (Challenger Deep)",
+    "wiki_query": "Mariana Trench",
+    "country": "Ramusis vandenynas (prie Guamo)",
+    "continent": "Okeanija",
+    "category": "Jūros ir krantai",
+    "pack": "geomorfologija_klimatas",
+    "lat": 11.373,
+    "lng": 142.592,
+    "image": "images/objects/geomorfologija_klimatas_069_giliavandene_iduba_marianu_lovys_challenger_de.webp",
+    "clue": "Giliausia Pasaulinio vandenyno vieta (~10 984 m gylio) — pusmėnulio formos 2550 km ilgio subdukcijos lovys, kur seniausia Ramiojo vandenyno pluta nyra po Marianų/Filipinų plokšte.",
+    "facts": [
+      "Slėgis dugne >1000 kartų didesnis nei jūros lygyje; tačiau net čia 2019 m. V. Vescovo ekspedicija dugne rado... plastikinį maišelį!",
+      "Aukštesnis gylis už Everesto aukštį (Everestas čia pasinėręs turėtų dar >2 km vandens virš viršūnės!).",
+      "Šalia driekiasi Marianų vulkaninių salų lankas."
+    ],
+    "tags": [
+      "subdukcija",
+      "vandenynai"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_070_tropinis_ciklonas_uraganas_taifunas_is_kosmoso",
+    "name": "Tropinis ciklonas (Uraganas / Taifūnas) iš kosmoso",
+    "wiki_query": "Tropical cyclone",
+    "country": "Atlanto / Ramusis / Indijos vandenynai",
+    "continent": "Pasaulis",
+    "category": "Debesys ir klimatas",
+    "pack": "geomorfologija_klimatas",
+    "lat": 22.0,
+    "lng": -72.0,
+    "image": "images/objects/geomorfologija_klimatas_070_tropinis_ciklonas_uraganas_taifunas_is_kosmoso.webp",
+    "clue": "Galingas žemo slėgio sūkurys su giedra „akimi“ centre, susidarantis tik virš šiltų (>26,5 °C) vandenynų 5°–20° platumose (ne ties pačiu pusiauju, nes ten Koriolio jėga lygi 0!).",
+    "facts": [
+      "Regioniniai pavadinimai: Atlante/R. Ramiajame — Uraganai (Hurricanes), ŠV Ramiajame — Taifūnai (Typhoons), Indijos/P. Ramiajame — Ciklonai.",
+      "Šiaurės pusrutulyje sukasi prieš laikrodžio rodyklę, Pietų pusrutulyje — pagal laikrodžio rodyklę.",
+      "Didžiausią žalą dažniausiai padaro ne vėjas, o audros patvanka (storm surge) ir liūčių potvyniai (pvz., Nargis 2008, Katrina 2005)."
+    ],
+    "tags": [
+      "ciklonas",
+      "palydovas",
+      "spastai"
+    ]
+  },
+  {
+    "id": "geomorfologija_klimatas_071_sniegynuose_suformuoti_penitentai_penitentes",
+    "name": "Sniegynuose suformuoti Penitentai (Penitentes)",
+    "wiki_query": "Penitente (snow formation)",
+    "country": "Čilė / Argentina (Sausieji Andai)",
+    "continent": "Pietų Amerika",
+    "category": "Geomorfologija",
+    "pack": "geomorfologija_klimatas",
+    "lat": -32.8,
+    "lng": -70.0,
+    "image": "images/objects/geomorfologija_klimatas_071_sniegynuose_suformuoti_penitentai_penitentes.webp",
+    "clue": "Aštrūs 1–5 m aukščio ledo ir sniego ašmenys aukštikalnėse (>4000 m), palinkę Saulės link — susidaro dėl tiesioginės ledo sublimacijos labai sausame ore ir intensyvioje Saulės spinduliuotėje.",
+    "facts": [
+      "Būdingi Sausiesiems Andams (Čilė–Argentina) — vadinami „atgailautojais“ dėl panašumo į baltus procesijos gaubtus.",
+      "Klasikinis sublimacijos (kietas → dujos be tirpimo) reiškinys aukštikalnėse.",
+      "Atrasti net Jupiterio palydove Europoje ir Plutone!"
+    ],
+    "tags": [
+      "ledynas",
+      "andai"
+    ]
+  }
+]

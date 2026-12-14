@@ -1,0 +1,1248 @@
+[
+  {
+    "id": "lietuva_pilna_001_kursiu_nerija_parnidzio_ir_mirusios_kopos",
+    "name": "Kuršių nerija (Parnidžio ir Mirusios kopos)",
+    "wiki_query": "Curonian Spit",
+    "country": "Lietuva (Neringa / Klaipėdos apskr.)",
+    "continent": "Europa",
+    "category": "Lietuva · UNESCO ir gamta",
+    "pack": "lietuva_pilna",
+    "lat": 55.2947,
+    "lng": 20.9922,
+    "image": "images/objects/lietuva_pilna_001_kursiu_nerija_parnidzio_ir_mirusios_kopos.webp",
+    "clue": "98 km ilgio smėlio nerija (LT 52 km), suformuota išilginės nešmenų pernašos ir vėjo — 2000 m. UNESCO pasaulio paveldas su aukščiausiomis Šiaurės Europos pustomomis kopomis.",
+    "facts": [
+      "Parnidžio kopa (52 m) ir Naglių gamtinio rezervato Pilkosios (Mirusios) kopos (užpustyti 4 kaimai!).",
+      "Kuršių nerijos NP įkurtas 1991 m., direkcijos centras — Nida.",
+      "Skiria sūrią Baltijos jūrą nuo beveik gėlų Kuršių marių (įteka Nemunas)."
+    ],
+    "tags": [
+      "lietuva",
+      "unesco",
+      "np"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_002_olando_kepures_skardis",
+    "name": "Olando kepurės skardis",
+    "wiki_query": "Dutchman's Cap",
+    "country": "Lietuva (Klaipėdos r., Karklė)",
+    "continent": "Europa",
+    "category": "Lietuva · Gamta ir reljefas",
+    "pack": "lietuva_pilna",
+    "lat": 55.7986,
+    "lng": 21.0694,
+    "image": "images/objects/lietuva_pilna_002_olando_kepures_skardis.webp",
+    "clue": "24,4 m aukščio ledyninės morenos parabolinis abrazinis skardis Pajūrio regioniniame parke — 2026 m. LitGeo savivaldybių praktinės (10 tšk.) užduoties etalonas!",
+    "facts": [
+      "Nuolat ardomas Baltijos jūros bangų mūšos (abrazijos) ir pavasarį tirpstančio gruntinio vandens išplovų.",
+      "Klasikinis parabolinės kopos ant moreninio gūbrio ir aktyvios šlaito griūties pavyzdys.",
+      "Istorinis jūrininkų orientyras, primenantis olandišką kepurę."
+    ],
+    "tags": [
+      "lietuva",
+      "litgeo2026",
+      "abrazija"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_003_cepkeliu_raistas",
+    "name": "Čepkelių raistas",
+    "wiki_query": "Čepkeliai Marsh",
+    "country": "Lietuva (Varėnos r., Dzūkija)",
+    "continent": "Europa",
+    "category": "Lietuva · Vandenys ir pelkės",
+    "pack": "lietuva_pilna",
+    "lat": 54.0,
+    "lng": 24.5167,
+    "image": "images/objects/lietuva_pilna_003_cepkeliu_raistas.webp",
+    "clue": "Didžiausia Lietuvos aukštapelkė (~5858 ha) ir valstybinis gamtinis rezervatas Pietryčių zandrinėje lygumoje, apsuptas žemyninių kopų (Dainavos giria).",
+    "facts": [
+      "Ramsaro konvencijos šlapynė; čia peri kurtiniai, tetervinai, gervės.",
+      "Siaura zona skiria Lietuvos–Baltarusijos pasienį.",
+      "Tipiškas Dzūkijos smėlingo zandro + poledyninių ežerų užpelkėjimo kraštovaizdis."
+    ],
+    "tags": [
+      "lietuva",
+      "pelke",
+      "rezervatas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_004_zuvinto_biosferos_rezervatas",
+    "name": "Žuvinto biosferos rezervatas",
+    "wiki_query": "Žuvintas",
+    "country": "Lietuva (Alytaus / Marijampolės r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Vandenys ir pelkės",
+    "pack": "lietuva_pilna",
+    "lat": 54.4694,
+    "lng": 23.6278,
+    "image": "images/objects/lietuva_pilna_004_zuvinto_biosferos_rezervatas.webp",
+    "clue": "Seniausia saugoma teritorija Lietuvoje (įkurta 1937 m. prof. T. Ivanausko) ir vienintelis Lietuvos UNESCO „Žmogus ir biosfera“ rezervatas.",
+    "facts": [
+      "Seklus (vid. ~0,6 m!), sparčiai užželiantis eutrofinis ežeras su plūduriuojančiomis salomis ir Buktos mišku.",
+      "Garsėja gulbių nebylių atkūrimu ir rečiausiu Europoje meldinės nendrinukės perėjimu.",
+      "Apsuptas Žuvinto ir Amalvo aukštapelkių."
+    ],
+    "tags": [
+      "lietuva",
+      "rezervatas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_005_kernaves_piliakalniai",
+    "name": "Kernavės piliakalniai",
+    "wiki_query": "Kernavė",
+    "country": "Lietuva (Širvintų r.)",
+    "continent": "Europa",
+    "category": "Lietuva · UNESCO ir paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 54.8836,
+    "lng": 24.85,
+    "image": "images/objects/lietuva_pilna_005_kernaves_piliakalniai.webp",
+    "clue": "„Lietuvos Troja“ — penkių piliakalnių (Aukuro, Mindaugo sosto, Lizdeikos, Pilies, Kriveikiškio) kompleksas Neries slėnio terasose, 2004 m. įtrauktas į UNESCO paveldą.",
+    "facts": [
+      "Pirmoji žinoma LDK sostinė (XIII a., valdovo Traidenio laikais), sudeginta kryžiuočių 1390 m.",
+      "Unikalus Neries kilpos ir slėnio (Pajautos slėnio) geomorfologinis kraštovaizdis.",
+      "10 000 metų nepertraukiamos žmonių gyvensenos sluoksniai."
+    ],
+    "tags": [
+      "lietuva",
+      "unesco"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_006_vilniaus_istorinis_centras",
+    "name": "Vilniaus istorinis centras",
+    "wiki_query": "Vilnius Old Town",
+    "country": "Lietuva (Vilnius)",
+    "continent": "Europa",
+    "category": "Lietuva · UNESCO ir paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 54.6822,
+    "lng": 25.2875,
+    "image": "images/objects/lietuva_pilna_006_vilniaus_istorinis_centras.webp",
+    "clue": "Vienas didžiausių Rytų Europos senamiesčių Neries ir Vilnios santakoje (Gedimino pilis, Šv. Onos bažnyčia, Valdovų rūmai), pirmasis Lietuvos UNESCO objektas (1994 m.).",
+    "facts": [
+      "Baroko architektūros perlas, jungiantis gotiką, renesansą ir klasicizmą.",
+      "Stovi eroziniame upių slėnyje, apsuptame kalvotų paskutinio (Nemuno) apledėjimo gūbrių (Ribiškės, Sapieginė).",
+      "Vilniaus universitetas (1579 m.) — vienas seniausių regione."
+    ],
+    "tags": [
+      "lietuva",
+      "unesco"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_007_modernistinis_kaunas_unesco_2023",
+    "name": "Modernistinis Kaunas (UNESCO 2023)",
+    "wiki_query": "Modernist Kaunas",
+    "country": "Lietuva (Kaunas)",
+    "continent": "Europa",
+    "category": "Lietuva · UNESCO ir paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 54.8985,
+    "lng": 23.9036,
+    "image": "images/objects/lietuva_pilna_007_modernistinis_kaunas_unesco_2023.webp",
+    "clue": "Penktasis ir naujausias Lietuvos UNESCO pasaulio paveldo objektas (2023 m.) — tarpukario Laikinosios sostinės (1919–1939) optimizmo modernizmo architektūra.",
+    "facts": [
+      "Ikoniški pastatai: Centrinis paštas, Karo muziejus, Karininkų ramovė, Prisikėlimo bazilika, Pienocentro rūmai.",
+      "Per du dešimtmečius Kaune pastatyta >6000 modernizmo pastatų.",
+      "Svarbi 2023–2027 m. LitGeo aktualija (5-asis UNESCO LT objektas!)."
+    ],
+    "tags": [
+      "lietuva",
+      "unesco"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_008_struves_geodezinis_lankas_meskonys_paliepiukai",
+    "name": "Struvės geodezinis lankas (Meškonys / Paliepiukai / Gireišiai)",
+    "wiki_query": "Struve Geodetic Arc",
+    "country": "Lietuva (10 valstybių)",
+    "continent": "Europa",
+    "category": "Lietuva · UNESCO ir paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 54.931,
+    "lng": 25.3168,
+    "image": "images/objects/lietuva_pilna_008_struves_geodezinis_lankas_meskonys_paliepiukai.webp",
+    "clue": "2820 km ilgio trianguliacijos grandinė nuo Hammerfesto (Norvegija) iki Juodosios jūros (1816–1855 m.), skirta tiksliai išmatuoti Žemės dydį ir formą — UNESCO nuo 2005 m.",
+    "facts": [
+      "Lietuvoje saugomi 3 punktai iš 34 UNESCO sąraše: Meškonys ir Paliepiukai (Vilniaus r.) bei Gireišiai (Rokiškio r.).",
+      "Tęsiasi per 10 šalių: Norvegiją, Švediją, Suomiją, Rusiją, Estiją, Latviją, Lietuvą, Baltarusiją, Moldovą ir Ukrainą.",
+      "Įrodė Žemės suplojimą ties ašigaliais su stulbinančiu XIX a. tikslumu."
+    ],
+    "tags": [
+      "lietuva",
+      "unesco",
+      "geodezija"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_009_kirkilu_karstiniai_ezereliai_ir_karves_ola",
+    "name": "Kirkilų karstiniai ežerėliai ir Karvės ola",
+    "wiki_query": "Biržai Regional Park",
+    "country": "Lietuva (Biržų r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Geologija ir karstas",
+    "pack": "lietuva_pilna",
+    "lat": 56.2489,
+    "lng": 24.6911,
+    "image": "images/objects/lietuva_pilna_009_kirkilu_karstiniai_ezereliai_ir_karves_ola.webp",
+    "clue": "Intensyviausias Lietuvos Devono gipso karsto regionas (>4000 smegduobių) Šiaurės Lietuvoje — Kirkilų vandeniu užpildytos įgriuvos ir didžiausia LT smegduobė Karvės ola.",
+    "facts": [
+      "Karvės ola (Mantagailiškis): ~12 m gylio piltuvas su požeminiu urvu ir ežerėliu apačioje.",
+      "Kirkilų ežerėliuose dėl sieros vandenilio gyvena retos purpurinės sieros bakterijos.",
+      "Viršutinio Devono Tatulos svitos gipso ir dolomito tirpimas požeminiu vandeniu."
+    ],
+    "tags": [
+      "lietuva",
+      "karstas",
+      "devonas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_010_ventes_ragas_ir_rusnes_sala_nemuno_delta",
+    "name": "Ventės ragas ir Rusnės sala (Nemuno delta)",
+    "wiki_query": "Ventė Cape",
+    "country": "Lietuva (Šilutės r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Vandenys ir gamta",
+    "pack": "lietuva_pilna",
+    "lat": 55.3406,
+    "lng": 21.1897,
+    "image": "images/objects/lietuva_pilna_010_ventes_ragas_ir_rusnes_sala_nemuno_delta.webp",
+    "clue": "Pusiasalis Kuršių marių pakrantėje su viena seniausių Europoje ornitologinių paukščių žiedavimo stočių (1929 m., prof. T. Ivanauskas) ir didžiausia LT sala Rusne.",
+    "facts": [
+      "Per Ventės ragą eina Didysis Baltosios–Baltijos jūrų paukščių migracijos kelias (iki 300 000 paukščių per dieną!).",
+      "Rusnės sala (45 km²) tarp Atmatos ir Skirvytės — kasmet pavasarį užliejama Nemuno potvynių (2019 m. pastatyta estakada).",
+      "Klasikinis polderių ir užliejamų pievų kraštovaizdis Lietuvoje."
+    ],
+    "tags": [
+      "lietuva",
+      "delta"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_011_traku_salos_pilis_ir_traku_istorinis_np",
+    "name": "Trakų salos pilis ir Trakų istorinis NP",
+    "wiki_query": "Trakai Island Castle",
+    "country": "Lietuva (Trakų r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Paveldas ir NP",
+    "pack": "lietuva_pilna",
+    "lat": 54.6522,
+    "lng": 24.9333,
+    "image": "images/objects/lietuva_pilna_011_traku_salos_pilis_ir_traku_istorinis_np.webp",
+    "clue": "Vienintelė Rytų Europoje vandens salos pilis (Galvės ežere, XV a., Vytauto Didžiojo rezidencija) ir vienintelis istorinis nacionalinis parkas Lietuvoje (1991 m.).",
+    "facts": [
+      "Unikali karaimų (tiurkų kalbos, atsikėlusių 1397 m. iš Krymo) etninė bendruomenė su kenesos maldos namais.",
+      "Galvės ežeras — vienas giliausių LT (~46,7 m), su 21 sala.",
+      "Svarbiausias Lietuvos kultūrinio turizmo traukos taškas prie Vilniaus."
+    ],
+    "tags": [
+      "lietuva",
+      "np"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_012_aukstojas_293_84_m",
+    "name": "Aukštojas (293,84 m)",
+    "wiki_query": "Aukštojas Hill",
+    "country": "Lietuva (Vilniaus r., Medininkų aukštuma)",
+    "continent": "Europa",
+    "category": "Lietuva · Rekordai ir reljefas",
+    "pack": "lietuva_pilna",
+    "lat": 54.5294,
+    "lng": 25.6347,
+    "image": "images/objects/lietuva_pilna_012_aukstojas_293_84_m.webp",
+    "clue": "Aukščiausias Lietuvos taškas (293,84 m v.j.l.), esantis senesnėje (priešpaskutinio — Medininkų apledėjimo!) aukštumoje prie Baltarusijos sienos.",
+    "facts": [
+      "Oficialiai aukščiausiu pripažintas tik 2004 m. (vardas „Aukštojas“ patvirtintas 2005 m.), aplenkęs Juozapinės kalną!",
+      "Antra aukščiausia LT kalva — Kruopynė (293,57 m), trečia — Juozapinės kalnas (292,83 m) — visos trys Medininkų aukštumoje!",
+      "SPĄSTAI: Medininkų aukštuma suformuota PRIEŠPASKUTINIO (ne Nemuno!) apledėjimo, todėl joje nėra ežerų, o reljefas lėkštesnis."
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai",
+      "spastai"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_013_nevaisiu_kalnas_289_7_m",
+    "name": "Nevaišių kalnas (289,7 m)",
+    "wiki_query": "Nevaišiai Hill",
+    "country": "Lietuva (Ignalinos r., Švenčionių aukštuma)",
+    "continent": "Europa",
+    "category": "Lietuva · Rekordai ir reljefas",
+    "pack": "lietuva_pilna",
+    "lat": 55.265,
+    "lng": 26.351,
+    "image": "images/objects/lietuva_pilna_013_nevaisiu_kalnas_289_7_m.webp",
+    "clue": "Aukščiausias Švenčionių aukštumos (ir 4–5 pagal aukštį Lietuvos) taškas rytiniame šalies pakraštyje.",
+    "facts": [
+      "Suformuotas paskutiniojo (Nemuno) apledėjimo pakraštinių darinių.",
+      "Netoli teka Dysnos ir Žeimenos baseinų vandenskyra.",
+      "Apylinkėse gausu kalvoto moreninio reljefo."
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_014_medvegalis_234_64_m_ir_satrija_229_11_m",
+    "name": "Medvėgalis (234,64 m) ir Šatrija (229,11 m)",
+    "wiki_query": "Medvėgalis",
+    "country": "Lietuva (Šilalės / Telšių r., Žemaitija)",
+    "continent": "Europa",
+    "category": "Lietuva · Rekordai ir reljefas",
+    "pack": "lietuva_pilna",
+    "lat": 55.6275,
+    "lng": 22.3883,
+    "image": "images/objects/lietuva_pilna_014_medvegalis_234_64_m_ir_satrija_229_11_m.webp",
+    "clue": "Aukščiausia Žemaičių aukštumos viršūnė Medvėgalis (234,64 m, Varnių RP) ir garsiausias Žemaitijos piliakalnis–alkakalnis Šatrija (229,11 m).",
+    "facts": [
+      "Žemaičių aukštuma (kvartero Nemuno apledėjimo vandenskyrinis masyvas) sulaiko drėgnus Baltijos ciklonus — čia iškrenta daugiausia kritulių Lietuvoje (>850 mm/m. Laukuvoje!).",
+      "Medvėgalio kompleksą sudaro net 6 kalvos (Pilies kalnas, Alkos kalnas ir kt.).",
+      "Svarbus Žemaitijos istorinis gynybos centras prieš kryžiuočius."
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai",
+      "klimatas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_015_ladakalnis_ir_rambynas",
+    "name": "Ladakalnis ir Rambynas",
+    "wiki_query": "Ladakalnis",
+    "country": "Lietuva (Ignalinos r. / Pagėgių sav.)",
+    "continent": "Europa",
+    "category": "Lietuva · Reljefas ir paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 55.3711,
+    "lng": 25.9936,
+    "image": "images/objects/lietuva_pilna_015_ladakalnis_ir_rambynas.webp",
+    "clue": "Ladakalnis (175 m) — garsiausia Aukštaitijos NP moreninė kalva, nuo kurios matyti 6 ežerai; Rambynas — Nemuno žemupio atodanginis skardis priešais Tilžę.",
+    "facts": [
+      "Ladakalnis (Šiliniškių gūbrys) — klasikinis Nemuno apledėjimo kalvoto ežeringo reljefo reginys.",
+      "Rambyno kalnas (Mažoji Lietuva) — senovės skalvių šventvietė, dalį kurios XIX a. nuplovė Nemuno šoninė erozija.",
+      "Abu įtraukti tarp svarbiausių Lietuvos kraštovaizdžio simbolių."
+    ],
+    "tags": [
+      "lietuva",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_016_druksiu_ezeras_4480_ha",
+    "name": "Drūkšių ežeras (4480 ha)",
+    "wiki_query": "Lake Drūkšiai",
+    "country": "Lietuva / Baltarusija (Zarasų / Ignalinos r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Vandenys ir rekordai",
+    "pack": "lietuva_pilna",
+    "lat": 55.622,
+    "lng": 26.608,
+    "image": "images/objects/lietuva_pilna_016_druksiu_ezeras_4480_ha.webp",
+    "clue": "Didžiausias Lietuvos ežeras (4480 ha, Lietuvai priklauso ~3500 ha), tarnavęs kaip Ignalinos atominės elektrinės aušinimo tvenkinys.",
+    "facts": [
+      "Šiluminė tarša AE veikimo metu (1983–2009 m.) buvo padidinusi vandens temperatūrą 2–3 °C ir paveikusi šaltamėges žuvis (seliavas).",
+      "Rininės–ledyninės kilmės ežeras su 8 salomis.",
+      "Priklauso Dauguvos upės baseinui (ne Nemuno!)."
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai",
+      "spastai"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_017_tauragno_ezeras_62_5_m",
+    "name": "Tauragno ežeras (62,5 m)",
+    "wiki_query": "Lake Tauragnas",
+    "country": "Lietuva (Utenos r., Aukštaitijos NP)",
+    "continent": "Europa",
+    "category": "Lietuva · Vandenys ir rekordai",
+    "pack": "lietuva_pilna",
+    "lat": 55.442,
+    "lng": 25.882,
+    "image": "images/objects/lietuva_pilna_017_tauragno_ezeras_62_5_m.webp",
+    "clue": "Giliausias Lietuvos ežeras (62,5 m gylio) — tipiškas siauras, status rininės (poledyninio vandens išgraužtos) kilmės ežeras.",
+    "facts": [
+      "Ilgis ~9,5 km, vidutinis gylis 18,7 m; telkšo Aukštaitijos nacionaliniame parke.",
+      "Kitas giliausias LT ežeras — Malkėstaitis (57 m) ir Asveja (50,2 m).",
+      "Klasikinis ledyninės rinos pavyzdys."
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_018_asvejos_ezeras_21_9_km",
+    "name": "Asvejos ežeras (21,9 km)",
+    "wiki_query": "Lake Asveja",
+    "country": "Lietuva (Molėtų / Švenčionių / Vilniaus r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Vandenys ir rekordai",
+    "pack": "lietuva_pilna",
+    "lat": 55.04,
+    "lng": 25.52,
+    "image": "images/objects/lietuva_pilna_018_asvejos_ezeras_21_9_km.webp",
+    "clue": "Ilgiausias Lietuvos ežeras (21,9 km; su visomis atšakomis ~29,7 km) — tipiška šakota rininė įduba su ilgiausiu Lietuvoje mediniu Dubingių tiltu.",
+    "facts": [
+      "Trečias giliausias LT ežeras (50,2 m); įsteigtas Asvejos regioninis parkas.",
+      "Antras pagal ilgį (ir ilgiausias kranto linija!) — Sartų ežeras (14,8 km).",
+      "Dubingių piliavietėje buvo Radvilų rezidencija."
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_019_svento_ezeras_didziausias_nenuotakus_lt_ezeras",
+    "name": "Švento ežeras (Didžiausias nenuotakus LT ežeras)",
+    "wiki_query": "Lake Šventas",
+    "country": "Lietuva (Zarasų r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Vandenys ir rekordai",
+    "pack": "lietuva_pilna",
+    "lat": 55.62,
+    "lng": 26.32,
+    "image": "images/objects/lietuva_pilna_019_svento_ezeras_didziausias_nenuotakus_lt_ezeras.webp",
+    "clue": "Didžiausias nenuotakus (be jokių įtekančių ar ištekančių upelių!) Lietuvos ežeras (4,4 km²), garsėjantis išskirtiniu vandens skaidrumu.",
+    "facts": [
+      "Maitinamas tik kritulių ir požeminio vandens, todėl vandens lygis svyruoja priklausomai nuo sausringų/drėgnų ciklų.",
+      "Oligotrofinis (mažai maistinių medžiagų) ežeras Gražutės regioniniame parke.",
+      "Dažnas Lietuvos geografijos olimpiadų ežerų rekordų klausimas!"
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_020_barstyciu_puokes_akmuo_ir_puntukas",
+    "name": "Barstyčių (Puokės) akmuo ir Puntukas",
+    "wiki_query": "Barstyčiai Stone",
+    "country": "Lietuva (Skuodo r. / Anykščių r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Geologija ir rekordai",
+    "pack": "lietuva_pilna",
+    "lat": 56.199,
+    "lng": 21.894,
+    "image": "images/objects/lietuva_pilna_020_barstyciu_puokes_akmuo_ir_puntukas.webp",
+    "clue": "Du didžiausi Lietuvos ledyniniai rieduliai: Barstyčių akmuo (~680 t, atkastas 1957 m. Skuodo r.) ir garsiausias šalies riedulys Puntukas (~265 t, Anykščių šilelis).",
+    "facts": [
+      "Abudu — fenoskandijos kristalinio skydo (Suomijos/Švedijos) atgabenti rieduliai paskutinio ledynmečio metu (Puntukas — rapakivio granitas!).",
+      "Ant Puntuko 1943 m. skulptorius B. Pundzius iškalė S. Dariaus ir S. Girėno bareljefus.",
+      "SPĄSTAI: Puntukas yra ANTRAS, o ne pirmas pagal dydį Lietuvos akmuo!"
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai",
+      "spastai"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_021_seskines_ir_kulioniu_ozai",
+    "name": "Šeškinės ir Kulionių ozai",
+    "wiki_query": "Šeškinė Esker",
+    "country": "Lietuva (Vilnius / Molėtų r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Geologija ir reljefas",
+    "pack": "lietuva_pilna",
+    "lat": 54.716,
+    "lng": 25.258,
+    "image": "images/objects/placeholder.svg",
+    "clue": "Ryškiausi Lietuvos fliuvioglacialiniai vingiuoti pylimai (ozai), sukloti poledyninių upių tirpstant Nemuno ledynui.",
+    "facts": [
+      "Šeškinės ozas — unikalus 1,16 km ilgio geomorfologinis draustinis tiesiai Vilniaus miesto viduje!",
+      "Kiti garsūs Lietuvos ozai: Kulionių (su Etnokosmologijos muziejumi šalia), Šilėnų, Akmenos ir Bajoriškių.",
+      "Sudaryti iš vandens išrūšiuoto smėlio ir žvyro sluoksnių."
+    ],
+    "tags": [
+      "lietuva",
+      "ledynas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_022_aukstaitijos_nacionalinis_parkas_paluse",
+    "name": "Aukštaitijos nacionalinis parkas (Palūšė)",
+    "wiki_query": "Aukštaitija National Park",
+    "country": "Lietuva (Ignalinos / Utenos / Švenčionių r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Nacionaliniai parkai",
+    "pack": "lietuva_pilna",
+    "lat": 55.34,
+    "lng": 26.05,
+    "image": "images/objects/lietuva_pilna_022_aukstaitijos_nacionalinis_parkas_paluse.webp",
+    "clue": "Seniausias Lietuvos nacionalinis parkas (įkurtas 1974 m., centras — Palūšė), saugantis 126 ežerus, senuosius pušynus (Ažvinčių giria) ir Ginučių vandens malūną.",
+    "facts": [
+      "Į apylinkes patenka giliausias LT ežeras Tauragnas, Ladakalnis ir medinė XVIII a. Palūšės bažnyčia (be vinių!).",
+      "Būdingas kalvotas, ežeringas paskutinio apledėjimo Rytų Lietuvos kraštovaizdis.",
+      "Pagrindinis šalies vandens (baidarių) turizmo centras."
+    ],
+    "tags": [
+      "lietuva",
+      "np"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_023_dzukijos_nacionalinis_parkas_marcinkonys",
+    "name": "Dzūkijos nacionalinis parkas (Marcinkonys)",
+    "wiki_query": "Dzūkija National Park",
+    "country": "Lietuva (Varėnos r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Nacionaliniai parkai",
+    "pack": "lietuva_pilna",
+    "lat": 54.06,
+    "lng": 24.4,
+    "image": "images/objects/lietuva_pilna_023_dzukijos_nacionalinis_parkas_marcinkonys.webp",
+    "clue": "Didžiausias Lietuvos nacionalinis parkas (585 km², įkurtas 1991 m., centras — Marcinkonys), saugantis Dainavos girios smėlynus, Ūlos akį ir etnografinį Zervynų kaimą.",
+    "facts": [
+      "Ūlos, Merkio ir Nemuno santakos slėniai (Merkinės piliakalnis) ant smėlingos zandrinės Pietryčių lygumos.",
+      "Išsaugotos tradicinės dzūkų drevinės bitininkystės ir grybavimo tradicijos.",
+      "Šalia parko ribos glūdi Čepkelių raistas."
+    ],
+    "tags": [
+      "lietuva",
+      "np"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_024_zemaitijos_nacionalinis_parkas_plateliai",
+    "name": "Žemaitijos nacionalinis parkas (Plateliai)",
+    "wiki_query": "Žemaitija National Park",
+    "country": "Lietuva (Plungės r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Nacionaliniai parkai",
+    "pack": "lietuva_pilna",
+    "lat": 56.04,
+    "lng": 21.85,
+    "image": "images/objects/lietuva_pilna_024_zemaitijos_nacionalinis_parkas_plateliai.webp",
+    "clue": "1991 m. įkurtas nacionalinis parkas (centras — Plateliai), saugantis didžiausią ir giliausią Žemaitijos ežerą Platelius (12 km², 49 m) bei Plokštinės Šaltojo karo raketų bazę.",
+    "facts": [
+      "Platelių ežere (7 salos) po vandeniu išlikę XVI a. tilto į Pilies salą poliai.",
+      "Plokštinės miške veikė pirmoji SSRS požeminė branduolinių raketų R-12 bazė (dabar Šaltojo karo muziejus).",
+      "Tipiškas kalvotas Žemaičių aukštumos kraštovaizdis."
+    ],
+    "tags": [
+      "lietuva",
+      "np"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_025_kruonio_hidroakumuliacine_elektrine_hae",
+    "name": "Kruonio hidroakumuliacinė elektrinė (HAE)",
+    "wiki_query": "Kruonis Pumped Storage Plant",
+    "country": "Lietuva (Kaišiadorių r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Energetika ir ūkis",
+    "pack": "lietuva_pilna",
+    "lat": 54.7989,
+    "lng": 24.2489,
+    "image": "images/objects/lietuva_pilna_025_kruonio_hidroakumuliacine_elektrine_hae.webp",
+    "clue": "Vienintelė hidroakumuliacinė elektrinė Baltijos šalyse (4 agregatai × 225 MW = 900 MW; statomas 5-as 110 MW!), veikianti kaip milžiniška baterija tarp Nemuno (Kauno marių) ir dirbtinio aukštutinio baseino.",
+    "facts": [
+      "Naktį ar pučiant stipriam vėjui (kai elektra pigi) siurbia vandenį 100 m aukštyn; piko metu leidžia žemyn ir gamina elektrą per 2 min.!",
+      "Kritinis rezervas po 2025 m. vasario 9 d. sinchronizacijos su Kontinentine Europa (atsijungus nuo BRELL) ir plečiant vėjo/saulės energetiką.",
+      "Galingiausia veikianti elektrinė Lietuvoje (kartu su Elektrėnų bloku)."
+    ],
+    "tags": [
+      "lietuva",
+      "energetika"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_026_klaipedos_sgd_terminalas_independence_ir_klaip",
+    "name": "Klaipėdos SGD terminalas „Independence“ ir Klaipėdos uostas",
+    "wiki_query": "Klaipėda LNG FSRU",
+    "country": "Lietuva (Klaipėda)",
+    "continent": "Europa",
+    "category": "Lietuva · Energetika ir ūkis",
+    "pack": "lietuva_pilna",
+    "lat": 55.661,
+    "lng": 21.132,
+    "image": "images/objects/lietuva_pilna_026_klaipedos_sgd_terminalas_independence_ir_klaip.webp",
+    "clue": "Šiauriausias neužšąlantis rytinės Baltijos jūros giliavandenis uostas su 2014 m. atplaukusiu plaukiojančiu SGD terminalu „Independence“ (2024 m. išpirktas Lietuvos nuosavybėn!).",
+    "facts": [
+      "SGD terminalas leido Lietuvai 2022 m. balandį pirmajai ES visiškai atsisakyti rusiškų vamzdynų dujų!",
+      "Per GIPL dujotiekį (nuo 2022 m.) dujos tiekiamos ir Lenkijai bei Latvijai/Estijai.",
+      "Klaipėdos uostas — pagrindinis Lietuvos jūrų prekybos ir būsimų jūrinių vėjo parkų aptarnavimo mazgas."
+    ],
+    "tags": [
+      "lietuva",
+      "energetika",
+      "uostas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_027_ignalinos_atomine_elektrine_visaginas",
+    "name": "Ignalinos atominė elektrinė (Visaginas)",
+    "wiki_query": "Ignalina Nuclear Power Plant",
+    "country": "Lietuva (Visaginas)",
+    "continent": "Europa",
+    "category": "Lietuva · Energetika ir ūkis",
+    "pack": "lietuva_pilna",
+    "lat": 55.6047,
+    "lng": 26.56,
+    "image": "images/objects/lietuva_pilna_027_ignalinos_atomine_elektrine_visaginas.webp",
+    "clue": "Buvusi RBMK-1500 tipo (kaip Černobylio) atominė elektrinė prie Drūkšių ežero, galutinai uždaryta 2009-12-31 vykdant stojimo į ES įsipareigojimą.",
+    "facts": [
+      "Veikimo metu gamino ~70–80 % visos Lietuvos elektros (pasaulio rekordas pagal branduolinės elektros dalį!).",
+      "Prie jos specialiai pastatytas monofunkcinis energetikų miestas Visaginas (daugiausia rusakalbiai gyventojai).",
+      "Šiuo metu vyksta dešimtmečius trunkantis išmontavimas ir radioaktyviųjų atliekų saugyklų įrengimas."
+    ],
+    "tags": [
+      "lietuva",
+      "energetika"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_028_mazeikiu_naftos_perdirbimo_gamykla_orlen_lietu",
+    "name": "Mažeikių naftos perdirbimo gamykla (ORLEN Lietuva)",
+    "wiki_query": "ORLEN Lietuva",
+    "country": "Lietuva (Mažeikių r., Juodeikiai)",
+    "continent": "Europa",
+    "category": "Lietuva · Energetika ir ūkis",
+    "pack": "lietuva_pilna",
+    "lat": 56.388,
+    "lng": 22.171,
+    "image": "images/objects/lietuva_pilna_028_mazeikiu_naftos_perdirbimo_gamykla_orlen_lietu.webp",
+    "clue": "Vienintelė naftos perdirbimo gamykla visose Baltijos šalyse (~10 mln. t/m.), aprūpinanti degalais Lietuvą, Latviją, Estiją ir dalį Lenkijos/Ukrainos.",
+    "facts": [
+      "Po „Družbos“ naftotiekio uždarymo (2006 m.) žaliava gaunama per Būtingės jūrų terminalą Baltijos jūroje!",
+      "Didžiausia mokesčių mokėtoja ir eksportuotoja Lietuvoje (priklauso Lenkijos ORLEN).",
+      "Statomas gilesnio perdirbimo įrenginys produkcijos išeigai didinti."
+    ],
+    "tags": [
+      "lietuva",
+      "pramone"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_029_achema_jonava",
+    "name": "Achema (Jonava)",
+    "wiki_query": "Achema",
+    "country": "Lietuva (Jonavos r., Jonalaukis)",
+    "continent": "Europa",
+    "category": "Lietuva · Energetika ir ūkis",
+    "pack": "lietuva_pilna",
+    "lat": 55.075,
+    "lng": 24.335,
+    "image": "images/objects/lietuva_pilna_029_achema_jonava.webp",
+    "clue": "Didžiausia azotinių trąšų gamykla Baltijos šalyse (Neries ir Šventosios santakoje), stambiausia gamtinių dujų vartotoja Lietuvoje.",
+    "facts": [
+      "Gamtinės dujos naudojamos kaip cheminė žaliava amoniakui ir trąšoms gaminti (2022 m. dujų kainų krizė laikinai stabdė gamybą).",
+      "Planuoja žaliojo vandenilio elektrolizerius trąšų dekarbonizacijai.",
+      "Klasikinis chemijos pramonės lokalizacijos (prie vandens + dujotiekio + geležinkelio) pavyzdys Lietuvoje."
+    ],
+    "tags": [
+      "lietuva",
+      "pramone"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_030_naujosios_akmenes_cementas_ir_saltiskiu_triaso",
+    "name": "Naujosios Akmenės cementas ir Šaltiškių Triaso molis",
+    "wiki_query": "Naujoji Akmenė",
+    "country": "Lietuva (Akmenės r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Geologija ir pramonė",
+    "pack": "lietuva_pilna",
+    "lat": 56.322,
+    "lng": 22.885,
+    "image": "images/objects/lietuva_pilna_030_naujosios_akmenes_cementas_ir_saltiskiu_triaso.webp",
+    "clue": "Vienintelė cemento gamykla Lietuvoje („Akmenės cementas“), įkurta tiesiai prie unikalių ŠV Lietuvos iškasenų — Permo klinčių (Karpėnų karjeras) ir Šaltiškių Triaso molio!",
+    "facts": [
+      "Weberio pramonės lokalizacijos pavyzdys: svorį prarandanti cemento pramonė įsikūrė tiesiai prie žaliavos telkinių.",
+      "Šaltiškių karjere kasamas seniausias eksploatuojamas Triaso periodo molis Lietuvoje.",
+      "Netoli Papilėje atsiveria garsiosios Juros periodo atodangos su amonitų ir belemnitų fosilijomis!"
+    ],
+    "tags": [
+      "lietuva",
+      "geologija",
+      "pramone"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_031_papiles_juros_periodo_atodanga",
+    "name": "Papilės Juros periodo atodanga",
+    "wiki_query": "Papilė",
+    "country": "Lietuva (Akmenės r., Ventos RP)",
+    "continent": "Europa",
+    "category": "Lietuva · Geologija",
+    "pack": "lietuva_pilna",
+    "lat": 56.153,
+    "lng": 22.79,
+    "image": "images/objects/lietuva_pilna_031_papiles_juros_periodo_atodanga.webp",
+    "clue": "Garsiausia Lietuvos mezozojaus (Juros periodo, ~160 mln. m.) geologinė atodanga Ventos upės krante, turtinga jūrinių amonitų ir belemnitų fosilijų.",
+    "facts": [
+      "Liudija, kad Juros periode Lietuvos teritoriją dengė šilta tropinė jūra.",
+      "Svarbus Lietuvos geologinio pjūvio (Devonas Biržuose → Permas/Triasas Akmenėje → Jura Papilėje → Kvarteras visoje LT) punktas!",
+      "Ventos regioninio parko perlas."
+    ],
+    "tags": [
+      "lietuva",
+      "geologija"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_032_pagramancio_atodanga_akmenos_ir_juros_santaka",
+    "name": "Pagramančio atodanga (Akmenos ir Jūros santaka)",
+    "wiki_query": "Pagramantis Regional Park",
+    "country": "Lietuva (Tauragės r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Geologija ir lauko tyrimai",
+    "pack": "lietuva_pilna",
+    "lat": 55.367,
+    "lng": 22.228,
+    "image": "images/objects/lietuva_pilna_032_pagramancio_atodanga_akmenos_ir_juros_santaka.webp",
+    "clue": "31 m aukščio ir 203 m ilgio Akmenos upės kilpos skardis, atidengiantis 4 skirtingų apledėjimų morenas ir juostuotojo molio (varvų) sluoksnius — 2026 m. LitGeo Šalies lauko tyrimo objektas!",
+    "facts": [
+      "Apačioje Žemaitijos morena → Medininkų morena → Grūdos ir Baltijos (Nemuno) stadijų morenos → viršuje 1 m prieledyninių marių varvos!",
+      "2026 m. gegužę XXXVIII LitGeo šalies etapo dalyviai Tauragėje atliko šios atodangos ir santakos profilio tyrimą.",
+      "Šalia — įspūdinga Akmenos ir Jūros upių santaka su apžvalgos bokštu ir kabančiais tiltais."
+    ],
+    "tags": [
+      "lietuva",
+      "litgeo2026",
+      "geologija"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_033_nordbalt_700_mw_ir_litpol_link_500_mw",
+    "name": "NordBalt (700 MW) ir LitPol Link (500 MW)",
+    "wiki_query": "NordBalt",
+    "country": "Lietuva (Klaipėda / Alytus)",
+    "continent": "Europa",
+    "category": "Lietuva · Energetika",
+    "pack": "lietuva_pilna",
+    "lat": 55.7,
+    "lng": 21.1,
+    "image": "images/objects/lietuva_pilna_033_nordbalt_700_mw_ir_litpol_link_500_mw.webp",
+    "clue": "2015 m. paleistos strateginės Lietuvos elektros jungtys su Švedija (453 km povandeninis kabelis Klaipėda–Nybro) ir Lenkija (Alytus–Elkas).",
+    "facts": [
+      "Pirmą kartą sujungė Baltijos elektros rinką su Skandinavijos (Nord Pool) ir Vakarų Europos tinklais.",
+      "LitPol Link 2025-02-09 tapo pagrindine sinchronizacijos su Kontinentine Europa ašimi.",
+      "Sumažino priklausomybę nuo rytinių kaimynų ir stabilizavo kainas."
+    ],
+    "tags": [
+      "lietuva",
+      "energetika"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_034_kryziu_kalnas",
+    "name": "Kryžių kalnas",
+    "wiki_query": "Hill of Crosses",
+    "country": "Lietuva (Šiaulių r., Jurgaičiai)",
+    "continent": "Europa",
+    "category": "Lietuva · Kultūros paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 56.0153,
+    "lng": 23.4167,
+    "image": "images/objects/lietuva_pilna_034_kryziu_kalnas.webp",
+    "clue": "Unikali pasaulinio garso piligrimystės ir pasipriešinimo vieta ant Jurgaičių piliakalnio su >200 000 kryžių; kryždirbystė įtraukta į UNESCO nematerialaus paveldo sąrašą.",
+    "facts": [
+      "Sovietmečiu kelis kartus buldozeriais naikintas, bet žmonės per naktį kryžius vėl atstatydavo.",
+      "1993 m. čia lankėsi popiežius Jonas Paulius II.",
+      "Vienas labiausiai užsienio turistų atpažįstamų Lietuvos objektų."
+    ],
+    "tags": [
+      "lietuva",
+      "paveldas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_035_kadagiu_slenis_arlaviskes_ir_kauno_marios",
+    "name": "Kadagių slėnis (Arlaviškės) ir Kauno marios",
+    "wiki_query": "Kaunas Reservoir",
+    "country": "Lietuva (Kauno r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Gamta",
+    "pack": "lietuva_pilna",
+    "lat": 54.815,
+    "lng": 24.185,
+    "image": "images/objects/lietuva_pilna_035_kadagiu_slenis_arlaviskes_ir_kauno_marios.webp",
+    "clue": "Stačiame Nemuno (Kauno marių) šlaite įsikūręs botaninis draustinis su gausiais paprastaisiais kadagiais ir vaizdinga atodanga virš didžiausio dirbtinio LT tvenkinio.",
+    "facts": [
+      "Kauno marios (63,5 km²) susiformavo 1959 m. pastačius Kauno HE (101 MW) — užlieti 35 kaimai ir perkelta Rumšiškių bažnyčia.",
+      "Netoli įsikūręs Lietuvos liaudies buities muziejus Rumšiškėse — vienas didžiausių po atviru dangumi Europoje.",
+      "Klasikinis upės užtvenkimo ir etnografinio paveldo derinys."
+    ],
+    "tags": [
+      "lietuva",
+      "gamta"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_036_stelmuzes_azuolas_ir_musos_tyrelis",
+    "name": "Stelmužės ąžuolas ir Mūšos tyrelis",
+    "wiki_query": "Stelmužė Oak",
+    "country": "Lietuva (Zarasų / Joniškio r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Gamta",
+    "pack": "lietuva_pilna",
+    "lat": 55.83,
+    "lng": 26.217,
+    "image": "images/objects/lietuva_pilna_036_stelmuzes_azuolas_ir_musos_tyrelis.webp",
+    "clue": "Seniausias Lietuvos ir vienas seniausių Europos ąžuolų (~1000–1500 m., kamieno apimtis 9,6 m) bei ilgiausias LT lentinis pelkės pažintinis takas Mūšos tyrelyje.",
+    "facts": [
+      "Stelmužės ąžuolas auga šalia seniausios išlikusios medinės bažnyčios Lietuvoje (1650 m.).",
+      "Mūšos tyrelis (Žagarės RP) — Šiaurės Lietuvos aukštapelkė, saugoma Natura 2000 tinklo.",
+      "Kiti svarbūs LT gamtiniai rezervatai: Kamanų (Akmenės r.) ir Viešvilės (Jurbarko r.)."
+    ],
+    "tags": [
+      "lietuva",
+      "gamta"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_037_pazaislio_vienuolynas_ir_panemunes_pilys",
+    "name": "Pažaislio vienuolynas ir Panemunės pilys",
+    "wiki_query": "Pažaislis Monastery",
+    "country": "Lietuva (Kaunas / Jurbarko r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Kultūros paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 54.876,
+    "lng": 24.022,
+    "image": "images/objects/lietuva_pilna_037_pazaislio_vienuolynas_ir_panemunes_pilys.webp",
+    "clue": "XVII a. brandžiojo italų baroko šedevras Pažaislis prie Kauno marių ir renesansinių Panemunės bei Raudonės pilių grandinė dešiniajame Nemuno šlaite.",
+    "facts": [
+      "Pažaislio kamaldulių vienuolyną pastatė LDK kancleris Kristupas Zigmantas Pacas.",
+      "Panemunės pilies kelias (Raudondvaris → Veliuona → Raudonė → Panemunė) atspindi istorinę Nemuno gynybinę ir prekybinę ašį.",
+      "Išvalyta iš LIETUVOS OBJEKTAI.pdf kaip autentiškas istorinis-geografinis paveldas."
+    ],
+    "tags": [
+      "lietuva",
+      "paveldas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_038_kruopyne_293_57_m_ir_juozapines_kalnas_292_83_",
+    "name": "Kruopynė (293,57 m) ir Juozapinės kalnas (292,83 m)",
+    "wiki_query": "Juozapinė Hill",
+    "country": "Lietuva (Vilniaus r., Medininkų aukštuma)",
+    "continent": "Europa",
+    "category": "Lietuva · Rekordai ir reljefas",
+    "pack": "lietuva_pilna",
+    "lat": 54.525,
+    "lng": 25.619,
+    "image": "images/objects/lietuva_pilna_038_kruopyne_293_57_m_ir_juozapines_kalnas_292_83_.webp",
+    "clue": "Antra ir trečia aukščiausios Lietuvos kalvos Medininkų aukštumoje: Juozapinės kalnas pusę amžiaus buvo klaidingai laikomas aukščiausiu, kol 2004 m. geodezininkai tiksliai išmatavo Aukštoją (293,84 m) ir Kruopynę!",
+    "facts": [
+      "Visos trys aukščiausios LT kalvos yra vos už kelių kilometrų viena nuo kitos senesniojo Medininkų apledėjimo masyve.",
+      "Netoli stovi didžiausia LT gardinio tipo mūrinė Medininkų pilis (XIV a.).",
+      "Puikus pavyzdys, kaip geodezija (GPS/LiDAR) patikslina geografinius rekordus."
+    ],
+    "tags": [
+      "lietuva",
+      "rekordai"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_039_gedanoniu_kalnas_257_m_ir_pavistycio_kalnas_28",
+    "name": "Gedanonių kalnas (257 m) ir Pavištyčio kalnas (282,4 m)",
+    "wiki_query": "Sūduva Highlands",
+    "country": "Lietuva (Trakų / Vilkaviškio r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Reljefas",
+    "pack": "lietuva_pilna",
+    "lat": 54.44,
+    "lng": 22.74,
+    "image": "images/objects/lietuva_pilna_039_gedanoniu_kalnas_257_m_ir_pavistycio_kalnas_28.webp",
+    "clue": "Aukščiausi Dzūkų aukštumos (Gedanonių k.) ir Sūduvos aukštumos (Dunojaus 284,75 m ir Pavištyčio 282,4 m) taškai prie trijų valstybių sienos.",
+    "facts": [
+      "Vištyčio regioninis parkas: Vištyčio ežeras („Lietuvos Baikalas“, 54 m gylio, pasidalintas su Kaliningrado sritimi) ir didelis Vištyčio riedulys.",
+      "Pietvakarių Lietuvos Baltijos aukštumų lankas — paskutinio Nemuno apledėjimo riba.",
+      "Būdingas kalvotas, ežeringas reljefas su giliais termokarstiniais daubų ežerais."
+    ],
+    "tags": [
+      "lietuva",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_040_plateliu_ir_sartu_ezerai",
+    "name": "Platelių ir Sartų ežerai",
+    "wiki_query": "Lake Plateliai",
+    "country": "Lietuva (Plungės / Rokiškio r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Vandenys",
+    "pack": "lietuva_pilna",
+    "lat": 56.045,
+    "lng": 21.855,
+    "image": "images/objects/lietuva_pilna_040_plateliu_ir_sartu_ezerai.webp",
+    "clue": "Plateliai — didžiausias (12 km²) ir giliausias (49 m) Žemaitijos ežeras; Sartai (14,8 km) — ilgiausia kranto linija (~79 km!) pasižymintis šakotas rininis Lietuvos ežeras (Dusetų žirgų lenktynės).",
+    "facts": [
+      "Platelių ežeras yra Žemaitijos NP širdis su 7 salomis ir Šaltojo karo muziejumi šalia.",
+      "Sartai turi net 6 ilgas rininės kilmės atšakas (per jį prateka Šventoji).",
+      "Rodo ryškų skirtumą tarp Žemaičių ir Aukštaičių ežerynų."
+    ],
+    "tags": [
+      "lietuva",
+      "vandenys"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_041_kamanu_ir_viesviles_valstybiniai_gamtiniai_rez",
+    "name": "Kamanų ir Viešvilės valstybiniai gamtiniai rezervatai",
+    "wiki_query": "Kamanos Strict Nature Reserve",
+    "country": "Lietuva (Akmenės / Jurbarko r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Gamta ir pelkės",
+    "pack": "lietuva_pilna",
+    "lat": 56.29,
+    "lng": 22.64,
+    "image": "images/objects/lietuva_pilna_041_kamanu_ir_viesviles_valstybiniai_gamtiniai_rez.webp",
+    "clue": "Du griežčiausios apsaugos Lietuvos aukštapelkių rezervatai (kartu su Čepkeliais): Kamanos Šiaurės Vakarų Lietuvoje (Ramsaro šlapynė) ir Viešvilė (Karšuvos girios pušynai ir Artosios pelkė).",
+    "facts": [
+      "Valstybiniuose gamtiniuose rezervatuose lankytis galima tik su gidu specialiais pažintiniais takais (be žmogaus ūkinės veiklos!).",
+      "Lietuvoje iš viso yra 3 gamtiniai rezervatai (Čepkeliai, Kamanos, Viešvilė), 1 biosferos rezervatas (Žuvintas) ir 2 kultūriniai rezervatai (Kernavė, Vilniaus pilių).",
+      "Svarbūs biologinės įvairovės (vilkų, lūšių, juodųjų gandrų) bastionai."
+    ],
+    "tags": [
+      "lietuva",
+      "rezervatas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_042_birzu_pilis_ir_sirvenos_ezeras_seniausias_dirb",
+    "name": "Biržų pilis ir Širvėnos ežeras (seniausias dirbtinis LT tvenkinys)",
+    "wiki_query": "Biržai Castle",
+    "country": "Lietuva (Biržai)",
+    "continent": "Europa",
+    "category": "Lietuva · Paveldas ir vandenys",
+    "pack": "lietuva_pilna",
+    "lat": 56.205,
+    "lng": 24.753,
+    "image": "images/objects/lietuva_pilna_042_birzu_pilis_ir_sirvenos_ezeras_seniausias_dirb.webp",
+    "clue": "XVI a. Radvilų bastioninė tvirtovė prie 1575 m. užtvenkus Apaščią ir Agluoną sukurto Širvėnos ežero — seniausio dirbtinio vandens telkinio Lietuvoje!",
+    "facts": [
+      "Per Širvėnos ežerą nutiestas ilgiausias Lietuvoje pėsčiųjų tiltas (525 m) link Astravo dvaro.",
+      "Pilis gynė šiaurinę LDK sieną nuo Švedijos.",
+      "Stovi tiesiai Biržų–Pasvalio Devono gipso karsto zonoje."
+    ],
+    "tags": [
+      "lietuva",
+      "paveldas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_043_merkines_piliakalnis_nemuno_ir_merkio_santaka",
+    "name": "Merkinės piliakalnis (Nemuno ir Merkio santaka)",
+    "wiki_query": "Merkinė",
+    "country": "Lietuva (Varėnos r., Dzūkijos NP)",
+    "continent": "Europa",
+    "category": "Lietuva · Reljefas ir paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 54.16,
+    "lng": 24.183,
+    "image": "images/objects/lietuva_pilna_043_merkines_piliakalnis_nemuno_ir_merkio_santaka.webp",
+    "clue": "Įspūdingas piliakalnis ir apžvalgos bokštas ties trijų upių (Nemuno, Merkio ir Straujos) santaka — vienas strategiškiausių viduramžių LDK gynybos ir prekybos taškų.",
+    "facts": [
+      "Iš čia atsiveria puikus Nemuno slėnio terasų ir salų vaizdas.",
+      "Netoli — Merkinės (Liškiavos) dominikonų vienuolynas ir barokinė bažnyčia ant Nemuno kranto.",
+      "Pavyzdinis upių santakos geomorfologijos ir gynybinės padėties derinys."
+    ],
+    "tags": [
+      "lietuva",
+      "upes"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_044_zervynu_etnografinis_kaimas_ir_ulos_akis",
+    "name": "Zervynų etnografinis kaimas ir Ūlos akis",
+    "wiki_query": "Zervynos",
+    "country": "Lietuva (Varėnos r., Dzūkijos NP)",
+    "continent": "Europa",
+    "category": "Lietuva · Paveldas ir gamta",
+    "pack": "lietuva_pilna",
+    "lat": 54.111,
+    "lng": 24.496,
+    "image": "images/objects/lietuva_pilna_044_zervynu_etnografinis_kaimas_ir_ulos_akis.webp",
+    "clue": "Puikiai išlikęs gatvinis dzūkų rėžinis kaimas Ūlos upės slėnyje (48 sodybos, senieji mediniai kryžiai ir drevinės pušys) šalia kunkuliuojančios Ūlos akies versmės.",
+    "facts": [
+      "Ūlos akis — sufozinė požeminio vandens versmė, kurią suformavo per zandrinį smėlį besiveržiantis spūdinis požeminis vanduo.",
+      "Šalia — geležinkelis Vilnius–Marcinkonys, išsaugojęs kaimą nuo melioracijos sovietmečiu.",
+      "Geriausiai išsaugotas tradicinės dzūkų medinės architektūros ansamblis."
+    ],
+    "tags": [
+      "lietuva",
+      "paveldas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_045_kedainiu_senamiestis_ir_rumsiskiu_muziejus",
+    "name": "Kėdainių senamiestis ir Rumšiškių muziejus",
+    "wiki_query": "Kėdainiai",
+    "country": "Lietuva (Kėdainių / Kaišiadorių r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 55.288,
+    "lng": 23.975,
+    "image": "images/objects/lietuva_pilna_045_kedainiu_senamiestis_ir_rumsiskiu_muziejus.webp",
+    "clue": "Kėdainiai — vienas iš vos 7 Lietuvos saugomų senamiesčių (unikalus XVII a. daugiakonfesinis miestas prie Nevėžio: lietuviai, škotai, vokiečiai, žydai su 6 aikštėmis ir reformatų bažnyčia!).",
+    "facts": [
+      "Vidurio Lietuvos lygumos centras — derlingiausi Lietuvos žemės ūkio (palvažemių) plotai ir „Lifosa“ fosforo trąšų gamykla.",
+      "Rumšiškių Lietuvos liaudies buities muziejus (175 ha) pristato visų 5 Lietuvos etnografinių regionų (Aukštaitijos, Žemaitijos, Dzūkijos, Suvalkijos, Mažosios Lietuvos) sodybas.",
+      "Išvalyti autentiški objektai iš LIETUVOS OBJEKTAI.pdf."
+    ],
+    "tags": [
+      "lietuva",
+      "paveldas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_046_saltojo_karo_muziejus_plokstines_raketu_baze",
+    "name": "Šaltojo karo muziejus (Plokštinės raketų bazė)",
+    "wiki_query": "Plokštinė missile base",
+    "country": "Lietuva (Plungės r., Žemaitijos NP)",
+    "continent": "Europa",
+    "category": "Lietuva · Istorija ir geografija",
+    "pack": "lietuva_pilna",
+    "lat": 56.031,
+    "lng": 21.906,
+    "image": "images/objects/lietuva_pilna_046_saltojo_karo_muziejus_plokstines_raketu_baze.webp",
+    "clue": "1962 m. pastatyta pirmoji SSRS požeminė vidutinio nuotolio branduolinių raketų R-12 (4 šachtos po 27 m gylio!) bazė, paslėpta Žemaitijos miškuose ant smėlingo grunto.",
+    "facts": [
+      "Vieta parinkta strategiškai: sausas smėlingas gruntas lengvam kasimui, tankus miškas maskuotei, arti Vakarų Europos taikinių (pasiekdavo net Ispaniją ir JK!).",
+      "1978 m. uždaryta, dabar — vienintelis toks Šaltojo karo požeminis muziejus Europoje.",
+      "Klasikinis karinės geografijos ir paveldo pritaikymo turizmui pavyzdys."
+    ],
+    "tags": [
+      "lietuva",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_047_alytaus_baltosios_rozes_tiltas_ir_anyksciu_med",
+    "name": "Alytaus Baltosios rožės tiltas ir Anykščių medžių lajų takas",
+    "wiki_query": "White Rose Bridge",
+    "country": "Lietuva (Alytus / Anykščiai)",
+    "continent": "Europa",
+    "category": "Lietuva · Infrastruktūra ir gamta",
+    "pack": "lietuva_pilna",
+    "lat": 54.402,
+    "lng": 24.06,
+    "image": "images/objects/lietuva_pilna_047_alytaus_baltosios_rozes_tiltas_ir_anyksciu_med.webp",
+    "clue": "Baltosios rožės tiltas Alytuje (38,1 m aukščio) — aukščiausias pėsčiųjų ir dviratininkų tiltas Lietuvoje, pastatytas ant 1915 m. susprogdinto caro laikų geležinkelio tilto taurų per Nemuną.",
+    "facts": [
+      "Anykščių medžių lajų takas (300 m ilgio, 21 m aukščio, bokštas 34 m) — pirmasis toks Rytų Europoje, leidžiantis apžvelgti Šventosios upės slėnį ir Anykščių šilelį šalia Puntuko.",
+      "Rodo buvusios transporto infrastruktūros (brownfield) ir pažintinio ekoturizmo sėkmę Lietuvoje.",
+      "Alytaus ir Utenos apskričių žymiausi objektai."
+    ],
+    "tags": [
+      "lietuva",
+      "inzinerija"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_048_vilniaus_geografinis_europos_centras_purnuskes",
+    "name": "Vilniaus geografinis Europos centras (Purnuškės)",
+    "wiki_query": "Geographical midpoint of Europe",
+    "country": "Lietuva (Vilniaus r., 26 km į Š nuo Vilniaus)",
+    "continent": "Europa",
+    "category": "Lietuva · Geografija",
+    "pack": "lietuva_pilna",
+    "lat": 54.906,
+    "lng": 25.319,
+    "image": "images/objects/lietuva_pilna_048_vilniaus_geografinis_europos_centras_purnuskes.webp",
+    "clue": "1989 m. Prancūzijos nacionalinio geografijos instituto (IGN) svorio centro metodu apskaičiuotas Europos žemyno geografinis centras (54°54′ š. pl., 25°19′ r. ilg.).",
+    "facts": [
+      "Įtrauktas į Gineso rekordų knygą; pažymėtas skulptoriaus G. Jokūbonio granito kolona su ES žvaigždėmis.",
+      "Netoli — Europos parkas (skulptūrų muziejus po atviru dangumi).",
+      "Įdomus geografinis faktas: skirtingos metodikos (su/be salų) duoda kelis „Europos centrus“ (pvz., Ukraina, Slovakija, Vokietija), bet Prancūzijos IGN taškas Lietuvoje — žinomiausias."
+    ],
+    "tags": [
+      "lietuva",
+      "geodezija"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_049_baltijos_sineklize_vakaru_lt_kambro_nafta_ir_v",
+    "name": "Baltijos sineklizė (Vakarų LT Kambro nafta) ir Varėnos geležies rūda",
+    "wiki_query": "Baltic Basin",
+    "country": "Lietuva (Klaipėdos / Šilutės / Varėnos r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Geologija",
+    "pack": "lietuva_pilna",
+    "lat": 55.5,
+    "lng": 21.5,
+    "image": "images/objects/lietuva_pilna_049_baltijos_sineklize_vakaru_lt_kambro_nafta_ir_v.webp",
+    "clue": "Dvi priešingos Lietuvos tektoninės struktūros Rytų Europos platformoje: Vakarų LT Baltijos sineklizė (kristalinis pamatas >2 km gylyje, kasama Kambro nafta — Girkaliai, Vilkyčiai) vs. Pietryčių Mozūrijos–Baltarusijos anteklizė (~220 m gylis, nekasama Varėnos geležies rūda).",
+    "facts": [
+      "Lietuvos nafta yra itin kokybiška (mažai sieros), bet telkiniai maži (~20–30 tūkst. t/m., gavyba mažėja).",
+      "Varėnos geležies rūdos telkinys neeksploatuojamas dėl sudėtingų hidrogeologinių sąlygų ir Dzūkijos gamtosaugos.",
+      "Svarbiausia Lietuvos geologijos lentelės sąvoka 5 skirtuke!"
+    ],
+    "tags": [
+      "lietuva",
+      "geologija"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_051_klaipedos_senamiestis_smiltyne_ir_baltijos_jur",
+    "name": "Klaipėdos senamiestis, Smiltynė ir Baltijos jūros krantas",
+    "wiki_query": "Klaipėda",
+    "country": "Lietuva (Klaipėda)",
+    "continent": "Europa",
+    "category": "Lietuva · Miestai ir krantai",
+    "pack": "lietuva_pilna",
+    "lat": 55.7033,
+    "lng": 21.1443,
+    "image": "images/objects/lietuva_pilna_051_klaipedos_senamiestis_smiltyne_ir_baltijos_jur.webp",
+    "clue": "Trečiasis Lietuvos miestas (158 tūkst. gyv.), pasižymintis unikalia Mažosios Lietuvos vokiškojo fachverko architektūra, burlaiviu „Meridianas“, Jūrų muziejumi Kopgalyje ir giliavandeniu uostu.",
+    "facts": [
+      "Vienintelis didelis neužšąlantis Lietuvos uostas ties Kuršių marių sąsiauriu (Klaipėdos sąsiauriu).",
+      "Nuolat gilinamas laivybos kanalas (iki 15–17 m) keičia smėlio pernašą ir skatina Melnragės/Palangos paplūdimių eroziją (tenka periodiškai pildyti smėliu!).",
+      "Klaipėdos laisvoji ekonominė zona (LEZ) — stambus gamybos ir logistikos centras."
+    ],
+    "tags": [
+      "lietuva",
+      "miestas",
+      "uostas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_052_nemuno_kilpu_regioninis_parkas_birstonas_ir_pr",
+    "name": "Nemuno kilpų regioninis parkas (Birštonas ir Prienai)",
+    "wiki_query": "Nemunas Loops Regional Park",
+    "country": "Lietuva (Birštono / Prienų r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Gamta ir reljefas",
+    "pack": "lietuva_pilna",
+    "lat": 54.602,
+    "lng": 24.034,
+    "image": "images/objects/lietuva_pilna_052_nemuno_kilpu_regioninis_parkas_birstonas_ir_pr.webp",
+    "clue": "Unikalios gigantiškos Nemuno vidurupio kilpos (Punios, Balbieriškio, Prienų, Birštono), išgraužtos per ledynmečio pabaigos nuogulas, su aukščiausiu LT apžvalgos bokštu (55 m Birštone) ir mineralinio vandens versmėmis.",
+    "facts": [
+      "Balbieriškio atodanga (40 m aukščio!) atidengia varvinių molių ir morenų sluoksnius.",
+      "Birštonas — kurortas su sūriais bromo-chlorido mineraliniais vandenimis (biuvetės, „Vytautas“).",
+      "Punios šilas — vienas seniausių ir biologiškai vertingiausių Lietuvos girių draustinių."
+    ],
+    "tags": [
+      "lietuva",
+      "reljefas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_053_tytuvenu_ir_pazaislio_vienuolynai_bei_kretingo",
+    "name": "Tytuvėnų ir Pažaislio vienuolynai bei Kretingos/Plungės dvarai",
+    "wiki_query": "Tytuvėnai",
+    "country": "Lietuva (Kelmės / Plungės r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Kultūros paveldas",
+    "pack": "lietuva_pilna",
+    "lat": 55.597,
+    "lng": 23.199,
+    "image": "images/objects/lietuva_pilna_053_tytuvenu_ir_pazaislio_vienuolynai_bei_kretingo.webp",
+    "clue": "Tytuvėnų bernardinų bažnyčios ir vienuolyno ansamblis (XVII a., gotikos, renesanso ir baroko junginys) bei Oginskių dvaras Plungėje — vieni vertingiausių Lietuvos kultūrinio paveldo kompleksų.",
+    "facts": [
+      "Išvalyta ir atrinkta iš LIETUVOS OBJEKTAI.pdf kaip autentiškas istorinis-architektūrinis paveldas.",
+      "Šalia Tytuvėnų — Bridvaišio ir Giliaus ežerai bei Tytuvėnų tyrelio pelkė.",
+      "Rodo dvarų ir vienuolynų vaidmenį formuojant Lietuvos kultūrinį kraštovaizdį."
+    ],
+    "tags": [
+      "lietuva",
+      "paveldas"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_054_raiziu_mecete_ir_lietuvos_totoriai",
+    "name": "Raižių mečetė ir Lietuvos totoriai",
+    "wiki_query": "Raižiai Mosque",
+    "country": "Lietuva (Alytaus r.)",
+    "continent": "Europa",
+    "category": "Lietuva · Kultūrinė geografija",
+    "pack": "lietuva_pilna",
+    "lat": 54.477,
+    "lng": 24.187,
+    "image": "images/objects/lietuva_pilna_054_raiziu_mecete_ir_lietuvos_totoriai.webp",
+    "clue": "Viena iš keturių išlikusių veikiančių istorinių medinių mečečių Lietuvoje (Raižiai, Nemėžis, Keturiasdešimt Totorių, mūrinė Kaune) — Vytauto Didžiojo XIV a. pab. atkeldintų totorių paveldas.",
+    "facts": [
+      "Unikalus Lietuvos daugiakultūriškumo ir religinės tolerancijos simbolis (600+ metų musulmonų bendruomenė LDK!).",
+      "Keturiasdešimt Totorių kaimas prie Vilniaus — viena seniausių totorių gyvenviečių.",
+      "Svarbus Lietuvos kultūrinės ir etninės geografijos pavyzdys."
+    ],
+    "tags": [
+      "lietuva",
+      "kultura"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_055_kauno_hidroelektrine_101_mw_ir_elektrenu_kompl",
+    "name": "Kauno hidroelektrinė (101 MW) ir Elektrėnų kompleksas",
+    "wiki_query": "Kaunas Hydroelectric Power Plant",
+    "country": "Lietuva (Kaunas / Elektrėnai)",
+    "continent": "Europa",
+    "category": "Lietuva · Energetika",
+    "pack": "lietuva_pilna",
+    "lat": 54.875,
+    "lng": 24.0,
+    "image": "images/objects/lietuva_pilna_055_kauno_hidroelektrine_101_mw_ir_elektrenu_kompl.webp",
+    "clue": "Kauno HE (1959 m., 101 MW) — didžiausia Lietuvos upinė hidroelektrinė ant Nemuno; Elektrėnų kompleksas — pagrindinė šiluminė rezervų elektrinė (su 455 MW kombinuoto ciklo dujų bloku).",
+    "facts": [
+      "Elektrėnų marios tarnauja kaip aušinimo tvenkinys, o pats Elektrėnų miestas (kaip ir Visaginas) buvo pastatytas kaip energetikų gyvenvietė.",
+      "Lietuva per 2022–2025 m. sparčiai padidino sausumos vėjo ir saulės elektrinių galią (>3 GW) ir kai kuriomis dienomis jau pasigamina >100 % savo elektros!",
+      "Kauno HE veikia kartu su aukščiau esančia Kruonio HAE."
+    ],
+    "tags": [
+      "lietuva",
+      "energetika"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_056_druskininku_mineraliniai_saltiniai_ir_nemuno_s",
+    "name": "Druskininkų mineraliniai šaltiniai ir Nemuno slėnis",
+    "wiki_query": "Druskininkai",
+    "country": "Lietuva (Druskininkų sav.)",
+    "continent": "Europa",
+    "category": "Lietuva · Geologija ir kurortai",
+    "pack": "lietuva_pilna",
+    "lat": 54.017,
+    "lng": 23.972,
+    "image": "images/objects/lietuva_pilna_056_druskininku_mineraliniai_saltiniai_ir_nemuno_s.webp",
+    "clue": "Seniausias Lietuvos balneologinis kurortas (1794 m.) Dzūkijos pušynuose prie Nemuno ir Ratnyčėlės santakos, garsėjantis sūriais požeminiais mineralinio vandens šaltiniais („Grožio“ šaltinis).",
+    "facts": [
+      "Mineralinis vanduo kyla iš gilių paleozojaus/mezozojaus nuosėdinių sluoksnių palei tektoninius lūžius (iš čia ir miesto pavadinimas — „druska“!).",
+      "Iš LIETUVOS OBJEKTAI.pdf išmestas pramoginis vandens parkas, paliekant tikrą geografinę-geologinę kurorto kilmę.",
+      "Priešais — Grūto parkas (sovietmečio skulptūrų ekspozicija)."
+    ],
+    "tags": [
+      "lietuva",
+      "geologija"
+    ]
+  },
+  {
+    "id": "lietuva_pilna_057_lietuvos_etnokosmologijos_muziejus_ir_moletu_o",
+    "name": "Lietuvos etnokosmologijos muziejus ir Molėtų observatorija",
+    "wiki_query": "Lithuanian Museum of Ethnocosmology",
+    "country": "Lietuva (Molėtų r., Kulionys)",
+    "continent": "Europa",
+    "category": "Lietuva · Mokslas",
+    "pack": "lietuva_pilna",
+    "lat": 55.316,
+    "lng": 25.563,
+    "image": "images/objects/lietuva_pilna_057_lietuvos_etnokosmologijos_muziejus_ir_moletu_o.webp",
+    "clue": "Pirmasis tokio pobūdžio etnokosmologijos muziejus pasaulyje šalia Molėtų astronomijos observatorijos (didžiausias teleskopas Šiaurės Europoje — 1,65 m!), įsikūręs ant Kulionių kalvos toli nuo miestų šviesos taršos.",
+    "facts": [
+      "Vieta parinkta dėl minimalios fototaršos (šviesos taršos) Labanoro girios ir ežerų apsuptyje!",
+      "Tiesiogiai susiję su Zaboro skaidrės #133 „Fototarša“ tema.",
+      "Labanoro regioninis parkas — didžiausias Lietuvos regioninis parkas."
+    ],
+    "tags": [
+      "lietuva",
+      "mokslas"
+    ]
+  }
+]

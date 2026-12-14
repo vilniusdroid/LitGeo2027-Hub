@@ -1,0 +1,1848 @@
+[
+  {
+    "id": "ugnikalniai_salos_001_etnos_ugnikalnis",
+    "name": "Etnos ugnikalnis",
+    "wiki_query": "Mount Etna",
+    "country": "Italija (Sicilija)",
+    "continent": "Europa",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 37.751,
+    "lng": 14.9934,
+    "image": "images/objects/ugnikalniai_salos_001_etnos_ugnikalnis.webp",
+    "clue": "Aukščiausias (~3357 m) ir aktyviausias Europos stratovulkanas Sicilijoje, nuolat veržiantis bazaltinę lavą ir pelenus.",
+    "facts": [
+      "Susiformavo sudėtingoje Afrikos ir Eurazijos plokščių subdukcijos zonoje.",
+      "Derlingi vulkaniniai dirvožemiai (andosoliai) šlaituose lemia tankų gyventojų ir vynuogynų išsidėstymą.",
+      "UNESCO paveldo objektas; dažno išsiveržimo atveju uždaromas Katanijos oro uostas."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "unesco"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_002_vezuvijus",
+    "name": "Vezuvijus",
+    "wiki_query": "Mount Vesuvius",
+    "country": "Italija (Neapolis)",
+    "continent": "Europa",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 40.8214,
+    "lng": 14.426,
+    "image": "images/objects/ugnikalniai_salos_002_vezuvijus.webp",
+    "clue": "Vienintelis žemyninės Europos aktyvus ugnikalnis per paskutinius 100 m., 79 m. piroklastiniu srautu palaidojęs Pompėją ir Herkulanumą.",
+    "facts": [
+      "„Raudonojoje zonoje“ papėdėje šiandien gyvena >600 000–3 mln. Neapolio aglomeracijos žmonių — didžiausia vulkaninė rizika Europoje!",
+      "Somma–Vezuvijaus tipas: jaunesnis kūgis senosios kalderos viduje.",
+      "Paskutinis išsiveržimas — 1944 m."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "pavojai"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_003_strombolis",
+    "name": "Strombolis",
+    "wiki_query": "Stromboli",
+    "country": "Italija (Lipario salos)",
+    "continent": "Europa",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 38.789,
+    "lng": 15.213,
+    "image": "images/objects/ugnikalniai_salos_003_strombolis.webp",
+    "clue": "„Viduržemio jūros švyturys“ — nuolat (jau >2000 m.) kas 15–30 min. silpnais pliūpsniais besiveržianti vulkaninė sala.",
+    "facts": [
+      "Davė pavadinimą „Strombolio tipo“ išsiveržimams (ritmingi lavos fontanai).",
+      "Sciara del Fuoco — status šlaitas, kuriuo lava ir akmenys rieda tiesiai į Tirėnų jūrą (cunamių rizika).",
+      "Eolijos (Lipario) salynas — UNESCO pasaulio paveldas."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "sala"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_004_teides_ugnikalnis",
+    "name": "Teidės ugnikalnis",
+    "wiki_query": "Teide",
+    "country": "Ispanija (Tenerifė)",
+    "continent": "Europa",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 28.2724,
+    "lng": -16.6425,
+    "image": "images/objects/ugnikalniai_salos_004_teides_ugnikalnis.webp",
+    "clue": "Aukščiausias Ispanijos taškas (3715 m) ir trečias aukščiausias pasaulio vulkaninis kūgis nuo vandenyno dugno (~7500 m).",
+    "facts": [
+      "Karštojo taško (hotspot) vulkanizmas Afrikos plokštės viduryje; paskutinis išsiveržimas 1909 m.",
+      "Las Cañadas kaldera (~16 km) + Teidės NP — lankomiausias NP Europoje.",
+      "2026 m. LitGeo savivaldybių etapo teorinės dalies 15 tšk. užduotis (kalima, pasatai, turizmas)!"
+    ],
+    "tags": [
+      "ugnikalnis",
+      "litgeo2026",
+      "unesco"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_005_ejafjadlajokudlis",
+    "name": "Ejafjadlajokudlis",
+    "wiki_query": "Eyjafjallajökull",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 63.633,
+    "lng": -19.622,
+    "image": "images/objects/ugnikalniai_salos_005_ejafjadlajokudlis.webp",
+    "clue": "Ledynu dengtas Islandijos ugnikalnis, kurio 2010 m. freatomagminis išsiveržimas 6 dienoms paralyžiavo Europos oro erdvę.",
+    "facts": [
+      "Magmos kontaktas su ledu sukėlė milžinišką itin smulkių abrazyvinių pelenų stulpą (pavojuje lėktuvų turbinos).",
+      "Atšaukta >100 000 skrydžių — klasikinis globalizacijos pažeidžiamumo (IB Case Study) pavyzdys!",
+      "Priklauso Vidurio Atlanto kalnagūbrio divergentinei ribai + karštajam taškui."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "ib_case",
+      "islandija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_006_fagradalsfjall_ir_sundhnukur_reikjanesas",
+    "name": "Fagradalsfjall ir Sundhnúkur (Reikjanesas)",
+    "wiki_query": "Fagradalsfjall",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 63.903,
+    "lng": -22.273,
+    "image": "images/objects/ugnikalniai_salos_006_fagradalsfjall_ir_sundhnukur_reikjanesas.webp",
+    "clue": "Nuo 2021 m. atgijusi plyšinių išsiveržimų sistema Reikjaneso pusiasalyje, 2023–2025 m. privertusi evakuoti Grindaviko miestelį.",
+    "facts": [
+      "Bazaltiniai plyšiniai išsiveržimai (divergentinė riba) šalia Žydrosios lagūnos ir Svartsengi geoterminės elektrinės.",
+      "Pastatyti apsauginiai žemės pylimai lavos srautams nukreipti nuo infrastruktūros.",
+      "Po 800 metų ramybės pusiasalis įžengė į naują dešimtmečių trukmės vulkaninį ciklą."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "aktualijos",
+      "islandija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_007_fudzio_kalnas",
+    "name": "Fudžio kalnas",
+    "wiki_query": "Mount Fuji",
+    "country": "Japonija (Honšiu)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 35.3606,
+    "lng": 138.7274,
+    "image": "images/objects/ugnikalniai_salos_007_fudzio_kalnas.webp",
+    "clue": "Simetriškas 3776 m aukščio Japonijos stratovulkanas ir kultūrinis simbolis, stūksantis trijų tektoninių plokščių sandūroje (~100 km nuo Tokijo).",
+    "facts": [
+      "Paskutinį kartą išsiveržė 1707 m. (Hōei išsiveržimas, pelenai užklojo Edo/Tokiją).",
+      "Trijų plokščių (Eurazijos, Filipinų jūros ir Š. Amerikos/Ochotsko) sandūra.",
+      "UNESCO kultūros paveldo objektas (2013 m.)."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "unesco",
+      "japonija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_008_pinatubas",
+    "name": "Pinatubas",
+    "wiki_query": "Mount Pinatubo",
+    "country": "Filipinai (Lusonas)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 15.1429,
+    "lng": 120.3496,
+    "image": "images/objects/ugnikalniai_salos_008_pinatubas.webp",
+    "clue": "1991 m. antras galingiausias XX a. išsiveržimas (VEI 6), išmetęs SO₂ aerozolius į stratosferą ir 1–2 m. atvėsinęs Žemės klimatą ~0,5 °C.",
+    "facts": [
+      "Išsiveržimas sutapo su taifūnu Yunya → liūtys sukėlė pražūtingus laharus.",
+      "Sėkmingas perspėjimas (USGS + PHIVOLCS) išgelbėjo dešimtis tūkstančių žmonių (įsk. Clark oro bazę).",
+      "Klasikinis vulkaninės žiemos / klimato atvėsimo pavyzdys."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "klimatas",
+      "laharas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_009_krakatau_anak_krakatau",
+    "name": "Krakatau (Anak Krakatau)",
+    "wiki_query": "Krakatoa",
+    "country": "Indonezija (Sundos sąsiauris)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -6.102,
+    "lng": 105.423,
+    "image": "images/objects/ugnikalniai_salos_009_krakatau_anak_krakatau.webp",
+    "clue": "1883 m. katastrofinis salos išsiveržimas (VEI 6), sukėlęs 30–40 m cunamius (~36 000 aukų) ir garsiausią istorijoje garsą.",
+    "facts": [
+      "Iš kalderos 1927 m. iškilo naujas kūgis Anak Krakatau („Krakatau vaikas“).",
+      "2018 m. gruodį Anak Krakatau šlaito griūtis sukėlė staigų cunamį Javos ir Sumatros pakrantėse (>430 aukų).",
+      "Sundos lanko subdukcija (Indijos–Australijos plokštė po Eurazijos)."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "cunamis"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_010_merapis",
+    "name": "Merapis",
+    "wiki_query": "Mount Merapi",
+    "country": "Indonezija (Java)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -7.5407,
+    "lng": 110.4457,
+    "image": "images/objects/ugnikalniai_salos_010_merapis.webp",
+    "clue": "Aktyviausias Indonezijos stratovulkanas, iškilęs vos už 28 km nuo tankiai apgyvendintos Džokjakartos (ir netoli Borobuduro).",
+    "facts": [
+      "Garsėja pavojingais piroklastiniais srautais (viet. wedhus gembel) ir lavos kupolų griūtimis.",
+      "2010 m. išsiveržimas privertė evakuoti >350 000 gyventojų (žuvo ~350).",
+      "Gyventojai vis tiek lieka ant šlaitų dėl itin derlingo vulkaninio dirvožemio (3 ryžių derliai per metus)."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "pavojai"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_011_tambora",
+    "name": "Tambora",
+    "wiki_query": "Mount Tambora",
+    "country": "Indonezija (Sumbava)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -8.25,
+    "lng": 118.0,
+    "image": "images/objects/ugnikalniai_salos_011_tambora.webp",
+    "clue": "1815 m. galingiausias istorinis išsiveržimas (VEI 7), sukėlęs 1816 m. „Metus be vasaros“ Europoje ir Šiaurės Amerikoje.",
+    "facts": [
+      "Kalno aukštis sumažėjo nuo ~4300 m iki 2850 m, liko 7 km skersmens kaldera.",
+      "Pasaulinis derliaus praradimas ir badas 1816 m. (įkvėpė M. Shelley parašyti „Frankenšteiną“).",
+      "Žuvo ~71 000–100 000 žmonių (daugiausia nuo bado ir ligų)."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "klimatas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_012_kilauea_ir_mauna_loa",
+    "name": "Kilauea ir Mauna Loa",
+    "wiki_query": "Kīlauea",
+    "country": "JAV (Havajai)",
+    "continent": "Okeanija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 19.4069,
+    "lng": -155.2834,
+    "image": "images/objects/ugnikalniai_salos_012_kilauea_ir_mauna_loa.webp",
+    "clue": "Klasikiniai karštojo taško (hotspot) skydiniai ugnikalniai su skysta bazaltine pahoehoe/aa lava; Mauna Loa — didžiausias tūrio atžvilgiu ugnikalnis Žemėje.",
+    "facts": [
+      "Ramiojo vandenyno plokštei slenkant į ŠV virš nejudančio karštojo taško susidarė visa Havajų salų grandinė.",
+      "2018 m. Kilauea išsiveržimas sunaikino >700 namų; 2022 m. po 38 m. prabudo Mauna Loa.",
+      "Ne sprogstamieji (efuziniai) išsiveržimai dėl mažo silicio dioksido (SiO₂) ir dujų kiekio."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "hotspot"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_013_popokatepetlis",
+    "name": "Popokatepetlis",
+    "wiki_query": "Popocatépetl",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 19.0225,
+    "lng": -98.6278,
+    "image": "images/objects/ugnikalniai_salos_013_popokatepetlis.webp",
+    "clue": "5426 m aukščio aktyvus stratovulkanas vos už 70 km nuo 22 mln. Meksiko aglomeracijos.",
+    "facts": [
+      "Kokosų plokštės subdukcija po Šiaurės Amerikos plokšte (Transmeksikos vulkaninė juosta).",
+      "Nuolat skelbia pelenų emisijas (2023 m. uždaryti Meksiko oro uostai); laharų rizika tirpstant sniegui.",
+      "Nahuatlių kalba reiškia „Rūkstantis kalnas“."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "meksika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_014_kotopaksis_ir_cimborasas",
+    "name": "Kotopaksis ir Čimborasas",
+    "wiki_query": "Chimborazo",
+    "country": "Ekvadoras",
+    "continent": "Pietų Amerika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -1.4693,
+    "lng": -78.8169,
+    "image": "images/objects/ugnikalniai_salos_014_kotopaksis_ir_cimborasas.webp",
+    "clue": "Du žymiausi Ekvadoro Andų ugnikalniai: Čimboraso viršūnė (6263 m) dėl Žemės suplojimo ties pusiauju yra toliausiai nuo Žemės centro esantis taškas!",
+    "facts": [
+      "Kotopaksis (5897 m) — vienas aukščiausių aktyvių pasaulio ugnikalnių (ledynų tirpsmo laharų grėsmė Kitui).",
+      "Čimboraso viršūnė yra ~2,1 km toliau nuo Žemės centro nei Everestas!",
+      "Alexander von Humboldt čia aprašė aukštuminio zoniškumo dėsnį."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "andai"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_015_niragongas",
+    "name": "Niragongas",
+    "wiki_query": "Mount Nyiragongo",
+    "country": "Kongo DR",
+    "continent": "Afrika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -1.52,
+    "lng": 29.25,
+    "image": "images/objects/ugnikalniai_salos_015_niragongas.webp",
+    "clue": "Rytų Afrikos rifto ugnikalnis prie Gomos miesto, garsėjantis didžiausiu pasaulyje lavos ežeru ir itin greita (iki 60 km/h) mažo klampumo lava.",
+    "facts": [
+      "2002 m. ir 2021 m. lavos srautai pasiekė Gomos miestą (~1–2 mln. gyv.) ir Kivu ežerą.",
+      "Netoli Kivu ežero slypi limninio išsiveržimo (CO₂ ir metano dujų) pavojus.",
+      "Virungos nacionalinis parkas — nykstančių kalnų gorilų buveinė."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "riftas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_016_ol_doinyo_lengai",
+    "name": "Ol Doinyo Lengai",
+    "wiki_query": "Ol Doinyo Lengai",
+    "country": "Tanzanija",
+    "continent": "Afrika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -2.7636,
+    "lng": 35.9142,
+    "image": "images/objects/ugnikalniai_salos_016_ol_doinyo_lengai.webp",
+    "clue": "Vienintelis pasaulyje aktyvus ugnikalnis, veržiantis unikalią natrokarbonatitinę (ne silikatinę!) juodą lavą, kuri ore per parą pabąla.",
+    "facts": [
+      "Lavos temperatūra tik ~510 °C (pusė įprastos bazaltinės lavos temperatūros), o skystumas — kaip vandens!",
+      "Masajų kalba — „Dievo kalnas“; stūkso Rytų Afrikos rifte ties Natrono ežeru.",
+      "Išplaunami karbonatai maitina šarminį Natrono ežerą."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "riftas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_017_erebuso_ugnikalnis",
+    "name": "Erebuso ugnikalnis",
+    "wiki_query": "Mount Erebus",
+    "country": "Antarktida (Roso sala)",
+    "continent": "Antarktida",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -77.5297,
+    "lng": 167.1533,
+    "image": "images/objects/ugnikalniai_salos_017_erebuso_ugnikalnis.webp",
+    "clue": "Piečiausias aktyvus ugnikalnis Žemėje (3794 m), turintis vieną iš nedaugelio pasaulyje nuolatinių fonolito lavos ežerų.",
+    "facts": [
+      "Garsėja ledo bokštais (fumaroliniais ledo kaminais) aplink garų angas.",
+      "Šalia veikia didžiausia Antarktidos mokslinė bazė — JAV McMurdo stotis.",
+      "Pavadinimas — pagal 1841 m. J. C. Rosso ekspedicijos laivą HMS Erebus."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "antarktida"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_018_hunga_tonga_hunga_ha_apai",
+    "name": "Hunga Tonga–Hunga Haʻapai",
+    "wiki_query": "2022 Hunga Tonga–Hunga Haʻapai eruption and tsunami",
+    "country": "Tonga",
+    "continent": "Okeanija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -20.545,
+    "lng": -175.393,
+    "image": "images/objects/ugnikalniai_salos_018_hunga_tonga_hunga_ha_apai.webp",
+    "clue": "Povandeninis ugnikalnis, kurio 2022 m. sausio išsiveržimas sukėlė galingiausią šimtmečio sprogimą ir atmosferos slėgio bangą, apskriejusią Žemę kelis kartus.",
+    "facts": [
+      "Išsiveržimo kolona pasiekė mezosferą (~57 km aukštį — aukščiausia užfiksuota!).",
+      "Į stratosferą išmesta ~150 mln. tonų vandens garų (laikinai sustiprinusių šiltnamio efektą).",
+      "Cunamis ir povandeninio optinio kabelio nutraukimas savaitėms izoliavo Tongą."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "aktualijos",
+      "cunamis"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_019_taalo_ugnikalnis",
+    "name": "Taalo ugnikalnis",
+    "wiki_query": "Taal Volcano",
+    "country": "Filipinai (Lusonas)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 14.002,
+    "lng": 120.993,
+    "image": "images/objects/ugnikalniai_salos_019_taalo_ugnikalnis.webp",
+    "clue": "„Sala ežere saloje ežere saloje“ — vienas mažiausių, bet pavojingiausių ugnikalnių pasaulyje, vos 50 km į pietus nuo Manilos.",
+    "facts": [
+      "2020 m. sausio freatomagminis išsiveržimas pelenais padengė Manilą ir privertė evakuoti >300 000 žmonių.",
+      "Kalderos ežeras su vulkanine sala viduryje (Luzon sala → Taal ežeras → Volcano Island → kraterio ežeras).",
+      "Turi aukštą bazinių bangų (base surge) riziką."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "kaldera"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_020_majonas_mayon",
+    "name": "Majonas (Mayon)",
+    "wiki_query": "Mayon",
+    "country": "Filipinai (Lusonas)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 13.257,
+    "lng": 123.685,
+    "image": "images/objects/ugnikalniai_salos_020_majonas_mayon.webp",
+    "clue": "Pasaulyje tobuliausio simetriško kūgio stratovulkanas (2463 m) Filipinų „Ugnies žiede“, aktyviausias šalyje.",
+    "facts": [
+      "Per pastaruosius 400 m. išsiveržė >50 kartų (2023 m. vėl evakuoti tūkstančiai).",
+      "1814 m. išsiveržimo metu laharas užklojo Cagsawa bažnyčią — liko kyšoti tik varpinė.",
+      "Priklauso Filipinų griovio subdukcijos lankui."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "filipinai"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_021_sv_elenos_kalnas_mount_st_helens",
+    "name": "Šv. Elenos kalnas (Mount St. Helens)",
+    "wiki_query": "Mount St. Helens",
+    "country": "JAV (Vašingtonas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 46.1914,
+    "lng": -122.1956,
+    "image": "images/objects/ugnikalniai_salos_021_sv_elenos_kalnas_mount_st_helens.webp",
+    "clue": "Kaskadinių kalnų stratovulkanas, kurio 1980 m. šoninis sprogimas nuplėšė 400 m viršūnės ir sukėlė didžiausią istorijoje nuošliaužą.",
+    "facts": [
+      "Juan de Fuca vandenyninės plokštės subdukcija po Šiaurės Amerikos plokšte.",
+      "Piroklastinis srautas išguldė 600 km² miško per kelias minutes; žuvo 57 žmonės.",
+      "Šiandien — gyva ekologinės sukcesijos (gamtos atsikūrimo) laboratorija."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "subdukcija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_022_sakuradzima",
+    "name": "Sakuradžima",
+    "wiki_query": "Sakurajima",
+    "country": "Japonija (Kiušiu)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 31.585,
+    "lng": 130.657,
+    "image": "images/objects/ugnikalniai_salos_022_sakuradzima.webp",
+    "clue": "Vienas aktyviausių pasaulio ugnikalnių (šimtai smulkių sprogimų kasmet), 1914 m. lavos srautu sujungęs buvusią salą su žemynu.",
+    "facts": [
+      "Stūkso Airos kalderoje vos už 4 km nuo 600 000 gyventojų Kagošimos miesto.",
+      "Mieste įrengtos betoninės priedangos nuo uolienų, specialūs pelenų surinkimo maišai ir pratybos mokyklose.",
+      "Klasikinis miesto adaptacijos prie aktyvaus vulkanizmo pavyzdys."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "japonija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_023_erta_ale",
+    "name": "Erta Ale",
+    "wiki_query": "Erta Ale",
+    "country": "Etiopija (Afaras)",
+    "continent": "Afrika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 13.6,
+    "lng": 40.67,
+    "image": "images/objects/ugnikalniai_salos_023_erta_ale.webp",
+    "clue": "„Rūkstantis kalnas“ — aktyvus skydinis ugnikalnis Danakilio įduboje, garsėjantis vienu ilgiausiai egzistuojančių lavos ežerų pasaulyje.",
+    "facts": [
+      "Bazaltinis divergentinės (Afaro rifto) ribos vulkanizmas sausumoje.",
+      "Vietinėje afarų kalboje vadinamas „vartais į pragarą“.",
+      "Skydinis profilis (aukštis tik 613 m, bet pagrindo skersmuo ~50 km)."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "riftas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_024_jasuro_ugnikalnis_mount_yasur",
+    "name": "Jasuro ugnikalnis (Mount Yasur)",
+    "wiki_query": "Mount Yasur",
+    "country": "Vanuatu (Tana)",
+    "continent": "Okeanija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -19.532,
+    "lng": 169.447,
+    "image": "images/objects/ugnikalniai_salos_024_jasuro_ugnikalnis_mount_yasur.webp",
+    "clue": "Vienas lengviausiai pasiekiamų nuolat besiveržiančių ugnikalnių pasaulyje, kuriame Strombolio tipo pliūpsniai tęsiasi šimtmečius.",
+    "facts": [
+      "Stūkso Melanezijos subdukcijos lanke (Australijos plokštė nyra po Ramiojo vandenyno).",
+      "Džeimsas Kukas 1774 m. jį pastebėjo iš jūros kaip natūralų švyturį.",
+      "Šventa vieta vietiniams Tanos salos gyventojams."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "okeanija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_025_piton_de_la_fournaise",
+    "name": "Piton de la Fournaise",
+    "wiki_query": "Piton de la Fournaise",
+    "country": "Reunjonas (Prancūzija)",
+    "continent": "Afrika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -21.244,
+    "lng": 55.708,
+    "image": "images/objects/ugnikalniai_salos_025_piton_de_la_fournaise.webp",
+    "clue": "Vienas aktyviausių pasaulio karštojo taško skydinių ugnikalnių Indijos vandenyne (išsiveržia beveik kasmet).",
+    "facts": [
+      "Prancūzijos užjūrio departamentas (ES atokiausias regionas — naudoja eurą!).",
+      "Skysta bazaltinė lava formuoja naują pakrantės žemę.",
+      "UNESCO pasaulio paveldas kartu su salos cirkais (Mafate, Cilaos, Salazie)."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "hotspot"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_026_bromo_ir_semeru_ugnikalniai",
+    "name": "Bromo ir Semeru ugnikalniai",
+    "wiki_query": "Mount Bromo",
+    "country": "Indonezija (Rytų Java)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -7.9425,
+    "lng": 112.953,
+    "image": "images/objects/ugnikalniai_salos_026_bromo_ir_semeru_ugnikalniai.webp",
+    "clue": "Ikoniškas Tengger kalderos „Smėlio jūros“ vulkaninis kraštovaizdis su fone rūkstančiu aukščiausiu Javos ugnikalniu Semeru.",
+    "facts": [
+      "Hinduistų tenggerų tauta kasmet aukoja į kraterį per Yadnya Kasada šventę.",
+      "Aktyvus pelenų kūgis 10 km pločio senoje kalderoje.",
+      "Semeru (3676 m) — aktyviausias Javos kūgis, 2021 m. sukėlęs pražūtingą piroklastinį srautą."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "indonezija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_027_pele_kalnas_mount_pelee",
+    "name": "Pele kalnas (Mount Pelée)",
+    "wiki_query": "Mount Pelée",
+    "country": "Martinika (Prancūzija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 14.809,
+    "lng": -61.165,
+    "image": "images/objects/ugnikalniai_salos_027_pele_kalnas_mount_pelee.webp",
+    "clue": "Karibų salos stratovulkanas, kurio 1902 m. piroklastinis debesis per 2 minutes sunaikino Sen Pjero miestą (~30 000 aukų).",
+    "facts": [
+      "Davė pavadinimą „Pelė tipo“ sprogstamiesiems išsiveržimams su nuée ardente (degančiu debesiu) ir lavos spygliu.",
+      "Išgyveno vos 2–3 žmonės (įskaitant kalinį storasienėje kameroje).",
+      "Mažųjų Antilų subdukcijos lankas; 2023 m. įtrauktas į UNESCO paveldą."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "karibai"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_028_sokotros_sala",
+    "name": "Sokotros sala",
+    "wiki_query": "Socotra",
+    "country": "Jemenas",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 12.4634,
+    "lng": 53.8237,
+    "image": "images/objects/ugnikalniai_salos_028_sokotros_sala.webp",
+    "clue": "„Indijos vandenyno Galapagai“ — izoliuota kontinentinės kilmės sala ties Adeno įlanka, garsėjanti skėtiniais drakono kraujo medžiais.",
+    "facts": [
+      "37 % augalų ir 90 % roplių rūšių yra endeminės (niekur kitur Žemėje neauga!).",
+      "UNESCO paveldas; geologiškai atskilo nuo Afrikos/Arabijos prieš ~18 mln. metų.",
+      "Strateginė padėtis prie Bab el Mandebo laivybos koridoriaus."
+    ],
+    "tags": [
+      "sala",
+      "endemizmas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_029_svalbardas_spicbergenas",
+    "name": "Svalbardas (Špicbergenas)",
+    "wiki_query": "Svalbard",
+    "country": "Norvegija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 78.2232,
+    "lng": 15.6267,
+    "image": "images/objects/ugnikalniai_salos_029_svalbardas_spicbergenas.webp",
+    "clue": "Arktinis salynas 78° š. pl. (tarp Norvegijos ir Šiaurės ašigalio), kuriame veikia Pasaulinė sėklų saugykla ir šilčiausia šios platumos srovė.",
+    "facts": [
+      "1920 m. Svalbardo sutartis: Norvegijos suverenitetas, bet demilitarizuota zona ir ekonominės teisės signatarams (yra Rusijos Barencburgas).",
+      "Greičiausiai šylanti gyvenama Žemės vieta (Arkties amplifikacija — +4 °C per 50 m.).",
+      "Šiauriausia nuolat gyvenama gyvenvietė >1000 žm. — Longjyrbienas (be kačių, mirti/gimti neleidžiama!)."
+    ],
+    "tags": [
+      "sala",
+      "arktis",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_030_grenlandija",
+    "name": "Grenlandija",
+    "wiki_query": "Greenland",
+    "country": "Danijos Karalystė (autonomija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 71.7069,
+    "lng": -42.6043,
+    "image": "images/objects/ugnikalniai_salos_030_grenlandija.webp",
+    "clue": "Didžiausia pasaulio sala (2,16 mln. km²), 80 % padengta žemyniniu ledyno skydu; 2026 m. LitGeo savivaldybių etapo ir geopolitikos hitas.",
+    "facts": [
+      "Sostinė Nukas (Nuuk); dauguma gyventojų — inuitai; didžiausias pasaulyje Šiaurės rytų Grenlandijos NP.",
+      "Jei visas ledynas ištirptų, pasaulinio vandenyno lygis pakiltų ~7,2 m!",
+      "Milžiniškos retųjų žemių metalų, urano, cinko atsargos ir strateginė reikšmė Arkties laivybai."
+    ],
+    "tags": [
+      "sala",
+      "arktis",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_032_azoru_salos",
+    "name": "Azorų salos",
+    "wiki_query": "Azores",
+    "country": "Portugalija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 37.7412,
+    "lng": -25.6756,
+    "image": "images/objects/ugnikalniai_salos_032_azoru_salos.webp",
+    "clue": "9 vulkaninių salų archipelagas Atlanto viduryje, trijų tektoninių plokščių (Eurazijos, Afrikos, Š. Amerikos) sandūroje.",
+    "facts": [
+      "Piko kalnas (2351 m) — aukščiausias Portugalijos taškas.",
+      "Azorų anticiklonas (aukšto slėgio centras) lemia Europos orus ir NAO indeksą!",
+      "Geoterminė energija, kalderos ežerai (Sete Cidades) ir vienintelės arbatos plantacijos Europoje."
+    ],
+    "tags": [
+      "salynas",
+      "klimatas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_033_madeira",
+    "name": "Madeira",
+    "wiki_query": "Madeira",
+    "country": "Portugalija",
+    "continent": "Afrika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 32.7607,
+    "lng": -16.9595,
+    "image": "images/objects/ugnikalniai_salos_033_madeira.webp",
+    "clue": "Vulkaninė „amžinojo pavasario“ sala Atlante, garsėjanti reliktiniais UNESCO lauro miškais (Laurisilva) ir levadų drėkinimo kanalais.",
+    "facts": [
+      "Levados — >2000 km akmeninių kanalų tinklas, nukreipiantis vandenį iš drėgnos šiaurės į sausą saulėtą pietinę pusę.",
+      "Sostinė Funšalis; garsėja terasine bananų ir vynuogių žemdirbyste ant stačių šlaitų.",
+      "Karštojo taško vulkaninė kilmė ant Afrikos plokštės."
+    ],
+    "tags": [
+      "sala",
+      "unesco"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_034_maljorka_balearu_salos",
+    "name": "Maljorka (Balearų salos)",
+    "wiki_query": "Mallorca",
+    "country": "Ispanija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 39.6953,
+    "lng": 3.0176,
+    "image": "images/objects/ugnikalniai_salos_034_maljorka_balearu_salos.webp",
+    "clue": "Didžiausia Balearų sala Viduržemio jūroje — klasikinis Europos masinio pajūrio turizmo ir jo sukeliamų problemų (vandens trūkumas, protestai) pavyzdys.",
+    "facts": [
+      "Serra de Tramuntana kalnynas (UNESCO kultūrinis kraštovaizdis) šiaurės vakaruose.",
+      "Sostinė Palma; vasarą turistų skaičius kelis kartus viršija nuolatinių gyventojų skaičių.",
+      "2026 m. LitGeo savivaldybių žemėlapio užduoties #10 objektas."
+    ],
+    "tags": [
+      "sala",
+      "turizmas",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_035_korsika_ir_sardinija",
+    "name": "Korsika ir Sardinija",
+    "wiki_query": "Corsica",
+    "country": "Prancūzija / Italija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 42.0396,
+    "lng": 9.0129,
+    "image": "images/objects/ugnikalniai_salos_035_korsika_ir_sardinija.webp",
+    "clue": "Dvi kalnuotos Viduržemio jūros salos, atskirtos Bonifacio sąsiauriu — senovinių kristalinio pamato blokų liekanos.",
+    "facts": [
+      "Korsika („kalnas jūroje“, Monte Cinto 2706 m) garsėja makijų krūmynais ir GR20 kalnų trasa.",
+      "Sardinija — antra didžiausia Viduržemio jūros sala, garsėjanti priešistoriniais nuragų bokštais ir ilgaamžiškumo „Mėlynąja zona“.",
+      "Tipiškas Viduržemio (Csa) klimatas su sausomis vasaromis ir gaisrų rizika."
+    ],
+    "tags": [
+      "sala",
+      "europa"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_036_balio_sala",
+    "name": "Balio sala",
+    "wiki_query": "Bali",
+    "country": "Indonezija",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -8.4095,
+    "lng": 115.1889,
+    "image": "images/objects/ugnikalniai_salos_036_balio_sala.webp",
+    "clue": "Vulkaninė „Dievų sala“ į vakarus nuo Voleso linijos (Lomboko sąsiaurio), išsiskirianti hinduizmo kultūra musulmoniškoje Indonezijoje.",
+    "facts": [
+      "UNESCO Subak — tūkstantmetė bendruomeninė ryžių terasų drėkinimo sistema, susieta su vandens šventyklomis.",
+      "Aktyvus Agungo ugnikalnis (3031 m); intensyvus tarptautinis turizmas pietuose (Kuta, Ubudas).",
+      "Lomboko sąsiauris tarp Balio ir Lomboko žymi gilų biogeografinį Voleso barjerą."
+    ],
+    "tags": [
+      "sala",
+      "unesco",
+      "volesas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_037_borneo_kalimantanas",
+    "name": "Borneo (Kalimantanas)",
+    "wiki_query": "Borneo",
+    "country": "Indonezija / Malaizija / Brunėjus",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 1.0,
+    "lng": 114.5,
+    "image": "images/objects/ugnikalniai_salos_037_borneo_kalimantanas.webp",
+    "clue": "Trečia didžiausia pasaulio sala ir vienintelė sala, padalinta tarp 3 valstybių; sparčiai nykstantys pusiaujo miškai dėl alyvpalmių plantacijų.",
+    "facts": [
+      "Kinabalu kalnas (4095 m, Malaizija) — aukščiausias taškas; orangutanų ir nykštukinių dramblių namai.",
+      "Rytų Kalimantane Indonezija stato naują sostinę — Nusantarą.",
+      "Durpynų miškų deginimas sukelia regioninę Pietryčių Azijos smogo krizę."
+    ],
+    "tags": [
+      "sala",
+      "ekologija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_038_sulavesis",
+    "name": "Sulavesis",
+    "wiki_query": "Sulawesi",
+    "country": "Indonezija",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -2.0,
+    "lng": 121.0,
+    "image": "images/objects/ugnikalniai_salos_038_sulavesis.webp",
+    "clue": "Keistos „K“ raidės (orchidėjos) formos sala Volesėjos (Wallacea) zonoje, turtinga nikelio (elektromobilių baterijoms!) ir endeminių gyvūnų.",
+    "facts": [
+      "Pasaulio nikelio gavybos ir perdirbimo centras (Morowali pramonės parkas — Kinijos investicijos).",
+      "Tana Toraja regionas garsėja laivo formos stogų namais (Tongkonan) ir unikaliais laidotuvių ritualais.",
+      "Sudėtinga tektoninė sandūra suformavo 4 ilgus pusiasalius ir gilias jūras aplink."
+    ],
+    "tags": [
+      "sala",
+      "mineralai",
+      "volesas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_039_madagaskaras",
+    "name": "Madagaskaras",
+    "wiki_query": "Madagascar",
+    "country": "Madagaskaras",
+    "continent": "Afrika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -18.7669,
+    "lng": 46.8691,
+    "image": "images/objects/ugnikalniai_salos_039_madagaskaras.webp",
+    "clue": "Ketvirta didžiausia pasaulio sala, atsiskyrusi nuo Afrikos prieš ~160 mln. m. — „aštuntasis žemynas“ su >90 % endeminės gyvūnijos (lemūrai, baobabai).",
+    "facts": [
+      "Sunkus miškų kirtimas (tavy — lydiminė žemdirbystė) ir raudono lateritinio dirvožemio erozija (Betsibokos „kraujuojanti“ upė).",
+      "Rytinė pakrantė gauna gausius pasatų kritulius (džiunglės), vakaruose — sausas lietaus šešėlis (dygliuotasis miškas).",
+      "Pagrindinis pasaulio natūralios vanilės tiekėjas (~80 %)."
+    ],
+    "tags": [
+      "sala",
+      "endemizmas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_040_bora_bora",
+    "name": "Bora Bora",
+    "wiki_query": "Bora Bora",
+    "country": "Prancūzijos Polinezija",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -16.5004,
+    "lng": -151.7415,
+    "image": "images/objects/ugnikalniai_salos_040_bora_bora.webp",
+    "clue": "Klasikinis Č. Darvino atolo formavimosi vidurinis etapas: eroduotas vulkaninis kūgis (Otemanu) apsuptas turkio lagūnos ir barjerinio rifo (motu).",
+    "facts": [
+      "Pietinis Ramusis vandenynas (Draugijos salos); prabangaus antvandeninių bungalo turizmo simbolis.",
+      "Vulkanui toliau grimztant, per milijonus metų liks tik koralinis žiedas — atolas.",
+      "Gėlo vandens tiekimas priklauso nuo lietaus surinkimo ir gėlinimo."
+    ],
+    "tags": [
+      "atolas",
+      "sala"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_041_fidzis",
+    "name": "Fidžis",
+    "wiki_query": "Fiji",
+    "country": "Fidžis",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -17.7134,
+    "lng": 178.065,
+    "image": "images/objects/ugnikalniai_salos_041_fidzis.webp",
+    "clue": "Melanezijos salynas (>330 salų), per kurį eina 180° dienovidinis; pagrindinis Pietų Ramiojo vandenyno transporto ir klimato diplomatijos mazgas.",
+    "facts": [
+      "Sostinė Suva (Viti Levu saloje); gyventojai pasidalinę tarp vietinių fidžiečių ir indo-fidžiečių (XIX a. cukranendrių darbininkų palikuonių).",
+      "Pirmosios kaimų perkėlimo dėl jūros lygio kilimo (Vunidogoloa) programos pasaulyje.",
+      "Dažnai nukenčia nuo galingų Pietų pusrutulio tropinių ciklonų (pvz., Winston 2016)."
+    ],
+    "tags": [
+      "salynas",
+      "okeanija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_042_naujoji_kaledonija",
+    "name": "Naujoji Kaledonija",
+    "wiki_query": "New Caledonia",
+    "country": "Prancūzija (specialus statusas)",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -20.9043,
+    "lng": 165.618,
+    "image": "images/objects/ugnikalniai_salos_042_naujoji_kaledonija.webp",
+    "clue": "Senas Zelandijos mikrokontinento fragmentas su vienu didžiausių pasaulio nikelio rezervų ir antru pagal dydį barjeriniu rifu (UNESCO).",
+    "facts": [
+      "Sostinė Numėja; 2018–2021 m. vyko 3 nepriklausomybės referendumai, 2024 m. kilo neramumai dėl rinkimų reformos.",
+      "Dėl ultrabazinių uolienų čia auga itin daug endeminių augalų.",
+      "Turi didžiulę Prancūzijos EEZ Ramiajame vandenyne."
+    ],
+    "tags": [
+      "sala",
+      "mineralai",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_043_folklando_malvinu_salos",
+    "name": "Folklando (Malvinų) salos",
+    "wiki_query": "Falkland Islands",
+    "country": "Jungtinė Karalystė (ginčija Argentina)",
+    "continent": "Pietų Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -51.7963,
+    "lng": -59.5236,
+    "image": "images/objects/ugnikalniai_salos_043_folklando_malvinu_salos.webp",
+    "clue": "Subantarktinis Pietų Atlanto salynas — vėjuota tundra be medžių, žinomas dėl 1982 m. karo, avininkystės, kalmarų žvejybos ir pingvinų.",
+    "facts": [
+      "Sostinė Stenlis (~3500 gyv.); 2013 m. referendume 99,8 % balsavo likti JK užjūrio teritorija.",
+      "Turtingi jūrų ištekliai ir šelfo naftos perspektyvos kursto nuolatinę diplomatinę įtampą su Argentina.",
+      "Šalta Folklando srovė lemia vėsų, drėgną jūrinį klimatą."
+    ],
+    "tags": [
+      "sala",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_044_pietu_dzordzija",
+    "name": "Pietų Džordžija",
+    "wiki_query": "South Georgia",
+    "country": "Jungtinė Karalystė",
+    "continent": "Antarktida",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -54.2833,
+    "lng": -36.5083,
+    "image": "images/objects/ugnikalniai_salos_044_pietu_dzordzija.webp",
+    "clue": "Atoki ledyninė Pietų Atlanto sala už Antarkties konvergencijos ribos — viena didžiausių pasaulyje karališkųjų pingvinų ir jūrų lokių buveinių.",
+    "facts": [
+      "Istorinis banginių medžioklės centras (Grytviken); čia palaidotas keliautojas Ernestas Šakltonas.",
+      "Sėkmingiausias pasaulyje graužikų išnaikinimo ir gamtos atkūrimo projektas.",
+      "Turi tik mokslininkus ir muziejaus darbuotojus (nuolatinių gyventojų nėra)."
+    ],
+    "tags": [
+      "sala",
+      "antarktida"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_045_ugnies_zeme_tierra_del_fuego",
+    "name": "Ugnies Žemė (Tierra del Fuego)",
+    "wiki_query": "Tierra del Fuego",
+    "country": "Argentina / Čilė",
+    "continent": "Pietų Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -54.5,
+    "lng": -67.5,
+    "image": "images/objects/ugnikalniai_salos_045_ugnies_zeme_tierra_del_fuego.webp",
+    "clue": "Piečiausias gyvenamas Pietų Amerikos salynas, atskirtas nuo žemyno Magelano sąsiauriu, o nuo Antarktidos — audringa Dreiko perėja.",
+    "facts": [
+      "Ušuaja (Argentina) — piečiausias pasaulio miestas ir pagrindiniai „vartai į Antarktidą“.",
+      "Pavadinimą davė F. Magelanas (1520 m.), pamatęs vietinių selknamų ir jaganų laužų ugnis pakrantėje.",
+      "Piečiausias taškas — Horno kyšulys (Čilė)."
+    ],
+    "tags": [
+      "sala",
+      "patagonija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_046_tristan_da_cunha",
+    "name": "Tristan da Cunha",
+    "wiki_query": "Tristan da Cunha",
+    "country": "Jungtinė Karalystė",
+    "continent": "Afrika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -37.1052,
+    "lng": -12.2777,
+    "image": "images/objects/ugnikalniai_salos_046_tristan_da_cunha.webp",
+    "clue": "Atokiausias gyvenamas salynas Žemėje (~2400 km nuo artimiausios sausumos), ~250 gyventojų gyvena Edinburgh of the Seven Seas gyvenvietėje.",
+    "facts": [
+      "Vulkaninė sala ant Vidurio Atlanto kalnagūbrio; nėra oro uosto — pasiekiama tik 6 d. plaukimu iš Keiptauno.",
+      "1961 m. ugnikalnio išsiveržimas privertė laikinai evakuoti visus gyventojus į Angliją.",
+      "Ekonomikos pagrindas — vertingų omarų žvejyba ir pašto ženklai."
+    ],
+    "tags": [
+      "sala",
+      "ekstremalu"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_047_sventosios_elenos_sala",
+    "name": "Šventosios Elenos sala",
+    "wiki_query": "Saint Helena",
+    "country": "Jungtinė Karalystė",
+    "continent": "Afrika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -15.965,
+    "lng": -5.7089,
+    "image": "images/objects/ugnikalniai_salos_047_sventosios_elenos_sala.webp",
+    "clue": "Izoliuota vulkaninė Pietų Atlanto sala (Napoleono tremties vieta), 2017 m. atidariusi vieną sudėtingiausių pasaulyje oro uostų dėl vėjo šlyties.",
+    "facts": [
+      "Sostinė Džeimstaunas; priklauso vienai JK užjūrio teritorijai su Dangun Žengimo ir Tristan da Cunha salomis.",
+      "Dėl šimtmečių izoliacijos pasižymi gausiu endeminių paukščių ir augalų skaičiumi.",
+      "XVI–XIX a. buvo kritinė Rytų Indijos kompanijos laivų aprūpinimo stotis."
+    ],
+    "tags": [
+      "sala",
+      "atlantas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_048_naujoji_zeme",
+    "name": "Naujoji Žemė",
+    "wiki_query": "Novaya Zemlya",
+    "country": "Rusija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 74.0,
+    "lng": 56.0,
+    "image": "images/objects/ugnikalniai_salos_048_naujoji_zeme.webp",
+    "clue": "Dvi ilgos Arkties salos (Uralo kalnų tęsinys), skiriančios šiltesnę Barenco jūrą nuo šaltos Karos jūros.",
+    "facts": [
+      "Šiaurinę salą dengia didžiausias Europoje (už Islandijos/Svalbardo ribų) ledynų skydas.",
+      "1961 m. čia susprogdinta galingiausia istorijoje termobranduolinė „Caro bomba“ (50 Mt).",
+      "Dėl Arkties šiltėjimo Šiaurės jūrų kelias šalia salų tampa vis ilgiau laivuojamas."
+    ],
+    "tags": [
+      "sala",
+      "arktis"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_049_hainano_sala",
+    "name": "Hainano sala",
+    "wiki_query": "Hainan",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 19.2,
+    "lng": 109.7,
+    "image": "images/objects/ugnikalniai_salos_049_hainano_sala.webp",
+    "clue": "Vienintelė tropinė Kinijos provincija Pietų Kinijos jūroje — „Kinijos Havajai“, paversta visa salos laisvosios prekybos zona.",
+    "facts": [
+      "Sanja — pagrindinis tropinis kurortas ir strateginė povandeninių laivų bazė.",
+      "Venčango kosmodromas — naujausias Kinijos pakrantės kosmodromas (artimiausias pusiaujui).",
+      "Gausu gumamedžių, kokosų ir kavos plantacijų."
+    ],
+    "tags": [
+      "sala",
+      "kinija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_050_lusonas",
+    "name": "Lusonas",
+    "wiki_query": "Luzon",
+    "country": "Filipinai",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 16.0,
+    "lng": 121.0,
+    "image": "images/objects/ugnikalniai_salos_050_lusonas.webp",
+    "clue": "Didžiausia ir tankiausiai apgyvendinta Filipinų sala (>64 mln. gyv. — 4-a pasaulyje pagal gyventojus), kurioje įsikūrusi Manila.",
+    "facts": [
+      "Garsėja Banaue ryžių terasomis Kordiljeruose, Pinatubo, Taalo ir Majono ugnikalniais.",
+      "Kasmet patiria daugiausia tropinių taifūnų visame pasaulyje.",
+      "Bataneso sąsiauris šiaurėje skiria Lusoną nuo Taivano."
+    ],
+    "tags": [
+      "sala",
+      "azija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_051_sri_lanka_ceilonas",
+    "name": "Šri Lanka (Ceilonas)",
+    "wiki_query": "Sri Lanka",
+    "country": "Šri Lanka",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 7.8731,
+    "lng": 80.7718,
+    "image": "images/objects/ugnikalniai_salos_051_sri_lanka_ceilonas.webp",
+    "clue": "Strateginė „Indijos vandenyno ašara“ pagrindiniame Rytų–Vakarų laivybos kelyje, garsėjanti Ceilono arbata, Sigirija ir Hambantotos uostu.",
+    "facts": [
+      "Sostinė Šri Džajavardenepura Kotė (komercinė — Kolombas).",
+      "Hambantotos uostas (99 m. išnuomotas Kinijai) — dažnas „skolų spąstų“ diplomatijos (BRI) pavyzdys.",
+      "Dviejų musonų klimatas leidžia auginti arbatą aukštikalnėse (Nuwara Eliya)."
+    ],
+    "tags": [
+      "sala",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_052_tasmanija",
+    "name": "Tasmanija",
+    "wiki_query": "Tasmania",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -42.0409,
+    "lng": 146.8087,
+    "image": "images/objects/ugnikalniai_salos_052_tasmanija.webp",
+    "clue": "Atskirta nuo Australijos Baso sąsiauriu — vėsaus jūrinio klimato („riaumojantys 40-ieji“) sala su seniausiais pasaulyje vidutinių platumų drėgnaisiais miškais.",
+    "facts": [
+      "Sostinė Hobartas; >40 % salos saugoma (UNESCO Tasmanian Wilderness).",
+      "Endeminis Tasmanijos velnias; 1936 m. išnyko Tasmanijos tigras (tilacinas).",
+      "Beveik 100 % elektros gauna iš hidroelektrinių ir vėjo."
+    ],
+    "tags": [
+      "sala",
+      "australija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_053_fareru_salos",
+    "name": "Farerų salos",
+    "wiki_query": "Faroe Islands",
+    "country": "Danijos Karalystė (autonomija)",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 61.8926,
+    "lng": -6.9118,
+    "image": "images/objects/ugnikalniai_salos_053_fareru_salos.webp",
+    "clue": "18 bazaltinių salų Šiaurės Atlante tarp Islandijos ir Škotijos, sujungtų povandeninių tunelių tinklu (įskaitant povandeninę žiedinę sankryžą!).",
+    "facts": [
+      "Šilta Šiaurės Atlanto srovė lemia švelnias, bet itin vėjuotas ir lietingas žiemas (~280 lietingų d./m.).",
+      "Ekonomikos pagrindas (>90 % eksporto) — žuvininkystė ir lašišų akvakultūra; nepriklauso ES.",
+      "Nėra natūralių miškų dėl vėjų ir avių ganymo."
+    ],
+    "tags": [
+      "salynas",
+      "europa"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_054_lofotenu_salos",
+    "name": "Lofotenų salos",
+    "wiki_query": "Lofoten",
+    "country": "Norvegija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 68.2086,
+    "lng": 13.8829,
+    "image": "images/objects/ugnikalniai_salos_054_lofotenu_salos.webp",
+    "clue": "Stačių granito viršūnių salynas už Šiaurės poliaračio, pasižymintis didžiausia pasaulyje teigiama žiemos temperatūros anomalija dėl Golfo srovės.",
+    "facts": [
+      "Ties 68° š. pl. sausio vidutinė temperatūra apie 0 °C (20 °C šilčiau nei kitur toje pačioje platumoje!).",
+      "Tūkstantmetis žieminės arktinės menkės (skrei) žvejybos ir džiovinimo (stockfish) centras.",
+      "Prie pietinio galo susidaro garsusis potvynių sūkurys Moskstraumen (Maelstrom)."
+    ],
+    "tags": [
+      "salynas",
+      "srove"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_055_gotlandas_ir_sarema",
+    "name": "Gotlandas ir Sarema",
+    "wiki_query": "Gotland",
+    "country": "Švedija / Estija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 57.4684,
+    "lng": 18.4867,
+    "image": "images/objects/ugnikalniai_salos_055_gotlandas_ir_sarema.webp",
+    "clue": "Didžiausia Baltijos jūros sala (Gotlandas, Švedija) ir didžiausia Estijos sala (Sarema) — sudarytos iš silūro klinčių ir svarbios Baltijos saugumui.",
+    "facts": [
+      "Gotlandas turi unikalų pakrančių klinties bokštų (raukar) reljefą ir UNESCO Hanzos miestą Visbį.",
+      "Po 2022 m. Gotlandas tapo kritiniu NATO „nenuskandinamu lėktuvnešiu“ Baltijos jūros centre.",
+      "Saremoje yra garsusis Kalio (Kaali) meteorito krateris."
+    ],
+    "tags": [
+      "sala",
+      "baltija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_056_islandija",
+    "name": "Islandija",
+    "wiki_query": "Iceland",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 64.9631,
+    "lng": -19.0208,
+    "image": "images/objects/ugnikalniai_salos_056_islandija.webp",
+    "clue": "Didžiausia pasaulio vulkaninė sala virš Vidurio Atlanto kalnagūbrio (Š. Amerikos ir Eurazijos divergentinė riba) + karštojo taško.",
+    "facts": [
+      "100 % elektros iš atsinaujinančių šaltinių (~70 % hidro, ~30 % geoterminė) — čia perkeltos aliuminio lydyklos ir duomenų centrai.",
+      "Tingveliro (Þingvellir) nacionaliniame parke matomas žemynų skilimo grabenas.",
+      "2026 m. LitGeo savivaldybių žemėlapio užduoties #9 objektas."
+    ],
+    "tags": [
+      "sala",
+      "geotermija",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_057_bafino_sala",
+    "name": "Bafino sala",
+    "wiki_query": "Baffin Island",
+    "country": "Kanada (Nunavutas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 69.0,
+    "lng": -72.0,
+    "image": "images/objects/ugnikalniai_salos_057_bafino_sala.webp",
+    "clue": "Penkta didžiausia pasaulio sala (507 451 km²) Kanados Arkties salyne, nuo Grenlandijos atskirta Deiviso sąsiauriu ir Bafino jūra.",
+    "facts": [
+      "Auyuittuq nacionaliniame parke stūkso Toro kalnas su aukščiausia pasaulyje vertikalia uolų siena (1250 m!).",
+      "Nunavuto teritorijos sostinė Ikaluitas įsikūrusi salos pietuose.",
+      "Čia veikia viena šiauriausių geležies rūdos kasyklų pasaulyje (Mary River)."
+    ],
+    "tags": [
+      "sala",
+      "arktis"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_058_kuba_ir_espanjola",
+    "name": "Kuba ir Espanjola",
+    "wiki_query": "Cuba",
+    "country": "Kuba / Dominikos Resp. / Haitis",
+    "continent": "Šiaurės Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 21.5218,
+    "lng": -77.7812,
+    "image": "images/objects/ugnikalniai_salos_058_kuba_ir_espanjola.webp",
+    "clue": "Dvi didžiausios Didžiųjų Antilų salos Karibų jūroje; Espanjoloje matomas ryškiausias pasaulyje miškų kirtimo ir raidos kontrastas ties valstybine siena (Haitis vs. Dominika).",
+    "facts": [
+      "Kubos Viñales slėnis (UNESCO) garsėja unikaliomis kupolinėmis klinties uolomis (mogotes) ir tabaku.",
+      "Haitis (Espanjolos vakaruose) iškirto >95 % miškų medžio angliai, todėl itin pažeidžiamas uraganų ir 2010 m. žemės drebėjimo.",
+      "Palydovinėse nuotraukose Haičio–Dominikos siena matoma kaip staigi linija tarp plikos žemės ir žalio miško."
+    ],
+    "tags": [
+      "sala",
+      "karibai",
+      "palydovas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_059_hekla_ir_katla",
+    "name": "Hekla ir Katla",
+    "wiki_query": "Katla (volcano)",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 63.633,
+    "lng": -19.05,
+    "image": "images/objects/ugnikalniai_salos_059_hekla_ir_katla.webp",
+    "clue": "Du garsiausi Islandijos sprogstamieji ugnikalniai: Hekla („Vartai į pragarą“) ir po Mýrdalsjökull ledynu pasislėpusi milžiniška Katlos kaldera.",
+    "facts": [
+      "Katlos išsiveržimai sukelia katastrofinius poledyninius potvynius (jökulhlaup), kurių debitas trumpam viršija Amazonės!",
+      "Istoriškai Katla dažnai prabusdavo praėjus keliems metams po gretimo Ejafjadlajokudlio išsiveržimo.",
+      "Islandija turi >30 aktyvių vulkaninių sistemų."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "islandija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_060_kenijos_kalnas_bastianas_5199_m",
+    "name": "Kenijos kalnas (Bastianas 5199 m)",
+    "wiki_query": "Mount Kenya",
+    "country": "Kenija",
+    "continent": "Afrika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -0.152,
+    "lng": 37.308,
+    "image": "images/objects/ugnikalniai_salos_060_kenijos_kalnas_bastianas_5199_m.webp",
+    "clue": "Antras aukščiausias Afrikos kalnas — giliai eroduotas senas stratovulkanas prie pat pusiaujo su nykstančiais pusiaujo ledynėliais (UNESCO).",
+    "facts": [
+      "Davė pavadinimą pačiai Kenijos valstybei; jo šlaitų upės maitina >50 % šalies vandens ir hidroenergijos.",
+      "Aukštuminis zoniškumas prie pusiaujo: bambukų miškai → afroalpinė zona su gigantiškomis lobelijomis → uolos ir ledynai.",
+      "1900 m. turėjo 18 ledynų, dabar liko mažiau nei 10 ir jie gali visiškai ištirpti iki 2030 m."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "afrika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_061_kameruno_kalnas",
+    "name": "Kamerūno kalnas",
+    "wiki_query": "Mount Cameroon",
+    "country": "Kamerūnas",
+    "continent": "Afrika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 4.217,
+    "lng": 9.17,
+    "image": "images/objects/ugnikalniai_salos_061_kameruno_kalnas.webp",
+    "clue": "Aktyviausias Vakarų Afrikos ugnikalnis (4040 m) prie Gvinėjos įlankos; jo vakarinėje papėdėje Debundža yra viena drėgniausių vietų Žemėje (~10 000 mm kritulių/m.!).",
+    "facts": [
+      "Priklauso Kamerūno vulkaninei linijai (tęsiasi per Bioko ir San Tomė salas).",
+      "Orografiniai krituliai čia ekstremalūs dėl šilto Gvinėjos įlankos musono atsitrenkimo į 4 km aukščio kūgį.",
+      "Derlingi vulkaniniai dirvožemiai papėdėje — bananų, kakavos ir kaučiuko plantacijos."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "klimatas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_062_orizabos_virsune_citlaltepetl_5636_m",
+    "name": "Orizabos viršūnė (Citlaltépetl 5636 m)",
+    "wiki_query": "Pico de Orizaba",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 19.03,
+    "lng": -97.268,
+    "image": "images/objects/ugnikalniai_salos_062_orizabos_virsune_citlaltepetl_5636_m.webp",
+    "clue": "Aukščiausias Šiaurės Amerikos ugnikalnis (5636 m) ir trečias aukščiausias žemyno kalnas (po Denali ir Logano), esantis tarp Verakruso ir Pueblos.",
+    "facts": [
+      "Paskutinis išlikęs Meksikos ledynas (Gran Glaciar Norte) sparčiai tirpsta.",
+      "Stovi rytiniame Transmeksikos vulkaninės juostos gale.",
+      "Snaudžiantis stratovulkanas (paskutinis išsiveržimas 1846 m.)."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "meksika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_063_vilarikos_ugnikalnis_villarrica",
+    "name": "Vilarikos ugnikalnis (Villarrica)",
+    "wiki_query": "Villarrica (volcano)",
+    "country": "Čilė",
+    "continent": "Pietų Amerika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -39.42,
+    "lng": -71.93,
+    "image": "images/objects/ugnikalniai_salos_063_vilarikos_ugnikalnis_villarrica.webp",
+    "clue": "Vienas aktyviausių Pietų Amerikos stratovulkanų (2847 m) su atviru lavos ežeru krateryje ir sniego kepure (laharų rizika Pukono kurortui).",
+    "facts": [
+      "Naskos plokštės subdukcija Pietų Čilėje (Ežerų regionas).",
+      "2015 m. įspūdingas lavos fontano išsiveržimas.",
+      "Populiariausia Čilės ugnikalnio kopimo viršūnė."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "andai"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_064_kipras_padalinta_sala",
+    "name": "Kipras (padalinta sala)",
+    "wiki_query": "Cyprus",
+    "country": "Kipras (ES / Šiaurės Kipras)",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 35.126,
+    "lng": 33.429,
+    "image": "images/objects/ugnikalniai_salos_064_kipras_padalinta_sala.webp",
+    "clue": "Geografiškai Azijoje, bet kultūriškai ir politiškai ES priklausanti Viduržemio jūros sala — nuo 1974 m. padalinta JT „Žaliąja linija“, o Nikosija yra paskutinė padalinta Europos sostinė!",
+    "facts": [
+      "Troodo kalnai garsėja atidengta vandenynine pluta (ofiolitais — senovės Tetijos vandenyno dugnu!).",
+      "Dėl šios salos vario telkinių pats metalas (cuprum) gavo pavadinimą!",
+      "Saloje veikia ir dvi JK suverenios karinės bazės (Akrotiri ir Dhekelia)."
+    ],
+    "tags": [
+      "sala",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_065_sicilija_ir_kreta",
+    "name": "Sicilija ir Kreta",
+    "wiki_query": "Crete",
+    "country": "Italija / Graikija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 35.24,
+    "lng": 24.81,
+    "image": "images/objects/ugnikalniai_salos_065_sicilija_ir_kreta.webp",
+    "clue": "Didžiausia Viduržemio jūros sala (Sicilija) ir didžiausia Graikijos sala (Kreta, Mino civilizacijos Knoso rūmai ir Samarijos tarpeklis).",
+    "facts": [
+      "Sicilija (25 711 km²) skiriama nuo Italijos 3 km Mesinos sąsiauriu (vėl suaktyvėjęs Mesinos tilto projektas!).",
+      "Kreta stovi ties pat Helėnų subdukcijos lanku (dažni žemės drebėjimai) ir garsėja alyvuogių aliejumi bei turizmu.",
+      "Abi salos patiria didėjančias vasaros sausras ir gaisrus."
+    ],
+    "tags": [
+      "sala",
+      "europa"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_066_sumatra_ir_java",
+    "name": "Sumatra ir Java",
+    "wiki_query": "Java",
+    "country": "Indonezija",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -7.49,
+    "lng": 110.0,
+    "image": "images/objects/ugnikalniai_salos_066_sumatra_ir_java.webp",
+    "clue": "Java — tankiausiai apgyvendinta didžioji pasaulio sala (>155 mln. gyv. — daugiau nei visoje Rusijoje, vos 130 000 km² plote!); Sumatra — 6-a didžiausia sala pasaulyje (Tobos superkaldera).",
+    "facts": [
+      "Javoje tankų apgyvendinimą lėmė derlingi vulkaniniai andosoliai (38 ugnikalniai!), drėgnas klimatas ir olandų kolonijinė infrastruktūra.",
+      "Sumatroje — Tobos ežeras (didžiausias pasaulio vulkaninis kalderos ežeras po superišsiveržimo prieš 74 000 m.) ir 2004 m. Indijos vandenyno cunamio epicentras.",
+      "Skiria siauras Sundos sąsiauris su Krakatau."
+    ],
+    "tags": [
+      "sala",
+      "indonezija",
+      "demografija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_067_mauricijus_ir_seiseliai",
+    "name": "Mauricijus ir Seišeliai",
+    "wiki_query": "Mauritius",
+    "country": "Mauricijus / Seišeliai",
+    "continent": "Afrika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -20.348,
+    "lng": 57.552,
+    "image": "images/objects/ugnikalniai_salos_067_mauricijus_ir_seiseliai.webp",
+    "clue": "Du turtingiausi Afrikos salų valstybių pavyzdžiai Indijos vandenyne: vulkaninis Mauricijus (išnykusio dodo tėvynė, sėkminga ekonominė transformacija) ir granitiniai Seišeliai (Gondvanos liekana!).",
+    "facts": [
+      "Mauricijus perėjo nuo cukranendrių monokultūros prie tekstilės, prabangaus turizmo, finansų ir IT (aukščiausias Afrikoje BVP/gyv. kartu su Seišeliais).",
+      "Seišeliai — vienintelės vidurio vandenyno GRANITINĖS (žemyninės plutos!) salos pasaulyje (Mahé, Praslin, La Digue).",
+      "Prabangaus turizmo ir „mėlynosios ekonomikos“ (skolų mainai į vandenynų apsaugą) lyderiai."
+    ],
+    "tags": [
+      "sala",
+      "afrika",
+      "ekonomika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_068_tahitis_prancuzijos_polinezija",
+    "name": "Tahitis (Prancūzijos Polinezija)",
+    "wiki_query": "Tahiti",
+    "country": "Prancūzijos Polinezija",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -17.65,
+    "lng": -149.42,
+    "image": "images/objects/ugnikalniai_salos_068_tahitis_prancuzijos_polinezija.webp",
+    "clue": "Didžiausia Prancūzijos Polinezijos sala su sostine Papete — dvi sujungtos vulkaninės kalderos su juodo vulkaninio smėlio paplūdimiais.",
+    "facts": [
+      "Teahupoʻo banga (2024 m. Paryžiaus olimpinių žaidynių banglenčių varžybos vyko čia — už 15 700 km nuo Paryžiaus!).",
+      "Prancūzijos užjūrio bendrija suteikia Prancūzijai didžiausią EEZ pasaulyje.",
+      "Buvusi prancūzų branduolinių bandymų (Mururoa atolas) regiono bazė."
+    ],
+    "tags": [
+      "sala",
+      "okeanija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_069_prano_juozapo_zeme_ir_vrangelio_sala",
+    "name": "Prano Juozapo Žemė ir Vrangelio sala",
+    "wiki_query": "Wrangel Island",
+    "country": "Rusija (Arktis)",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 71.23,
+    "lng": -179.4,
+    "image": "images/objects/ugnikalniai_salos_069_prano_juozapo_zeme_ir_vrangelio_sala.webp",
+    "clue": "Dvi atokios Arkties salų teritorijos: Prano Juozapo Žemė (šiauriausias Eurazijos salynas) ir Vrangelio sala (UNESCO — paskutinė vieta Žemėje, kur dar prieš 4000 m. gyveno gauruotieji mamutai!).",
+    "facts": [
+      "Vrangelio salą kerta 180° dienovidinis (Čiukčių ir Rytų Sibiro jūrų riba).",
+      "Didžiausia pasaulyje baltųjų lokių gimdymo guolių ir vėplių gulyklų koncentracija.",
+      "Prano Juozapo Žemė 85 % padengta ledynais."
+    ],
+    "tags": [
+      "sala",
+      "arktis",
+      "unesco"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_070_okinava_ir_hokaidas",
+    "name": "Okinava ir Hokaidas",
+    "wiki_query": "Hokkaido",
+    "country": "Japonija",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 43.06,
+    "lng": 141.35,
+    "image": "images/objects/ugnikalniai_salos_070_okinava_ir_hokaidas.webp",
+    "clue": "Du kontrastiniai Japonijos pakraščiai: subarktinis sniegingasis Hokaidas šiaurėje (ainų tauta, pieno ūkis, 20 m sniego!) ir subtropinė koralinė Okinava pietuose (ilgaamžiškumo „Mėlynoji zona“, JAV karinės bazės).",
+    "facts": [
+      "Hokaidas su Honšiu sujungtas 53,8 km ilgio Seikano povandeniniu geležinkelio tuneliu po Cugaru sąsiauriu.",
+      "Hokaido vakarų pakrantė gauna vienus gausiausių pasaulyje „jūros efekto“ sniego kritulių dėl šalto Sibiro oro virš šiltos Japonijos jūros.",
+      "Okinavoje (Riūkiū salose) sutelkta ~70 % visų JAV karinių pajėgų Japonijoje (strateginis taškas prie Taivano)."
+    ],
+    "tags": [
+      "sala",
+      "japonija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_071_andamanu_ir_nikobaru_salos",
+    "name": "Andamanų ir Nikobarų salos",
+    "wiki_query": "Andaman and Nicobar Islands",
+    "country": "Indija",
+    "continent": "Azija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 11.74,
+    "lng": 92.65,
+    "image": "images/objects/ugnikalniai_salos_071_andamanu_ir_nikobaru_salos.webp",
+    "clue": "Strateginis Indijos archipelagas Bengalijos įlankoje prie pat Malakos sąsiaurio įėjimo, garsėjantis Šiaurės Sentinelio sala su visiškai izoliuota gentimi.",
+    "facts": [
+      "2004 m. 9,1 Mw žemės drebėjimas ir cunamis tektoniškai pakėlė šiaurines salas ir panardino pietines!",
+      "Indija stiprina čia karinę jūrų ir oro bazę (Didysis Nikobaras) Malakos sąsiauriui stebėti.",
+      "Barren Island — vienintelis aktyvus ugnikalnis Pietų Azijoje."
+    ],
+    "tags": [
+      "salynas",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_072_vankuverio_sala",
+    "name": "Vankuverio sala",
+    "wiki_query": "Vancouver Island",
+    "country": "Kanada (Britų Kolumbija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 49.65,
+    "lng": -125.45,
+    "image": "images/objects/ugnikalniai_salos_072_vankuverio_sala.webp",
+    "clue": "Didžiausia Šiaurės Amerikos Ramiojo vandenyno pakrantės sala su Britų Kolumbijos sostine Viktorija ir seniausiais vidutinių platumų drėgnaisiais spygliuočių miškais.",
+    "facts": [
+      "Šilta Aliaskos/Š. Ramiojo vandenyno srovė lemia švelniausią klimatą visoje Kanadoje.",
+      "Stūkso virš Kaskadijos subdukcijos zonos (didelė M9.0 „Big One“ žemės drebėjimo ir cunamio rizika).",
+      "SPĄSTAI: Vankuverio miestas yra žemyne, o Vankuverio saloje yra provincijos sostinė Viktorija!"
+    ],
+    "tags": [
+      "sala",
+      "spastai"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_073_helgolando_sala",
+    "name": "Helgolando sala",
+    "wiki_query": "Heligoland",
+    "country": "Vokietija (Šiaurės jūra)",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 54.18,
+    "lng": 7.89,
+    "image": "images/objects/ugnikalniai_salos_073_helgolando_sala.webp",
+    "clue": "Vienintelė Vokietijos atviros jūros sala — 1 km² raudonojo Triaso smiltainio uola su Lange Anna jūros stulpu, neįeinanti į ES PVM/muitų zoną.",
+    "facts": [
+      "1890 m. Britanija išmainė Helgolandą su Vokietija į Zanzibarą (Helgolando–Zanzibaro sutartis!).",
+      "Dabar — svarbi Šiaurės jūros vėjo elektrinių parkų aptarnavimo ir paukščių migracijos bazė.",
+      "Klasikinis jūrinio abrazinio stulpo (Lange Anna) pavyzdys."
+    ],
+    "tags": [
+      "sala",
+      "europa"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_074_jan_majeno_sala",
+    "name": "Jan Majeno sala",
+    "wiki_query": "Jan Mayen",
+    "country": "Norvegija (Arktis)",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 71.03,
+    "lng": -8.29,
+    "image": "images/objects/ugnikalniai_salos_074_jan_majeno_sala.webp",
+    "clue": "Atoki vulkaninė Norvegijos sala tarp Islandijos ir Svalbardo su šiauriausiu pasaulyje aktyviu subaeriniu ugnikalniu — Beerenbergu (2277 m).",
+    "facts": [
+      "Beerenbergas paskutinį kartą išsiveržė 1985 m.; dengiamas 20 ledynų.",
+      "Saloje nėra civilių gyventojų — tik 18 Norvegijos meteorologijos ir gynybos darbuotojų.",
+      "Stovi ties Vidurio Atlanto kalnagūbrio transforminiu lūžiu."
+    ],
+    "tags": [
+      "sala",
+      "ugnikalnis"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_075_jamaika_ir_puerto_rikas",
+    "name": "Jamaika ir Puerto Rikas",
+    "wiki_query": "Jamaica",
+    "country": "Jamaika / JAV (teritorija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 18.11,
+    "lng": -77.3,
+    "image": "images/objects/ugnikalniai_salos_075_jamaika_ir_puerto_rikas.webp",
+    "clue": "Karibų jūros salos: Jamaika (Mėlynųjų kalnų kava, boksito gavyba, Cockpit Country kūginis karstas) ir Puerto Rikas (JAV neinkorporuota teritorija, Arecibo karstas, uragano Maria 2017 pamoka).",
+    "facts": [
+      "Jamaikos Cockpit Country — klasikinis tropinio kūginio karsto (cockpit karst) pavyzdys geografijos vadovėliuose.",
+      "Puerto Riko gyventojai yra JAV piliečiai, bet negali balsuoti JAV prezidento rinkimuose.",
+      "Jamaika yra viena pagrindinių pasaulio boksito (aliuminio rūdos) tiekėjų."
+    ],
+    "tags": [
+      "sala",
+      "karstas"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_076_kibo_kilimandzaras_uhuru_5895_m",
+    "name": "Kibo / Kilimandžaras (Uhuru 5895 m)",
+    "wiki_query": "Mount Kilimanjaro",
+    "country": "Tanzanija",
+    "continent": "Afrika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": -3.0674,
+    "lng": 37.3556,
+    "image": "images/objects/ugnikalniai_salos_076_kibo_kilimandzaras_uhuru_5895_m.webp",
+    "clue": "Aukščiausias Afrikos kalnas ir aukščiausias laisvai stovintis kalnas pasaulyje (5895 m) — trigubas riftinis ugnikalnis su nykstančiais ledynėliais prie pusiaujo.",
+    "facts": [
+      "Trys kūgiai: Šira, Mavenzis ir aukščiausias Kibo (snaidžiantis).",
+      "Nuo 1912 m. prarado >85 % ledynų ploto dėl klimato kaitos ir sausesnio oro.",
+      "2026 m. LitGeo savivaldybių žemėlapio užduoties #11 objektas."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_077_lanzarote_timanfaja_ugnikalniai",
+    "name": "Lanzarotė (Timanfaja ugnikalniai)",
+    "wiki_query": "Timanfaya National Park",
+    "country": "Ispanija (Kanarų salos)",
+    "continent": "Afrika",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 29.006,
+    "lng": -13.79,
+    "image": "images/objects/ugnikalniai_salos_077_lanzarote_timanfaja_ugnikalniai.webp",
+    "clue": "Mėnulio kraštovaizdžio Kanarų sala (1730–1736 m. išsiveržimai), kur žemės paviršius vis dar įkaitęs iki 400 °C, o vynuogės auginamos vulkaninio peleno duobutėse (La Geria) be lietaus!",
+    "facts": [
+      "La Geria duobutės su pusmėnulio akmenų sienelėmis sulaiko nakties rasą ir saugo vynmedžius nuo pasatų vėjo!",
+      "UNESCO biosferos rezervatas; architekto César Manrique tvaraus turizmo paveldas (be aukštybinių viešbučių!).",
+      "Klasikinis žmogaus adaptacijos vulkaninėje dykumoje pavyzdys."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "zemes_ukis"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_078_toba_superugnikalnio_ezeras",
+    "name": "Toba superugnikalnio ežeras",
+    "wiki_query": "Lake Toba",
+    "country": "Indonezija (Sumatra)",
+    "continent": "Azija",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 2.684,
+    "lng": 98.875,
+    "image": "images/objects/ugnikalniai_salos_078_toba_superugnikalnio_ezeras.webp",
+    "clue": "Didžiausias pasaulio vulkaninis kalderos ežeras (100 × 30 km), likęs po katastrofinio VEI 8 superišsiveržimo prieš ~74 000 metų, su Samosiro sala viduryje.",
+    "facts": [
+      "Toba katastrofos teorija siejama su pasauline vulkanine žiema ir žmonijos populiacijos sumažėjimu.",
+      "Batakų tautos kultūros centras (tradiciniai balno formos stogų namai).",
+      "UNESCO pasaulinis geoparkas."
+    ],
+    "tags": [
+      "kaldera",
+      "ezeras"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_079_pitkerno_salos",
+    "name": "Pitkerno salos",
+    "wiki_query": "Pitcairn Islands",
+    "country": "Jungtinė Karalystė",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -25.066,
+    "lng": -130.1,
+    "image": "images/objects/ugnikalniai_salos_079_pitkerno_salos.webp",
+    "clue": "Mažiausiai gyventojų turinti jurisdikcija pasaulyje (~35–45 gyv., „Bounty“ maištininkų palikuonys) atokioje Pietų Ramiojo vandenyno dalyje.",
+    "facts": [
+      "Neturi oro uosto ar uosto (kroviniai iškraunami valtimis per bangas); aplink įkurta viena didžiausių pasaulyje jūrinių saugomų teritorijų (834 000 km²).",
+      "Hendersono koralinė sala (UNESCO) nepaisant atokumo turi didžiausią plastiko šiukšlių tankį paplūdimiuose dėl Pietų Ramiojo vandenyno srovės sūkurio (gyre)!",
+      "Svarbus vandenynų taršos (plastic gyre) pavyzdys."
+    ],
+    "tags": [
+      "sala",
+      "tarsa"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_080_zelandija_siaures_ir_pietu_salos",
+    "name": "Zelandija (Šiaurės ir Pietų salos)",
+    "wiki_query": "New Zealand",
+    "country": "Naujoji Zelandija",
+    "continent": "Okeanija",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -41.5,
+    "lng": 172.5,
+    "image": "images/objects/ugnikalniai_salos_080_zelandija_siaures_ir_pietu_salos.webp",
+    "clue": "Vienintelė didelė iškilusi beveik visiškai paskendusio 8-ojo žemyno (Zelandijos) dalis ties aktyvia Australijos ir Ramiojo vandenyno plokščių riba.",
+    "facts": [
+      "Šiaurės sala: aktyvus vulkanizmas ir geotermija (Taupo kaldera, Rotorua, Tongariro).",
+      "Pietų sala: transforminis Alpių lūžis, Pietų Alpės, ledynai ir fjordai (Fiordland).",
+      "Kivių, pieno pramonės ir gamtinio nuotykių turizmo lyderė."
+    ],
+    "tags": [
+      "sala",
+      "tektonika"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_081_kergeleno_salos_apleistosios_salos",
+    "name": "Kergeleno salos („Apleistosios salos“)",
+    "wiki_query": "Kerguelen Islands",
+    "country": "Prancūzijos Pietų ir Antarkties žemės",
+    "continent": "Antarktida",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": -49.25,
+    "lng": 69.17,
+    "image": "images/objects/ugnikalniai_salos_081_kergeleno_salos_apleistosios_salos.webp",
+    "clue": "Vienos izoliuočiausių pasaulio subantarktinių salų pietiniame Indijos vandenyne (>3300 km nuo artimiausios gyvenamos vietos), kurių vėjus vadina „riaumojančiais 40-aisiais“.",
+    "facts": [
+      "Port-aux-Français mokslinė ir palydovų sekimo stotis (~50–100 mokslininkų, be nuolatinių gyventojų).",
+      "Kergeleno povandeninio bazaltinio plokščiakalnio (mikrokontinento) viršūnė.",
+      "UNESCO pasaulio paveldo dalis (pingvinai, albatrosai, jūrų drambliai)."
+    ],
+    "tags": [
+      "sala",
+      "antarktida"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_082_dzerba_ir_malta",
+    "name": "Džerba ir Malta",
+    "wiki_query": "Malta",
+    "country": "Malta / Tunisas",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 35.9375,
+    "lng": 14.3754,
+    "image": "images/objects/ugnikalniai_salos_082_dzerba_ir_malta.webp",
+    "clue": "Malta — strategiškiausia Viduržemio jūros centro salų valstybė (tarp Sicilijos ir Libijos) su didžiausiu gyventojų tankiu ES (>1700 žm./km²) ir beveik nuliniais paviršinio vandens ištekliais.",
+    "facts": [
+      "Net >60 % Maltos geriamojo vandens gaminama atvirkštinės osmozės jūros vandens gėlinimo gamyklose!",
+      "Valeta (UNESCO) — XVI a. Maltos ordino riterių tvirtovė.",
+      "Garsėja priešistorinėmis megalitinėmis šventyklomis (senesnėmis už Stounhendžą ir piramides!)."
+    ],
+    "tags": [
+      "sala",
+      "vanduo",
+      "europa"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_083_surtsey_sala_nauja_vulkanine_sala",
+    "name": "Surtsey sala (Nauja vulkaninė sala)",
+    "wiki_query": "Surtsey",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Salos ir archipelagai",
+    "pack": "ugnikalniai_salos",
+    "lat": 63.303,
+    "lng": -20.605,
+    "image": "images/objects/ugnikalniai_salos_083_surtsey_sala_nauja_vulkanine_sala.webp",
+    "clue": "1963–1967 m. povandeninio išsiveržimo metu tiesiog akyse iškilusi nauja sala prie Islandijos krantų — griežtai uždaryta žmonėms mokslinė gyvybės kolonizacijos (pirminės sukcesijos) laboratorija!",
+    "facts": [
+      "UNESCO pasaulio paveldo objektas; čia leidžiama lankytis tik keliems biologams per metus.",
+      "Stebima, kaip vėjas, bangos ir paukščiai atneša pirmąsias samanas, augalus ir vabzdžius ant pliko bazalto.",
+      "Bangų abrazija jau sumažino salos plotą beveik perpus nuo 1967 m."
+    ],
+    "tags": [
+      "sala",
+      "unesco",
+      "ekologija"
+    ]
+  },
+  {
+    "id": "ugnikalniai_salos_084_siaures_sentinelo_ir_laki_laki_1783_palyginima",
+    "name": "Šiaurės Sentinelo ir Laki (Laki 1783) palyginimas — Laki plyšys",
+    "wiki_query": "Laki",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Ugnikalniai",
+    "pack": "ugnikalniai_salos",
+    "lat": 64.06,
+    "lng": -18.23,
+    "image": "images/objects/ugnikalniai_salos_084_siaures_sentinelo_ir_laki_laki_1783_palyginima.webp",
+    "clue": "1783–1784 m. 25 km ilgio Laki (Skaftáreldar) bazalto plyšio išsiveržimas — išmetė 120 mln. t SO₂, išnuodijo Islandijos galvijus (badu mirė 25 % islandų!) ir sukėlė derliaus žlugimą Europoje prieš Prancūzijos revoliuciją!",
+    "facts": [
+      "Didžiausias istorinis bazalto lavos išsiliejimas (14,7 km³ lavos užklojo 565 km²).",
+      "Sieros rūgšties rūkas (Laki haze) sukėlė dešimtis tūkstančių mirčių Britanijoje ir Prancūzijoje.",
+      "Parodo, kad net ne sprogstamieji (efuziniai) plyšiniai išsiveržimai gali sukelti žemyninio masto klimato ir sveikatos krizę."
+    ],
+    "tags": [
+      "ugnikalnis",
+      "klimatas"
+    ]
+  }
+]

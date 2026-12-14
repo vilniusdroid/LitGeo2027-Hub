@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "total_objects": 838,
+  "packs": [
+    {
+      "id": "salies_vaizdine_2026",
+      "file": "salies_vaizdine_2026.json",
+      "title": "🏆 2026 m. Šalies vaizdinė užduotis",
+      "description": "Realus 2026 m. šalies finalo vaizdinės dalies etalonas ir analizė",
+      "group": "benchmark",
+      "count": 20
+    },
+    {
+      "id": "zaboro",
+      "file": "zaboro.json",
+      "title": "🎞️ Zaboro skaidrės (Pasaulio vaizdai)",
+      "description": "Ištraukta tiesiogiai iš PASAULIO VAIZDAI IR VIETOVĖS.pptx",
+      "group": "zaboro",
+      "count": 238
+    },
+    {
+      "id": "gamtos_stebuklai",
+      "file": "gamtos_stebuklai.json",
+      "title": "🌊 Gamtos stebuklai, upės ir kalnai",
+      "description": "Kriokliai, kanjonai, urvai, dykumos, ežerai, upės ir kalnynai (su Liushi Shan 7167 m pataisymu)",
+      "group": "physical",
+      "count": 112
+    },
+    {
+      "id": "ugnikalniai_salos",
+      "file": "ugnikalniai_salos.json",
+      "title": "🌋 Ugnikalniai ir salos / archipelagai",
+      "description": "Aktyvūs, užgesę ugnikalniai ir strateginės pasaulio salos",
+      "group": "physical",
+      "count": 83
+    },
+    {
+      "id": "geomorfologija_klimatas",
+      "file": "geomorfologija_klimatas.json",
+      "title": "🪨 Geomorfologija, debesys, dirvožemiai ir palydovai",
+      "description": "Tepui, pingo, yardang, danxia, debesų tipai, lavos formos, dirvožemiai ir palydovinės nuotraukos",
+      "group": "physical",
+      "count": 71
+    },
+    {
+      "id": "architektura_unesco",
+      "file": "architektura_unesco.json",
+      "title": "🏛️ Architektūra, UNESCO ir šventvietės",
+      "description": "Pasaulio kultūros paveldo objektai, šventyklos ir tradicinė architektūra",
+      "group": "cultural",
+      "count": 82
+    },
+    {
+      "id": "ekonomika_inzinerija",
+      "file": "ekonomika_inzinerija.json",
+      "title": "🏗️ Ekonomika, energetika ir inžinerija",
+      "description": "Megaužtvankos, kanalai, kasyklos, megauostai, kosmodromai ir energetikos objektai",
+      "group": "economic",
+      "count": 67
+    },
+    {
+      "id": "miestai_regionai",
+      "file": "miestai_regionai.json",
+      "title": "🏙️ Miestai ir geografiniai regionai",
+      "description": "Žymiausi ne-sostinės miestai, panoramos ir išskirtiniai pasaulio regionai",
+      "group": "human",
+      "count": 61
+    },
+    {
+      "id": "aktualijos_2025_2026",
+      "file": "aktualijos_2025_2026.json",
+      "title": "📰 2024–2026 m. aktualijos ir židiniai",
+      "description": "Geopolitiniai, aplinkosauginiai ir infrastruktūriniai 2024–2026 m. taškai",
+      "group": "current",
+      "count": 48
+    },
+    {
+      "id": "lietuva_pilna",
+      "file": "lietuva_pilna.json",
+      "title": "🇱🇹 Lietuvos gamtos, paveldo ir ūkio objektai",
+      "description": "Išvalyti Lietuvos gamtos, UNESCO, rekordų ir energetikos objektai",
+      "group": "lithuania",
+      "count": 56
+    }
+  ]
+}

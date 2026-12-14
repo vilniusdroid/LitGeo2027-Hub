@@ -1,0 +1,462 @@
+[
+  {
+    "id": "salies26_01",
+    "name": "Strateginiai pasaulio sąsiauriai (2026 Šalies #1)",
+    "wiki_query": "Strait of Malacca",
+    "country": "Pasaulis (Malaka, Hormuzas, Bab el Mandebas, Dreiko perėja)",
+    "continent": "Pasaulis",
+    "category": "Jūros ir prekybos keliai",
+    "pack": "salies_vaizdine_2026",
+    "lat": 2.5,
+    "lng": 101.2,
+    "image": "images/objects/salies26_01.webp",
+    "clue": "2026 Šalies #1: Žemėlapyje raidėmis pažymėti sąsiauriai — atpažink svarbiausius prekybos kelius (Hormuzas, Malaka, Bab el Mandebas) ir nepalankiausiomis gamtinėmis sąlygomis išsiskiriantį sąsiaurį (Dreiko perėja / Beringo).",
+    "facts": [
+      "Klausimai 2026 m.: 1) Sąsiaurių pavadinimai; 2) Kurie ypač svarbūs pasaulinei prekybai; 3) Kuris pasižymi atšiauriausiomis gamtinėmis sąlygomis.",
+      "Hormuzo sąsiauriu gabenama ~20 % pasaulio naftos, Malakos — ~30 % pasaulio jūrų prekybos.",
+      "Dreiko perėja tarp P. Amerikos ir Antarktidos garsėja audringiausiomis bangomis ir stipriausia Vakarų vėjų srove."
+    ],
+    "tags": [
+      "salies_2026",
+      "sasiauriai",
+      "zemelapis"
+    ]
+  },
+  {
+    "id": "salies26_02",
+    "name": "Jordanija: Petra, Vadi Rumas ir Negyvoji jūra (2026 Šalies #2)",
+    "wiki_query": "Wadi Rum",
+    "country": "Jordanija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "salies_vaizdine_2026",
+    "lat": 29.5765,
+    "lng": 35.4194,
+    "image": "images/objects/salies26_02.webp",
+    "clue": "2026 Šalies #2: Artimųjų Rytų valstybė, kurios uolose iškaltas miestas pateko į Naujuosius 7 pasaulio stebuklus, o raudono smiltainio dykumos slėnyje filmuota dešimtys Holivudo fantastinių filmų.",
+    "facts": [
+      "Atsakymai 2026 m.: 1) Jordanija; 2) Petra (nabatėjų miestas); 3) Vadi Rumas (Wadi Rum — „Marsietis“, „Kopa“); 4) Negyvoji jūra arba Akabos įlanka.",
+      "Vadi Rumas — UNESCO mišrus gamtos ir kultūros paveldo objektas, smiltainio ir granito slėnis.",
+      "Negyvoji jūra (≈ −430 m) — žemiausias sausumos paviršiaus taškas Žemėje."
+    ],
+    "tags": [
+      "salies_2026",
+      "unesco",
+      "dykuma"
+    ]
+  },
+  {
+    "id": "salies26_03",
+    "name": "Europos seisminis / ugnikalnių žemėlapis (2026 Šalies #3)",
+    "wiki_query": "Mount Etna",
+    "country": "Italija / Graikija / Turkija",
+    "continent": "Europa",
+    "category": "Tektonika ir pavojai",
+    "pack": "salies_vaizdine_2026",
+    "lat": 37.751,
+    "lng": 14.9934,
+    "image": "images/objects/salies26_03.webp",
+    "clue": "2026 Šalies #3: Europos žemėlapis, kuriame daugiausia spalvotų taškų telkiasi Italijoje, Graikijoje ir Turkijoje, o Šiaurės bei Rytų Europoje jų beveik nėra.",
+    "facts": [
+      "Klausimai 2026 m.: Ką vaizduoja žemėlapis (žemės drebėjimai / ugnikalniai), kodėl daugiausia Pietų Europoje ir kodėl mažai Šiaurės/Rytų Europoje.",
+      "Priežastis Pietuose: aktyvi Afrikos, Eurazijos ir Anatolijos/Egėjo tektoninių plokščių sandūra (subdukcija ir kolizija).",
+      "Priežastis Šiaurėje/Rytuose: sena, stabili Rytų Europos platforma ir Baltijos (Fenoskandijos) skydas toli nuo plokščių ribų."
+    ],
+    "tags": [
+      "salies_2026",
+      "tektonika",
+      "zemelapis"
+    ]
+  },
+  {
+    "id": "salies26_04",
+    "name": "COP30 klimato konferencija Belene (2026 Šalies #4)",
+    "wiki_query": "Belém",
+    "country": "Brazilija (Belenas, Amazonija)",
+    "continent": "Pietų Amerika",
+    "category": "Aktualijos ir klimatas",
+    "pack": "salies_vaizdine_2026",
+    "lat": -1.4558,
+    "lng": -48.5039,
+    "image": "images/objects/salies26_04.webp",
+    "clue": "2026 Šalies #4: Jubiliejinė 30-oji JT klimato kaitos konferencija (2025 m. lapkritis), surengta simboliniame uostamiestyje prie Amazonės žiočių.",
+    "facts": [
+      "Atsakymas: Belenas (Belém), Brazilija, 2025 m. lapkričio mėn.",
+      "Simbolinė reikšmė: „vartai į Amazoniją“ — didžiausią pasaulio atogrąžų mišką ir anglies absorbentą, susiduriantį su kirtimais.",
+      "Nusivylimo priežastys: nepakankami įsipareigojimai dėl iškastinio kuro atsisakymo ir lėtas klimato finansavimas besivystančioms šalims."
+    ],
+    "tags": [
+      "salies_2026",
+      "aktualijos",
+      "klimatas"
+    ]
+  },
+  {
+    "id": "salies26_05",
+    "name": "Vėjo reiškinys: apvelingas / fenas / musonas (2026 Šalies #5)",
+    "wiki_query": "Upwelling",
+    "country": "Pasaulis (pakrantės ir kalnai)",
+    "continent": "Pasaulis",
+    "category": "Klimatas ir atmosfera",
+    "pack": "salies_vaizdine_2026",
+    "lat": -12.0464,
+    "lng": -77.0428,
+    "image": "images/objects/salies26_05.webp",
+    "clue": "2026 Šalies #5: Atmosferos ir vandenyno procesas, kurį sukelia tam tikros krypties vėjas, lemiantis biologinį produktyvumą arba vietos klimato sušvelninimą.",
+    "facts": [
+      "2026 m. klausimų struktūra: 1) Koks reiškinys? 2) Kaip vadinamas? 3) Kurios krypties vėjas sukelia? 4) Kuo jis naudingas?",
+      "Apvelingas (upwelling): nuo kranto pučiantys pasatai nustumia paviršinį vandenį, į viršų kyla šaltas, maistinėmis medžiagomis turtingas vanduo → gausūs žuvininkystės plotai (Peru, Namibija).",
+      "Panašus klausimų tipas taikomas ir kalnų fenui (tirpdo sniegą) arba vasaros musonui (drėkina žemės ūkį)."
+    ],
+    "tags": [
+      "salies_2026",
+      "klimatas",
+      "vejas"
+    ]
+  },
+  {
+    "id": "salies26_06",
+    "name": "Buvė / Tristan da Cunha — atokiausia vulkaninė sala (2026 Šalies #6)",
+    "wiki_query": "Bouvet Island",
+    "country": "Norvegija (Pietų Atlantas)",
+    "continent": "Antarktida",
+    "category": "Salos ir archipelagai",
+    "pack": "salies_vaizdine_2026",
+    "lat": -54.4208,
+    "lng": 3.3464,
+    "image": "images/objects/salies26_06.webp",
+    "clue": "2026 Šalies #6: Viena atokiausių pasaulio vulkaninės kilmės salų subantarktinėje klimato juostoje, paskelbta griežtu gamtos rezervatu moksliniams tyrimams.",
+    "facts": [
+      "Buvė sala (Bouvet Island, Norvegija) — toliausiai nuo bet kokios sausumos esanti negyvenama sala (>1700 km nuo Antarktidos), 93 % dengia ledynas.",
+      "Vulkaninės kilmės (Vidurio Atlanto kalnagūbrio karštasis taškas), gamtos rezervate tiriami ruoniai, pingvinai, subantarktinės ekosistemos ir klimato kaita.",
+      "Palygink su Tristan da Cunha (atokiausia gyvenama sala, JK) ir Surtsey (Islandija — tiriama gyvybės kolonizacija ant naujos vulkaninės salos!)."
+    ],
+    "tags": [
+      "salies_2026",
+      "salos",
+      "vulkanizmas"
+    ]
+  },
+  {
+    "id": "salies26_07",
+    "name": "Tailando demografinė raida ir piramidės (2026 Šalies #7)",
+    "wiki_query": "Demographics of Thailand",
+    "country": "Tailandas",
+    "continent": "Azija",
+    "category": "Demografija",
+    "pack": "salies_vaizdine_2026",
+    "lat": 15.87,
+    "lng": 100.9925,
+    "image": "images/objects/salies26_07.webp",
+    "clue": "2026 Šalies #7: Pietryčių Azijos šalies gyventojų perėjimas nuo 2-osios DTM pakopos (1960 m. plačiabazė piramidė) per 3-iąją (1990 m.) į 4–5 pakopą (2020 m. senėjanti urnos forma).",
+    "facts": [
+      "1960 m. — 2 DTM pakopa (progresyvioji / trikampio piramidė); 1990 m. — 3 pakopa; 2020 m. — 4/5 pakopa (regresyvioji / siaurėjanti bazė).",
+      "Pagrindinės rizikos per 10–20 m.: darbo jėgos trūkumas, sparti visuomenės senėjimo našta pensijų ir sveikatos sistemoms.",
+      "Tailando gimstamumo rodiklis (TFR) nukrito žemiau 1,2 — vienas žemiausių Pietryčių Azijoje."
+    ],
+    "tags": [
+      "salies_2026",
+      "demografija",
+      "grafikas"
+    ]
+  },
+  {
+    "id": "salies26_08",
+    "name": "Halongo ir Phang Nga įlankų bokštinis karstas (2026 Šalies #8)",
+    "wiki_query": "Phang Nga Bay",
+    "country": "Vietnamas / Tailandas",
+    "continent": "Azija",
+    "category": "Geomorfologija",
+    "pack": "salies_vaizdine_2026",
+    "lat": 8.2764,
+    "lng": 98.5015,
+    "image": "images/objects/salies26_08.webp",
+    "clue": "2026 Šalies #8: Dvi įspūdingos Indokinijos įlankos su stačiais klintiniais uolų bokštais jūroje (įskaitant „Džeimso Bondo“ salelę Khao Phing Kan).",
+    "facts": [
+      "Halongo įlanka — Vietnamas (UNESCO); Phang Nga įlanka su „James Bond“ salele — Tailandas (Andamanų jūra).",
+      "Geografinis procesas: karstas (karstinis dūlėjimas / cheminis tirpimas) + vėlesnis jūros lygio pakilimas po ledynmečio.",
+      "2 būtinos gamtinės sąlygos: 1) tirpios karbonatinės uolienos (klintys/dolomitai); 2) šiltas, drėgnas klimatas su gausiais krituliais ir CO₂ praturtintu vandeniu."
+    ],
+    "tags": [
+      "salies_2026",
+      "karstas",
+      "indokinija"
+    ]
+  },
+  {
+    "id": "salies26_09",
+    "name": "Maldyvai — atolų valstybė ir masinio turizmo grėsmės (2026 Šalies #9)",
+    "wiki_query": "Maldives",
+    "country": "Maldyvai",
+    "continent": "Azija",
+    "category": "Salos ir aplinkosauga",
+    "pack": "salies_vaizdine_2026",
+    "lat": 3.2028,
+    "lng": 73.2207,
+    "image": "images/objects/salies26_09.webp",
+    "clue": "2026 Šalies #9: Indijos vandenyno koralinių atolų valstybės žemėlapis — žemiausia pasaulio šalis, patirianti jūros lygio kilimą, koralų balimą ir atliekų spaudimą.",
+    "facts": [
+      "80 % salų iškilusios mažiau nei 1 m virš jūros lygio (aukščiausias natūralus taškas ~2,4 m).",
+      "2 grėsmės valstybei ir turizmui: pasaulinio vandenyno lygio kilimas + koralinių rifų balimas dėl vandenynų šiltėjimo ir rūgštėjimo.",
+      "Masinio turizmo problemos: atliekų kaupimasis (pvz., Thilafushi „šiukšlių sala“), gėlo vandens trūkumas, pakrančių erozija."
+    ],
+    "tags": [
+      "salies_2026",
+      "atolai",
+      "turizmas"
+    ]
+  },
+  {
+    "id": "salies26_10",
+    "name": "Horizontalūs kriokliai (Horizontal Falls, Kimberlis) (2026 Šalies #10)",
+    "wiki_query": "Horizontal Falls",
+    "country": "Australija (Vakarų Australija)",
+    "continent": "Okeanija",
+    "category": "Jūros ir krantai",
+    "pack": "salies_vaizdine_2026",
+    "lat": -16.3822,
+    "lng": 123.9592,
+    "image": "images/objects/salies26_10.webp",
+    "clue": "2026 Šalies #10: Unikalus Talboto įlankos reiškinys Kimberlio regione, kur milžiniški 10 m potvyniai ir atoslūgiai spraudžiasi pro du siaurus uolų tarpeklius.",
+    "facts": [
+      "Valstija: Vakarų Australija (Western Australia), Kimberlio regionas, McLarty kalnagūbris.",
+      "Priežastis: itin didelė potvynių–atoslūgių amplitudė (iki 10–11 m), kai vanduo nespėja vienodu greičiu pratekėti pro 7–20 m pločio tarpeklius.",
+      "Kodėl vadinami horizontaliais: susidaro iki 4 m vandens lygio skirtumas tarp įlankų, todėl srautas šniokščia horizontaliai (ir kas 6 val. keičia kryptį!)."
+    ],
+    "tags": [
+      "salies_2026",
+      "potvyniai",
+      "australija"
+    ]
+  },
+  {
+    "id": "salies26_11",
+    "name": "Perito Moreno ledynas (Patagonija) (2026 Šalies #11)",
+    "wiki_query": "Perito Moreno Glacier",
+    "country": "Argentina (Patagonija)",
+    "continent": "Pietų Amerika",
+    "category": "Ledynai",
+    "pack": "salies_vaizdine_2026",
+    "lat": -50.4957,
+    "lng": -73.1376,
+    "image": "images/objects/salies26_11.webp",
+    "clue": "2026 Šalies #11: Garsusis Pietų Patagonijos ledo lauko ledynas, dešimtmečius išlaikęs pusiausvyrą ir dažnai vadinamas „nesitraukiančiu ledynu“.",
+    "facts": [
+      "Vieta: Argentina, Santa Kruso provincija, Patagonija (Los Glaciares NP, Argentino ežeras).",
+      "Kodėl vadinamas „nesitraukiančiu“: jo liežuvis nuolat pasistumia į priekį ir net užtvenkia Brazo Rico kanalą, kol ledo užtvanka įspūdingai griūva.",
+      "Kodėl nesitraukia (lyginant su kaimynais): labai didelis sniego kaupimasis Andų vakariniame šlaite (orografiniai krituliai) + staigus slėnio profilis ir sekli ežero atrama."
+    ],
+    "tags": [
+      "salies_2026",
+      "ledynai",
+      "patagonija"
+    ]
+  },
+  {
+    "id": "salies26_12",
+    "name": "Eresundo (Øresund) tiltas–tunelis ir Peberholmas (2026 Šalies #12)",
+    "wiki_query": "Øresund Bridge",
+    "country": "Danija / Švedija",
+    "continent": "Europa",
+    "category": "Ekonomika ir inžinerija",
+    "pack": "salies_vaizdine_2026",
+    "lat": 55.5706,
+    "lng": 12.8286,
+    "image": "images/objects/salies26_12.webp",
+    "clue": "2026 Šalies #12: 16 km ilgio kombinuota jungtis tarp Kopenhagos ir Malmės, pereinanti iš vantinio tilto į povandeninį tunelį dirbtinėje Peberholmo saloje.",
+    "facts": [
+      "Pavadinimas kilęs nuo Eresundo (Zundo) sąsiaurio tarp Danijos (Zelandijos) ir Švedijos (Skonės).",
+      "Transportas: 4 juostų automobilių greitkelis (viršuje) + 2 bėgių geležinkelis (apačioje).",
+      "Kam reikalinga dirbtinė Peberholmo sala: saugiam tilto perėjimui į povandeninį Drogdeno tunelį, kad aukšti pilonai netrukdytų šalia esančiam Kopenhagos oro uostui ir dideliems laivams."
+    ],
+    "tags": [
+      "salies_2026",
+      "inzinerija",
+      "europa"
+    ]
+  },
+  {
+    "id": "salies26_13",
+    "name": "Geologinių sluoksnių atodanga (paleodirvožemiai / varvos) (2026 Šalies #13)",
+    "wiki_query": "Varve",
+    "country": "Pasaulis / Geologija",
+    "continent": "Pasaulis",
+    "category": "Geologija ir uolienos",
+    "pack": "salies_vaizdine_2026",
+    "lat": 55.367,
+    "lng": 22.228,
+    "image": "images/objects/salies26_13.webp",
+    "clue": "2026 Šalies #13: Nuosėdinių uolienų atodanga su aiškiai matomais tamsiais ir raudonais sluoksniais, leidžiančiais rekonstruoti senovės klimato kaitą.",
+    "facts": [
+      "Nuosėdinės uolienos (sluoksniuotos nuogulos) fiksuoja geologinę istoriją: apačioje seniausi sluoksniai, viršuje jauniausi.",
+      "Tamsūs storesni sluoksniai dažnai rodo drėgnesnius/organikos turtingus laikotarpius arba intensyvų nešmenų srautą (vasaros sluoksniai / organinis molis).",
+      "Raudoni sluoksniai rodo šiltus, sausus oksidacijos laikotarpius (geležies oksidų kaupimąsi — hematitą / paleodirvožemius)."
+    ],
+    "tags": [
+      "salies_2026",
+      "geologija",
+      "uolienos"
+    ]
+  },
+  {
+    "id": "salies26_14",
+    "name": "Tonle Sapo upė — sezoninis tėkmės krypties apsivertimas (2026 Šalies #14)",
+    "wiki_query": "Tonlé Sap",
+    "country": "Kambodža",
+    "continent": "Azija",
+    "category": "Ežerai ir upės",
+    "pack": "salies_vaizdine_2026",
+    "lat": 12.8833,
+    "lng": 104.0667,
+    "image": "images/objects/salies26_14.webp",
+    "clue": "2026 Šalies #14: Unikali Pietryčių Azijos upė, kurios vanduo du kartus per metus pakeičia tekėjimo kryptį dėl musoninio Mekongo vandens lygio svyravimo.",
+    "facts": [
+      "Vasaros musono metu (gegužė–spalis): patvinęs Mekongas nustumia vandenį į šiaurės vakarus — į Tonle Sapo ežerą (plotas padidėja 4–5 kartus!).",
+      "Žiemos sausuoju sezonu (lapkritis–balandis): Mekongo lygis nukrenta, todėl Tonle Sapo upė apsisuka ir teka į pietryčius atgal į Mekongą.",
+      "Šis „gamtinis pulsas“ sukuria vienus produktyviausių gėlavandenių žuvininkystės plotų pasaulyje."
+    ],
+    "tags": [
+      "salies_2026",
+      "upes",
+      "musonai"
+    ]
+  },
+  {
+    "id": "salies26_15",
+    "name": "Žiedinis drėkinimas JAV Didžiosiose lygumose (2026 Šalies #15)",
+    "wiki_query": "Center-pivot irrigation",
+    "country": "JAV (Kanzasas / Nebraska / Teksasas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Žemės ūkis ir palydovai",
+    "pack": "salies_vaizdine_2026",
+    "lat": 37.9717,
+    "lng": -100.8727,
+    "image": "images/objects/salies26_15.webp",
+    "clue": "2026 Šalies #15: Iš palydovo matomi žali apskritimai sausose JAV stepėse ir pusdykumėse — mechanizuotas drėkinamasis žemės ūkis naudojant požeminį vandenį.",
+    "facts": [
+      "Ūkinė veikla: intensyvi drėkinamoji augalininkystė (kukurūzai, kviečiai, medvilnė) naudojant besisukančius purkštuvus (center-pivot irrigation).",
+      "Geografinė zona: pusiau sausos stepės (prerijos) ir pusdykumės (pvz., Didžiosios lygumos virš Ogalalos vandeningojo sluoksnio).",
+      "2 problemos: sparčiai senkantis požeminis vanduo (Ogalalos sluoksnis neatsinaujina pakankamai greitai) ir dirvožemio antrinis druskėjimas dėl didelio garavimo."
+    ],
+    "tags": [
+      "salies_2026",
+      "palydovas",
+      "zemes_ukis"
+    ]
+  },
+  {
+    "id": "salies26_16",
+    "name": "Afrikos raidos ir klimato neteisybės karikatūra (2026 Šalies #16)",
+    "wiki_query": "Sahel",
+    "country": "Subsacharos Afrika",
+    "continent": "Afrika",
+    "category": "Visuomeninė geografija",
+    "pack": "salies_vaizdine_2026",
+    "lat": 14.5,
+    "lng": 2.1,
+    "image": "images/objects/salies26_16.webp",
+    "clue": "2026 Šalies #16: Geopolitinė / aplinkosauginė karikatūra, atskleidžianti Afrikos pažeidžiamumą (vandens stygius, klimato kaita, išteklių eksportas ar migracija).",
+    "facts": [
+      "Olimpiadinis karikatūrų skaitymo raktas: 1) įvardyk simbolius; 2) susiek su konkrečiu geografiniu reiškiniu (pvz., klimato neteisybė — Afrika išskiria <4 % CO₂, bet patiria didžiausias sausras).",
+      "Kitos dažnos Afrikos temos: „išteklių prakeikimas“ (žaliavų eksportas be pridėtinės vertės), Sahelio dykumėjimas, greičiausias gyventojų augimas (2 DTM pakopa).",
+      "Visada atsakyme nurodyk ir gamtines (sausras, menkas kritulių pasiskirstymas), ir socialines-ekonomines (menkas gebėjimas prisitaikyti, silpna infrastruktūra) priežastis."
+    ],
+    "tags": [
+      "salies_2026",
+      "karikatura",
+      "afrika"
+    ]
+  },
+  {
+    "id": "salies26_17",
+    "name": "Galapagų salos (UNESCO 1978, Humbolto srovė) (2026 Šalies #17)",
+    "wiki_query": "Galápagos Islands",
+    "country": "Ekvadoras",
+    "continent": "Pietų Amerika",
+    "category": "Salos ir archipelagai",
+    "pack": "salies_vaizdine_2026",
+    "lat": -0.9538,
+    "lng": -90.9656,
+    "image": "images/objects/salies26_17.webp",
+    "clue": "2026 Šalies #17: Vulkaninis salynas prie pusiaujo, patekęs tarp pačių pirmųjų 12 UNESCO pasaulio paveldo objektų (1978 m.), garsėjantis Č. Darvino evoliucijos tyrimais.",
+    "facts": [
+      "Valstybė: Ekvadoras (Ramusis vandenynas, ~1000 km į vakarus nuo žemyno).",
+      "Klimatą vėsina šalta Humbolto (Peru) srovė — todėl prie pat pusiaujo gyvena net pingvinai!",
+      "Endeminės rūšys: Galapagų milžiniškasis vėžlys, jūrinė iguana, Darvino kikiliai, Galapagų pingvinas."
+    ],
+    "tags": [
+      "salies_2026",
+      "unesco",
+      "salos"
+    ]
+  },
+  {
+    "id": "salies26_18",
+    "name": "Nyderlandų polderiai ir drenažo kanalai (2026 Šalies #18)",
+    "wiki_query": "Polder",
+    "country": "Nyderlandai",
+    "continent": "Europa",
+    "category": "Žemės ūkis ir inžinerija",
+    "pack": "salies_vaizdine_2026",
+    "lat": 52.527,
+    "lng": 5.595,
+    "image": "images/objects/salies26_18.webp",
+    "clue": "2026 Šalies #18: Geometrinis žmogaus pertvarkytas žemumos kraštovaizdis žemiau jūros lygio, išraižytas tiesiais drenažo kanalais ir pylimais.",
+    "facts": [
+      "Žmogaus pertvarkymo požymiai: griežtai stačiakampiai laukai, tiesūs kanalai, dambos (pylimai), vienodas reljefas buvusio jūros dugno vietoje.",
+      "Kanalų funkcija: drenažas (perteklinio vandens nusiurbimas siurblinėmis/vėjo malūnais) ir vandens lygio reguliavimas.",
+      "Pagrindinė ūkinė veikla: intensyvus žemės ūkis — pieninė gyvulininkystė, gėlininkystė (tulpės) ir šiltnamių daržininkystė."
+    ],
+    "tags": [
+      "salies_2026",
+      "polderiai",
+      "nyderlandai"
+    ]
+  },
+  {
+    "id": "salies26_19",
+    "name": "Antropocenas — žmogaus poveikis sausumos ir vandens ekosistemoms (2026 Šalies #19)",
+    "wiki_query": "Anthropocene",
+    "country": "Pasaulis",
+    "continent": "Pasaulis",
+    "category": "Aplinkos problemos",
+    "pack": "salies_vaizdine_2026",
+    "lat": 0.0,
+    "lng": 0.0,
+    "image": "images/objects/salies26_19.webp",
+    "clue": "2026 Šalies #19: Neoficiali geologinė epocha, kurioje žmogaus veikla tapo pagrindine Žemės atmosferos, sausumos ir vandenynų kaitos jėga.",
+    "facts": [
+      "Epocha: Antropocenas (keičia Holoceną; žymimas plastiko, betono, CO₂ piko ir radioaktyviųjų izotopų žymėmis uolienose).",
+      "Sausumos poveikis: miškų kirtimas, urbanizacija, kasyba, dirvožemio erozija, biologinės įvairovės nykimas.",
+      "Vandens ekosistemų poveikis: vandenynų rūgštėjimas ir šiltėjimas, eutrofikacija nuo trąšų nuotėkio, mikroplastiko tarša, upių tėkmės reguliavimas užtvankomis."
+    ],
+    "tags": [
+      "salies_2026",
+      "antropocenas",
+      "ekologija"
+    ]
+  },
+  {
+    "id": "salies26_20",
+    "name": "Kučiuliškės herpetologinis draustinis (Natura 2000) (2026 Šalies #20)",
+    "wiki_query": "European pond turtle",
+    "country": "Lietuva (Lazdijų rajonas)",
+    "continent": "Europa",
+    "category": "Lietuva",
+    "pack": "salies_vaizdine_2026",
+    "lat": 54.1508,
+    "lng": 23.6214,
+    "image": "images/objects/salies26_20.webp",
+    "clue": "2026 Šalies #20: Specializuotas Lietuvos gamtinis draustinis Dzūkijoje, įtrauktas į ES saugomų teritorijų tinklą, skirtas retų varliagyvių ir roplių apsaugai.",
+    "facts": [
+      "Herpetologinis draustinis = saugoma teritorija, skirta ropliams ir varliagyviams (herpetofaunai) išsaugoti.",
+      "Pagrindinis saugomas objektas: balinis vėžlys (Emys orbicularis), taip pat raudonpilvė kūmutė ir skiauterėtasis tritonas.",
+      "Savivaldybė: Lazdijų rajono savivaldybė (Kučiuliškės / Straigiškės / Juodabalės draustiniai); ES tinklas — Natura 2000."
+    ],
+    "tags": [
+      "salies_2026",
+      "lietuva",
+      "natura2000"
+    ]
+  }
+]

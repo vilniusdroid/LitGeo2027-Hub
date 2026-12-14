@@ -1,0 +1,1371 @@
+[
+  {
+    "id": "miestai_regionai_001_venecija",
+    "name": "Venecija",
+    "wiki_query": "Venice",
+    "country": "Italija",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 45.4408,
+    "lng": 12.3155,
+    "image": "images/objects/miestai_regionai_001_venecija.webp",
+    "clue": "Istorinis miestas ant 118 Adrijos lagūnos salų, kenčiantis nuo dvigubos krizės: masinio turizmo (>20 mln./m., 2024 m. įvestas 5 € dienos mokestis) ir gyventojų nykimo (<49 000).",
+    "facts": [
+      "Nuolatiniai gyventojai išstumiami dėl Airbnb ir brangaus pragyvenimo; didieji kruiziniai laivai nuo 2021 m. nebeleidžiami į istorinį kanalą.",
+      "Sėda žemė + kyla Adrijos jūra → saugo MOSE vartai.",
+      "2026 m. LitGeo savivaldybių žemėlapio užduoties #1 objektas!"
+    ],
+    "tags": [
+      "miestas",
+      "turizmas",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "miestai_regionai_002_barselona",
+    "name": "Barselona",
+    "wiki_query": "Barcelona",
+    "country": "Ispanija (Katalonija)",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 41.3874,
+    "lng": 2.1686,
+    "image": "images/objects/miestai_regionai_002_barselona.webp",
+    "clue": "Viduržemio jūros uostamiestis, garsėjantis I. Cerdà taisyklingu Eixample aštuonkampių kvartalų planu, „Superbloku“ (Superilles) reforma ir protestais prieš masinį turizmą.",
+    "facts": [
+      "2024 m. paskelbė iki 2028 m. panaikinsianti visas ~10 000 trumpalaikės nuomos (Airbnb) licencijų dėl būsto krizės.",
+      "Superblokai uždaro tranzitinį eismą kvartaluose, mažina taršą ir miesto šilumos salą (UHI).",
+      "2026 m. LitGeo savivaldybių žemėlapio užduoties #4 objektas!"
+    ],
+    "tags": [
+      "miestas",
+      "urbanistika",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "miestai_regionai_003_las_vegasas",
+    "name": "Las Vegasas",
+    "wiki_query": "Las Vegas",
+    "country": "JAV (Nevada)",
+    "continent": "Šiaurės Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 36.1699,
+    "lng": -115.1398,
+    "image": "images/objects/miestai_regionai_003_las_vegasas.webp",
+    "clue": "2,3 mln. gyventojų pramogų ir lošimų metropolija Mohavių dykumoje — ekstremalus urbanizacijos sausringoje aplinkoje ir vandens perdirbimo pavyzdys.",
+    "facts": [
+      "90 % vandens gauna iš senkančio Mydo ežero (Kolorado upė), tačiau net 99 % patalpose panaudoto vandens išvalo ir grąžina atgal į ežerą!",
+      "Uždraudė dekoratyvines žalias vejas (turf ban) ir moka gyventojams už jų pakeitimą dykumos augalais.",
+      "Sparti priemiesčių plėtra (urban sprawl) ir stipri miesto šilumos sala (UHI)."
+    ],
+    "tags": [
+      "miestas",
+      "dykuma",
+      "vanduo"
+    ]
+  },
+  {
+    "id": "miestai_regionai_004_rio_de_zaneiras",
+    "name": "Rio de Žaneiras",
+    "wiki_query": "Rio de Janeiro",
+    "country": "Brazilija",
+    "continent": "Pietų Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -22.9068,
+    "lng": -43.1729,
+    "image": "images/objects/miestai_regionai_004_rio_de_zaneiras.webp",
+    "clue": "Ikoniška Guanabaros įlankos ir granito uolų (Cukraus galva, Korkovadas) panorama su vienu ryškiausių pasaulyje socialinės nelygybės kontrastų: prabangūs paplūdimiai šalia favelų.",
+    "facts": [
+      "Rocinha — didžiausia favela Lotynų Amerikoje (~70–100 tūkst. gyv.), išaugusi ant stačių šlaitų (nuošliaužų rizika!).",
+      "UNESCO kultūrinio kraštovaizdžio statusas („Kariokų peizažai tarp kalnų ir jūros“).",
+      "Didžiausias pasaulio karnavalas ir 2016 m. olimpinės žaidynės (gentrifikacijos debatai)."
+    ],
+    "tags": [
+      "miestas",
+      "nelygybe",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "miestai_regionai_005_honkongas",
+    "name": "Honkongas",
+    "wiki_query": "Hong Kong",
+    "country": "Kinija (SAR)",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "image": "images/objects/miestai_regionai_005_honkongas.webp",
+    "clue": "Pasaulinis finansų centras su didžiausiu dangoraižių skaičiumi Žemėje (>550 pastatų >150 m) — ekstremalus vertikalaus tankumo pavyzdys tarp kalnų ir jūros.",
+    "facts": [
+      "Net 75 % teritorijos sudaro kalnuoti gamtos parkai ir žaliosios zonos, todėl >7,5 mln. žmonių gyvena itin tankiame urbanizuotame koridoriuje.",
+      "Vienas efektyviausių pasaulyje viešojo transporto (MTR) modelių („Rail plus Property“).",
+      "Garsėja ekstremaliomis būsto kainomis ir „narvų / karsto“ butais."
+    ],
+    "tags": [
+      "miestas",
+      "urbanistika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_006_stambulas",
+    "name": "Stambulas",
+    "wiki_query": "Istanbul",
+    "country": "Turkija",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "image": "images/objects/miestai_regionai_006_stambulas.webp",
+    "clue": "16 mln. gyventojų miestas ant dviejų žemynų (Europos ir Azijos) abipus Bosforo sąsiaurio — buvusi Romos, Bizantijos ir Osmanų imperijų sostinė.",
+    "facts": [
+      "SPĄSTAI: Stambulas yra didžiausias Turkijos miestas, bet sostinė nuo 1923 m. — Ankara!",
+      "Stovi prie pat Šiaurės Anatolijos tektoninio lūžio (aukšta didelio žemės drebėjimo rizika).",
+      "Marmaray povandeninis geležinkelio tunelis po Bosforu sujungia Europos ir Azijos geležinkelius."
+    ],
+    "tags": [
+      "miestas",
+      "spastai",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_007_la_pasas_ir_el_altas",
+    "name": "La Pasas ir El Altas",
+    "wiki_query": "La Paz",
+    "country": "Bolivija",
+    "continent": "Pietų Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -16.4897,
+    "lng": -68.1193,
+    "image": "images/objects/miestai_regionai_007_la_pasas_ir_el_altas.webp",
+    "clue": "Aukščiausia pasaulio faktinė vyriausybės būstinė (3650 m slėnyje; virš jos El Altas 4150 m aukštyje!) su didžiausiu pasaulyje miesto lynų keltuvų (Mi Teleférico) tinklu.",
+    "facts": [
+      "Konstitucinė Bolivijos sostinė — Sukrė, vyriausybės — La Pasas!",
+      "Unikali socialinė geografija: skirtingai nei kitur, turtingieji gyvena ŽEMIAU (šiltesniame, deguonies turtingesniame slėnio dugne), o vargšai — AUKŠČIAU šlaituose ir El Alte!",
+      "Mi Teleférico (10 linijų) išsprendė stačių kalnų gatvių spūsčių problemą."
+    ],
+    "tags": [
+      "miestas",
+      "transportas",
+      "spastai"
+    ]
+  },
+  {
+    "id": "miestai_regionai_008_norilskas",
+    "name": "Norilskas",
+    "wiki_query": "Norilsk",
+    "country": "Rusija (Taimyras)",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 69.3558,
+    "lng": 88.1893,
+    "image": "images/objects/miestai_regionai_008_norilskas.webp",
+    "clue": "Šiauriausias pasaulio miestas >100 000 gyv. (69° š. pl., ant amžinojo įšalo), pasaulio nikelio ir paladžio gavybos milžinas ir vienas labiausiai SO₂ užterštų miestų Žemėje.",
+    "facts": [
+      "Nėra jokių kelių ar geležinkelių į likusią Rusiją — pasiekiamas tik lėktuvu arba per Dudinkos uostą Jenisejumi/Arkties vandenynu.",
+      "2020 m. dėl amžinojo įšalo tirpimo įgriuvo kuro talpyklos pamatai → 21 000 t dyzelino išsiliejo į Arkties upes!",
+      "Pastatai statomi ant giliai į įšalą įkaltų polių su vėdinamais rūsiais."
+    ],
+    "tags": [
+      "miestas",
+      "arktis",
+      "tarsa"
+    ]
+  },
+  {
+    "id": "miestai_regionai_009_manausas",
+    "name": "Manausas",
+    "wiki_query": "Manaus",
+    "country": "Brazilija (Amazonija)",
+    "continent": "Pietų Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -3.119,
+    "lng": -60.0217,
+    "image": "images/objects/miestai_regionai_009_manausas.webp",
+    "clue": "2,2 mln. gyventojų didmiestis pačioje Amazonės džiunglių širdyje ties Rio Negro ir Amazonės santaka — istorinis XIX a. kaučiuko bumo miestas su operos teatru.",
+    "facts": [
+      "Laisvoji ekonominė zona (Zona Franca de Manaus) pritraukė elektronikos ir motociklų surinkimo gamyklas.",
+      "Pasiekiamas okeaniniais laivais 1500 km nuo Atlanto; 2023–2024 m. istorinė Amazonės sausra izoliavo apylinkių kaimus.",
+      "Garsus gamtiniu fenomenu „Vandenų susitikimas“ (6 km šalia teka nesusimaišydami juodas ir rudas vanduo)."
+    ],
+    "tags": [
+      "miestas",
+      "amazonija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_010_mumbajus_dharavi",
+    "name": "Mumbajus (Dharavi)",
+    "wiki_query": "Mumbai",
+    "country": "Indija",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 19.076,
+    "lng": 72.8777,
+    "image": "images/objects/miestai_regionai_010_mumbajus_dharavi.webp",
+    "clue": "Indijos finansų, kino (Bolivudo) ir jūrų prekybos megamiestas (>21 mln. aglomeracijoje), išaugęs 7 sujungtose salose su žymiausiu Azijos lūšnynu Dharavi.",
+    "facts": [
+      "Dharavi (~1 mln. gyv. 2,1 km² plote) — klasikinis IB Case Study: neformali perdirbimo, odos ir tekstilės ekonomika generuoja ~1 mlrd. USD/m.!",
+      "Vykdomas prieštaringas Dharavi pertvarkymo (redevelopment) megaprojektas.",
+      "Didelis pažeidžiamumas musoninių liūčių potvyniams ir jūros lygio kilimui."
+    ],
+    "tags": [
+      "miestas",
+      "ib_case",
+      "urbanizacija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_012_medeljinas",
+    "name": "Medeljinas",
+    "wiki_query": "Medellín",
+    "country": "Kolumbija",
+    "continent": "Pietų Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 6.2442,
+    "lng": -75.5812,
+    "image": "images/objects/miestai_regionai_012_medeljinas.webp",
+    "clue": "„Socialinio urbanizmo“ pasaulinis etalonas Andų slėnyje: Metrocable keltuvai, lauko eskalatoriai ir bibliotekos-parkai sujungė kalnų lūšnynus (Comuna 13) su centru.",
+    "facts": [
+      "Per tris dešimtmečius nuo pavojingiausio pasaulio miesto (1991 m.) tapo inovacijų ir turizmo centru (žmogžudysčių sumažėjo >90 %).",
+      "Klasikinis IB Urban Environments (tvarių ir įtraukių miestų) Case Study.",
+      "Amžinojo pavasario klimatas dėl 1500 m aukščio tropikuose."
+    ],
+    "tags": [
+      "miestas",
+      "ib_case",
+      "urbanistika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_013_usuaja",
+    "name": "Ušuaja",
+    "wiki_query": "Ushuaia",
+    "country": "Argentina (Ugnies Žemė)",
+    "continent": "Pietų Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -54.8019,
+    "lng": -68.303,
+    "image": "images/objects/miestai_regionai_013_usuaja.webp",
+    "clue": "Piečiausias pasaulio miestas (~80 000 gyv.) prie Biglio sąsiaurio — pagrindiniai kruizinių ir mokslinių laivų „vartai į Antarktidą“.",
+    "facts": [
+      "~90 % visų Antarktidos turistų išplaukia būtent iš Ušuajos uosto.",
+      "Subpoliarinis jūrinis klimatas: vasarą +10 °C, žiemą ~0 °C (žiemas sušvelnina vandenynas).",
+      "Laisvoji mokesčių zona paskatino elektronikos surinkimo pramonę ir gyventojų augimą."
+    ],
+    "tags": [
+      "miestas",
+      "antarktida"
+    ]
+  },
+  {
+    "id": "miestai_regionai_014_jakutskas",
+    "name": "Jakutskas",
+    "wiki_query": "Yakutsk",
+    "country": "Rusija (Jakutija)",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 62.0355,
+    "lng": 129.6755,
+    "image": "images/objects/miestai_regionai_014_jakutskas.webp",
+    "clue": "Šalčiausias didelis miestas Žemėje (>350 000 gyv.): sausio vidutinė temperatūra −38…−40 °C, o rekordas −64,4 °C (tuo tarpu vasarą būna +35 °C — milžiniška metinė amplitudė!).",
+    "facts": [
+      "Pastatytas ištisinio amžinojo įšalo zonoje prie Lenos upės; visi pastatai stovi ant betoninių polių, o vamzdynai nutiesti virš žemės.",
+      "Pagrindinė kontinentinio klimato (Dfd) iliustracija vadovėliuose.",
+      "Netoli Oimiakonas ir Verchojanskas — Šiaurės pusrutulio šalčio ašigaliai."
+    ],
+    "tags": [
+      "miestas",
+      "klimatas",
+      "ekstremalu"
+    ]
+  },
+  {
+    "id": "miestai_regionai_015_tromse_troms_ir_longjyrbienas",
+    "name": "Tromsė (Tromsø) ir Longjyrbienas",
+    "wiki_query": "Tromsø",
+    "country": "Norvegija",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 69.6492,
+    "lng": 18.9553,
+    "image": "images/objects/miestai_regionai_015_tromse_troms_ir_longjyrbienas.webp",
+    "clue": "Pagrindiniai Europos Arkties miestai: Tromsė (69° š. pl., „Arkties Paryžius“, universitetas ir šiaurės pašvaistės turizmas) ir Longjyrbienas (78° š. pl. Svalbarde).",
+    "facts": [
+      "Tromsėje dėl Golfo srovės sausio vidutinė temperatūra vos −4 °C (net 35 °C šilčiau nei Jakutske, esančiame piečiau!).",
+      "Poliarinė diena ir poliarinė naktis trunka po ~2 mėnesius (Longjyrbiene — po 4 mėnesius).",
+      "Svarbūs Arkties tarybos, žvejybos ir poliarinių tyrimų centrai."
+    ],
+    "tags": [
+      "miestas",
+      "arktis",
+      "srove"
+    ]
+  },
+  {
+    "id": "miestai_regionai_016_majamis",
+    "name": "Majamis",
+    "wiki_query": "Miami",
+    "country": "JAV (Florida)",
+    "continent": "Šiaurės Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 25.7617,
+    "lng": -80.1918,
+    "image": "images/objects/miestai_regionai_016_majamis.webp",
+    "clue": "Pasaulinio jūros lygio kilimo „fronto linijos“ megamiestas ant porėtos klinties — net pylimai nepadeda, nes sūrus vanduo per potvynius kyla iš apačios per kanalizaciją!",
+    "facts": [
+      "„Sunny-day flooding“ (potvyniai giedromis dienomis per aukščiausius potvynius) privertė kelti gatves ir įrengti siurblines.",
+      "Pagrindiniai JAV prekybos, finansų ir kultūros vartai į Lotynų Ameriką (>70 % ispanakalbių).",
+      "Aukščiausia pasaulyje turto vertė, esanti pavojuje dėl uraganų ir jūros lygio kilimo."
+    ],
+    "tags": [
+      "miestas",
+      "klimatas",
+      "karstas"
+    ]
+  },
+  {
+    "id": "miestai_regionai_017_marakesas",
+    "name": "Marakešas",
+    "wiki_query": "Marrakesh",
+    "country": "Marokas",
+    "continent": "Afrika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "image": "images/objects/miestai_regionai_017_marakesas.webp",
+    "clue": "„Raudonasis miestas“ (pastatytas iš rausvo plūkto molio) Aukštojo Atlaso papėdėje, garsėjantis Jemaa el-Fnaa aikšte ir tradiciniais vidinio kiemo namais (riadais).",
+    "facts": [
+      "2023 m. rugsėjo 6,8 Mw Al Haouz žemės drebėjimas Atlaso kalnuose nuniokojo apylinkių molio kaimus (~3000 aukų) ir apgadino mediną.",
+      "Svarbiausias Šiaurės Afrikos kultūrinio turizmo centras.",
+      "Koutoubia mečetės minaretas (77 m) — Maroko architektūros simbolis."
+    ],
+    "tags": [
+      "miestas",
+      "unesco",
+      "afrika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_018_lagosas",
+    "name": "Lagosas",
+    "wiki_query": "Lagos",
+    "country": "Nigerija",
+    "continent": "Afrika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 6.5244,
+    "lng": 3.3792,
+    "image": "images/objects/miestai_regionai_018_lagosas.webp",
+    "clue": "Didžiausias Afrikos megamiestas (>16–21 mln. gyv.) Gvinėjos įlankos lagūnoje — sparčiausios pasaulyje urbanizacijos simbolis (buvusi sostinė iki 1991 m. Abudžos).",
+    "facts": [
+      "Eko Atlantic City — prabangus dirbtinėje žemėje (už 8 km jūros sienos) statomas finansų rajonas šalia ant polių pastatyto Makoko lūšnyno!",
+      "Afrikos „Silicio lagūna“ (tech startuoliai) ir Nolivudo kino pramonės širdis.",
+      "Didžiulės infrastruktūros, transporto spūsčių ir potvynių problemos."
+    ],
+    "tags": [
+      "miestas",
+      "urbanizacija",
+      "afrika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_019_naujasis_orleanas",
+    "name": "Naujasis Orleanas",
+    "wiki_query": "New Orleans",
+    "country": "JAV (Luiziana)",
+    "continent": "Šiaurės Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 29.9511,
+    "lng": -90.0715,
+    "image": "images/objects/miestai_regionai_019_naujasis_orleanas.webp",
+    "clue": "Uostamiestis Misisipės deltoje, kurio pusė ploto yra žemiau jūros lygio („dubenėlyje“ tarp pylimų) — 2005 m. uragano Katrina katastrofos simbolis.",
+    "facts": [
+      "Katrina (1833 aukos) atskleidė ne tik inžinerines (pylimų) spragas, bet ir ryškią socialinę-rasinę pažeidžiamumo nelygybę (Lower Ninth Ward).",
+      "Misisipės delta kas valandą praranda futbolo aikštės dydžio pelkių plotą dėl upės reguliavimo ir žemės sėdimo.",
+      "Klasikinis IB Hazards & Disasters Case Study."
+    ],
+    "tags": [
+      "miestas",
+      "pavojai",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "miestai_regionai_020_congcingas",
+    "name": "Čongčingas",
+    "wiki_query": "Chongqing",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 29.563,
+    "lng": 106.5516,
+    "image": "images/objects/miestai_regionai_020_congcingas.webp",
+    "clue": "„8D kiberpanko megamiestas“ ant stačių kalvų ties Jangdzės ir Dzialingo upių santaka — vienas unikaliausių trimačio vertikalaus urbanizmo pavyzdžių pasaulyje.",
+    "facts": [
+      "Garsėja Liziba vienbėgio traukinio stotimi, važiuojančia kiaurai per 19 aukštų gyvenamąjį namą!",
+      "Kinijos vidaus plėtros („Go West“) ir „Naujojo Šilko kelio“ (traukiniai į Europą) pramonės centras.",
+      "Savivaldybės ribose gyvena >32 mln. žmonių (pačiame mieste >16 mln.)."
+    ],
+    "tags": [
+      "miestas",
+      "kinija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_021_patagonija",
+    "name": "Patagonija",
+    "wiki_query": "Patagonia",
+    "country": "Argentina / Čilė",
+    "continent": "Pietų Amerika",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": -47.0,
+    "lng": -70.0,
+    "image": "images/objects/miestai_regionai_021_patagonija.webp",
+    "clue": "Pietinis Pietų Amerikos regionas su ryškiausiu lietaus šešėlio kontrastu: drėgni Čilės fjordai ir ledynai vakaruose vs. sausos vėjuotos Argentinos pusdykumės rytuose.",
+    "facts": [
+      "Garsėja didžiulėmis avių rančomis (estancias), dinozaurų fosilijomis ir Vaca Muerta skalūnų nafta/dujomis šiaurėje.",
+      "Nuolatiniai stiprūs vakarų vėjai sukuria milžinišką vėjo energijos ir žaliojo vandenilio potencialą.",
+      "Menkai apgyvendintas regionas (<2 žm./km²)."
+    ],
+    "tags": [
+      "regionas",
+      "lietus"
+    ]
+  },
+  {
+    "id": "miestai_regionai_022_altiplanas",
+    "name": "Altiplanas",
+    "wiki_query": "Altiplano",
+    "country": "Bolivija / Peru / Čilė",
+    "continent": "Pietų Amerika",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": -18.5,
+    "lng": -68.5,
+    "image": "images/objects/miestai_regionai_022_altiplanas.webp",
+    "clue": "Antra pagal aukštį ir dydį gyvenama pasaulio plynaukštė (vid. 3750 m, po Tibeto) tarp Vakarų ir Rytų Andų Kordiljerų.",
+    "facts": [
+      "Nenuotakus baseinas su Titikakos ežeru, išdžiūvusiu Poopó ežeru ir Salar de Uyuni druskos lyguma.",
+      "Kinojos (bolivinės balandos), tūkstančių bulvių veislių, lamų ir alpakų tėvynė.",
+      "Pagrindinė aimarų ir kečujų tautų gyvenamoji erdvė."
+    ],
+    "tags": [
+      "regionas",
+      "andai"
+    ]
+  },
+  {
+    "id": "miestai_regionai_023_pampos",
+    "name": "Pampos",
+    "wiki_query": "Pampas",
+    "country": "Argentina / Urugvajus / Brazilija",
+    "continent": "Pietų Amerika",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": -35.5,
+    "lng": -60.5,
+    "image": "images/objects/miestai_regionai_023_pampos.webp",
+    "clue": "Derlingos subtropinės vidutinių platumų stepių lygumos su storu humusingu dirvožemiu — vienas svarbiausių pasaulio sojų, kviečių ir jautienos eksporto regionų.",
+    "facts": [
+      "Drėgnosios pampos rytuose (prie Buenos Airių) — intensyvi žemdirbystė; sausosios vakaruose — ekstensyvi gyvulininkystė.",
+      "Tradicinė gaučų (kaubojų) kultūra.",
+      "Pagrindinis Argentinos ir Urugvajaus žemės ūkio eksporto variklis."
+    ],
+    "tags": [
+      "regionas",
+      "zemes_ukis"
+    ]
+  },
+  {
+    "id": "miestai_regionai_024_magrebas",
+    "name": "Magrebas",
+    "wiki_query": "Maghreb",
+    "country": "Marokas / Alžyras / Tunisas / Libija / Mauritanija",
+    "continent": "Afrika",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 33.0,
+    "lng": 2.0,
+    "image": "images/objects/miestai_regionai_024_magrebas.webp",
+    "clue": "Šiaurės Vakarų Afrikos („Vakarų“) kultūrinis-geografinis regionas tarp Viduržemio jūros, Atlaso kalnų ir Sacharos.",
+    "facts": [
+      "Arabų ir berberų (amazigų) kultūrų bei prancūzų kolonijinio palikimo sintezė.",
+      "Glaudūs ekonominiai, migracijos ir energetikos (Alžyro dujotiekiai į Ispaniją/Italiją) ryšiai su ES.",
+      "Krizių zona dėl klimato kaitos, sausrų (Marokas) ir jaunimo nedarbo."
+    ],
+    "tags": [
+      "regionas",
+      "afrika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_025_levantas",
+    "name": "Levantas",
+    "wiki_query": "Levant",
+    "country": "Libanas / Sirija / Jordanija / Izraelis / Palestina",
+    "continent": "Azija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 33.5,
+    "lng": 36.0,
+    "image": "images/objects/miestai_regionai_025_levantas.webp",
+    "clue": "Rytinės Viduržemio jūros pakrantės istorinis-geografinis regionas („Derlingojo pusmėnulio“ vakarinė dalis) — žemdirbystės ir trijų religijų lopšys.",
+    "facts": [
+      "Aštrūs vandens trūkumo konfliktai (Jordano upės baseinas, Golano aukštumos) ir geopolitiniai karai.",
+      "Viduržemio klimatas pakrantėje sparčiai pereina į Sirijos dykumą rytuose.",
+      "Atradus stambius gamtinių dujų telkinius Rytų Viduržemio šelfe (Leviathan, Tamar), auga energetinė reikšmė."
+    ],
+    "tags": [
+      "regionas",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_026_ruro_sritis_ruhr_area",
+    "name": "Rūro sritis (Ruhr Area)",
+    "wiki_query": "Ruhr",
+    "country": "Vokietija",
+    "continent": "Europa",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 51.48,
+    "lng": 7.22,
+    "image": "images/objects/miestai_regionai_026_ruro_sritis_ruhr_area.webp",
+    "clue": "Didžiausia Vokietijos konurbacija (>5 mln. gyv. — Esenas, Dortmundas, Duisburgas), klasikinis „deindustrializacijos ir regeneracijos“ nuo anglies/plieno prie paslaugų ir kultūros pavyzdys.",
+    "facts": [
+      "Zollverein anglies kasykla Esene (UNESCO) paversta dizaino muziejumi ir kultūros parku (IBA Emscher Park).",
+      "Duisburgas — didžiausias pasaulyje vidaus (upių) uostas prie Reino ir Rūro santakos.",
+      "Klasikinis IB / Waugh II pramonės raidos ir postindustrinės pertvarkos Case Study."
+    ],
+    "tags": [
+      "regionas",
+      "pramone",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "miestai_regionai_027_silicio_slenis_silicon_valley",
+    "name": "Silicio slėnis (Silicon Valley)",
+    "wiki_query": "Silicon Valley",
+    "country": "JAV (Kalifornija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 37.3875,
+    "lng": -122.0575,
+    "image": "images/objects/miestai_regionai_027_silicio_slenis_silicon_valley.webp",
+    "clue": "Pasaulio aukštųjų technologijų, dirbtinio intelekto ir rizikos kapitalo centras (Santa Klaros slėnis prie San Fransisko įlankos) — aglomeracijos ekonomikos etalonas.",
+    "facts": [
+      "Sėkmės formulė: Stanfordo universitetas + rizikos kapitalas + talentų pritraukimas (imigracija) + kariniai užsakymai (XX a. vid.).",
+      "Apple, Google, Meta, Nvidia, Intel būstinės.",
+      "Šalutinis poveikis: ekstremali gentrifikacija, būsto neįperkamumas ir benamystės krizė."
+    ],
+    "tags": [
+      "regionas",
+      "ekonomika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_028_perlu_upes_delta_didziosios_ilankos_regionas",
+    "name": "Perlų upės delta („Didžiosios įlankos regionas“)",
+    "wiki_query": "Pearl River Delta",
+    "country": "Kinija (Guangdongas / Honkongas / Makao)",
+    "continent": "Azija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 22.8,
+    "lng": 113.5,
+    "image": "images/objects/miestai_regionai_028_perlu_upes_delta_didziosios_ilankos_regionas.webp",
+    "clue": "Didžiausia pasaulio megamiesčių aglomeracija (>86 mln. gyv.: Guangdžou, Šendženas, Honkongas, Dongguanas, Fošanas) — „pasaulio elektronikos fabrikas“.",
+    "facts": [
+      "Jungia Honkongo finansus, Šendženo inovacijas ir Guangdžou/Dongguano gamybą bei uostus.",
+      "Sujungta greitųjų traukinių ir 55 km Honkongo–Džuhajaus–Makao tilto tinklu.",
+      "Klasikinis naujosios pasaulinės darbo pasidalijimo geografijos centras."
+    ],
+    "tags": [
+      "regionas",
+      "kinija",
+      "globalizacija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_029_ferganos_slenis",
+    "name": "Ferganos slėnis",
+    "wiki_query": "Fergana Valley",
+    "country": "Uzbekistanas / Kirgizija / Tadžikistanas",
+    "continent": "Azija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 40.75,
+    "lng": 72.0,
+    "image": "images/objects/miestai_regionai_029_ferganos_slenis.webp",
+    "clue": "Derlingiausias ir tankiausiai apgyvendintas (~15 mln. gyv.) Centrinės Azijos regionas Sirdarjos aukštupyje, garsėjantis itin painiomis sovietinėmis sienomis ir anklavais.",
+    "facts": [
+      "Anklavai (pvz., Sochas, Voruchas) ir vandens drėkinimo dalybos (aukštupio Kirgizija/Tadžikistanas vs. žemupio Uzbekistanas) nuolat kėlė pasienio įtampą.",
+      "Pagrindinis šilko, medvilnės ir vaisių auginimo regionas tarp Tiandžanio ir Pamyro–Alajaus kalnų.",
+      "2023–2025 m. pasiekta pažangos demarkuojant dalį ginčytinų sienų."
+    ],
+    "tags": [
+      "regionas",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_030_randstadas_ir_melynasis_bananas",
+    "name": "Randstadas ir „Mėlynasis bananas“",
+    "wiki_query": "Randstad",
+    "country": "Nyderlandai / Vakarų Europa",
+    "continent": "Europa",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 52.1,
+    "lng": 4.7,
+    "image": "images/objects/miestai_regionai_030_randstadas_ir_melynasis_bananas.webp",
+    "clue": "Randstadas — policentrinė žiedo formos konurbacija (Amsterdamas–Roterdamas–Haga–Utrechtas), supanti saugomą žaliąją žemės ūkio širdį („Groene Hart“).",
+    "facts": [
+      "„Mėlynasis bananas“ (Blue Banana) — pagrindinė Europos urbanizuota ir ekonominė ašis nuo Londono per Beniliuksą ir Reiną iki Šiaurės Italijos (Milano).",
+      "Randstadas rodo policentrinį pasidalijimą funkcijomis: Amsterdamas (finansai/turizmas), Roterdamas (uostas), Haga (politika/teismai), Utrechtas (geležinkeliai).",
+      "Svarbi Europos ekonominės geografijos sąvoka."
+    ],
+    "tags": [
+      "regionas",
+      "europa",
+      "urbanistika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_031_mezzogiorno_pietu_italija",
+    "name": "Mezzogiorno (Pietų Italija)",
+    "wiki_query": "Southern Italy",
+    "country": "Italija",
+    "continent": "Europa",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 40.5,
+    "lng": 15.8,
+    "image": "images/objects/miestai_regionai_031_mezzogiorno_pietu_italija.webp",
+    "clue": "Klasikinis Europos vidaus regioninės nelygybės (Šiaurė vs. Pietūs) pavyzdys: žemesnis BVP/gyv., didesnis nedarbas ir jaunimo emigracija nei pramoninėje Šiaurės Italijoje.",
+    "facts": [
+      "Gamtinės ir istorinės priežastys: sausringesnis klimatas, kalnuotas reljefas, tolimas atstumas nuo Europos „Mėlynojo banano“, istoriniai feodaliniai ūkiai ir organizuotas nusikalstamumas.",
+      "Gavo dešimtis milijardų € ES sanglaudos fondų paramos.",
+      "Klasikinis IB Disparities in Wealth & Development Case Study."
+    ],
+    "tags": [
+      "regionas",
+      "nelygybe",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "miestai_regionai_032_rytu_afrikos_ragas_horn_of_africa",
+    "name": "Rytų Afrikos ragas (Horn of Africa)",
+    "wiki_query": "Horn of Africa",
+    "country": "Etiopija / Somalis / Eritrėja / Džibutis",
+    "continent": "Afrika",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 9.0,
+    "lng": 44.0,
+    "image": "images/objects/miestai_regionai_032_rytu_afrikos_ragas_horn_of_africa.webp",
+    "clue": "Strateginis pusiasalis ties Raudonąja jūra ir Adeno įlanka — nuolatinių sausrų, maisto krizės, piratavimo ir didžiųjų valstybių karinių bazių regionas.",
+    "facts": [
+      "Etiopija (>125 mln. gyv.) — didžiausia pasaulyje sausumos (neturinti išėjimo į jūrą, LLDC!) valstybė, 2024 m. bandžiusi gauti uostą per nepripažintą Somalilandą.",
+      "Somalis garsėja kaip de facto susiskaldžiusi valstybė (Somalilandas veikia stabiliai ir savarankiškai nuo 1991 m.).",
+      "Dėl klimato kaitos ir El Niño/IOD regionas patiria ekstremalias sausras ir po jų sekančius potvynius."
+    ],
+    "tags": [
+      "regionas",
+      "geopolitika",
+      "lldc"
+    ]
+  },
+  {
+    "id": "miestai_regionai_033_kiotas_ir_osaka",
+    "name": "Kiotas ir Osaka",
+    "wiki_query": "Kyoto",
+    "country": "Japonija (Kansajus)",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "image": "images/objects/miestai_regionai_033_kiotas_ir_osaka.webp",
+    "clue": "Kansajaus megaregiono širdis: Kiotas (1000 m. imperatoriškoji sostinė, tradicinė kultūra) ir Osaka (prekybos, uosto ir „Japonijos virtuvės“ didmiestis, 2025 m. pasaulinės parodos Expo šeimininkė).",
+    "facts": [
+      "Su Kobe sudaro Keihanshin metropoliją (~19 mln. gyv.) — antrą didžiausią Japonijos ekonominį branduolį po Tokijo.",
+      "Sujungti su Tokiju legendiniu Tokaido Shinkansen greituoju traukiniu (nuo 1964 m.!).",
+      "Osaka garsėja Kansai tarptautiniu oro uostu, pastatytu ant dirbtinės salos (kuri lėtai grimzta!)."
+    ],
+    "tags": [
+      "miestas",
+      "japonija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_034_san_fransiskas",
+    "name": "San Fransiskas",
+    "wiki_query": "San Francisco",
+    "country": "JAV (Kalifornija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "image": "images/objects/miestai_regionai_034_san_fransiskas.webp",
+    "clue": "Kalvotas Ramiojo vandenyno pusiasalio miestas šalia San Andrėjaso tektoninio lūžio (1906 m. katastrofinis žemės drebėjimas ir gaisras) ir Silicio slėnio inovacijų ekosistemos.",
+    "facts": [
+      "Šalta Kalifornijos srovė lemia vėsias, rūko gaubiamas vasaras (vid. liepos temp. vos ~16–18 °C!).",
+      "Ekstremali technologijų sektoriaus sukelta gentrifikacija ir didžiausios būsto kainos JAV.",
+      "Alkatraso sala įlankoje — buvęs garsiausias kalėjimas."
+    ],
+    "tags": [
+      "miestas",
+      "srove"
+    ]
+  },
+  {
+    "id": "miestai_regionai_035_niujorkas",
+    "name": "Niujorkas",
+    "wiki_query": "New York City",
+    "country": "JAV",
+    "continent": "Šiaurės Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "image": "images/objects/miestai_regionai_035_niujorkas.webp",
+    "clue": "Pasaulinio „Alfa++“ rango finansų (Wall Street), diplomatijos (JT būstinė) ir kultūros megamiestas (~20 mln. aglomeracijoje) Hadsono žiotyse.",
+    "facts": [
+      "Manhatano kietas granito-skalūno pamatas (Manhattan schist) leido pigiai ir stabiliai statyti tankius dangoraižius Midtown ir Downtown rajonuose!",
+      "Penki rajonai (boroughs): Manhatanas, Bruklinas, Kvinsas (lingvistiškai įvairiausia Žemės vieta — >800 kalbų!), Bronksas, Stateno sala.",
+      "2025 m. sausį pirmasis JAV miestas įvedė eismo spūsčių mokestį (congestion pricing) Manhatano centre!"
+    ],
+    "tags": [
+      "miestas",
+      "globalus"
+    ]
+  },
+  {
+    "id": "miestai_regionai_036_ciurichas",
+    "name": "Ciurichas",
+    "wiki_query": "Zurich",
+    "country": "Šveicarija",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 47.3769,
+    "lng": 8.5417,
+    "image": "images/objects/miestai_regionai_036_ciurichas.webp",
+    "clue": "Didžiausias Šveicarijos miestas ir pasaulinis bankininkystės, draudimo bei mokslo (ETH Zurich) centras — nuolat tarp 3 aukščiausios gyvenimo kokybės miestų pasaulyje.",
+    "facts": [
+      "SPĄSTAI: Ciurichas — didžiausias ir turtingiausias Šveicarijos miestas, bet šalies de facto sostinė yra Bernas!",
+      "Pavyzdinis integruotas viešojo transporto (S-Bahn, tramvajai) ir aukšto pragyvenimo lygio modelis.",
+      "Įsikūręs prie Ciuricho ežero ir Limato upės ištakos."
+    ],
+    "tags": [
+      "miestas",
+      "spastai"
+    ]
+  },
+  {
+    "id": "miestai_regionai_037_roterdamas",
+    "name": "Roterdamas",
+    "wiki_query": "Rotterdam",
+    "country": "Nyderlandai",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 51.9244,
+    "lng": 4.4777,
+    "image": "images/objects/miestai_regionai_037_roterdamas.webp",
+    "clue": "Modernios eksperimentinės architektūros (Kubų namai, Markthal) uostamiestis, visiškai atstatytas po 1940 m. bombardavimo — pasaulinis „vandeniui atsparaus miesto“ lyderis.",
+    "facts": [
+      "Daugiau nei 80 % miesto teritorijos yra žemiau jūros lygio!",
+      "Įrengtos „vandens aikštės“ (Benthemplein — sausu oru krepšinio aikštė, per liūtį virsta lietaus rezervuaru!), plūduriuojantys ūkiai ir žalieji stogai.",
+      "Klasikinis prisitaikymo prie klimato kaitos miestuose (Climate Adaptation) pavyzdys."
+    ],
+    "tags": [
+      "miestas",
+      "klimatas"
+    ]
+  },
+  {
+    "id": "miestai_regionai_038_sidnejus_ir_melburnas",
+    "name": "Sidnėjus ir Melburnas",
+    "wiki_query": "Sydney",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "image": "images/objects/miestai_regionai_038_sidnejus_ir_melburnas.webp",
+    "clue": "Du didžiausi Australijos megamiesčiai (po >5 mln. gyv.), kurių istorinė konkurencija dėl sostinės statuso 1908 m. lėmė kompromisinės Kanberos įkūrimą!",
+    "facts": [
+      "Sidnėjus — rijos (paskendusio upės slėnio) uostas, finansų ir turizmo centras; Melburnas — kultūros, sporto ir pramonės centras, dažnai reitinguojamas tarp geriausių gyventi miestų.",
+      "Abiejuose miestuose >35 % gyventojų gimę užsienyje (multikultūrinė imigracija iš Azijos ir Europos).",
+      "SPĄSTAI: nei Sidnėjus, nei Melburnas nėra Australijos sostinė (sostinė — Kanbera)!"
+    ],
+    "tags": [
+      "miestas",
+      "spastai"
+    ]
+  },
+  {
+    "id": "miestai_regionai_039_sanchajus",
+    "name": "Šanchajus",
+    "wiki_query": "Shanghai",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 31.2304,
+    "lng": 121.4737,
+    "image": "images/objects/miestai_regionai_039_sanchajus.webp",
+    "clue": "Didžiausias Kinijos finansų, prekybos ir uosto miestas (>24–29 mln. gyv.) Jangdzės deltos žiotyse — istorinio Bund pakrantės ir futuristinio Pudongo kontrastas.",
+    "facts": [
+      "Ilgiausias pasaulyje metro tinklas (>830 km!).",
+      "Viena pažeidžiamiausių pasaulio pakrantės metropolijų dėl jūros lygio kilimo, taifūnų ir žemės sėdimo.",
+      "Klasikinis globalaus „Alfa+“ miesto Azijoje pavyzdys."
+    ],
+    "tags": [
+      "miestas",
+      "kinija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_040_bangaloras_bengaluras",
+    "name": "Bangaloras (Bengalūras)",
+    "wiki_query": "Bengaluru",
+    "country": "Indija (Karnataka)",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "image": "images/objects/miestai_regionai_040_bangaloras_bengaluras.webp",
+    "clue": "„Indijos Silicio slėnis“ (>13 mln. gyv. 900 m aukščio Dekano plynaukštėje) — pasaulinis IT paslaugų, programinės įrangos užsakomųjų darbų (outsourcing) ir kosmoso (ISRO) centras.",
+    "facts": [
+      "Sėkmę lėmė anglų kalbos žinios, inžinerijos universitetai, laiko juostų pranašumas su JAV/Europa ir malonus aukštikalnių klimatas.",
+      "2024 m. patyrė skaudžią geriamojo vandens krizę dėl buvusių ežerų užstatymo betonu ir požeminio vandens išsekimo.",
+      "Klasikinis globalizacijos ir paslaugų perkėlimo (offshoring) IB Case Study."
+    ],
+    "tags": [
+      "miestas",
+      "globalizacija",
+      "indija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_041_san_paulas",
+    "name": "San Paulas",
+    "wiki_query": "São Paulo",
+    "country": "Brazilija",
+    "continent": "Pietų Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "image": "images/objects/miestai_regionai_041_san_paulas.webp",
+    "clue": "Didžiausias Pietų pusrutulio ir Amerikos žemynų miestas (>22 mln. aglomeracijoje) — Brazilijos finansų ir pramonės variklis su garsiuoju Paraisópolis vs. Morumbi nelygybės vaizdu!",
+    "facts": [
+      "Ikoniška nelygybės nuotrauka iš oro: prabangus dangoraižis su baseinu kiekviename balkone Morumbi rajone, o už sienos — tankus Paraisópolis lūšnynas!",
+      "Turi didžiausią pasaulyje sraigtasparnių parką dėl milžiniškų eismo spūsčių ir saugumo.",
+      "Išaugo XIX a. pabaigoje dėl kavos eksporto bumo (Santoso uostas)."
+    ],
+    "tags": [
+      "miestas",
+      "nelygybe"
+    ]
+  },
+  {
+    "id": "miestai_regionai_042_dzida_jeddah_ir_aleksandrija",
+    "name": "Džida (Jeddah) ir Aleksandrija",
+    "wiki_query": "Alexandria",
+    "country": "Egiptas / Saudo Arabija",
+    "continent": "Afrika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 31.2001,
+    "lng": 29.9187,
+    "image": "images/objects/miestai_regionai_042_dzida_jeddah_ir_aleksandrija.webp",
+    "clue": "Du strateginiai istorinio prekybos tinklo uostamiesčiai: Aleksandrija (antras Egipto miestas, antikos švyturys ir biblioteka, grėsmė dėl Viduržemio jūros kilimo) ir Džida (Raudonosios jūros vartai į Meką).",
+    "facts": [
+      "Aleksandrijos žemosios dalys ir Nilo delta tiesiogiai kenčia nuo pakrantės erozijos ir druskingo vandens skverbimosi.",
+      "Džidoje atnaujinta aukščiausio pasaulyje (>1000 m) Jeddah Tower dangoraižio statyba.",
+      "Svarbūs Artimųjų Rytų ir Šiaurės Afrikos jūrų prekybos uostai."
+    ],
+    "tags": [
+      "miestas",
+      "afrika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_043_johanesburgas",
+    "name": "Johanesburgas",
+    "wiki_query": "Johannesburg",
+    "country": "Pietų Afrikos Respublika",
+    "continent": "Afrika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -26.2041,
+    "lng": 28.0473,
+    "image": "images/objects/miestai_regionai_043_johanesburgas.webp",
+    "clue": "Didžiausias Afrikos pramonės ir finansų miestas (Gautengo konurbacija >12 mln.), išaugęs ne prie upės ar jūros, o 1886 m. tiesiai ant didžiausios pasaulyje Witwatersrand aukso gyslos!",
+    "facts": [
+      "Vienas didžiausių pasaulio miestų, nestovintis prie jokios reikšmingos upės ar vandenyno (vanduo tiekiamas iš Lesoto kalnų!).",
+      "Pietvakariuose — garsusis Soveto (Soweto) apartheido laikų gyvenamasis rajonas.",
+      "Miesto šiaurėje — gausiai apželdinta (didžiausias dirbtinis miesto miškas pasaulyje!), o pietuose — aukso kasyklų atliekų terikonai."
+    ],
+    "tags": [
+      "miestas",
+      "afrika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_044_gdanskas_ir_krokuva",
+    "name": "Gdanskas ir Krokuva",
+    "wiki_query": "Gdańsk",
+    "country": "Lenkija",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 54.352,
+    "lng": 18.6466,
+    "image": "images/objects/miestai_regionai_044_gdanskas_ir_krokuva.webp",
+    "clue": "Gdanskas — strateginis Baltijos jūros giliavandenis konteinerių uostas (Baltic Hub — didžiausias Baltijoje!), „Solidarumo“ judėjimo gimtinė; 2026 m. LitGeo Baltijos uostų užduoties dalyvis.",
+    "facts": [
+      "Kartu su Gdyne ir Sopotu sudaro Trijų miestų (Trójmiasto) aglomeraciją.",
+      "Per Gdansko Baltic Hub ir Naftoportą Lenkija tapo energetiškai nepriklausoma nuo rusiškos naftos ir pagrindiniu konteinerių paskirstymo centru Baltijoje.",
+      "Istorinis Hanzos prekybos miestas Vyslos deltoje."
+    ],
+    "tags": [
+      "miestas",
+      "baltija",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "miestai_regionai_045_valparaisas_cile_ir_kito_ekvadoras",
+    "name": "Valparaisas (Čilė) ir Kito (Ekvadoras)",
+    "wiki_query": "Valparaíso",
+    "country": "Čilė / Ekvadoras",
+    "continent": "Pietų Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -33.0472,
+    "lng": -71.6127,
+    "image": "images/objects/miestai_regionai_045_valparaisas_cile_ir_kito_ekvadoras.webp",
+    "clue": "Valparaisas — spalvingas amfiteatro formos Čilės uostamiestis (UNESCO) su istoriniais funikulieriais ant 42 stačių kalvų, patyręs 2024 m. pražūtingus gaisrus.",
+    "facts": [
+      "Iki Panamos kanalo atidarymo (1914 m.) buvo svarbiausias Ramiojo vandenyno uostas laivams, aplenkusiems Horno kyšulį.",
+      "Stovi prie pat Naskos subdukcijos zonos (didelė cunamių rizika).",
+      "2024 m. vasario gaisrai Valparaiso/Viña del Mar kalvose pareikalavo >130 gyvybių (ekstremali El Niño sausra + eukaliptų plantacijos)."
+    ],
+    "tags": [
+      "miestas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "miestai_regionai_047_sibiras_ir_tibetas",
+    "name": "Sibiras ir Tibetas",
+    "wiki_query": "Tibetan Plateau",
+    "country": "Kinija (Tibetas) / Rusija (Sibiras)",
+    "continent": "Azija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 32.0,
+    "lng": 88.0,
+    "image": "images/objects/miestai_regionai_047_sibiras_ir_tibetas.webp",
+    "clue": "Tibeto plynaukštė („Pasaulio stogas“, vid. aukštis >4500 m, 2,5 mln. km²) — Azijos vandens bokštas (10 didžiųjų upių ištakos!) ir vasaros musono šiluminis variklis.",
+    "facts": [
+      "Činghajaus–Tibeto geležinkelis į Lasą pasiekia 5072 m aukštį (aukščiausias pasaulyje, su deguonies tiekimu vagonuose ir termosifonais permafrostui!).",
+      "Sibiras (~13 mln. km²) sukaupęs milžiniškas taigos, dujų, naftos, medienos ir amžinojo įšalo atsargas.",
+      "Abiejuose regionuose klimato šiltėjimas vyksta 2–3 kartus sparčiau nei pasaulio vidurkis."
+    ],
+    "tags": [
+      "regionas",
+      "azija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_048_dekano_plynaukste_ir_indo_gango_lyguma",
+    "name": "Dekano plynaukštė ir Indo–Gango lyguma",
+    "wiki_query": "Indo-Gangetic Plain",
+    "country": "Indija / Pakistanas / Bangladešas",
+    "continent": "Azija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 27.0,
+    "lng": 79.0,
+    "image": "images/objects/miestai_regionai_048_dekano_plynaukste_ir_indo_gango_lyguma.webp",
+    "clue": "Indo–Gango aliuvinė lyguma — viena tankiausiai apgyvendintų Žemės teritorijų (>700 mln. gyv.!), susidariusi iš Himalajų upių nešmenų; į pietus nuo jos — sena bazaltinė Dekano plynaukštė.",
+    "facts": [
+      "Dekano trapsai — vieni didžiausių pasaulyje kreidos periodo lavos išsiliejimų (juodas derlingas medvilnės vertisolis).",
+      "Indo–Gango lygumoje vykdyta Indijos „Žalioji revoliucija“ (kviečiai, ryžiai), tačiau dabar smarkiai senka gruntinis vanduo ir kaupiasi žiemos smogas (Delis).",
+      "Ryškiausias fizinės geografijos poveikio gyventojų pasiskirstymui pavyzdys."
+    ],
+    "tags": [
+      "regionas",
+      "indija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_049_didziosios_lygumos_kukuruzu_juosta_ir_saules_j",
+    "name": "Didžiosios lygumos, Kukurūzų juosta ir Saulės juosta (JAV)",
+    "wiki_query": "Great Plains",
+    "country": "JAV / Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 40.0,
+    "lng": -100.0,
+    "image": "images/objects/miestai_regionai_049_didziosios_lygumos_kukuruzu_juosta_ir_saules_j.webp",
+    "clue": "JAV ekonominės geografijos regionai: Didžiosios lygumos (kviečiai, Ogalalos vandeningasis sluoksnis, tornadų alėja), Corn Belt (kukurūzai/sojos) ir Sun Belt (sparti gyventojų ir pramonės migracija į pietus: Teksasas, Florida, Arizona).",
+    "facts": [
+      "Kontrastas su šiaurės rytų Rust Belt („Rūdžių juosta“ — Detroitas, Klivlendas, Pitsburgas), patyrusia deindustrializaciją.",
+      "1930-ųjų „Dust Bowl“ (Dulkių dubuo) — klasikinė dirvožemio vėjo erozijos pamoka išarus prerijas.",
+      "Sun Belt augimą lėmė oro kondicionieriai, pigesnė žemė, mokesčiai ir imigracija."
+    ],
+    "tags": [
+      "regionas",
+      "amerika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_050_balkanai_ir_kaukazas",
+    "name": "Balkanai ir Kaukazas",
+    "wiki_query": "Balkans",
+    "country": "Pietryčių Europa",
+    "continent": "Europa",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 43.0,
+    "lng": 21.0,
+    "image": "images/objects/miestai_regionai_050_balkanai_ir_kaukazas.webp",
+    "clue": "Kalnuotas Pietryčių Europos pusiasalis (Dinarai, Stara Planina, Rodopai, Pindas), davęs politinei geografijai terminą „balkanizacija“ (regiono susiskaldymas į mažas, dažnai konfliktuojančias valstybes).",
+    "facts": [
+      "Kultūrų, religijų (stačiatikybė, katalikybė, islamas) ir imperijų (Osmanų, Austrijos–Vengrijos) sandūra.",
+      "Intensyvus gyventojų mažėjimas dėl žemo gimstamumo ir masinės jaunimo emigracijos į Vakarų Europą.",
+      "Nauji transporto projektai (Pelješaco tiltas, Vakarų Balkanų integracija į ES)."
+    ],
+    "tags": [
+      "regionas",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_051_polinezija_melanezija_ir_mikronezija",
+    "name": "Polinezija, Melanezija ir Mikronezija",
+    "wiki_query": "Oceania",
+    "country": "Ramusis vandenynas",
+    "continent": "Okeanija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": -10.0,
+    "lng": -165.0,
+    "image": "images/objects/miestai_regionai_051_polinezija_melanezija_ir_mikronezija.webp",
+    "clue": "Trys kultūriniai-geografiniai Okeanijos subregionai: Polinezijos trikampis (Havajai–Velykų sala–Naujoji Zelandija), Melanezija (PNG, Fidžis, Vanuatu — kalnuotos, turtingos išteklių salos) ir Mikronezija (maži atolai).",
+    "facts": [
+      "Išskirtinės ekonominės zonos (EEZ) daro šias mažas salų valstybes „didžiosiomis vandenynų valstybėmis“ (tuno žvejybos licencijos!).",
+      "2022–2026 m. aštrėja geopolitinė JAV–Australijos ir Kinijos konkurencija dėl saugumo sutarčių (pvz., Saliamono Salos).",
+      "Itin didelis pažeidžiamumas klimato kaitai (jūros lygis + ciklonai)."
+    ],
+    "tags": [
+      "regionas",
+      "okeanija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_052_australijos_outback_vidaus_zemes",
+    "name": "Australijos Outback (Vidaus žemės)",
+    "wiki_query": "Outback",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": -25.0,
+    "lng": 134.0,
+    "image": "images/objects/miestai_regionai_052_australijos_outback_vidaus_zemes.webp",
+    "clue": "Milžiniška sausringa, retai apgyvendinta (>70 % Australijos ploto, <5 % gyventojų!) žemyno giluma — pasaulinė geležies rūdos (Pilbara), urano ir galvijų rančų bazė.",
+    "facts": [
+      "Geležies rūda iš Pilbaros (Vakarų Australija) 2,5 km ilgio automatiniais traukiniais gabenama į Port Hedlando uostą eksportui į Kiniją!",
+      "Didysis artezinis baseinas po sausomis lygumomis leidžia egzistuoti avių ir galvijų stotims.",
+      "Ghan traukinys kerta žemyną iš pietų į šiaurę (Adelaidė–Alis Springsas–Darvinas)."
+    ],
+    "tags": [
+      "regionas",
+      "australija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_053_birmos_mianmaro_iravadzio_slenis_ir_indokinija",
+    "name": "Birmos (Mianmaro) – Iravadžio slėnis ir Indokinija",
+    "wiki_query": "Mainland Southeast Asia",
+    "country": "Tailandas / Vietnamas / Kambodža / Laosas / Mianmaras",
+    "continent": "Azija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 15.0,
+    "lng": 102.0,
+    "image": "images/objects/miestai_regionai_053_birmos_mianmaro_iravadzio_slenis_ir_indokinija.webp",
+    "clue": "2026 m. LitGeo šalies teorinės 2 užduoties regionas! Didžiųjų upių (Iravadis, Salvinas, Čao Praja, Mekongas, Raudonoji upė) slėniai ir musoninė ryžių civilizacija.",
+    "facts": [
+      "Vietnamas tapo pagrindine „China + 1“ gamybos (Samsung, Apple, Nike) perkėlimo kryptimi Azijoje!",
+      "Tailandas (35,5 mln.) ir Malaizija (25,5 mln.) 2024 m. pirmavo pagal turistų skaičių; Mianmaras atsilieka dėl 2021 m. karinio perversmo ir pilietinio karo.",
+      "2025 m. trumpas pasienio konfliktas tarp Tailando ir Kambodžos."
+    ],
+    "tags": [
+      "regionas",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "miestai_regionai_054_hambugas_ir_frankfurtas_prie_maino",
+    "name": "Hambugas ir Frankfurtas prie Maino",
+    "wiki_query": "Hamburg",
+    "country": "Vokietija",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 53.5511,
+    "lng": 9.9937,
+    "image": "images/objects/miestai_regionai_054_hambugas_ir_frankfurtas_prie_maino.webp",
+    "clue": "Du specializuoti Vokietijos ekonominiai poliai: Hamburgas (Elbės estuarijos uostas „Vartai į pasaulį“, HafenCity regeneracija su Elbphilharmonie) ir Frankfurtas (ES finansų sostinė — ECB būstinė ir vienas didžiausių Europos oro uostų).",
+    "facts": [
+      "HafenCity — didžiausias Europoje buvusio uosto (brownfield) pertvarkymo projektas su potvyniams atspariais 7,5 m aukščio pylimais!",
+      "Vokietija pasižymi policentrine miestų sistema (nėra vieno viską dominuojančio „primate city“ kaip Paryžius ar Londonas!).",
+      "Frankfurtas („Mainhattan“) — vienintelis Vokietijos miestas su tikru dangoraižių siluetu."
+    ],
+    "tags": [
+      "miestas",
+      "europa"
+    ]
+  },
+  {
+    "id": "miestai_regionai_055_milanas_ir_turinas_siaures_italijos_pramones_t",
+    "name": "Milanas ir Turinas (Šiaurės Italijos pramonės trikampis)",
+    "wiki_query": "Milan",
+    "country": "Italija (Lombardija)",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 45.4642,
+    "lng": 9.19,
+    "image": "images/objects/miestai_regionai_055_milanas_ir_turinas_siaures_italijos_pramones_t.webp",
+    "clue": "Italijos finansų, mados, dizaino ir inovacijų sostinė Po lygumoje — pietinis Europos „Mėlynojo banano“ polius, kuriantis aštrų ekonominį kontrastą su Pietų Italija (Mezzogiorno).",
+    "facts": [
+      "Bosco Verticale („Vertikalusis miškas“) — garsūs žalieji daugiabučiai su >800 medžių, mažinantys miesto šilumos salą ir oro taršą.",
+      "2026 m. Milano–Kortinos žiemos olimpinių žaidynių šeimininkas!",
+      "Sujungtas su Šveicarija ir Vokietija Gotardo baziniu tuneliu."
+    ],
+    "tags": [
+      "miestas",
+      "europa",
+      "aktualijos"
+    ]
+  },
+  {
+    "id": "miestai_regionai_056_vankuveris_ir_torontas",
+    "name": "Vankuveris ir Torontas",
+    "wiki_query": "Vancouver",
+    "country": "Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 49.2827,
+    "lng": -123.1207,
+    "image": "images/objects/miestai_regionai_056_vankuveris_ir_torontas.webp",
+    "clue": "Vankuveris — „EcoDensity“ urbanistikos pavyzdys (tarp Ramiojo vandenyno ir Pakrantės kalnų, didžiausias Kanados uostas į Aziją); Torontas — didžiausias Kanados finansų ir multikultūrinis megamiestas (>50 % gyv. gimę užsienyje!).",
+    "facts": [
+      "Vankuverio modelis („Vancouverism“): aukšti siauri gyvenamieji bokštai ant žaliųjų pėsčiųjų podiumų, išsaugant kalnų vaizdus ir atsisakant greitkelių miesto centre!",
+      "Abiejuose miestuose dėl sparčios imigracijos ir užsienio investicijų kilo aštri būsto įperkamumo krizė.",
+      "Kanada turi vieną didžiausių pasaulyje imigracijos dalių BVP augime."
+    ],
+    "tags": [
+      "miestas",
+      "urbanistika"
+    ]
+  },
+  {
+    "id": "miestai_regionai_057_cikaga_ir_detroitas_didziuju_ezeru_kontrastas",
+    "name": "Čikaga ir Detroitas (Didžiųjų ežerų kontrastas)",
+    "wiki_query": "Detroit",
+    "country": "JAV (Ilinojus / Mičiganas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 42.3314,
+    "lng": -83.0458,
+    "image": "images/objects/miestai_regionai_057_cikaga_ir_detroitas_didziuju_ezeru_kontrastas.webp",
+    "clue": "Čikaga — Šiaurės Amerikos geležinkelių, grūdų biržos ir pirmųjų dangoraižių sostinė (Burgess koncentrinio modelio prototipas!); Detroitas („Motor City“) — garsiausias pasaulio deindustrializacijos ir „traukiančiojo miesto“ (shrinking city) atvejis.",
+    "facts": [
+      "Detroito gyventojų skaičius sumažėjo nuo 1,85 mln. (1950 m.) iki ~630 tūkst. dėl automobilių gamyklų perkėlimo, automatizacijos ir priemiesčių plėtros („white flight“).",
+      "Šiandien Detroite apleisti kvartalai paverčiami miesto žemės ūkio (urban farming) ūkiais, o centras po truputį atsigauna.",
+      "Čikagos upė 1900 m. inžinierių buvo apsukta tekėti ATGAL, kad nuotekos neterštų Mičigano ežero!"
+    ],
+    "tags": [
+      "miestas",
+      "ib_case",
+      "pramone"
+    ]
+  },
+  {
+    "id": "miestai_regionai_058_hosiminas_saigonas_ir_kvala_lumpuras",
+    "name": "Hošiminas (Saigonas) ir Kvala Lumpūras",
+    "wiki_query": "Ho Chi Minh City",
+    "country": "Vietnamas / Malaizija",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 10.8231,
+    "lng": 106.6297,
+    "image": "images/objects/miestai_regionai_058_hosiminas_saigonas_ir_kvala_lumpuras.webp",
+    "clue": "Hošiminas (~9–10 mln.) — sparčiausiai augantis Vietnamo ekonominis ir gamybos centras prie Mekongo deltos (2024 m. gruodį pagaliau atidarė 1-ąją metro liniją!).",
+    "facts": [
+      "Pietryčių Azijos pramonės augimo (elektronika, tekstilė) variklis.",
+      "Labai pažeidžiamas potvynių dėl žemos padėties, žemės sėdimo ir greito betonavimo.",
+      "Palygink su Hanojumi (politine sostine šiaurėje prie Raudonosios upės)."
+    ],
+    "tags": [
+      "miestas",
+      "indokinija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_059_karacis_ir_daka_pietu_azijos_megamiesciu_issuk",
+    "name": "Karačis ir Daka (Pietų Azijos megamiesčių iššūkiai)",
+    "wiki_query": "Dhaka",
+    "country": "Bangladešas / Pakistanas",
+    "continent": "Azija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 23.8103,
+    "lng": 90.4125,
+    "image": "images/objects/miestai_regionai_059_karacis_ir_daka_pietu_azijos_megamiesciu_issuk.webp",
+    "clue": "Daka (>23 mln. gyv.) — tankiausiai apgyvendintas pasaulio megamiestas (>30 000 žm./km²!), kasmet priimantis šimtus tūkstančių klimato ir kaimo migrantų; pasaulio greitosios mados (drabužių eksporto) centras.",
+    "facts": [
+      "Drabužių pramonė sudaro >80 % Bangladešo eksporto (Rana Plaza 2013 pamoka → saugos reformos).",
+      "Karačis (~20 mln.) — didžiausias Pakistano miestas ir uostas Arabijos jūroje (buvusi sostinė iki Islamabado!).",
+      "Abiejuose miestuose aštrios lūšnynų, oro taršos, karščio bangų ir potvynių problemos."
+    ],
+    "tags": [
+      "miestas",
+      "urbanizacija",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "miestai_regionai_060_sankt_peterburgas_ir_vladivostokas",
+    "name": "Sankt Peterburgas ir Vladivostokas",
+    "wiki_query": "Saint Petersburg",
+    "country": "Rusija",
+    "continent": "Europa",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": 59.9311,
+    "lng": 30.3609,
+    "image": "images/objects/miestai_regionai_060_sankt_peterburgas_ir_vladivostokas.webp",
+    "clue": "Du Rusijos imperiniai „langai į jūras“: Sankt Peterburgas (5,6 mln., šiauriausias pasaulio megamiestas prie Suomijos įlankos, su 25 km potvynių užtvanka) ir Vladivostokas (Transsibiro geležinkelio — 9288 km — galinė stotis prie Japonijos jūros).",
+    "facts": [
+      "Sankt Peterburgas pastatytas 1703 m. pelkėtoje Nevos deltoje; saugomas nuo Baltijos vėjų patvankų didžiulės dambos.",
+      "Vladivostokas turi įspūdingą Ruso salos vantinį tiltą ir tampa pagrindiniu Rusijos prekybos su Kinija vartais.",
+      "Parodo Rusijos didžiulį rytų–vakarų geografinį mastą (11 laiko juostų)."
+    ],
+    "tags": [
+      "miestas",
+      "europa"
+    ]
+  },
+  {
+    "id": "miestai_regionai_061_kvynslendas_kvinstaunas_ir_oklandas",
+    "name": "Kvynslendas / Kvinstaunas ir Oklandas",
+    "wiki_query": "Auckland",
+    "country": "Naujoji Zelandija",
+    "continent": "Okeanija",
+    "category": "Miestai",
+    "pack": "miestai_regionai",
+    "lat": -36.8485,
+    "lng": 174.7633,
+    "image": "images/objects/miestai_regionai_061_kvynslendas_kvinstaunas_ir_oklandas.webp",
+    "clue": "Oklandas — didžiausias Naujosios Zelandijos miestas (1/3 visos šalies gyventojų!), įsikūręs ant sąsmaukos tarp dviejų vandenynų įlankų ir tiesiai ant ~53 užgesusių/snaudžiančių vulkaninių kūgių lauko!",
+    "facts": [
+      "SPĄSTAI: Oklandas — didžiausias NZ miestas, bet sostinė yra Velingtonas („vėjuočiausia pasaulio sostinė“ prie Kuko sąsiaurio)!",
+      "Didžiausias pasaulyje polineziečių populiacijos miestas.",
+      "Kvinstaunas Pietų saloje — pasaulinė ekstremalaus nuotykių turizmo (bungee jumping) sostinė prie Wakatipu ledyninio ežero."
+    ],
+    "tags": [
+      "miestas",
+      "spastai",
+      "okeanija"
+    ]
+  },
+  {
+    "id": "miestai_regionai_062_pietu_kinijos_jura_spratly_ir_paraselio_salos",
+    "name": "Pietų Kinijos jūra (Spratly ir Paraselio salos)",
+    "wiki_query": "South China Sea",
+    "country": "Pietryčių Azija / Kinija",
+    "continent": "Azija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 11.5,
+    "lng": 114.5,
+    "image": "images/objects/miestai_regionai_062_pietu_kinijos_jura_spratly_ir_paraselio_salos.webp",
+    "clue": "Strategiškiausia pasaulio pusiau uždara jūra (~1/3 pasaulio jūrų prekybos!), kurioje susikerta Kinijos „Devynių brūkšnių linijos“ pretenzijos su Filipinų, Vietnamo, Malaizijos ir Brunėjaus EEZ.",
+    "facts": [
+      "Kinija ant koralinių rifų (Fiery Cross, Mischief, Subi) supylė dirbtines salas su kariniais aerodromais (sunaikindama rifus!).",
+      "2016 m. Hagos arbitražo teismas atmetė Kinijos istorines pretenzijas pagal UNCLOS (200 jūrmylių EEZ), bet įtampa su Filipinais (Second Thomas Shoal) 2024–2025 m. aštrėja.",
+      "Turtingi žuvininkystės ir šelfo naftos/dujų ištekliai."
+    ],
+    "tags": [
+      "regionas",
+      "geopolitika",
+      "unclos"
+    ]
+  },
+  {
+    "id": "miestai_regionai_063_anatolija_mesopotamija_ir_mandziurija",
+    "name": "Anatolija, Mesopotamija ir Mandžiūrija",
+    "wiki_query": "Anatolia",
+    "country": "Turkija / Irakas / Kinija",
+    "continent": "Azija",
+    "category": "Regionai",
+    "pack": "miestai_regionai",
+    "lat": 39.0,
+    "lng": 34.0,
+    "image": "images/objects/miestai_regionai_063_anatolija_mesopotamija_ir_mandziurija.webp",
+    "clue": "Trys svarbūs Azijos istoriniai-fiziniai regionai: Anatolijos plynaukštė (Turkijos branduolys, 2023 m. vasario 7,8 Mw Kahramanmarašo žemės drebėjimas >59 000 aukų!), Mesopotamija ir Mandžiūrija (ŠR Kinijos sunkiosios pramonės „Rūdžių juosta“).",
+    "facts": [
+      "2023 m. Turkijos–Sirijos žemės drebėjimas įvyko palei Rytų Anatolijos transforminį lūžį — milžinišką aukų skaičių lėmė prasta statybos kodų kontrolė!",
+      "Mandžiūrija (Liaoningas, Dzilinas, Heilongdziangas) susiduria su greičiausiu gyventojų senėjimu ir nykimu Kinijoje.",
+      "Svarbūs regioninės geografijos ir geofizinių pavojų atvejai."
+    ],
+    "tags": [
+      "regionas",
+      "pavojai"
+    ]
+  }
+]

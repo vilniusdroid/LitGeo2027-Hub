@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "ekonomika_inzinerija_001_triju_tarpekliu_hidroelektrine",
+    "name": "Trijų Tarpeklių hidroelektrinė",
+    "wiki_query": "Three Gorges Dam",
+    "country": "Kinija (Jangdzė)",
+    "continent": "Azija",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 30.8231,
+    "lng": 111.0033,
+    "image": "images/objects/ekonomika_inzinerija_001_triju_tarpekliu_hidroelektrine.webp",
+    "clue": "Didžiausia pasaulio elektrinė pagal instaliuotąją galią (22,5 GW), reguliuojanti Jangdzės potvynius ir leidžianti laivybą į Čongčingą.",
+    "facts": [
+      "Tvenkinys užliejo 13 miestų ir privertė perkelti ~1,3 mln. žmonių.",
+      "Sulaiko didžiulį dumblo kiekį (erozija žemupyje), prisidėjo prie Jangdzės delfino (baiji) išnykimo.",
+      "Klasikinis IB Freshwater megaprojekto (nauda vs. žala) pavyzdys."
+    ],
+    "tags": [
+      "he",
+      "kinija",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_002_itaipu_hidroelektrine",
+    "name": "Itaipu hidroelektrinė",
+    "wiki_query": "Itaipu Dam",
+    "country": "Brazilija / Paragvajus (Parana)",
+    "continent": "Pietų Amerika",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": -25.4081,
+    "lng": -54.5889,
+    "image": "images/objects/ekonomika_inzinerija_002_itaipu_hidroelektrine.webp",
+    "clue": "14 GW dvišalė megaužtvanka ant Paranos upės, aprūpinanti ~85–90 % Paragvajaus ir ~10–15 % Brazilijos elektros poreikio.",
+    "facts": [
+      "Paragvajus didžiąją savo dalies energijos parduoda Brazilijai (2023 m. baigta statybų skola!).",
+      "Užtvindė garsiuosius Sete Quedas (Guairá) krioklius.",
+      "Viena iš septynių šiuolaikinio pasaulio inžinerijos stebuklų (ASCE)."
+    ],
+    "tags": [
+      "he",
+      "pietu_amerika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_003_didzioji_etiopijos_atgimimo_uztvanka_gerd",
+    "name": "Didžioji Etiopijos atgimimo užtvanka (GERD)",
+    "wiki_query": "Grand Ethiopian Renaissance Dam",
+    "country": "Etiopija (Mėlynasis Nilas)",
+    "continent": "Afrika",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 11.2142,
+    "lng": 35.0933,
+    "image": "images/objects/ekonomika_inzinerija_003_didzioji_etiopijos_atgimimo_uztvanka_gerd.webp",
+    "clue": "Didžiausia Afrikos hidroelektrinė (5,15 GW, 74 mlrd. m³), sukėlusi aštrų vandens geopolitikos konfliktą su Egiptu ir Sudanu.",
+    "facts": [
+      "Etiopijai — energinės nepriklausomybės ir eksporto variklis (pusė šalies gyventojų neturi elektros).",
+      "Egiptas 97 % gėlo vandens gauna iš Nilo ir bijo vandens trūkumo sausros metais.",
+      "Statybos finansuotos pačios Etiopijos (obligacijomis) be Pasaulio banko paramos."
+    ],
+    "tags": [
+      "he",
+      "geopolitika",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_004_asuano_aukstoji_uztvanka",
+    "name": "Asuano aukštoji užtvanka",
+    "wiki_query": "Aswan Dam",
+    "country": "Egiptas (Nilas)",
+    "continent": "Afrika",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 23.9706,
+    "lng": 32.8778,
+    "image": "images/objects/ekonomika_inzinerija_004_asuano_aukstoji_uztvanka.webp",
+    "clue": "1970 m. baigta užtvanka suformavo Nasero ežerą, sustabdė Nilo potvynius ir užtikrino ištisus metus drėkinimą, bet sustabdė derlingo dumblo srautą.",
+    "facts": [
+      "Ūkininkai dabar priversti naudoti chemines trąšas, Nilo delta druskėja ir nyksta dėl erozijos.",
+      "Dėl tvenkinio teko perkelti Abu Simbelo šventyklas (UNESCO operacija) ir 90 000 nubiečių.",
+      "Smarkus garavimas dykumos klimate praranda ~10–15 mlrd. m³ vandens kasmet."
+    ],
+    "tags": [
+      "he",
+      "egiptas"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_005_hooverio_uztvanka",
+    "name": "Hooverio užtvanka",
+    "wiki_query": "Hoover Dam",
+    "country": "JAV (Nevada / Arizona)",
+    "continent": "Šiaurės Amerika",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 36.016,
+    "lng": -114.7377,
+    "image": "images/objects/ekonomika_inzinerija_005_hooverio_uztvanka.webp",
+    "clue": "1936 m. arkinė-gravitacinė betoninė užtvanka Kolorado upės Juodajame kanjone, suformavusi didžiausią JAV tvenkinį — Mydo ežerą (Lake Mead).",
+    "facts": [
+      "Leido išaugti Las Vegasui, Finiksui ir pietų Kalifornijos miestams dykumoje.",
+      "Pastaraisiais metais Mydo ežero lygis nukrito iki istorinių žemumų („vonios žiedas“ ant uolų) dėl megasausros.",
+      "Didžiosios depresijos viešųjų darbų simbolis."
+    ],
+    "tags": [
+      "he",
+      "jav"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_006_karibos_uztvanka",
+    "name": "Karibos užtvanka",
+    "wiki_query": "Kariba Dam",
+    "country": "Zambija / Zimbabvė (Zambezė)",
+    "continent": "Afrika",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": -16.5222,
+    "lng": 28.7617,
+    "image": "images/objects/ekonomika_inzinerija_006_karibos_uztvanka.webp",
+    "clue": "Dvigubos kreivės arkinė užtvanka, sukūrusi didžiausią pasaulyje dirbtinį vandens telkinį pagal tūrį (185 km³).",
+    "facts": [
+      "Pagrindinis elektros šaltinis Zambijos vario juostai (Copperbelt) ir Zimbabvei.",
+      "2024 m. El Niño sausra sumažino vandens lygį iki <10 % naudingo tūrio → ilgalaikiai elektros atjungimai.",
+      "Perstatomas išplautas užtvankos papėdės baseinas (plunge pool) saugumui užtikrinti."
+    ],
+    "tags": [
+      "he",
+      "afrika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_007_roguno_uztvanka",
+    "name": "Roguno užtvanka",
+    "wiki_query": "Rogun Dam",
+    "country": "Tadžikistanas (Vachšas)",
+    "continent": "Azija",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 38.6828,
+    "lng": 69.7747,
+    "image": "images/objects/ekonomika_inzinerija_007_roguno_uztvanka.webp",
+    "clue": "Statoma aukščiausia pasaulio užtvanka (335 m, 3,6 GW) Pamyro kalnuose — Centrinės Azijos vandens ir energijos projekto širdis.",
+    "facts": [
+      "Žemupio šalis Uzbekistanas ilgą laiką priešinosi dėl medvilnės drėkinimo vasarą, bet dabar bendradarbiauja.",
+      "Stovi aukšto seisminio aktyvumo zonoje ant druskos sluoksnių.",
+      "Paverstų Tadžikistaną pagrindiniu žaliosios elektros eksportuotoju regione (CASA-1000)."
+    ],
+    "tags": [
+      "he",
+      "azija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_008_ataturk_uztvanka_gap",
+    "name": "Atatürk užtvanka (GAP)",
+    "wiki_query": "Atatürk Dam",
+    "country": "Turkija (Eufratas)",
+    "continent": "Azija",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 37.4803,
+    "lng": 38.3169,
+    "image": "images/objects/ekonomika_inzinerija_008_ataturk_uztvanka_gap.webp",
+    "clue": "Pagrindinis Turkijos Pietryčių Anatolijos projekto (GAP — 22 užtvankos) statinys, drėkinantis sausas stepes, bet mažinantis nuotėkį į Siriją ir Iraką.",
+    "facts": [
+      "Galia 2,4 GW; drėkina >470 000 ha medvilnės ir javų laukų.",
+      "Paverčia Turkiją regiono „vandens čiaupo“ kontroliere Artimuosiuose Rytuose.",
+      "Klasikinis aukštupio vs. žemupio valstybių konflikto pavyzdys."
+    ],
+    "tags": [
+      "he",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_009_sueco_kanalas",
+    "name": "Sueco kanalas",
+    "wiki_query": "Suez Canal",
+    "country": "Egiptas",
+    "continent": "Afrika",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 30.5852,
+    "lng": 32.2654,
+    "image": "images/objects/ekonomika_inzinerija_009_sueco_kanalas.webp",
+    "clue": "193 km ilgio bešliuzinis jūrų kanalas (atidarytas 1869 m.), sutrumpinantis kelią tarp Europos ir Azijos ~7000 km (per juo plaukia ~12 % pasaulio prekybos).",
+    "facts": [
+      "2021 m. įstrigęs konteinervežis „Ever Given“ 6 dienoms sustabdė pasaulinę prekybą (~9 mlrd. USD/d.).",
+      "2024–2025 m. dėl husių atakų Raudonojoje jūroje laivų srautas ir Egipto pajamos krito >50 %.",
+      "Sujungė Viduržemio ir Raudonąją jūras → sukėlė Lesepso migraciją (invazinės tropinės žuvys Viduržemio jūroje)."
+    ],
+    "tags": [
+      "kanalas",
+      "prekyba",
+      "aktualijos"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_010_panamos_kanalas",
+    "name": "Panamos kanalas",
+    "wiki_query": "Panama Canal",
+    "country": "Panama",
+    "continent": "Šiaurės Amerika",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 9.08,
+    "lng": -79.68,
+    "image": "images/objects/ekonomika_inzinerija_010_panamos_kanalas.webp",
+    "clue": "82 km ilgio šliuzinis kanalas (1914 m., išplėstas 2016 m. Neopanamax laivams), naudojantis gėlą Gatuno ežero vandenį laivams pakelti 26 m.",
+    "facts": [
+      "Kiekvienam laivui praleisti sunaudojama ~200 mln. litrų gėlo vandens, ištekančio į vandenyną!",
+      "2023–2024 m. El Niño sausra sumažino laivų pralaidumą nuo 36 iki 24 per dieną → eilių krizė.",
+      "Sujungia Atlanto ir Ramųjį vandenynus (~5 % pasaulio jūrų prekybos)."
+    ],
+    "tags": [
+      "kanalas",
+      "prekyba",
+      "aktualijos"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_011_kylio_kanalas",
+    "name": "Kylio kanalas",
+    "wiki_query": "Kiel Canal",
+    "country": "Vokietija",
+    "continent": "Europa",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 53.89,
+    "lng": 9.14,
+    "image": "images/objects/ekonomika_inzinerija_011_kylio_kanalas.webp",
+    "clue": "98 km ilgio judriausias pasaulio dirbtinis jūrų kanalas pagal laivų skaičių, jungiantis Šiaurės ir Baltijos jūras bei taupantis ~460 km aplink Jutlandiją.",
+    "facts": [
+      "Atidarytas 1895 m. (buv. Kaizerio Vilhelmo kanalas) strategiškai sujungiant abu Vokietijos uostus.",
+      "Svarbiausia Baltijos šalių (ir Klaipėdos) fiderinių konteinervežių trasa į Hamburgą bei Roterdamą.",
+      "Turi šliuzus tik abiejuose galuose (Brunsbüttel ir Holtenau) dėl potvynių skirtumo."
+    ],
+    "tags": [
+      "kanalas",
+      "baltija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_012_korinto_kanalas",
+    "name": "Korinto kanalas",
+    "wiki_query": "Corinth Canal",
+    "country": "Graikija",
+    "continent": "Europa",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 37.9344,
+    "lng": 22.9842,
+    "image": "images/objects/ekonomika_inzinerija_012_korinto_kanalas.webp",
+    "clue": "6,4 km ilgio, vos 21 m pločio ir 80 m gylio įspūdingas uolinis pjūvis per Korinto sąsmauką, faktiškai paverčiantis Peloponesą sala.",
+    "facts": [
+      "Šiandien per siauras šiuolaikiniams krovininiams laivams — naudojamas daugiausia turistiniams ir mažiesiems laivams.",
+      "Dažnai uždaromas dėl stačių mergelio sienų nuošliaužų.",
+      "Sujungia Jonijos (Korinto įlanka) ir Egėjo jūras."
+    ],
+    "tags": [
+      "kanalas",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_013_malakos_sasiauris",
+    "name": "Malakos sąsiauris",
+    "wiki_query": "Strait of Malacca",
+    "country": "Malaizija / Indonezija / Singapūras",
+    "continent": "Azija",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 2.5,
+    "lng": 101.2,
+    "image": "images/objects/ekonomika_inzinerija_013_malakos_sasiauris.webp",
+    "clue": "Svarbiausia pasaulio jūrų prekybos arterija tarp Indijos ir Ramiojo vandenynų (~30 % pasaulio prekybos ir >80 % Kinijos/Japonijos naftos importo).",
+    "facts": [
+      "Siauriausioje vietoje (Phillips kanalas prie Singapūro) tik 2,8 km pločio — didžiausias „butelio kaklelis“ (chokepoint).",
+      "„Malakos dilema“: Kinija tiesia dujotiekius per Mianmarą ir CPEC per Pakistaną, kad sumažintų priklausomybę.",
+      "Singapūro klestėjimo geografinis pamatas."
+    ],
+    "tags": [
+      "sasiauris",
+      "prekyba",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_014_bab_el_mandebo_sasiauris",
+    "name": "Bab el Mandebo sąsiauris",
+    "wiki_query": "Bab-el-Mandeb",
+    "country": "Jemenas / Džibutis / Eritrėja",
+    "continent": "Afrika",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 12.58,
+    "lng": 43.33,
+    "image": "images/objects/ekonomika_inzinerija_014_bab_el_mandebo_sasiauris.webp",
+    "clue": "„Ašarų vartai“ — 26 km pločio strateginis sąsiauris tarp Raudonosios jūros ir Adeno įlankos, per kurį eina visa Sueco kanalo laivyba.",
+    "facts": [
+      "Džibutyje dėl šio taško veikia JAV, Kinijos (pirmoji užjūrio bazė!), Prancūzijos ir Japonijos karinės bazės.",
+      "2023–2025 m. Jemeno husių dronų ir raketų atakos nukreipė šimtus laivų aplink Gerosios Vilties kyšulį.",
+      "Skiria Afriką ir Arabijos pusiasalį."
+    ],
+    "tags": [
+      "sasiauris",
+      "aktualijos",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_015_bosforas_ir_dardanelai_turkijos_sasiauriai",
+    "name": "Bosforas ir Dardanelai (Turkijos sąsiauriai)",
+    "wiki_query": "Bosphorus",
+    "country": "Turkija (Stambulas)",
+    "continent": "Europa",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 41.119,
+    "lng": 29.075,
+    "image": "images/objects/ekonomika_inzinerija_015_bosforas_ir_dardanelai_turkijos_sasiauriai.webp",
+    "clue": "Vienintelis jūrų kelias iš Juodosios jūros į Viduržemio jūrą — kritinis Ukrainos grūdų ir Rusijos naftos eksporto koridorius.",
+    "facts": [
+      "1936 m. Montrė konvencija suteikia Turkijai teisę karo metu riboti karinių laivų plaukimą (pritaikyta 2022 m.!).",
+      "Bosforas siauriausioje vietoje vos 700 m pločio, su dviem priešingų krypčių srovėmis (gėla viršuje, sūri apačioje).",
+      "Stambulas — vienintelis pasaulio megamiestas dviejuose žemynuose."
+    ],
+    "tags": [
+      "sasiauris",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_016_gibraltaro_sasiauris",
+    "name": "Gibraltaro sąsiauris",
+    "wiki_query": "Strait of Gibraltar",
+    "country": "Ispanija / Marokas / Gibraltaras (JK)",
+    "continent": "Europa",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 35.9667,
+    "lng": -5.5,
+    "image": "images/objects/ekonomika_inzinerija_016_gibraltaro_sasiauris.webp",
+    "clue": "14 km pločio sąsiauris tarp Europos ir Afrikos, vienintelis natūralus Viduržemio jūros ryšys su Atlanto vandenynu.",
+    "facts": [
+      "Paviršiumi iš Atlanto plūsta vanduo kompensuoti didelį Viduržemio jūros garavimą, o dugnu grįžta sūresnis vanduo.",
+      "Svarbiausias paukščių migracijos, jūrų laivybos ir nelegalios migracijos į Europą taškas.",
+      "Maroko Tanger-Med tapo didžiausiu konteinerių uostu Viduržemio jūroje ir Afrikoje."
+    ],
+    "tags": [
+      "sasiauris",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_017_bingham_canyon_vario_kasykla",
+    "name": "Bingham Canyon vario kasykla",
+    "wiki_query": "Bingham Canyon Mine",
+    "country": "JAV (Juta)",
+    "continent": "Šiaurės Amerika",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 40.523,
+    "lng": -112.151,
+    "image": "images/objects/ekonomika_inzinerija_017_bingham_canyon_vario_kasykla.webp",
+    "clue": "Giliausias žmogaus iškastas atvirasis karjeras pasaulyje (>1,2 km gylio, 4 km skersmens) prie Solt Leik Sičio, matomas iš kosmoso.",
+    "facts": [
+      "Kasama nuo 1906 m.; išgauta daugiau vario nei bet kurioje kitoje pasaulio kasykloje (taip pat aukso ir molibdeno).",
+      "2013 m. čia įvyko didžiausia nevulkaninė nuošliauža šiuolaikinėje Š. Amerikos istorijoje (išvengta aukų dėl radarų stebėsenos).",
+      "Priklauso Rio Tinto korporacijai."
+    ],
+    "tags": [
+      "kasykla",
+      "palydovas"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_018_grasbergo_aukso_ir_vario_kasykla",
+    "name": "Grasbergo aukso ir vario kasykla",
+    "wiki_query": "Grasberg mine",
+    "country": "Indonezija (Papua)",
+    "continent": "Okeanija",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": -4.053,
+    "lng": 137.116,
+    "image": "images/objects/ekonomika_inzinerija_018_grasbergo_aukso_ir_vario_kasykla.webp",
+    "clue": "Didžiausia aukso ir antra didžiausia vario kasykla pasaulyje, įrengta >4100 m aukštyje Naujosios Gvinėjos atogrąžų kalnuose prie Puncak Jaya.",
+    "facts": [
+      "Po atvirojo karjero išsekimo perėjo prie didžiausios pasaulyje požeminės kasybos.",
+      "Sunkus ekologinis pėdsakas: milijonai tonų uolienų atliekų (tailings) nuplaunamos į Ajkwa upės sistemą.",
+      "Svarbus Indonezijos biudžeto šaltinis ir vietinių papuasų socialinių konfliktų židinys."
+    ],
+    "tags": [
+      "kasykla",
+      "mineralai"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_019_escondida_vario_kasykla",
+    "name": "Escondida vario kasykla",
+    "wiki_query": "Escondida",
+    "country": "Čilė (Atakama)",
+    "continent": "Pietų Amerika",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": -24.2667,
+    "lng": -69.0667,
+    "image": "images/objects/ekonomika_inzinerija_019_escondida_vario_kasykla.webp",
+    "clue": "Didžiausia pasaulyje vario gavybos kasykla (~5 % viso pasaulio vario!), veikianti 3050 m aukštyje Atakamos dykumoje.",
+    "facts": [
+      "Dėl gėlo vandens trūkumo dykumoje kasykla pastatė didžiules jūros vandens gėlinimo gamyklas Ramiojo vandenyno pakrantėje ir pumpuoja vandenį 180 km į kalnus!",
+      "Varis kritiškai būtinas energetinei transformacijai (elektros tinklams, vėjo jėgainėms, elektromobiliams).",
+      "Čilė išgauna ~25 % viso pasaulio vario."
+    ],
+    "tags": [
+      "kasykla",
+      "varis"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_020_kirunos_gelezies_kasykla",
+    "name": "Kirunos geležies kasykla",
+    "wiki_query": "Kiruna Mine",
+    "country": "Švedija (Laplandija)",
+    "continent": "Europa",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 67.8558,
+    "lng": 20.2253,
+    "image": "images/objects/ekonomika_inzinerija_020_kirunos_gelezies_kasykla.webp",
+    "clue": "Didžiausia pasaulyje požeminė geležies rūdos kasykla už Šiaurės poliaračio, dėl kurios grunto sėdimo visas Kirunos miestas perkeliamas 3 km į rytus!",
+    "facts": [
+      "2023 m. šalia atrasti didžiausi Europoje retųjų žemių elementų (Per Geijer) telkiniai — strategiškai svarbu ES žaliajai pertvarkai.",
+      "Rūda elektriniu geležinkeliu gabenama į neužšąlantį Narviko uostą Norvegijoje.",
+      "Valstybinė bendrovė LKAB vysto „žaliojo plieno“ (HYBRIT su vandeniliu) technologiją."
+    ],
+    "tags": [
+      "kasykla",
+      "europa",
+      "aktualijos"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_021_bayan_obo_retuju_zemiu_kasykla",
+    "name": "Bayan Obo retųjų žemių kasykla",
+    "wiki_query": "Bayan Obo Mining District",
+    "country": "Kinija (Vidinė Mongolija)",
+    "continent": "Azija",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 41.797,
+    "lng": 109.969,
+    "image": "images/objects/ekonomika_inzinerija_021_bayan_obo_retuju_zemiu_kasykla.webp",
+    "clue": "Didžiausias pasaulyje retųjų žemių elementų (REE — neodimio, disprozio ir kt.) telkinys, suteikiantis Kinijai dominavimą žaliosios energetikos grandinėse.",
+    "facts": [
+      "Kasykla aprūpina ~40–45 % pasaulio retųjų žemių (o Kinija kontroliuoja ~85–90 % jų perdirbimo!).",
+      "Šalia Baotou miesto susiformavo milžiniškas toksiškas radioaktyviųjų atliekų (torio) tvenkinys.",
+      "Kritiniai mineralai būtini vėjo turbinų magnetams, elektromobiliams ir gynybos technologijoms."
+    ],
+    "tags": [
+      "mineralai",
+      "geopolitika",
+      "kinija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_022_ghawar_naftos_telkinys",
+    "name": "Ghawar naftos telkinys",
+    "wiki_query": "Ghawar Field",
+    "country": "Saudo Arabija",
+    "continent": "Azija",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 25.43,
+    "lng": 49.62,
+    "image": "images/objects/ekonomika_inzinerija_022_ghawar_naftos_telkinys.webp",
+    "clue": "Didžiausias pasaulyje tradicinis sausumos naftos telkinys (280 × 30 km) Rytų Saudo Arabijoje, priklausantis „Saudi Aramco“.",
+    "facts": [
+      "Per savo istoriją davė daugiau nei pusę visos Saudo Arabijos išgautos naftos.",
+      "Itin žema gavybos savikaina (<10 USD/barelį) suteikia Saudo Arabijai OPEC+ rinkos kontrolės galią.",
+      "Nafta vamzdynais teka į Ras Tanuros terminalą Persijos įlankoje ir Janbu prie Raudonosios jūros."
+    ],
+    "tags": [
+      "energetika",
+      "nafta"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_023_atabaskos_naftingieji_smeliai",
+    "name": "Atabaskos naftingieji smėliai",
+    "wiki_query": "Athabasca oil sands",
+    "country": "Kanada (Alberta)",
+    "continent": "Šiaurės Amerika",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 57.0,
+    "lng": -111.5,
+    "image": "images/objects/ekonomika_inzinerija_023_atabaskos_naftingieji_smeliai.webp",
+    "clue": "Vieni didžiausių pasaulyje netradicinės sunkiosios naftos (bitumo) klodų borealinėje taigoje — didelis anglies pėdsakas ir atvirų karjerų žala.",
+    "facts": [
+      "Bitumui išgauti reikalingi dideli gamtinių dujų (garui) ir vandens ištekliai (Atabaskos upė).",
+      "Kanada dėl šių telkinių turi 3–4 didžiausias naftos atsargas pasaulyje.",
+      "Klasikinis aplinkosaugos vs. energetinio saugumo (Keystone XL / Trans Mountain) debatas."
+    ],
+    "tags": [
+      "energetika",
+      "ekologija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_024_kolvezio_kobalto_juosta_katanga",
+    "name": "Kolvezio kobalto juosta (Katanga)",
+    "wiki_query": "Kolwezi",
+    "country": "Kongo DR",
+    "continent": "Afrika",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": -10.7167,
+    "lng": 25.4724,
+    "image": "images/objects/ekonomika_inzinerija_024_kolvezio_kobalto_juosta_katanga.webp",
+    "clue": "Pasaulio kobalto sostinė — Kongo DR išgauna ~70–74 % pasaulio kobalto, būtino ličio jonų baterijoms, bet susiduria su amatinių kasyklų problemomis.",
+    "facts": [
+      "„Išteklių prakeikimo“ (resource curse) ir vaikų darbo etikos iššūkis žaliosios energetikos tiekimo grandinėse.",
+      "Didžiąją dalį pramoninių kasyklų ir perdirbimo kontroliuoja Kinijos bendrovės.",
+      "JAV ir ES finansuoja Lobito geležinkelio koridorių į Angolos uostą alternatyviam eksportui."
+    ],
+    "tags": [
+      "mineralai",
+      "ib_case",
+      "afrika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_025_roterdamo_uostas_maasvlakte_2",
+    "name": "Roterdamo uostas (Maasvlakte 2)",
+    "wiki_query": "Port of Rotterdam",
+    "country": "Nyderlandai",
+    "continent": "Europa",
+    "category": "Megauostai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 51.955,
+    "lng": 4.02,
+    "image": "images/objects/ekonomika_inzinerija_025_roterdamo_uostas_maasvlakte_2.webp",
+    "clue": "Didžiausias Europos jūrų uostas Reino–Maso žiotyse (Europos vartai), išplėstas į Šiaurės jūrą dirbtine Maasvlakte 2 žeme.",
+    "facts": [
+      "~440 mln. tonų krovinių per metus; visiškai automatizuoti konteinerių terminalai be vairuotojų.",
+      "Svarbiausias Europos naftos perdirbimo, chemijos ir būsimo žaliojo vandenilio importo mazgas.",
+      "Sujungtas su Vokietijos Rūro pramonės rajonu baržomis ir Betuweroute krovininiu geležinkeliu."
+    ],
+    "tags": [
+      "uostas",
+      "europa",
+      "ekonomika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_026_singapuro_uostas_tuas_mega_port",
+    "name": "Singapūro uostas (Tuas Mega Port)",
+    "wiki_query": "Port of Singapore",
+    "country": "Singapūras",
+    "continent": "Azija",
+    "category": "Megauostai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 1.264,
+    "lng": 103.82,
+    "image": "images/objects/ekonomika_inzinerija_026_singapuro_uostas_tuas_mega_port.webp",
+    "clue": "Didžiausias pasaulyje konteinerių perkrovimo (transshipment) ir laivų kuro (bunkering) uostas Malakos sąsiaurio pabaigoje.",
+    "facts": [
+      "Statomas visiškai automatizuotas Tuas megauostas dirbtinėje žemėje (talpins 65 mln. TEU/m.).",
+      "Miesto-valstybės be jokių gamtinių išteklių ekonominės sėkmės pamatas (strateginė geografinė padėtis!).",
+      "Sujungtas su >600 uostų 120-yje šalių."
+    ],
+    "tags": [
+      "uostas",
+      "prekyba"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_027_sanchajaus_uostas_yangshan",
+    "name": "Šanchajaus uostas (Yangshan)",
+    "wiki_query": "Port of Shanghai",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Megauostai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 30.625,
+    "lng": 122.065,
+    "image": "images/objects/ekonomika_inzinerija_027_sanchajaus_uostas_yangshan.webp",
+    "clue": "Didžiausias pasaulyje konteinerių uostas (>50 mln. TEU/m. 2024 m.), kurio giliavandenis Yangshan terminalas pastatytas salose už 32,5 km ilgio Donghai tilto.",
+    "facts": [
+      "Jangdzės deltos eksporto vartai — Kinijos „pasaulio fabriko“ širdis.",
+      "Donghai tiltas buvo vienas pirmųjų pasaulyje ilgųjų jūrinio tipo tiltų.",
+      "Ketvirtasis terminalas veikia kaip visiškai automatizuotas „tamsusis uostas“."
+    ],
+    "tags": [
+      "uostas",
+      "kinija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_028_antverpeno_briuges_uostas",
+    "name": "Antverpeno–Briugės uostas",
+    "wiki_query": "Port of Antwerp-Bruges",
+    "country": "Belgija",
+    "continent": "Europa",
+    "category": "Megauostai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 51.26,
+    "lng": 4.35,
+    "image": "images/objects/ekonomika_inzinerija_028_antverpeno_briuges_uostas.webp",
+    "clue": "Antras didžiausias Europos uostas (Šeldės estuarijoje, 88 km nuo jūros!) ir didžiausias Europos chemijos pramonės bei automobilių perkrovimo klasteris.",
+    "facts": [
+      "2022 m. susijungė Antverpeno ir Zebriugės (SGD terminalas!) uostai.",
+      "Pagrindiniai Europos vartai prekybai su Šiaurės Amerika ir Vakarų Afrika.",
+      "Gilus įsiterpimas į žemyną mažina sausumos transporto kaštus į Prancūziją ir Vokietiją."
+    ],
+    "tags": [
+      "uostas",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_029_busano_uostas",
+    "name": "Busano uostas",
+    "wiki_query": "Port of Busan",
+    "country": "Pietų Korėja",
+    "continent": "Azija",
+    "category": "Megauostai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 35.1,
+    "lng": 129.04,
+    "image": "images/objects/ekonomika_inzinerija_029_busano_uostas.webp",
+    "clue": "Antras didžiausias pasaulyje konteinerių perkrovimo uostas (po Singapūro) ir pagrindiniai Pietų Korėjos eksporto (automobilių, elektronikos) vartai.",
+    "facts": [
+      "Svarbiausias Ramiojo vandenyno (Trans-Pacific) maršruto mazgas Šiaurės Rytų Azijoje.",
+      "Apsaugotas nuo taifūnų natūralios įlankos ir salų.",
+      "Netoli Ulsano — didžiausios pasaulyje automobilių (Hyundai) ir laivų statyklų koncentracijos."
+    ],
+    "tags": [
+      "uostas",
+      "koreja"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_030_auksiniu_vartu_tiltas_golden_gate",
+    "name": "Auksinių Vartų tiltas (Golden Gate)",
+    "wiki_query": "Golden Gate Bridge",
+    "country": "JAV (San Fransiskas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 37.8199,
+    "lng": -122.4783,
+    "image": "images/objects/ekonomika_inzinerija_030_auksiniu_vartu_tiltas_golden_gate.webp",
+    "clue": "1937 m. 2,7 km ilgio kabamasis tiltas per Golden Gate sąsiaurį, nudažytas „Tarptautine oranžine“ spalva dėl geresnio matomumo Ramiojo vandenyno rūke.",
+    "facts": [
+      "Rūką sukelia šalta Kalifornijos srovė, atšaldanti šiltą drėgną orą (advekcinis rūkas).",
+      "Prisitaikytas prie seisminio San Andrėjaso lūžio aktyvumo.",
+      "San Fransisko ir JAV Vakarų pakrantės inžinerijos simbolis."
+    ],
+    "tags": [
+      "tiltas",
+      "srove"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_031_mijo_viadukas_millau_viaduct",
+    "name": "Mijo viadukas (Millau Viaduct)",
+    "wiki_query": "Millau Viaduct",
+    "country": "Prancūzija",
+    "continent": "Europa",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 44.0775,
+    "lng": 3.0228,
+    "image": "images/objects/ekonomika_inzinerija_031_mijo_viadukas_millau_viaduct.webp",
+    "clue": "Aukščiausias pasaulio tiltas pagal konstrukcijos aukštį (343 m — aukštesnis už Eifelio bokštą!), nutiestas per Tarno upės slėnį Centriniame masyve.",
+    "facts": [
+      "Atidarytas 2004 m. (arch. Norman Foster); panaikino ilgus vasaros automobilių kamščius tarp Paryžiaus ir Viduržemio jūros.",
+      "Vantinis 7 pilonų tiltas dažnai stūkso virš slėnio debesų jūros.",
+      "Šiuolaikinės Europos kelių inžinerijos šedevras."
+    ],
+    "tags": [
+      "tiltas",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_032_honkongo_dzuhajaus_makao_tiltas",
+    "name": "Honkongo–Džuhajaus–Makao tiltas",
+    "wiki_query": "Hong Kong–Zhuhai–Macau Bridge",
+    "country": "Kinija (Perlų upės delta)",
+    "continent": "Azija",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 22.28,
+    "lng": 113.78,
+    "image": "images/objects/ekonomika_inzinerija_032_honkongo_dzuhajaus_makao_tiltas.webp",
+    "clue": "Ilgiausia pasaulyje jūros perėja (55 km tiltų, dirbtinių salų ir 6,7 km povandeninio tunelio), jungianti Honkongą, Makao ir Džuhajų.",
+    "facts": [
+      "Sutrumpino kelionę per Perlų upės estuariją nuo 4 val. iki 45 min. („Didžiosios įlankos“ megaregionas).",
+      "Povandeninis tunelis įrengtas tam, kad nekliudytų didžiausiems pasaulio konteinervežiams ir Honkongo oro uostui.",
+      "Atlaiko 8 balų žemės drebėjimus ir supertaifūnus."
+    ],
+    "tags": [
+      "tiltas",
+      "kinija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_033_gotardo_bazinis_tunelis",
+    "name": "Gotardo bazinis tunelis",
+    "wiki_query": "Gotthard Base Tunnel",
+    "country": "Šveicarija (Alpės)",
+    "continent": "Europa",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 46.6,
+    "lng": 8.76,
+    "image": "images/objects/ekonomika_inzinerija_033_gotardo_bazinis_tunelis.webp",
+    "clue": "Ilgiausias (57,1 km) ir giliausias (iki 2300 m po uolomis) geležinkelio tunelis pasaulyje, leidžiantis greitiesiems ir krovininiams traukiniams kirsti Alpes lygumoje.",
+    "facts": [
+      "Perkėlė krovinių srautą tarp Roterdamo ir Genujos nuo vilkikų ant elektrinių traukinių (Alpių gamtosauga!).",
+      "Atidarytas 2016 m.; kelionę iš Ciuricho į Milaną sutrumpino 1 valanda.",
+      "Klasikinis Europos transporto koridorių (TEN-T) inžinerijos pavyzdys."
+    ],
+    "tags": [
+      "tunelis",
+      "alpes"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_034_deltos_darbai_maeslantkering_nyderlandai",
+    "name": "Deltos darbai (Maeslantkering, Nyderlandai)",
+    "wiki_query": "Delta Works",
+    "country": "Nyderlandai",
+    "continent": "Europa",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 51.955,
+    "lng": 4.1636,
+    "image": "images/objects/placeholder.svg",
+    "clue": "Didžiausia pasaulyje pakrančių apsaugos nuo audrų patvankų sistema, pastatyta po 1953 m. Šiaurės jūros potvynio (1836 aukos).",
+    "facts": [
+      "Maeslantkering prie Roterdamo — du Eifelio bokšto dydžio judantys plieniniai vartai, automatiškai užsidarantys pakilus vandeniui +3 m!",
+      "Oosterscheldekering — atidaroma užtvanka, išsauganti sūraus vandens potvynių ekosistemą.",
+      "Klasikinis IB „Posibilizmo“ (žmogus nugali gamtos ribas) ir prisitaikymo prie jūros lygio kilimo pavyzdys."
+    ],
+    "tags": [
+      "inzinerija",
+      "nyderlandai",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_035_venecijos_mose_potvyniu_barjeras",
+    "name": "Venecijos MOSE potvynių barjeras",
+    "wiki_query": "MOSE",
+    "country": "Italija (Venecija)",
+    "continent": "Europa",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 45.43,
+    "lng": 12.43,
+    "image": "images/objects/ekonomika_inzinerija_035_venecijos_mose_potvyniu_barjeras.webp",
+    "clue": "78 povandeninių mobilų geltonų vartų sistema trijuose Venecijos lagūnos sąsiauriuose, pakylanti suslėgtu oru per „acqua alta“ potvynius.",
+    "facts": [
+      "Pradėjo veikti 2020 m. ir jau keliasdešimt kartų išgelbėjo Šv. Morkaus aikštę nuo užtvindymo.",
+      "Kaina viršijo 6 mlrd. €; ekologai baiminasi, kad dažnas lagūnos uždarymas pablogins vandens apykaitą.",
+      "Būtinas atsakas į dvigubą problemą: jūros lygio kilimą + Venecijos grunto sėdimą."
+    ],
+    "tags": [
+      "inzinerija",
+      "venecija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_036_gvianos_kosmodromas_kuru",
+    "name": "Gvianos kosmodromas (Kuru)",
+    "wiki_query": "Guiana Space Centre",
+    "country": "Prancūzijos Gviana (ES)",
+    "continent": "Pietų Amerika",
+    "category": "Kosmodromai ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 5.236,
+    "lng": -52.768,
+    "image": "images/objects/ekonomika_inzinerija_036_gvianos_kosmodromas_kuru.webp",
+    "clue": "Europos kosmoso agentūros (ESA) paleidimo bazė vos 5° į šiaurę nuo pusiaujo — idealiausia Žemės vieta geostacionariniams palydovams (Ariane 6).",
+    "facts": [
+      "Arti pusiaujo Žemės sukimosi greitis didžiausias (+460 m/s „nemokamas“ postūmis į rytus!) ir atviras Atlanto vandenynas saugumui.",
+      "Dėl šio kosmodromo Prancūzijos Gviana yra ES dalis ir naudoja eurą Pietų Amerikoje!",
+      "Iš čia 2021 m. paleistas James Webb kosminis teleskopas."
+    ],
+    "tags": [
+      "kosmodromas",
+      "geografija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_037_baikonuro_kosmodromas",
+    "name": "Baikonūro kosmodromas",
+    "wiki_query": "Baikonur Cosmodrome",
+    "country": "Kazachstanas (nuomoja Rusija)",
+    "continent": "Azija",
+    "category": "Kosmodromai ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 45.965,
+    "lng": 63.305,
+    "image": "images/objects/ekonomika_inzinerija_037_baikonuro_kosmodromas.webp",
+    "clue": "Pirmasis ir didžiausias pasaulyje kosmodromas sausoje Kazachstano stepėje (1957 m. Sputnik, 1961 m. J. Gagarinas).",
+    "facts": [
+      "Rusija nuomoja teritoriją iš Kazachstano iki 2050 m. (~115 mln. USD/m.); nuolat keliamos ekologinės pretenzijos dėl toksiško heptilo kuro.",
+      "Pasirinktas dėl žemos platumos (46°), giedro klimato ir tuščių stepių raketų pakopoms kristi.",
+      "Šiuo metu Rusija dalį paleidimų kelia į naują Vostočnyj kosmodromą Tolimuosiuose Rytuose."
+    ],
+    "tags": [
+      "kosmodromas",
+      "azija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_038_kenedzio_kosmoso_centras_kanaveralo_kysulys",
+    "name": "Kenedžio kosmoso centras (Kanaveralo kyšulys)",
+    "wiki_query": "Kennedy Space Center",
+    "country": "JAV (Florida)",
+    "continent": "Šiaurės Amerika",
+    "category": "Kosmodromai ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 28.5729,
+    "lng": -80.649,
+    "image": "images/objects/ekonomika_inzinerija_038_kenedzio_kosmoso_centras_kanaveralo_kysulys.webp",
+    "clue": "Pagrindinė JAV pilotuojamų skrydžių bazė (Apollo, Space Shuttle, SpaceX Falcon 9, Artemis) žemoje 28,5° platumoje prie atviro Atlanto.",
+    "facts": [
+      "Apsupta Merritt Island gamtos draustinio (aligatoriai, lamantinai) — kosmodromų saugos zonos dažnai tampa gamtos oazėmis!",
+      "Floridos pakrantė pažeidžiama uraganų ir kylančio jūros lygio.",
+      "Daugiausia orbitalinių paleidimų pasaulyje dėka daugkartinių SpaceX raketų."
+    ],
+    "tags": [
+      "kosmodromas",
+      "jav"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_039_cernobylio_draudziamoji_zona",
+    "name": "Černobylio draudžiamoji zona",
+    "wiki_query": "Chernobyl Exclusion Zone",
+    "country": "Ukraina",
+    "continent": "Europa",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 51.389,
+    "lng": 30.0994,
+    "image": "images/objects/ekonomika_inzinerija_039_cernobylio_draudziamoji_zona.webp",
+    "clue": "30 km spindulio apleista zona aplink 1986 m. sprogusią AE (su Pripetės miestu-vaiduokliu) ir 2016 m. uždėtu Naujuoju saugiuoju gaubtu.",
+    "facts": [
+      "1986 m. balandžio 26 d. katastrofa paskleidė radioaktyvius debesis per Baltarusiją, Ukrainą, Lietuvą ir Skandinaviją.",
+      "Netikėtas ekologinis efektas: be žmonių zona tapo vienu didžiausių Europos laukinės gamtos (vilkų, Prževalskio arklių) rezervatų.",
+      "2022 m. pradžioje buvo trumpam okupuota, pabrėžiant branduolinių objektų riziką karuose."
+    ],
+    "tags": [
+      "energetika",
+      "pavojai",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_040_noor_ouarzazate_saules_elektrine",
+    "name": "Noor Ouarzazate saulės elektrinė",
+    "wiki_query": "Ouarzazate Solar Power Station",
+    "country": "Marokas",
+    "continent": "Afrika",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 31.049,
+    "lng": -6.863,
+    "image": "images/objects/ekonomika_inzinerija_040_noor_ouarzazate_saules_elektrine.webp",
+    "clue": "Vienas didžiausių pasaulyje koncentruotos saulės energijos (CSP) kompleksų (580 MW) Sacharos pakraštyje su išlydytų druskų šilumos kaupikliais.",
+    "facts": [
+      "Išlydytos druskos leidžia gaminti elektrą dar 7 valandas po saulėlydžio!",
+      "Padeda Marokui (neturinčiam naftos/dujų!) tapti Šiaurės Afrikos žaliosios energijos ir žaliojo vandenilio lydere.",
+      "Iššūkis dykumoje: veidrodžių plovimui ir aušinimui reikalingas vanduo iš Mansour Eddahbi tvenkinio."
+    ],
+    "tags": [
+      "energetika",
+      "atsinaujinanti",
+      "afrika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_041_hellishei_i_geotermine_elektrine_ir_carbfix",
+    "name": "Hellisheiði geoterminė elektrinė ir CarbFix",
+    "wiki_query": "Hellisheiði Power Station",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 64.037,
+    "lng": -21.401,
+    "image": "images/objects/ekonomika_inzinerija_041_hellishei_i_geotermine_elektrine_ir_carbfix.webp",
+    "clue": "Viena didžiausių pasaulyje geoterminių elektrinių (303 MW elektros + 200 MW šilumos Reikjavikui) ir tiesioginio CO₂ surinkimo iš oro (Orca / Mammoth) centras.",
+    "facts": [
+      "CarbFix technologija: CO₂ ištirpinamas vandenyje ir suleidžiamas į porėtą bazaltą, kur per 2 metus virsta kietu karbonatiniu akmeniu!",
+      "Klasikinis žiedinės švarios energetikos ir anglies sekvestracijos pavyzdys.",
+      "Stūkso ant Hengill vulkaninės sistemos."
+    ],
+    "tags": [
+      "geotermija",
+      "klimatas",
+      "islandija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_042_cern_didysis_hadronu_greitintuvas",
+    "name": "CERN (Didysis hadronų greitintuvas)",
+    "wiki_query": "CERN",
+    "country": "Šveicarija / Prancūzija (Ženeva)",
+    "continent": "Europa",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 46.233,
+    "lng": 6.0557,
+    "image": "images/objects/ekonomika_inzinerija_042_cern_didysis_hadronu_greitintuvas.webp",
+    "clue": "Didžiausia pasaulyje dalelių fizikos laboratorija su 27 km požeminiu žiedu po Šveicarijos–Prancūzijos siena, kur 1989 m. sukurtas WWW, o 2012 m. atrastas Higso bozonas.",
+    "facts": [
+      "Lietuva yra CERN asocijuotoji narė nuo 2018 m.",
+      "Pavyzdinis tarptautinio mokslinio bendradarbiavimo ir tarpvalstybinės infrastruktūros projektas.",
+      "100 m po žeme sukuriamos sąlygos, panašios į akimirkas po Didžiojo sprogimo."
+    ],
+    "tags": [
+      "mokslas",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_043_svalbardo_pasauline_seklu_saugykla",
+    "name": "Svalbardo pasaulinė sėklų saugykla",
+    "wiki_query": "Svalbard Global Seed Vault",
+    "country": "Norvegija (Longjyrbienas)",
+    "continent": "Europa",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 78.2357,
+    "lng": 15.4914,
+    "image": "images/objects/ekonomika_inzinerija_043_svalbardo_pasauline_seklu_saugykla.webp",
+    "clue": "„Pasaulio pabaigos saugykla“ — 120 m gylyje į amžinojo įšalo smiltainio kalną iškasta >1,3 mln. žemės ūkio augalų veislių sėklų kopijų bazė.",
+    "facts": [
+      "Net dingus elektrai amžinasis įšalas palaiko natūralią −3…−4 °C temperatūrą (su šaldikliais −18 °C); tačiau 2017 m. dėl Arkties šiltėjimo įėjimo tunelyje ištirpo įšalas ir teko jį hidroizoliuoti!",
+      "2015 m. pirmą kartą prireikė paimti sėklas — Sirijos Alepo genų banko atkūrimui po karo!",
+      "Saugo žmonijos maisto saugumą ir agrobiologinę įvairovę."
+    ],
+    "tags": [
+      "arktis",
+      "maistas",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_044_hornsea_juriniu_vejo_elektriniu_parkas",
+    "name": "Hornsea jūrinių vėjo elektrinių parkas",
+    "wiki_query": "Hornsea Wind Farm",
+    "country": "Jungtinė Karalystė (Šiaurės jūra)",
+    "continent": "Europa",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 53.885,
+    "lng": 1.791,
+    "image": "images/objects/ekonomika_inzinerija_044_hornsea_juriniu_vejo_elektriniu_parkas.webp",
+    "clue": "Didžiausias pasaulyje veikiantis jūrinio vėjo elektrinių kompleksas (>2,5 GW, maitina >2,5 mln. namų ūkių) sekliame Dogerio seklumos regione.",
+    "facts": [
+      "Sekli Šiaurės jūra (~30–40 m gylis) + stiprūs pastovūs vakarų vėjai = idealiausia pasaulio jūrinių vėjo parkų zona.",
+      "Rodo Europos energetinės geografijos posūkį nuo Šiaurės jūros naftos prie Šiaurės jūros vėjo.",
+      "Panašūs jūriniai parkai planuojami ir Baltijos jūroje (Curonian Nord prie Lietuvos)."
+    ],
+    "tags": [
+      "energetika",
+      "atsinaujinanti",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_045_belo_monte_ir_baihetano_hidroelektrines",
+    "name": "Belo Monte ir Baihetano hidroelektrinės",
+    "wiki_query": "Baihetan Dam",
+    "country": "Kinija / Brazilija",
+    "continent": "Azija",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 27.22,
+    "lng": 102.9,
+    "image": "images/objects/ekonomika_inzinerija_045_belo_monte_ir_baihetano_hidroelektrines.webp",
+    "clue": "Baihetanas (16 GW, Jangdzės aukštupys, 2022 m.) — antra galingiausia elektrinė pasaulyje po Trijų Tarpeklių; Belo Monte (11,2 GW, Šingu upė) — prieštaringa Amazonijos HE.",
+    "facts": [
+      "Baihetanas naudoja 16 gigantiškų 1 GW turbinų ir siunčia žaliąją elektrą UHV linijomis į Rytų Kinijos megamiesčius.",
+      "Belo Monte sukėlė vietinių indėnų (Kayapó) protestus ir smarkiai paveikė Šingu upės žuvų ekosistemas sausais metais.",
+      "Iliustruoja hidroenergijos sugrįžimą ir aplinkosaugines dilemas."
+    ],
+    "tags": [
+      "he",
+      "energetika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_046_akosombo_uztvanka_voltos_tvenkinys",
+    "name": "Akosombo užtvanka (Voltos tvenkinys)",
+    "wiki_query": "Akosombo Dam",
+    "country": "Gana",
+    "continent": "Afrika",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 6.299,
+    "lng": 0.059,
+    "image": "images/objects/ekonomika_inzinerija_046_akosombo_uztvanka_voltos_tvenkinys.webp",
+    "clue": "1965 m. užtvanka, sukūrusi didžiausią pasaulyje dirbtinį ežerą pagal paviršiaus plotą (Voltos tvenkinys — 8502 km², užima 3,6 % visos Ganos!).",
+    "facts": [
+      "Pastatyta boksito–aliuminio pramonės elektrai ir Ganos industrializacijai; užtvindė 700 kaimų (perkelta 80 000 žmonių).",
+      "Suaktyvino šistosomozės ir upinio aklumo ligas bei pakrantės eroziją Toge ir Benine.",
+      "Klasikinis Afrikos didžiųjų užtvankų pamokų pavyzdys."
+    ],
+    "tags": [
+      "he",
+      "afrika"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_047_tarbelos_uztvanka",
+    "name": "Tarbelos užtvanka",
+    "wiki_query": "Tarbela Dam",
+    "country": "Pakistanas (Indas)",
+    "continent": "Azija",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 34.089,
+    "lng": 72.698,
+    "image": "images/objects/ekonomika_inzinerija_047_tarbelos_uztvanka.webp",
+    "clue": "Didžiausia žemės užpilto tipo (earth-filled) užtvanka pasaulyje ant Indo upės — pagrindinis Pakistano drėkinimo ir hidroenergijos (4,88 GW) šaltinis.",
+    "facts": [
+      "Tvenkinys sparčiai užnešamas Himalajų upių dumblu — jau prarado >35 % pradinės talpos!",
+      "Gyvybiškai svarbi Pakistano maisto saugumui (kviečiai, medvilnė, ryžiai).",
+      "Indo vandenų sutarties (1960 m.) infrastruktūros širdis."
+    ],
+    "tags": [
+      "he",
+      "azija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_048_lamanso_tunelis_eurotunnel",
+    "name": "Lamanšo tunelis (Eurotunnel)",
+    "wiki_query": "Channel Tunnel",
+    "country": "Jungtinė Karalystė / Prancūzija",
+    "continent": "Europa",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 51.01,
+    "lng": 1.5,
+    "image": "images/objects/ekonomika_inzinerija_048_lamanso_tunelis_eurotunnel.webp",
+    "clue": "50,5 km ilgio geležinkelio tunelis po Doveryje esančiu Lamanšo sąsiauriu su ilgiausia pasaulyje povandenine atkarpa (37,9 km), išgręžtas minkštoje kreidos mergelio storymėje.",
+    "facts": [
+      "Atidarytas 1994 m. — Eurostar greitieji traukiniai sujungė Londoną su Paryžiumi per 2 val. 15 min. (perėmė >75 % oro keleivių srauto!).",
+      "Trys atskiri vamzdžiai: du geležinkelio ir vienas vidurinis aptarnavimo/evakuacijos tunelis.",
+      "Po Brexit tapo kritiniu krovinių muitinės patikros tašku."
+    ],
+    "tags": [
+      "tunelis",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_049_seikano_tunelis_ir_akasio_sasiaurio_tiltas",
+    "name": "Seikano tunelis ir Akašio sąsiaurio tiltas",
+    "wiki_query": "Akashi Kaikyō Bridge",
+    "country": "Japonija",
+    "continent": "Azija",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 34.617,
+    "lng": 135.021,
+    "image": "images/objects/ekonomika_inzinerija_049_seikano_tunelis_ir_akasio_sasiaurio_tiltas.webp",
+    "clue": "Japonijos 4 pagrindinių salų sujungimo šedevrai: 53,8 km Seikano povandeninis tunelis (Honšiu–Hokaidas) ir Akašio tiltas (1991 m pagrindinis tarpatramis, Honšiu–Šikoku).",
+    "facts": [
+      "1995 m. Kobės žemės drebėjimas dar statomą Akašio tiltą ištiesė beveik 1 metru, tačiau konstrukcija atlaikė!",
+      "2022 m. Turkijos 1915 m. Čanakalės tiltas per Dardanelus (2023 m tarpatramis) aplenkė Akašį kaip ilgiausias kabamasis tiltas pasaulyje.",
+      "Iliustruoja seisminės inžinerijos aukštumas."
+    ],
+    "tags": [
+      "tiltas",
+      "tunelis"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_050_temzes_potvyniu_barjeras_thames_barrier",
+    "name": "Temzės potvynių barjeras (Thames Barrier)",
+    "wiki_query": "Thames Barrier",
+    "country": "Jungtinė Karalystė (Londonas)",
+    "continent": "Europa",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 51.497,
+    "lng": 0.037,
+    "image": "images/objects/ekonomika_inzinerija_050_temzes_potvyniu_barjeras_thames_barrier.webp",
+    "clue": "10 pasukamų plieninių vartų sistema Temzės estuarijoje (atidaryta 1984 m.), sauganti 1,4 mln. Londono gyventojų ir finansų centrą nuo Šiaurės jūros audrų patvankų.",
+    "facts": [
+      "Iš pradžių uždarytas 1–2 kartus per metus, pastaraisiais metais dėl jūros lygio kilimo ir stipresnių audrų uždaromas dažniau (>200 kartų per visą istoriją).",
+      "Planuojama modernizacija iki 2070 m. (Thames Estuary 2100 planas).",
+      "Pietryčių Anglija lėtai grimzta (poledyninis izostatinis sėdimas, kol Škotija kyla!)."
+    ],
+    "tags": [
+      "inzinerija",
+      "klimatas"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_051_kalgurlio_super_pit_ir_kimberlio_didzioji_skyl",
+    "name": "Kalgurlio „Super Pit“ ir Kimberlio „Didžioji skylė“",
+    "wiki_query": "Super Pit gold mine",
+    "country": "Australija / PAR",
+    "continent": "Okeanija",
+    "category": "Kasyklos ir ištekliai",
+    "pack": "ekonomika_inzinerija",
+    "lat": -30.778,
+    "lng": 121.503,
+    "image": "images/objects/ekonomika_inzinerija_051_kalgurlio_super_pit_ir_kimberlio_didzioji_skyl.webp",
+    "clue": "Du ikoniški kasybos krateriai: Kalgurlio Super Pit (3,5 km ilgio atvirasis aukso karjeras Vakarų Australijoje) ir Kimberlio Big Hole (PAR — didžiausia rankomis iškasta deimantų kasykla!).",
+    "facts": [
+      "Kimberlio kasykla davė pavadinimą „kimberlito vamzdžiams“ — vulkaninėms uolienoms, kuriose randami deimantai!",
+      "Kalgurlį dykumoje vanduo pasiekia 560 km ilgio Goldfields vamzdynu iš Perto (XX a. pr. inžinerinis stebuklas).",
+      "Pavyzdys, kaip naudingosios iškasenos sukuria miestus negyvenamose dykumose."
+    ],
+    "tags": [
+      "kasykla",
+      "geologija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_052_tanger_med_ir_dzebel_ali_jebel_ali_uostai",
+    "name": "Tanger-Med ir Džebel Ali (Jebel Ali) uostai",
+    "wiki_query": "Tanger-Med",
+    "country": "Marokas / JAE",
+    "continent": "Afrika",
+    "category": "Megauostai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 35.88,
+    "lng": -5.5,
+    "image": "images/objects/ekonomika_inzinerija_052_tanger_med_ir_dzebel_ali_jebel_ali_uostai.webp",
+    "clue": "Du sparčiausiai iškilę naujosios kartos logistikos gigantai: Tanger-Med (didžiausias Afrikos ir Viduržemio jūros konteinerių uostas prie Gibraltaro) ir Jebel Ali (didžiausias Artimųjų Rytų uostas Dubajuje).",
+    "facts": [
+      "Tanger-Med su laisvąja pramonės zona pavertė Maroką didžiausiu Afrikos automobilių (Renault, Stellantis) eksportuotoju į Europą!",
+      "Jebel Ali su laisvąja zona (JAFZA) aptarnauja prekybą tarp Azijos, Europos ir Rytų Afrikos.",
+      "Rodo pasaulinių tiekimo grandinių diversifikaciją (nearshoring)."
+    ],
+    "tags": [
+      "uostas",
+      "prekyba"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_053_los_andzelo_long_bico_uostu_kompleksas",
+    "name": "Los Andželo / Long Bičo uostų kompleksas",
+    "wiki_query": "Port of Los Angeles",
+    "country": "JAV (Kalifornija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Megauostai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 33.74,
+    "lng": -118.27,
+    "image": "images/objects/ekonomika_inzinerija_053_los_andzelo_long_bico_uostu_kompleksas.webp",
+    "clue": "Didžiausias Vakarų pusrutulio konteinerių uostų mazgas (~40 % viso JAV importo iš Azijos!), tapęs 2021–2022 m. pasaulinės tiekimo grandinių spūsties simboliu.",
+    "facts": [
+      "Konteinervežių eilės prie krantų parodė „Just-in-Time“ pasaulinės logistikos trapumą.",
+      "Intensyvi elektrifikacija ir kranto elektros (shore power) diegimas dėl oro taršos Kalifornijoje.",
+      "Sujungtas su JAV viduriu dviaukščių konteinerių geležinkelio koridoriumi (Alameda Corridor)."
+    ],
+    "tags": [
+      "uostas",
+      "prekyba"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_054_iter_termobranduolinis_reaktorius_kadarasas",
+    "name": "ITER termobranduolinis reaktorius (Kadarašas)",
+    "wiki_query": "ITER",
+    "country": "Prancūzija (Provansas)",
+    "continent": "Europa",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 43.708,
+    "lng": 5.777,
+    "image": "images/objects/ekonomika_inzinerija_054_iter_termobranduolinis_reaktorius_kadarasas.webp",
+    "clue": "Didžiausias pasaulyje tarptautinis termobranduolinės sintezės (tokamako) projektas, kurį kartu stato ES, JAV, Kinija, Japonija, Indija, P. Korėja ir Rusija.",
+    "facts": [
+      "Tikslas — atkurti Saulės branduolio reakciją Žemėje (150 mln. °C plazma magnetiniame lauke) be ilgalaikių radioaktyviųjų atliekų ir CO₂.",
+      "Svarbus ateities energetikos ir mokslo diplomatijos taškas Europoje.",
+      "Statybų pabaiga ir pirmosios plazmos testai nukelti į 2030-uosius."
+    ],
+    "tags": [
+      "energetika",
+      "mokslas"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_055_fukusimos_daiichi_ae_2011_m_pamoka",
+    "name": "Fukušimos Daiichi AE (2011 m. pamoka)",
+    "wiki_query": "Fukushima nuclear accident",
+    "country": "Japonija (Honšiu)",
+    "continent": "Azija",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 37.421,
+    "lng": 141.032,
+    "image": "images/objects/ekonomika_inzinerija_055_fukusimos_daiichi_ae_2011_m_pamoka.webp",
+    "clue": "2011 m. 9,1 Mw Tohokaus žemės drebėjimo ir 14 m cunamio sukelta branduolinė avarija, paskatinusi Vokietiją atsisakyti branduolinės energetikos (Energiewende).",
+    "facts": [
+      "Apsauginė siena buvo suprojektuota tik 5,7 m bangai; užlieti atsarginiai dyzeliniai generatoriai sukėlė 3 reaktorių išsilydymą.",
+      "2023–2025 m. Japonija pradėjo kontroliuojamą išvalyto (tričio) vandens išleidimą į Ramųjį vandenyną (sukėlė geopolitinius ginčus su Kinija).",
+      "Klasikinis sudėtinės (compound hazard: drebėjimas → cunamis → technologinė avarija) katastrofos pavyzdys."
+    ],
+    "tags": [
+      "energetika",
+      "pavojai"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_056_kros_kra_sasmauka_ir_indijos_art_rytu_europos_",
+    "name": "Kros (Kra) sąsmauka ir Indijos–Art. Rytų–Europos koridorius (IMEC)",
+    "wiki_query": "Kra Isthmus",
+    "country": "Tailandas / Indija–ES",
+    "continent": "Azija",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 10.5,
+    "lng": 99.0,
+    "image": "images/objects/ekonomika_inzinerija_056_kros_kra_sasmauka_ir_indijos_art_rytu_europos_.webp",
+    "clue": "Siauriausia Malakos pusiasalio vieta Tailande (44 km), kur dešimtmečius svarstomas kanalas arba „Sausumos tiltas“ (Landbridge), leisiantis aplenkti perpildytą Malakos sąsiaurį.",
+    "facts": [
+      "IMEC (India–Middle East–Europe Economic Corridor) — 2023 m. G20 paskelbtas geležinkelių ir uostų projektas kaip Vakarų ir Indijos atsvara Kinijos BRI.",
+      "Kinijos–Pakistano koridorius (CPEC) per Gvadaro uostą taip pat siekia apeiti Malakos sąsiaurį.",
+      "Svarbūs XXI a. geoeconomikos ir jūrų prekybos maršrutai."
+    ],
+    "tags": [
+      "geopolitika",
+      "prekyba"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_057_doverio_ir_beringo_sasiauriai",
+    "name": "Doverio ir Beringo sąsiauriai",
+    "wiki_query": "Strait of Dover",
+    "country": "JK / Prancūzija · JAV / Rusija",
+    "continent": "Europa",
+    "category": "Kanalai ir sąsiauriai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 51.03,
+    "lng": 1.45,
+    "image": "images/objects/ekonomika_inzinerija_057_doverio_ir_beringo_sasiauriai.webp",
+    "clue": "Doverio (Pa de Kalė) sąsiauris — judriausias pasaulio laivybos sąsiauris (33 km, ~500 laivų/d.) su Lamanšo tuneliu; Beringo sąsiauris (82 km) — vienintelė jungtis tarp Ramiojo ir Arkties vandenynų.",
+    "facts": [
+      "Beringo sąsiauryje tarp Diomedo salų (JAV Mažasis vs. Rusijos Didysis) yra vos 3,8 km atstumas ir eina Tarptautinė datos keitimosi linija (21 val. laiko skirtumas!).",
+      "Doverio sąsiauryje stūkso garsiosios baltosios kreidos uolos (White Cliffs of Dover).",
+      "Doverio sąsiauris yra kritinė migrantų perplaukimo mažomis valtimis trasa."
+    ],
+    "tags": [
+      "sasiauris",
+      "geografija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_059_seikho_zaido_saules_parkas_ir_tengger_dykumos_",
+    "name": "Šeikho Zaido saulės parkas ir Tengger dykumos saulės elektrinė",
+    "wiki_query": "Mohammed bin Rashid Al Maktoum Solar Park",
+    "country": "JAE / Kinija",
+    "continent": "Azija",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 24.75,
+    "lng": 55.37,
+    "image": "images/objects/ekonomika_inzinerija_059_seikho_zaido_saules_parkas_ir_tengger_dykumos_.webp",
+    "clue": "Dykumose kuriami gigavatiniai (3–5+ GW) saulės elektrinių megakompleksai — nuo Dubajaus saulės bokšto (262 m) iki Vakarų Kinijos Gobio/Tenggerio dykumų „Saulės jūrų“.",
+    "facts": [
+      "Kinija 2024 m. įrengė daugiau naujų saulės ir vėjo pajėgumų nei visas likęs pasaulis kartu sudėjus!",
+      "JAE investuoja į saulės ir branduolinę (Barakah AE) energetiką, kad sutaupytų dujas eksportui ir pasiektų Net Zero 2050.",
+      "Rodo dykumų virsmą naujaisiais XXI a. energijos centrais."
+    ],
+    "tags": [
+      "energetika",
+      "atsinaujinanti"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_060_didziosios_diksanso_grande_dixence_ir_guri_uzt",
+    "name": "Didžiosios Diksanso (Grande Dixence) ir Guri užtvankos",
+    "wiki_query": "Grande Dixence Dam",
+    "country": "Šveicarija / Venesuela",
+    "continent": "Europa",
+    "category": "Megaužtvankos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 46.08,
+    "lng": 7.4,
+    "image": "images/objects/ekonomika_inzinerija_060_didziosios_diksanso_grande_dixence_ir_guri_uzt.webp",
+    "clue": "Grande Dixence (285 m) — aukščiausia pasaulyje gravitacinė užtvanka Šveicarijos Alpėse (surenka 35 ledynų tirpsmo vandenį per 100 km tunelių!); Guri (10,2 GW) — pagrindinė Venesuelos HE.",
+    "facts": [
+      "Šveicarijos hidroakumuliacinės ir aukštikalnių HE veikia kaip „Europos elektros baterija“.",
+      "Tirpstant Alpių ledynams keičiasi sezoninis vandens prietakos grafikas.",
+      "Guri HE tiekia ~70 % Venesuelos elektros (2019 m. gedimas sukėlė visos šalies elektros tinklo griūtį)."
+    ],
+    "tags": [
+      "he",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_061_sendzeno_ir_sanchajaus_byd_catl_elektromobiliu",
+    "name": "Šendženo ir Šanchajaus BYD / CATL elektromobilių ir baterijų klasteriai",
+    "wiki_query": "Shenzhen",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Pramonė ir technologijos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 22.69,
+    "lng": 114.34,
+    "image": "images/objects/ekonomika_inzinerija_061_sendzeno_ir_sanchajaus_byd_catl_elektromobiliu.webp",
+    "clue": "Kinijos „Naujosios trijulės“ (elektromobiliai, ličio baterijos, saulės moduliai) gamybos širdis — 2024 m. Kinija tapo didžiausia pasaulio automobilių eksportuotoja ir gamina >75 % pasaulio baterijų!",
+    "facts": [
+      "CATL (Ningde, Fudzianas) ir BYD (Šendženas) kontroliuoja didžiausią pasaulio baterijų rinkos dalį.",
+      "Vertikali integracija: nuo ličio/kobalto perdirbimo iki gatavų elektromobilių ir nuosavų laivų-autovežių.",
+      "Sukėlė 2024–2025 m. JAV ir ES importo muitų karus."
+    ],
+    "tags": [
+      "ekonomika",
+      "aktualijos",
+      "kinija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_062_kubo_ir_meksikos_maquiladoras_tichuana_siudad_",
+    "name": "Kubo ir Meksikos „Maquiladoras“ (Tichuana / Siudad Chuaresas)",
+    "wiki_query": "Maquiladora",
+    "country": "Meksika (JAV pasienis)",
+    "continent": "Šiaurės Amerika",
+    "category": "Pramonė ir technologijos",
+    "pack": "ekonomika_inzinerija",
+    "lat": 31.69,
+    "lng": -106.42,
+    "image": "images/objects/ekonomika_inzinerija_062_kubo_ir_meksikos_maquiladoras_tichuana_siudad_.webp",
+    "clue": "Be muitų surinkimo gamyklos palei JAV–Meksikos sieną (USMCA), pastaraisiais metais išgyvenančios „nearshoring“ (gamybos perkėlimo arčiau JAV iš Kinijos) bumą!",
+    "facts": [
+      "Meksika 2023–2024 m. aplenkė Kiniją ir tapo NR. 1 prekių tiekėja į JAV!",
+      "Sukurta milijonai darbo vietų (Monterėjus, Tichuana, Chuaresas), bet didina vandens trūkumą ir taršą pasienyje.",
+      "Klasikinis IB Global Interactions ir Rubenstein 11 sk. pavyzdys!"
+    ],
+    "tags": [
+      "ekonomika",
+      "ib_case",
+      "globalizacija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_063_karo_ir_taikos_naftotiekiai_trans_aliaskos_naf",
+    "name": "Karo ir taikos naftotiekiai: Trans-Aliaskos naftotiekis (TAPS)",
+    "wiki_query": "Trans-Alaska Pipeline System",
+    "country": "JAV (Aliaska)",
+    "continent": "Šiaurės Amerika",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 66.5,
+    "lng": -150.7,
+    "image": "images/objects/ekonomika_inzinerija_063_karo_ir_taikos_naftotiekiai_trans_aliaskos_naf.webp",
+    "clue": "1287 km ilgio naftotiekis nuo Arkties Prudhoe Bay iki neužšąlančio Valdezo uosto — pakeltas ant polių su termosifonais, kad karšta nafta neištirpdytų amžinojo įšalo!",
+    "facts": [
+      "Zigzaginė forma leidžia vamzdžiui slankiotis per šiluminį plėtimąsi ir 2002 m. 7,9 Mw Denali žemės drebėjimą (atlaikė be pratekėjimo!).",
+      "Klasikinis IB Extreme Environments (periglacialinės inžinerijos) Case Study (minimas 6 Pop-up konspekte!).",
+      "Valdezo įlankoje 1989 m. įvyko garsioji Exxon Valdez tanklaivio avarija."
+    ],
+    "tags": [
+      "energetika",
+      "arktis",
+      "ib_case"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_064_kaspijos_europos_pietinis_duju_koridorius_tap_",
+    "name": "Kaspijos–Europos „Pietinis dujų koridorius“ (TAP / TANAP)",
+    "wiki_query": "Southern Gas Corridor",
+    "country": "Azerbaidžanas / Sakartvelas / Turkija / Italija",
+    "continent": "Azija",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 40.3,
+    "lng": 49.8,
+    "image": "images/objects/ekonomika_inzinerija_064_kaspijos_europos_pietinis_duju_koridorius_tap_.webp",
+    "clue": "3500 km dujotiekių sistema iš Kaspijos Shah Deniz telkinio per Sakartvelą, Turkiją ir Graikiją į Italiją — kritinė ES dujų diversifikacijos arterija po 2022 m.",
+    "facts": [
+      "Sumažina Pietryčių Europos priklausomybę nuo rusiškų dujų.",
+      "Apeina Rusiją ir Iraną, stiprindama Azerbaidžano ir Turkijos energetinį vaidmenį.",
+      "Svarbi naujosios Europos energetikos geografijos grandis."
+    ],
+    "tags": [
+      "energetika",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_065_antverpeno_roterdamo_ir_siaures_juros_co_saugy",
+    "name": "Antverpeno / Roterdamo ir Šiaurės jūros CO₂ saugykla („Northern Lights“)",
+    "wiki_query": "Longship (carbon capture and storage)",
+    "country": "Norvegija (Šiaurės jūra)",
+    "continent": "Europa",
+    "category": "Energetika ir mokslas",
+    "pack": "ekonomika_inzinerija",
+    "lat": 60.5,
+    "lng": 4.9,
+    "image": "images/objects/ekonomika_inzinerija_065_antverpeno_roterdamo_ir_siaures_juros_co_saugy.webp",
+    "clue": "Pirmasis pasaulyje atviros prieigos tarptautinis CO₂ transportavimo laivais ir laidojimo 2600 m po Šiaurės jūros dugnu (išsekusiuose dujų kloduose) projektas (pradėjo veikti 2024–2025 m.!).",
+    "facts": [
+      "Surenka CO₂ iš Europos cemento ir atliekų deginimo gamyklų (įskaitant sunkiai dekarbonizuojamą pramonę).",
+      "Norvegija paverčia buvusius naftos/dujų geologinius klodus nauja klimato paslaugų ekonomika.",
+      "Klasikinis CCS (Carbon Capture and Storage) pavyzdys Europoje."
+    ],
+    "tags": [
+      "energetika",
+      "klimatas",
+      "europa"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_066_sinkansen_shinkansen_ir_kinijos_greituju_trauk",
+    "name": "Šinkansen (Shinkansen) ir Kinijos greitųjų traukinių tinklas (HSR)",
+    "wiki_query": "High-speed rail in China",
+    "country": "Kinija / Japonija",
+    "continent": "Azija",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 31.2,
+    "lng": 121.3,
+    "image": "images/objects/ekonomika_inzinerija_066_sinkansen_shinkansen_ir_kinijos_greituju_trauk.webp",
+    "clue": "Kinija per 15 metų pastatė >45 000 km greitųjų geležinkelių (>70 % viso pasaulio HSR tinklo!), radikaliai sutraukdama „laiko–erdvės atstumą“ (time-space compression) tarp megamiesčių!",
+    "facts": [
+      "Japonijos Tokaido Shinkansen (1964 m.) per 60 metų pervežė >6 mlrd. keleivių su 0 žuvusiųjų dėl avarijų!",
+      "300–350 km/h traukiniai perima vidutinio nuotolio (<1000 km) vidaus skrydžius ir mažina CO₂ emisijas.",
+      "Svarbus moderniosios transporto geografijos ir IB Global Interactions pavyzdys."
+    ],
+    "tags": [
+      "transportas",
+      "azija"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_067_dubajaus_dxb_atlantos_atl_ir_singapuro_changi_",
+    "name": "Dubajaus DXB, Atlantos ATL ir Singapūro Changi megaoro uostai",
+    "wiki_query": "Dubai International Airport",
+    "country": "JAE / JAV / Singapūras",
+    "continent": "Azija",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 25.253,
+    "lng": 55.365,
+    "image": "images/objects/ekonomika_inzinerija_067_dubajaus_dxb_atlantos_atl_ir_singapuro_changi_.webp",
+    "clue": "Pasaulio aviacijos „Hub-and-Spoke“ (stebulės ir stipinų) supermazgai: Atlanta (daugiausia keleivių pasaulyje ~105 mln./m.) ir Dubajus (daugiausia TARPTAUTINIŲ keleivių ~92 mln./m., 2026 m. LitGeo internetinių tyrimų 10 užduotis!).",
+    "facts": [
+      "Dubajus (Emirates) pasinaudojo unikalia geografine padėtimi: per 8 val. skrydžio pasiekiama 2/3 pasaulio gyventojų!",
+      "Ilgiausias tiesioginis pasaulio skrydis: Singapūras ↔ Niujorkas (~15 350 km, ~18–19 val.).",
+      "2026 m. LitGeo internetinių tyrimų 10 užduoties (Top 5 oro uostai ir tolimiausi skrydžiai) kalibravimo objektas!"
+    ],
+    "tags": [
+      "transportas",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "ekonomika_inzinerija_068_baku_tbilisis_karsas_ir_vidurinis_koridorius_t",
+    "name": "Baku–Tbilisis–Karsas ir „Vidurinis koridorius“ (Trans-Caspian)",
+    "wiki_query": "Middle Corridor",
+    "country": "Kazachstanas / Azerbaidžanas / Sakartvelas / Turkija",
+    "continent": "Azija",
+    "category": "Inžinerija ir tiltai",
+    "pack": "ekonomika_inzinerija",
+    "lat": 40.38,
+    "lng": 49.85,
+    "image": "images/objects/ekonomika_inzinerija_068_baku_tbilisis_karsas_ir_vidurinis_koridorius_t.webp",
+    "clue": "Multimodalinis geležinkelių ir Kaspijos jūros keltų koridorius tarp Kinijos ir Europos, po 2022 m. tapęs pagrindine alternatyva „Šiauriniam koridoriui“ per Rusiją.",
+    "facts": [
+      "Krovinių apimtys per Aktau (Kazachstanas) ir Alat (Azerbaidžanas) uostus 2022–2024 m. išaugo kelis kartus.",
+      "Iššūkis: daug sienų kirtimų ir priklausomybė nuo seklėjančios Kaspijos jūros keltų.",
+      "Rodo, kaip geopolitiniai karai perbraižo pasaulio prekybos žemėlapį."
+    ],
+    "tags": [
+      "prekyba",
+      "geopolitika"
+    ]
+  }
+]

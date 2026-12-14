@@ -1,0 +1,2493 @@
+[
+  {
+    "id": "gamtos_stebuklai_001_anchelio_krioklys",
+    "name": "Anchelio krioklys",
+    "wiki_query": "Angel Falls",
+    "country": "Venesuela",
+    "continent": "Pietų Amerika",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": 5.9675,
+    "lng": -62.5356,
+    "image": "images/objects/gamtos_stebuklai_001_anchelio_krioklys.webp",
+    "clue": "Aukščiausias pasaulio krioklys (979 m), krintantis nuo Auyán-tepui plokščiakalnio Gvianos skydo džiunglėse.",
+    "facts": [
+      "Aukštis 979 m (laisvas kritimas 807 m) — 15 kartų aukštesnis už Niagarą.",
+      "Kanaimos nacionalinis parkas (UNESCO), Čurūno upė.",
+      "Sausuoju sezonu vanduo nespėja pasiekti žemės ir virsta dulksna."
+    ],
+    "tags": [
+      "krioklys",
+      "unesco",
+      "tepui"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_002_igvasu_kriokliai",
+    "name": "Igvasu kriokliai",
+    "wiki_query": "Iguazu Falls",
+    "country": "Argentina / Brazilija",
+    "continent": "Pietų Amerika",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": -25.6953,
+    "lng": -54.4367,
+    "image": "images/objects/gamtos_stebuklai_002_igvasu_kriokliai.webp",
+    "clue": "Didžiausia pasaulio krioklių sistema (275 kaskados per 2,7 km) ant bazaltinio Paranų plokščiakalnio laipto.",
+    "facts": [
+      "Velnio gerklė (Garganta del Diablo) — 82 m aukščio U formos tarpeklis.",
+      "Dvigubas UNESCO paveldas (Argentinos ir Brazilijos NP); šalia — Itaipu HE.",
+      "2026 m. LitGeo savivaldybių etapo teorinės dalies 15 tšk. užduotis."
+    ],
+    "tags": [
+      "krioklys",
+      "unesco",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_003_niagaros_krioklys",
+    "name": "Niagaros krioklys",
+    "wiki_query": "Niagara Falls",
+    "country": "JAV / Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": 43.0799,
+    "lng": -79.0747,
+    "image": "images/objects/gamtos_stebuklai_003_niagaros_krioklys.webp",
+    "clue": "Vandeningiausias Šiaurės Amerikos krioklys, jungiantis Erio ir Ontarijo ežerus ir atsitraukiantis dėl minkšto skalūno paplovimo.",
+    "facts": [
+      "Trys dalys: Pasagos (Kanada), Amerikos ir Nuotakos šydo kriokliai.",
+      "Klasikinis kietos dolomito dangos ir minkšto skalūno erozijos pavyzdys.",
+      "Svarbus hidroenergijos šaltinis ir intensyvaus turizmo mazgas."
+    ],
+    "tags": [
+      "krioklys",
+      "erozija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_004_kaieteuro_krioklys",
+    "name": "Kaieteuro krioklys",
+    "wiki_query": "Kaieteur Falls",
+    "country": "Gajana",
+    "continent": "Pietų Amerika",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": 5.1775,
+    "lng": -59.4808,
+    "image": "images/objects/gamtos_stebuklai_004_kaieteuro_krioklys.webp",
+    "clue": "Galingiausias pasaulio vienpakopis krioklys pagal vandens tūrį (226 m laisvas kritimas) Potaro upėje.",
+    "facts": [
+      "Beveik 5 kartus aukštesnis už Niagarą ir dukart aukštesnis už Viktorijos krioklį.",
+      "Krenta nuo Gvianos skydo smiltainio plynaukštės Amazonijos drėgnuosiuose miškuose.",
+      "Endeminė auksinė varlė gyvena bromelijų lapų skrotelėse prie krioklio."
+    ],
+    "tags": [
+      "krioklys",
+      "gviana"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_005_plitvicu_ezerai",
+    "name": "Plitvicų ežerai",
+    "wiki_query": "Plitvice Lakes National Park",
+    "country": "Kroatija",
+    "continent": "Europa",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": 44.8654,
+    "lng": 15.582,
+    "image": "images/objects/gamtos_stebuklai_005_plitvicu_ezerai.webp",
+    "clue": "16 kaskadomis sujungtų turkio spalvos karstinių ežerų, atskirtų nuolat augančių travertino (tufų) užtvankų.",
+    "facts": [
+      "Dinarų kalnyno karstas; UNESCO paveldas nuo 1979 m.",
+      "Biogeninis travertinas susidaro kalcio karbonatui nusėdant ant samanų ir dumblių.",
+      "Vandens spalva kinta nuo mėlynos iki smaragdinės priklausomai nuo mineralų."
+    ],
+    "tags": [
+      "karstas",
+      "unesco",
+      "krioklys"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_006_gulfoso_krioklys",
+    "name": "Gulfoso krioklys",
+    "wiki_query": "Gullfoss",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": 64.3271,
+    "lng": -20.1199,
+    "image": "images/objects/gamtos_stebuklai_006_gulfoso_krioklys.webp",
+    "clue": "Dviejų pakopų „Auksinis krioklys“ ledyninės Hvítá upės kanjone, tapęs Islandijos gamtosaugos simboliu.",
+    "facts": [
+      "Krinta į 70 m gylio bazaltinį tarpeklį stačiu kampu.",
+      "XX a. pr. išgelbėtas nuo hidroelektrinės statybos (Sigríður Tómasdóttir).",
+      "Priklauso Islandijos „Auksinio žiedo“ (Golden Circle) maršrutui."
+    ],
+    "tags": [
+      "krioklys",
+      "islandija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_007_detifoso_krioklys",
+    "name": "Detifoso krioklys",
+    "wiki_query": "Dettifoss",
+    "country": "Islandija",
+    "continent": "Europa",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": 65.8147,
+    "lng": -16.3846,
+    "image": "images/objects/gamtos_stebuklai_007_detifoso_krioklys.webp",
+    "clue": "Antras pagal galią Europos krioklys (44 m aukščio, 100 m pločio), maitinamas Vatnajökull ledyno tirpsmo vandeniu.",
+    "facts": [
+      "Jökulsá á Fjöllum upė neša tamsų vulkaninį dumblą, todėl vanduo pilkšvas.",
+      "Vatnajökull nacionalinis parkas Šiaurės rytų Islandijoje.",
+      "Aplinkiniai kanjonai suformuoti katastrofinių poledyninių potvynių (jökulhlaup)."
+    ],
+    "tags": [
+      "krioklys",
+      "ledynas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_008_tugelos_krioklys",
+    "name": "Tugelos krioklys",
+    "wiki_query": "Tugela Falls",
+    "country": "Pietų Afrikos Respublika",
+    "continent": "Afrika",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": -28.7519,
+    "lng": 28.8942,
+    "image": "images/objects/gamtos_stebuklai_008_tugelos_krioklys.webp",
+    "clue": "Aukščiausias Afrikos (ir naujausiais matavimais konkuruojantis dėl aukščiausio pasaulyje — 983 m) pakopinis krioklys Drakeno kalnuose.",
+    "facts": [
+      "5 laisvo kritimo pakopos nuo bazaltinės Amfiteatro uolos sienos.",
+      "Royal Natal nacionalinis parkas, Kvazulu-Natalio provincija.",
+      "Geriausiai matomas po vasaros liūčių; sausą žiemą gali beveik išdžiūti."
+    ],
+    "tags": [
+      "krioklys",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_009_ban_gioc_detian_krioklys",
+    "name": "Ban Gioc–Detian krioklys",
+    "wiki_query": "Ban Gioc–Detian Falls",
+    "country": "Vietnamas / Kinija",
+    "continent": "Azija",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": 22.8559,
+    "lng": 106.7224,
+    "image": "images/objects/gamtos_stebuklai_009_ban_gioc_detian_krioklys.webp",
+    "clue": "Didžiausias Azijos pasienio krioklys karstinių kūginių kalvų apsuptyje Quay Son upėje.",
+    "facts": [
+      "30 m aukščio, ~300 m pločio kaskados tarp Vietnamo ir Kinijos (Guangsi).",
+      "Tipiškas tropinio bokštinio karsto (fengcong) kraštovaizdis.",
+      "Vandens srautas smarkiai išauga vasaros musono metu (gegužė–rugsėjis)."
+    ],
+    "tags": [
+      "krioklys",
+      "karstas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_010_reino_krioklys",
+    "name": "Reino krioklys",
+    "wiki_query": "Rhine Falls",
+    "country": "Šveicarija",
+    "continent": "Europa",
+    "category": "Kriokliai",
+    "pack": "gamtos_stebuklai",
+    "lat": 47.6779,
+    "lng": 8.6156,
+    "image": "images/objects/gamtos_stebuklai_010_reino_krioklys.webp",
+    "clue": "Vandeningiausias lygumų krioklys Europoje (150 m pločio, 23 m aukščio), susiformavęs paskutinio ledynmečio pabaigoje.",
+    "facts": [
+      "Netoli Šafhauzeno, kur Reinas buvo priverstas pakeisti vagą ant kietos klinties.",
+      "Vasarą debitas siekia ~600 m³/s dėl Alpių sniego tirpsmo.",
+      "Viduryje stūkso atsparios klinties uola — erozijos liudytoja."
+    ],
+    "tags": [
+      "krioklys",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_011_didysis_kanjonas",
+    "name": "Didysis kanjonas",
+    "wiki_query": "Grand Canyon",
+    "country": "JAV (Arizona)",
+    "continent": "Šiaurės Amerika",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 36.1069,
+    "lng": -112.1129,
+    "image": "images/objects/gamtos_stebuklai_011_didysis_kanjonas.webp",
+    "clue": "446 km ilgio ir iki 1,8 km gylio Kolorado upės išgraužtas kanjonas, atidengiantis 2 mlrd. metų geologinius sluoksnius.",
+    "facts": [
+      "Susiformavo Kolorado plynaukštei tektoniškai kylant, o upei giliai įsirėžiant (river incision).",
+      "Apačioje — prekambro granitas ir skalūnas, viršuje — paleozojaus klintys ir smiltainis.",
+      "UNESCO paveldas; 5–6 mln. lankytojų per metus."
+    ],
+    "tags": [
+      "kanjonas",
+      "geologija",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_012_zuvies_upes_kanjonas",
+    "name": "Žuvies upės kanjonas",
+    "wiki_query": "Fish River Canyon",
+    "country": "Namibija",
+    "continent": "Afrika",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": -27.5833,
+    "lng": 17.5833,
+    "image": "images/objects/gamtos_stebuklai_012_zuvies_upes_kanjonas.webp",
+    "clue": "Didžiausias Afrikos kanjonas (~160 km ilgio, iki 550 m gylio), išraižytas sausoje pietų Namibijos plynaukštėje.",
+    "facts": [
+      "Dvigubas kanjonas: viršutinį sukūrė tektoninis grabenas, apatinį — upės erozija.",
+      "Žuvies upė yra sezoninė (vadi) ir didžiąją metų dalį susideda iš atskirų tvenkinių.",
+      "Antras pagal mastą po Didžiojo kanjono, populiarus 85 km pėsčiųjų maršrutas."
+    ],
+    "tags": [
+      "kanjonas",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_013_kolkos_kanjonas",
+    "name": "Kolkos kanjonas",
+    "wiki_query": "Colca Canyon",
+    "country": "Peru",
+    "continent": "Pietų Amerika",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": -15.6097,
+    "lng": -71.8942,
+    "image": "images/objects/gamtos_stebuklai_013_kolkos_kanjonas.webp",
+    "clue": "Vienas giliausių pasaulio kanjonų (3270 m — dvigubai gilesnis už Didįjį kanjoną) Peru Anduose, garsėjantis kondorais ir inkų terasomis.",
+    "facts": [
+      "Suformuotas Kolkos upės tarp aktyvių Sabancaya ir Ampato ugnikalnių.",
+      "Šlaitai nuo ikikolumbinių laikų paversti derlingomis žemės ūkio terasomis (andenes).",
+      "Cruz del Cóndor apžvalgos vieta — pagrindinė Andų kondorų stebykla."
+    ],
+    "tags": [
+      "kanjonas",
+      "andai"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_014_antilopes_kanjonas",
+    "name": "Antilopės kanjonas",
+    "wiki_query": "Antelope Canyon",
+    "country": "JAV (Arizona)",
+    "continent": "Šiaurės Amerika",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 36.8619,
+    "lng": -111.3743,
+    "image": "images/objects/gamtos_stebuklai_014_antilopes_kanjonas.webp",
+    "clue": "Siauras banguotų raudono Navajo smiltainio sienų plyšinis kanjonas (slot canyon), išgraužtas staigių dykumos liūčių potvynių.",
+    "facts": [
+      "Navahų indėnų teritorija netoli Peidžo miesto.",
+      "Klasikinis staigių liūčių (flash flood) erozijos pavyzdys sausoje zonoje.",
+      "Vidurdienio šviesos spinduliai kuria garsiąją oranžinę-violetinę šviesos žaismę."
+    ],
+    "tags": [
+      "kanjonas",
+      "erozija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_015_son_doong_urvas",
+    "name": "Son Doong urvas",
+    "wiki_query": "Hang Sơn Đoòng",
+    "country": "Vietnamas",
+    "continent": "Azija",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 17.4569,
+    "lng": 106.2875,
+    "image": "images/objects/gamtos_stebuklai_015_son_doong_urvas.webp",
+    "clue": "Didžiausias žinomas urvas pasaulyje pagal tūrį — jame telpa požeminė upė, nuosavos džiunglės ir debesų mikroklimatas.",
+    "facts": [
+      "Fongniakebango NP; pagrindinė galerija >5 km ilgio, 200 m aukščio, 150 m pločio.",
+      "Ištirpo karbonatinėse klintyse per 2–5 mln. metų; 80 m aukščio stalagmitai.",
+      "Dvi įgriuvusios lubų smegduobės (dolinos) įleidžia saulės šviesą požeminiam miškui."
+    ],
+    "tags": [
+      "urvas",
+      "karstas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_016_waitomo_svytinciu_lervu_urvai",
+    "name": "Waitomo švytinčių lervų urvai",
+    "wiki_query": "Waitomo Glowworm Caves",
+    "country": "Naujoji Zelandija",
+    "continent": "Okeanija",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": -38.2608,
+    "lng": 175.1035,
+    "image": "images/objects/gamtos_stebuklai_016_waitomo_svytinciu_lervu_urvai.webp",
+    "clue": "Klintiniai Šiaurės salos urvai, kurių skliautus tarsi žvaigždėtą dangų apšviečia endeminiai bioliuminescenciniai uodų lervų siūlai.",
+    "facts": [
+      "Arachnocampa luminosa švytėjimu vilioja vabzdžius į lipnius šilko siūlus.",
+      "Suformuoti oligoceno jūrinių klinčių karste; 2026 m. LitGeo internetinių tyrimų objektas.",
+      "Lankytojai plukdomi tyliomis valtimis požemine upe."
+    ],
+    "tags": [
+      "urvas",
+      "karstas",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_017_postoinos_urvas",
+    "name": "Postoinos urvas",
+    "wiki_query": "Postojna Cave",
+    "country": "Slovėnija",
+    "continent": "Europa",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 45.783,
+    "lng": 14.2038,
+    "image": "images/objects/gamtos_stebuklai_017_postoinos_urvas.webp",
+    "clue": "24 km ilgio karstinių urvų sistema Slovėnijoje (Kraso regionas — davęs pavadinimą visam karstui), su požeminiu geležinkeliu.",
+    "facts": [
+      "Išgraužtas Pivkos upės Dinarų klintyse; garsus endeminiu požeminiu varliagyviu — protėju (žmogžuve).",
+      "Čia 1872 m. įrengtas pirmasis pasaulyje turistinis urvų geležinkelis.",
+      "Šalia — uoloje įmūryta Predjamos pilis."
+    ],
+    "tags": [
+      "urvas",
+      "karstas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_018_mamuto_urvas",
+    "name": "Mamuto urvas",
+    "wiki_query": "Mammoth Cave National Park",
+    "country": "JAV (Kentukis)",
+    "continent": "Šiaurės Amerika",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 37.187,
+    "lng": -86.1005,
+    "image": "images/objects/gamtos_stebuklai_018_mamuto_urvas.webp",
+    "clue": "Ilgiausia žinoma urvų sistema pasaulyje (>685 km ištirtų koridorių) po apsauginiu smiltainio stogu.",
+    "facts": [
+      "Viršutinis kieto smiltainio sluoksnis apsaugo po juo tirpstančias klintis nuo griūties.",
+      "UNESCO paveldo objektas ir tarptautinis biosferos rezervatas.",
+      "Pasižymi unikalia akla požemine fauna (krevetėmis, žuvimis)."
+    ],
+    "tags": [
+      "urvas",
+      "karstas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_019_atakamos_dykuma",
+    "name": "Atakamos dykuma",
+    "wiki_query": "Atacama Desert",
+    "country": "Čilė",
+    "continent": "Pietų Amerika",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": -24.5,
+    "lng": -69.25,
+    "image": "images/objects/gamtos_stebuklai_019_atakamos_dykuma.webp",
+    "clue": "Sausiausia nepoliarinė dykuma Žemėje, susiformavusi dėl dvigubo efekto: šaltos Humbolto srovės ir Andų lietaus šešėlio.",
+    "facts": [
+      "Kai kuriose stotyse kritulių neiškrito dešimtmečius; NASA čia testuoja marsaeigius.",
+      "Dėl itin sauso ir skaidraus oro čia veikia ALMA ir Paranalio observatorijos.",
+      "Turtinga vario (Čukikamata) ir ličio (Salar de Atacama) telkiniais."
+    ],
+    "tags": [
+      "dykuma",
+      "srove",
+      "licis"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_020_gobio_dykuma",
+    "name": "Gobio dykuma",
+    "wiki_query": "Gobi Desert",
+    "country": "Mongolija / Kinija",
+    "continent": "Azija",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 42.59,
+    "lng": 103.43,
+    "image": "images/objects/gamtos_stebuklai_020_gobio_dykuma.webp",
+    "clue": "Didžiulė šaltojo žemyninio klimato lietaus šešėlio dykuma į šiaurę nuo Himalajų, vyrauja akmeningos plynaukštės, o ne smėlio kopos.",
+    "facts": [
+      "Žiemą temperatūra krinta iki −40 °C, vasarą pakyla virš +40 °C.",
+      "Tik ~5 % ploto dengia smėlio kopos; dominuoja žvyro lygumos (hamada/reg).",
+      "Turtinga dinozaurų fosilijomis ir vario-aukso (Oyu Tolgoi) kasyklomis."
+    ],
+    "tags": [
+      "dykuma",
+      "azija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_021_rub_al_chalio_dykuma",
+    "name": "Rub al Chalio dykuma",
+    "wiki_query": "Rub' al Khali",
+    "country": "Saudo Arabija / Omanas / JAE / Jemenas",
+    "continent": "Azija",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 20.0,
+    "lng": 50.0,
+    "image": "images/objects/gamtos_stebuklai_021_rub_al_chalio_dykuma.webp",
+    "clue": "Didžiausia ištisinė smėlio dykuma (ergas) pasaulyje (~650 000 km²) pietinėje Arabijos pusiasalio dalyje.",
+    "facts": [
+      "Pavadinimas reiškia „Tuščiasis ketvirtis“; kopų aukštis siekia 250 m.",
+      "Po smėlynais glūdi didžiausi pasaulio naftos telkiniai (pvz., Shaybah).",
+      "Geležies oksidai suteikia smėliui būdingą rausvai oranžinį atspalvį."
+    ],
+    "tags": [
+      "dykuma",
+      "ergas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_022_taklamakano_dykuma",
+    "name": "Taklamakano dykuma",
+    "wiki_query": "Taklamakan Desert",
+    "country": "Kinija (Sindziangas)",
+    "continent": "Azija",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 38.9,
+    "lng": 82.2,
+    "image": "images/objects/gamtos_stebuklai_022_taklamakano_dykuma.webp",
+    "clue": "Antra didžiausia pasaulio slenkančio smėlio dykuma Tarimo įduboje, apsupta Tiandžanio ir Kunluno kalnų.",
+    "facts": [
+      "Šilko kelio šiaurinė ir pietinė atšakos lenkė šią dykumą per oazes (Kašgaras, Chotanas).",
+      "Per dykumą nutiestas Tarimo greitkelis, apsaugotas nuo smėlio drėkinamomis žaliomis juostomis.",
+      "Itin ryškus lietaus šešėlio efektas centrinėje Azijoje."
+    ],
+    "tags": [
+      "dykuma",
+      "azija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_023_luto_dykuma_dasht_e_lut",
+    "name": "Luto dykuma (Dasht-e Lut)",
+    "wiki_query": "Dasht-e Lut",
+    "country": "Iranas",
+    "continent": "Azija",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 30.5,
+    "lng": 59.1,
+    "image": "images/objects/gamtos_stebuklai_023_luto_dykuma_dasht_e_lut.webp",
+    "clue": "Pasaulio karščio rekordų dykuma (palydovu išmatuota paviršiaus temperatūra >70 °C), garsėjanti milžiniškais jardangais (kalutais).",
+    "facts": [
+      "UNESCO pasaulio paveldo objektas (2016 m.).",
+      "Gandom Beryan tamsios lavos plynaukštė sugeria milžinišką saulės spinduliuotę.",
+      "Vėjo išskaptuotos lygiagrečios keteros (kalutai) driekiasi 150 km."
+    ],
+    "tags": [
+      "dykuma",
+      "jardangas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_024_lencois_maranhenses",
+    "name": "Lençóis Maranhenses",
+    "wiki_query": "Lençóis Maranhenses National Park",
+    "country": "Brazilija",
+    "continent": "Pietų Amerika",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": -2.4859,
+    "lng": -43.1284,
+    "image": "images/objects/gamtos_stebuklai_024_lencois_maranhenses.webp",
+    "clue": "Unikalus pakrantės baltų kopų laukas, kuris po lietingojo sezono prisipildo tūkstančių gėlavandenių turkio spalvos lagūnų.",
+    "facts": [
+      "Nors atrodo kaip dykuma, čia iškrenta ~1200–1600 mm kritulių per metus!",
+      "Po smėliu esantis nepralaidus uolienų sluoksnis sulaiko lietaus vandenį tarpkopėse.",
+      "UNESCO paveldo objektas (2024 m.), Maranjauno valstija."
+    ],
+    "tags": [
+      "kopos",
+      "unesco",
+      "brazilija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_025_salar_de_uyuni",
+    "name": "Salar de Uyuni",
+    "wiki_query": "Salar de Uyuni",
+    "country": "Bolivija",
+    "continent": "Pietų Amerika",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": -20.1338,
+    "lng": -67.4891,
+    "image": "images/objects/gamtos_stebuklai_025_salar_de_uyuni.webp",
+    "clue": "Didžiausia pasaulio druskos lyguma (>10 500 km²) Altiplano plynaukštėje (3656 m aukštyje), po lietaus virstanti milžinišku veidrodžiu.",
+    "facts": [
+      "Išdžiūvusio priešistorinio Minchino ežero dugnas.",
+      "Svarbiausia „Ličio trikampio“ dalis — čia slypi vieni didžiausių pasaulio ličio sūrymo išteklių.",
+      "Naudojama palydovinių aukštimačių kalibravimui dėl idealaus lygumo."
+    ],
+    "tags": [
+      "druska",
+      "licis",
+      "bolivija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_026_danakilio_iduba_dalolas",
+    "name": "Danakilio įduba (Dalolas)",
+    "wiki_query": "Danakil Depression",
+    "country": "Etiopija / Eritrėja",
+    "continent": "Afrika",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 14.2417,
+    "lng": 40.3,
+    "image": "images/objects/gamtos_stebuklai_026_danakilio_iduba_dalolas.webp",
+    "clue": "Viena karščiausių ir žemiausių (−125 m) Žemės vietų Afaro trišakiame tektoniniame rifte su ryškiai geltonais sieros ir druskos šaltiniais.",
+    "facts": [
+      "Čia skyla trys tektoninės plokštės: Afrikos (Nubijos), Somalio ir Arabijos.",
+      "Dalolo hidroterminio lauko vanduo itin rūgštus (pH < 1) ir sūrus.",
+      "Afarų klajokliai šimtmečius kerta druskos plytas ir gabena jas kupranugarių karavanais."
+    ],
+    "tags": [
+      "riftas",
+      "ekstremalu",
+      "etiopija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_027_namibo_dykuma_sossusvlei",
+    "name": "Namibo dykuma (Sossusvlei)",
+    "wiki_query": "Sossusvlei",
+    "country": "Namibija",
+    "continent": "Afrika",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": -24.7274,
+    "lng": 15.3424,
+    "image": "images/objects/gamtos_stebuklai_027_namibo_dykuma_sossusvlei.webp",
+    "clue": "Seniausia pasaulio pakrantės dykuma (~55 mln. m.), suformuota šaltos Benguelos srovės; garsėja aukščiausiomis raudonomis kopomis ir Deadvlei.",
+    "facts": [
+      "Big Daddy kopa siekia ~325 m; raudoną spalvą lemia geležies oksidacija smėlyje.",
+      "Pakrantės rūkas (iš Benguelos srovės) yra pagrindinis drėgmės šaltinis endeminei velvičijai.",
+      "Deadvlei baltoje molio lygumoje 900 m. stovi nesuyrantys akacijų kamienai."
+    ],
+    "tags": [
+      "dykuma",
+      "srove",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_028_mirties_slenis_death_valley",
+    "name": "Mirties slėnis (Death Valley)",
+    "wiki_query": "Death Valley",
+    "country": "JAV (Kalifornija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 36.5054,
+    "lng": -117.0794,
+    "image": "images/objects/gamtos_stebuklai_028_mirties_slenis_death_valley.webp",
+    "clue": "Žemiausia Šiaurės Amerikos vieta (Badwater Basin, −86 m) ir viena karščiausių planetos vietų (56,7 °C), esanti Siera Nevados lietaus šešėlyje.",
+    "facts": [
+      "Tektoninis grabenas („Basin and Range“ provincija), apsuptas stačių kalnagūbrių.",
+      "Garsėja idealiais aliuviniais kūgiais (alluvial fans) ir „šliaužiančiais akmenimis“ Racetrack Playa.",
+      "Metinis kritulių kiekis vidutiniškai nesiekia 60 mm."
+    ],
+    "tags": [
+      "dykuma",
+      "grabenas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_029_baikalo_ezeras",
+    "name": "Baikalo ežeras",
+    "wiki_query": "Lake Baikal",
+    "country": "Rusija (Sibiras)",
+    "continent": "Azija",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 53.5587,
+    "lng": 108.165,
+    "image": "images/objects/gamtos_stebuklai_029_baikalo_ezeras.webp",
+    "clue": "Giliausias (1642 m) ir seniausias (~25 mln. m.) pasaulio riftinis ežeras, sukaupęs ~20 % viso Žemės skysto paviršinio gėlo vandens.",
+    "facts": [
+      "Daugiau nei 80 % gyvūnų rūšių endeminės (pvz., Baikalo ruonis — nerpa).",
+      "Įteka >330 upių (didžiausia Selenga), išteka tik viena — Angara.",
+      "UNESCO paveldas; žiemą ledo danga siekia ~1 m storio."
+    ],
+    "tags": [
+      "ezeras",
+      "riftas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_030_kaspijos_jura",
+    "name": "Kaspijos jūra",
+    "wiki_query": "Caspian Sea",
+    "country": "Kazachstanas / Rusija / Iranas / Azerbaidžanas / Turkmėnistanas",
+    "continent": "Azija",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 41.6667,
+    "lng": 50.6667,
+    "image": "images/objects/gamtos_stebuklai_030_kaspijos_jura.webp",
+    "clue": "Didžiausias uždaras vandens telkinys pasaulyje (~371 000 km², −28 m v.j.l.), turtingas naftos, dujų ir eršketų ikrų.",
+    "facts": [
+      "~80 % vandens atneša Volga; nenuotakus baseinas, vandens lygis svyruoja ir pastaruoju metu krinta.",
+      "Šiaurėje labai sekli ir beveik gėla, pietuose gylis siekia 1025 m.",
+      "2018 m. Aktau konvencija nustatė specialų teisinį statusą tarp 5 pakrantės valstybių."
+    ],
+    "tags": [
+      "ezeras",
+      "energetika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_031_viktorijos_ezeras",
+    "name": "Viktorijos ežeras",
+    "wiki_query": "Lake Victoria",
+    "country": "Tanzanija / Uganda / Kenija",
+    "continent": "Afrika",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -1.0,
+    "lng": 33.0,
+    "image": "images/objects/gamtos_stebuklai_031_viktorijos_ezeras.webp",
+    "clue": "Didžiausias Afrikos ežeras (68 800 km²) ir Baltojo Nilo ištakos; skirtingai nei Tanganika, yra seklus (maks. 84 m) tektoninio įlinkio ežeras.",
+    "facts": [
+      "Didžiausias tropinis ežeras pasaulyje; pakrantėse gyvena >40 mln. žmonių.",
+      "Ekologinė krizė: XX a. vid. įveistas Nilo ešerys išnaikino šimtus endeminių cichlidų rūšių.",
+      "Kenčia nuo eutrofikacijos ir invazinių vandens hiacintų."
+    ],
+    "tags": [
+      "ezeras",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_032_tanganikos_ezeras",
+    "name": "Tanganikos ežeras",
+    "wiki_query": "Lake Tanganyika",
+    "country": "Tanzanija / Kongo DR / Burundis / Zambija",
+    "continent": "Afrika",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -6.5,
+    "lng": 29.5,
+    "image": "images/objects/gamtos_stebuklai_032_tanganikos_ezeras.webp",
+    "clue": "Ilgiausias (673 km) ir antras giliausias (1470 m) pasaulio gėlavandenis ežeras Vakariniame Rytų Afrikos rifte.",
+    "facts": [
+      "Sukaupęs ~16 % viso pasaulio gėlo paviršinio vandens.",
+      "Dėl didelio gylio apatiniai vandens sluoksniai yra anoksiniai (be deguonies).",
+      "Išsiskiria milžiniška endeminių žuvų įvairove."
+    ],
+    "tags": [
+      "ezeras",
+      "riftas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_033_titikakos_ezeras",
+    "name": "Titikakos ežeras",
+    "wiki_query": "Lake Titicaca",
+    "country": "Peru / Bolivija",
+    "continent": "Pietų Amerika",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -15.8402,
+    "lng": -69.3354,
+    "image": "images/objects/gamtos_stebuklai_033_titikakos_ezeras.webp",
+    "clue": "Aukščiausias didelis laivybai tinkamas pasaulio ežeras (3812 m v.j.l.) Andų Altiplane, garsėjantis dirbtinėmis nendrių salomis.",
+    "facts": [
+      "Uros gentis iš totoros nendrių stato plūduriuojančias salas ir valtis.",
+      "Ežero šiluminė masė sušvelnina aukštikalnių klimatą, leisdama auginti bulves ir bolivinę balandą.",
+      "Iš jo išteka tik viena upė — Desaguaderas į Poopó baseiną."
+    ],
+    "tags": [
+      "ezeras",
+      "andai"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_034_negyvoji_jura",
+    "name": "Negyvoji jūra",
+    "wiki_query": "Dead Sea",
+    "country": "Jordanija / Izraelis / Palestina",
+    "continent": "Azija",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 31.559,
+    "lng": 35.4732,
+    "image": "images/objects/gamtos_stebuklai_034_negyvoji_jura.webp",
+    "clue": "Žemiausias sausumos taškas Žemėje (~−430 m) ir vienas sūriausių (34 %) ežerų, esantis Jordano tektoniniame rifte.",
+    "facts": [
+      "Vandens lygis krinta >1 m per metus dėl Jordano upės vandens išėmimo ir kalio gavybos.",
+      "Pakrantėse masiškai atsiveria pavojingos karstinės druskos smegduobės (sinkholes).",
+      "Didelis tankis leidžia žmogui laisvai plūduriuoti paviršiuje."
+    ],
+    "tags": [
+      "ezeras",
+      "riftas",
+      "ekologija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_035_balchaso_ezeras",
+    "name": "Balchašo ežeras",
+    "wiki_query": "Lake Balkhash",
+    "country": "Kazachstanas",
+    "continent": "Azija",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 46.54,
+    "lng": 74.88,
+    "image": "images/objects/gamtos_stebuklai_035_balchaso_ezeras.webp",
+    "clue": "Unikalus pusmėnulio formos nenuotakus ežeras, kurio vakarinė pusė yra gėla (maitina Ilio upė), o rytinė — sūri.",
+    "facts": [
+      "Siauras Uzynaralo sąsiauris riboja vandens maišymąsi tarp dviejų baseinų.",
+      "Grėsmė pakartoti Aralo jūros likimą dėl intensyvaus Ilio vandens naudojimo Kinijoje (Sindziange).",
+      "Šiaurinėje pakrantėje veikia stambus vario lydymo pramonės centras."
+    ],
+    "tags": [
+      "ezeras",
+      "azija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_036_natrono_ezeras",
+    "name": "Natrono ežeras",
+    "wiki_query": "Lake Natron",
+    "country": "Tanzanija",
+    "continent": "Afrika",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -2.4167,
+    "lng": 36.0,
+    "image": "images/objects/gamtos_stebuklai_036_natrono_ezeras.webp",
+    "clue": "Itin šarminis (pH iki 10,5) ir druskingas Rytų Afrikos rifto ežeras, kurio raudoną spalvą lemia halofiliniai mikroorganizmai.",
+    "facts": [
+      "Svarbiausia pasaulyje mažųjų flamingų perėjimo vieta (šarminis vanduo atbaido plėšrūnus).",
+      "Natrio karbonatas (natronas) išplaunamas iš gretimo unikalaus Ol Doinyo Lengai ugnikalnio.",
+      "Žuvusius gyvūnus druskos sluoksnis „sukalkina“."
+    ],
+    "tags": [
+      "ezeras",
+      "riftas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_037_didysis_barjerinis_rifas",
+    "name": "Didysis barjerinis rifas",
+    "wiki_query": "Great Barrier Reef",
+    "country": "Australija (Kvinslandas)",
+    "continent": "Okeanija",
+    "category": "Jūros ir krantai",
+    "pack": "gamtos_stebuklai",
+    "lat": -18.2871,
+    "lng": 147.6992,
+    "image": "images/objects/gamtos_stebuklai_037_didysis_barjerinis_rifas.webp",
+    "clue": "Didžiausia pasaulio koralinių rifų sistema (>2300 km), matoma iš kosmoso, tačiau patirianti masinius koralų balimo epizodus.",
+    "facts": [
+      "Sudarytas iš >2900 atskirų rifų ir 900 salų Koralų jūroje; UNESCO paveldas.",
+      "Pagrindinės grėsmės: vandenynų šiltėjimas (balimas), rūgštėjimas, žemės ūkio nuotėkis ir dygliuotosios jūrų žvaigždės.",
+      "2026 m. LitGeo savivaldybių žemėlapio užduoties #3 objektas."
+    ],
+    "tags": [
+      "rifas",
+      "unesco",
+      "klimatas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_038_okavango_delta",
+    "name": "Okavango delta",
+    "wiki_query": "Okavango Delta",
+    "country": "Botsvana",
+    "continent": "Afrika",
+    "category": "Gamtos stebuklai",
+    "pack": "gamtos_stebuklai",
+    "lat": -19.2833,
+    "lng": 22.9,
+    "image": "images/objects/gamtos_stebuklai_038_okavango_delta.webp",
+    "clue": "Didžiausia pasaulio vidinė (žemyninė) upės delta, išsiliejanti tiesiai į sausą Kalahario dykumą ir niekada nepasiekianti vandenyno.",
+    "facts": [
+      "Paradoksas: didžiausias potvynis pasiekia deltą sausuoju žiemos sezonu (birželį–rugpjūtį), nes vanduo iš Angolos aukštumų atkeliauja per 4 mėn.",
+      "95 % vandens išgaruoja arba sugeria augalai; 1000-asis UNESCO pasaulio paveldo objektas.",
+      "Svarbiausia Pietų Afrikos laukinės gamtos oazė ir prabangaus ekoturizmo centras."
+    ],
+    "tags": [
+      "delta",
+      "unesco",
+      "palydovas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_039_jeloustouno_nacionalinis_parkas",
+    "name": "Jeloustouno nacionalinis parkas",
+    "wiki_query": "Yellowstone National Park",
+    "country": "JAV (Vajomingas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "gamtos_stebuklai",
+    "lat": 44.428,
+    "lng": -110.5885,
+    "image": "images/objects/gamtos_stebuklai_039_jeloustouno_nacionalinis_parkas.webp",
+    "clue": "Pirmasis nacionalinis parkas pasaulyje (1872 m.), įkurtas milžiniško superugnikalnio kalderoje su >50 % pasaulio geizerių.",
+    "facts": [
+      "Grand Prismatic Spring (spalvingos termofilinių bakterijų juostos) ir Old Faithful geizeris.",
+      "Karštojo taško (hotspot) vulkanizmas po Šiaurės Amerikos žemynine plokšte.",
+      "1995 m. vilkų reintrodukcija sukėlė klasikinę trofinę kaskadą (atgijo upių krantai)."
+    ],
+    "tags": [
+      "geizeris",
+      "kaldera",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_040_josemicio_nacionalinis_parkas",
+    "name": "Josemičio nacionalinis parkas",
+    "wiki_query": "Yosemite National Park",
+    "country": "JAV (Kalifornija)",
+    "continent": "Šiaurės Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "gamtos_stebuklai",
+    "lat": 37.8651,
+    "lng": -119.5383,
+    "image": "images/objects/gamtos_stebuklai_040_josemicio_nacionalinis_parkas.webp",
+    "clue": "Klasikinis ledyninio U formos slėnio (trogo) pavyzdys Siera Nevados granito masyve su El Capitan ir Half Dome monolitais.",
+    "facts": [
+      "Išskobtas kvartero ledynų; kabančiųjų slėnių kriokliai (Yosemite Falls — 739 m).",
+      "Granito eksfoliacijos (luobimosi) kupolai ir milžiniškų sekvojų giraitės.",
+      "UNESCO paveldo objektas nuo 1984 m."
+    ],
+    "tags": [
+      "ledynas",
+      "granitas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_041_torres_del_paine",
+    "name": "Torres del Paine",
+    "wiki_query": "Torres del Paine National Park",
+    "country": "Čilė (Patagonija)",
+    "continent": "Pietų Amerika",
+    "category": "Gamtos stebuklai",
+    "pack": "gamtos_stebuklai",
+    "lat": -50.9423,
+    "lng": -73.4068,
+    "image": "images/objects/gamtos_stebuklai_041_torres_del_paine.webp",
+    "clue": "Ikoniškas Patagonijos granito bokštų (karlingų), ledo laukų ir turkio spalvos ledyninių ežerų nacionalinis parkas.",
+    "facts": [
+      "Trys staigūs granito smaigaliai suformuoti intruzijos ir intensyvios ledyninės erozijos.",
+      "Garsėja itin stipriais vakarų vėjais („riaumojantys 50-ieji“) ir staigiais orų pokyčiais.",
+      "Pagrindinis Pietų Čilės gamtinio turizmo traukos centras."
+    ],
+    "tags": [
+      "ledynas",
+      "patagonija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_042_fiordlando_nacionalinis_parkas_milford_sound",
+    "name": "Fiordlando nacionalinis parkas (Milford Sound)",
+    "wiki_query": "Milford Sound",
+    "country": "Naujoji Zelandija",
+    "continent": "Okeanija",
+    "category": "Gamtos stebuklai",
+    "pack": "gamtos_stebuklai",
+    "lat": -44.6414,
+    "lng": 167.8974,
+    "image": "images/objects/gamtos_stebuklai_042_fiordlando_nacionalinis_parkas_milford_sound.webp",
+    "clue": "Pietų salos fjordų kraštas su Mitre Peak viršūne — viena drėgniausių gyvenamų vietų Žemėje (>6800 mm kritulių/m.).",
+    "facts": [
+      "Orografiniai krituliai, kai drėgnas Tasmano jūros oras atsitrenkia į Pietų Alpes.",
+      "UNESCO Te Wahipounamu paveldo dalis.",
+      "Gėlo lietaus vandens sluoksnis virš sūraus jūros vandens leidžia augti giliavandeniams juodiesiems koralams."
+    ],
+    "tags": [
+      "fjordas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_043_dzangdziadze_zhangjiajie",
+    "name": "Džangdziadzė (Zhangjiajie)",
+    "wiki_query": "Zhangjiajie National Forest Park",
+    "country": "Kinija (Hunanas)",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "gamtos_stebuklai",
+    "lat": 29.3249,
+    "lng": 110.4343,
+    "image": "images/objects/gamtos_stebuklai_043_dzangdziadze_zhangjiajie.webp",
+    "clue": "Daugiau nei 3000 vertikalių kvarcinio smiltainio uolų kolonų („Avataro kalnai“), suformuotų fizinio dūlėjimo ir vandens erozijos.",
+    "facts": [
+      "Skirtingai nuo Guilino karsto, šios kolonos sudarytos iš kieto kvarcinio smiltainio, o ne klinčių.",
+      "Aukščiausia kolona siekia >1000 m; UNESCO pasaulio paveldo objektas (Wulingyuan).",
+      "Drėgnas subtropinis klimatas dažnai apgaubia uolas įspūdingu rūku."
+    ],
+    "tags": [
+      "smiltainis",
+      "unesco",
+      "kinija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_044_seregecio_nacionalinis_parkas",
+    "name": "Seregečio nacionalinis parkas",
+    "wiki_query": "Serengeti National Park",
+    "country": "Tanzanija",
+    "continent": "Afrika",
+    "category": "Biomai ir gamta",
+    "pack": "gamtos_stebuklai",
+    "lat": -2.3333,
+    "lng": 34.8333,
+    "image": "images/objects/gamtos_stebuklai_044_seregecio_nacionalinis_parkas.webp",
+    "clue": "Rytų Afrikos savanos ekosistema, garsėjanti didžiąja >1,5 mln. gnu antilopių ir zebrų sezonine migracija paskui ITCZ lietus.",
+    "facts": [
+      "Migracija vyksta ratu tarp Tanzanijos (Serengetis) ir Kenijos (Masai Mara).",
+      "Šalia — Ngorongoro krateris (didžiausia neužtvindyta vulkaninė kaldera pasaulyje).",
+      "Pagrindinė Tanzanijos ekoturizmo ir gamtosaugos ašis."
+    ],
+    "tags": [
+      "savana",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_045_pantanalis",
+    "name": "Pantanalis",
+    "wiki_query": "Pantanal",
+    "country": "Brazilija / Bolivija / Paragvajus",
+    "continent": "Pietų Amerika",
+    "category": "Biomai ir gamta",
+    "pack": "gamtos_stebuklai",
+    "lat": -17.7,
+    "lng": -57.4,
+    "image": "images/objects/gamtos_stebuklai_045_pantanalis.webp",
+    "clue": "Didžiausia pasaulio tropinė pelkė ir užliejama lyguma (~150 000–195 000 km²), pasižyminti didžiausia jaguarų koncentracija.",
+    "facts": [
+      "Lietaus sezonu >80 % teritorijos užlieja Paragvajaus upės vandenys.",
+      "Didžiausia grėsmė 2020–2025 m.: ekstremalios sausros, gaisrai ir galvijininkystės plėtra.",
+      "UNESCO pasaulio paveldo ir Ramsaro konvencijos saugoma teritorija."
+    ],
+    "tags": [
+      "pelke",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_046_nilas",
+    "name": "Nilas",
+    "wiki_query": "Nile",
+    "country": "Egiptas / Sudanas / Etiopija / Uganda",
+    "continent": "Afrika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 30.1667,
+    "lng": 31.1,
+    "image": "images/objects/gamtos_stebuklai_046_nilas.webp",
+    "clue": "Ilgiausia Afrikos upė (~6650 km), susiliejanti iš Baltojo (Viktorijos ež.) ir Mėlynojo Nilo (Tanos ež.) Chartume ir suformuojanti arkinę deltą.",
+    "facts": [
+      "Mėlynasis Nilas atneša >80 % potvynio vandens ir derlingo dumblo iš Etiopijos kalnyno.",
+      "Svarbiausi objektai: Asuano užtvanka (Egiptas) ir naujoji GERD užtvanka (Etiopija).",
+      "97 % Egipto gėlo vandens ir >95 % gyventojų sutelkta siaurame Nilo slėnyje bei deltoje."
+    ],
+    "tags": [
+      "upe",
+      "delta",
+      "gerd"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_047_amazone",
+    "name": "Amazonė",
+    "wiki_query": "Amazon River",
+    "country": "Brazilija / Peru / Kolumbija",
+    "continent": "Pietų Amerika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -3.119,
+    "lng": -60.0217,
+    "image": "images/objects/gamtos_stebuklai_047_amazone.webp",
+    "clue": "Vandeningiausia pasaulio upė (vid. debitas ~209 000 m³/s — 20 % viso Žemės upių nuotėkio) su didžiausiu baseinu (~7 mln. km²).",
+    "facts": [
+      "Ištakos — Peru Anduose (Apurimako / Mantaro aukštupiai); įteka į Atlantą su milžiniška estuarija ir Maražo sala.",
+      "Ties Manausu susilieja tamsusis Rio Negro ir gelsvasis Solimões („Vandenų susitikimas“).",
+      "Per visą ilgį per Amazonę nėra pastatytas nė vienas tiltas!"
+    ],
+    "tags": [
+      "upe",
+      "amazonija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_048_jangdze_yangtze",
+    "name": "Jangdzė (Yangtze)",
+    "wiki_query": "Yangtze",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 30.823,
+    "lng": 111.003,
+    "image": "images/objects/gamtos_stebuklai_048_jangdze_yangtze.webp",
+    "clue": "Ilgiausia Azijos upė (~6300 km), tekanti iš Tibeto plynaukštės per Trijų Tarpeklių HE į Rytų Kinijos jūrą ties Šanchajumi.",
+    "facts": [
+      "Baseine gyvena ~1/3 Kinijos gyventojų; pagrindinė ryžių auginimo ir pramonės ašis.",
+      "Trijų Tarpeklių HE (22,5 GW) — didžiausia pasaulio elektrinė pagal galią.",
+      "Musoninis nuotėkio režimas: vasaros liūtys kelia didžiulių potvynių riziką."
+    ],
+    "tags": [
+      "upe",
+      "kinija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_049_hvanghe_geltonoji_upe",
+    "name": "Hvanghė (Geltonoji upė)",
+    "wiki_query": "Yellow River",
+    "country": "Kinija",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 34.9,
+    "lng": 113.6,
+    "image": "images/objects/gamtos_stebuklai_049_hvanghe_geltonoji_upe.webp",
+    "clue": "Antra ilgiausia Kinijos upė (5464 km), garsėjanti didžiausia pasaulyje nešmenų apkrova iš Lioso plynaukštės.",
+    "facts": [
+      "Vadinama „Kinijos civilizacijos lopšiu“ ir „Kinijos sielvartu“ dėl istorinių potvynių ir vagos keitimų.",
+      "Žemupyje dugnas dėl dumblo sėdimo yra pakilęs aukščiau aplinkinės lygumos (pakibusi upė tarp pylimų).",
+      "Įteka į Bohajaus jūrą (Geltonosios jūros dalį)."
+    ],
+    "tags": [
+      "upe",
+      "liosas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_050_kongas_upe",
+    "name": "Kongas (upė)",
+    "wiki_query": "Congo River",
+    "country": "Kongo DR / Kongo Respublika",
+    "continent": "Afrika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -4.3,
+    "lng": 15.3,
+    "image": "images/objects/gamtos_stebuklai_050_kongas_upe.webp",
+    "clue": "Giliausia pasaulio upė (>220 m) ir vienintelė didžioji upė, du kartus kertanti pusiaują, todėl vandeninga ištisus metus.",
+    "facts": [
+      "Antra pagal vandeningumą pasaulyje po Amazonės (~41 000 m³/s).",
+      "Žemupyje dėl Livingstono slenksčių netinkama ištisinei laivybai, bet turi didžiausią pasaulyje hidroenergijos potencialą (Inga).",
+      "Įteka į Atlanto vandenyną gilia estuarija ir povandeniniu kanjonu."
+    ],
+    "tags": [
+      "upe",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_051_nigeris_upe",
+    "name": "Nigeris (upė)",
+    "wiki_query": "Niger River",
+    "country": "Gvinėja / Malis / Nigeris / Nigerija",
+    "continent": "Afrika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 14.5,
+    "lng": -4.1,
+    "image": "images/objects/gamtos_stebuklai_051_nigeris_upe.webp",
+    "clue": "Pagrindinė Vakarų Afrikos upė (4180 km), daranti milžinišką „bumerango“ kilpą į Sacharos pakraštį (Malyje) prieš pasukdama į Gvinėjos įlanką.",
+    "facts": [
+      "Malyje suformuoja didžiulę vidinę deltą (šalia Timbuktu); Nigerijoje — naftos turtingą paukščio pėdos deltą.",
+      "Pagrindinė vandens arterija sausam Sahelio regionui.",
+      "Nigerio delta kenčia nuo naftos išsiliejimų ir aplinkos degradacijos."
+    ],
+    "tags": [
+      "upe",
+      "sahelis"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_052_zambeze",
+    "name": "Zambezė",
+    "wiki_query": "Zambezi",
+    "country": "Zambija / Zimbabvė / Mozambikas",
+    "continent": "Afrika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -17.9243,
+    "lng": 25.8572,
+    "image": "images/objects/gamtos_stebuklai_052_zambeze.webp",
+    "clue": "Didžiausia į Indijos vandenyną įtekanti Afrikos upė (2574 km), garsėjanti Viktorijos kriokliu ir Karibos bei Cahora Bassa užtvankomis.",
+    "facts": [
+      "Išteka Zambijos šiaurės vakaruose, kerta 6 šalis, suformuoja deltą Mozambike.",
+      "Karibos tvenkinys — didžiausias pasaulyje pagal vandens tūrį.",
+      "2024 m. El Niño sausra smarkiai sumažino Karibos HE gamybą Zambijoje ir Zimbabvėje."
+    ],
+    "tags": [
+      "upe",
+      "krioklys"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_053_mekongas",
+    "name": "Mekongas",
+    "wiki_query": "Mekong",
+    "country": "Kinija / Mianmaras / Laosas / Tailandas / Kambodža / Vietnamas",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 10.045,
+    "lng": 105.747,
+    "image": "images/objects/gamtos_stebuklai_053_mekongas.webp",
+    "clue": "Pagrindinė Indokinijos upė (4350 km), jungianti 6 valstybes nuo Tibeto iki derlingos Vietnamo ryžių deltos Pietų Kinijos jūroje.",
+    "facts": [
+      "Aukštupyje Kinijoje vadinama Lancang; statoma dešimtys HE užtvankų, mažinančių dumblo srautą į žemupį.",
+      "Kambodžoje maitina unikalų Tonle Sapo ežerą (sezoninis tėkmės krypties pasikeitimas).",
+      "Mekongo deltoje užauginama >50 % Vietnamo ryžių, bet ją grasina jūros lygio kilimas ir druskėjimas."
+    ],
+    "tags": [
+      "upe",
+      "indokinija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_054_gangas_ir_brahmaputra",
+    "name": "Gangas ir Brahmaputra",
+    "wiki_query": "Ganges",
+    "country": "Indija / Bangladešas",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 25.3176,
+    "lng": 83.0059,
+    "image": "images/objects/gamtos_stebuklai_054_gangas_ir_brahmaputra.webp",
+    "clue": "Dvi didžiosios Himalajų upės, susiliejančios Bangladeše į didžiausią pasaulio deltą su Sundarbanų mangrovėmis.",
+    "facts": [
+      "Gangas (išteka iš Gangotri ledyno) — švenčiausia induizmo upė (Varanasis), viena tankiausiai apgyvendintų upių lygumų Žemėje.",
+      "Brahmaputra Tibete teka į rytus kaip Yarlung Tsangpo ir daro staigų „Didįjį posūkį“ per giliausią pasaulio tarpeklį.",
+      "Musonų + sniego tirpsmo + ciklonų patvankų derinys lemia reguliarius Bangladešo potvynius."
+    ],
+    "tags": [
+      "upe",
+      "delta"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_055_indas",
+    "name": "Indas",
+    "wiki_query": "Indus River",
+    "country": "Kinija / Indija / Pakistanas",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 27.7,
+    "lng": 68.85,
+    "image": "images/objects/gamtos_stebuklai_055_indas.webp",
+    "clue": "Pagrindinė Pakistano gyvybės arterija (3180 km), tekanti iš Tibeto per Himalajus į Arabijos jūrą (delta ties Karačiu).",
+    "facts": [
+      "Maitina didžiausią pasaulyje ištisinę drėkinimo kanalų sistemą (Pendžabas — „penkių upių kraštas“).",
+      "1960 m. Indo vandenų sutartis tarp Indijos ir Pakistano — vienas svarbiausių tarpvalstybinių vandens susitarimų.",
+      "Senovinės Indo slėnio civilizacijos (Mohendžo Daras, Harapa) lopšys."
+    ],
+    "tags": [
+      "upe",
+      "azija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_056_eufratas_ir_tigras",
+    "name": "Eufratas ir Tigras",
+    "wiki_query": "Tigris–Euphrates river system",
+    "country": "Turkija / Sirija / Irakas",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 31.0,
+    "lng": 47.4,
+    "image": "images/objects/gamtos_stebuklai_056_eufratas_ir_tigras.webp",
+    "clue": "Istorinė Mesopotamijos („Tarpupio“) upių sistema, prasidedanti Rytų Anatolijos kalnuose ir susiliejanti į Šat al Arabą prieš Persijos įlanką.",
+    "facts": [
+      "Turkijos GAP užtvankų projektas (Atatürk užtvanka) smarkiai sumažino vandens kiekį Sirijoje ir Irake.",
+      "Dėl drėkinimo, sausrų ir garavimo žemupyje sparčiai druskėja dirvožemiai ir nyksta Mesopotamijos pelkės.",
+      "Klasikinis tarpvalstybinio vandens geopolitikos pavyzdys."
+    ],
+    "tags": [
+      "upe",
+      "geopolitika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_057_misisipe_ir_misuris",
+    "name": "Misisipė ir Misūris",
+    "wiki_query": "Mississippi River",
+    "country": "JAV",
+    "continent": "Šiaurės Amerika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 29.9511,
+    "lng": -90.0715,
+    "image": "images/objects/gamtos_stebuklai_057_misisipe_ir_misuris.webp",
+    "clue": "Didžiausia Šiaurės Amerikos upių sistema (6275 km su Misūriu), drenuojanti centrines JAV lygumas į Meksikos įlanką.",
+    "facts": [
+      "Klasikinė „paukščio pėdos“ (bird's-foot) delta ties Naujuoju Orleanu.",
+      "Pagrindinė JAV grūdų ir anglies baržų transporto arterija.",
+      "Trąšų nuotėkis iš Kukurūzų juostos sukuria didžiulę hipoksinę („mirties“) zoną Meksikos įlankoje."
+    ],
+    "tags": [
+      "upe",
+      "delta"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_058_kolorado_upe",
+    "name": "Kolorado upė",
+    "wiki_query": "Colorado River",
+    "country": "JAV / Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 36.016,
+    "lng": -114.738,
+    "image": "images/objects/gamtos_stebuklai_058_kolorado_upe.webp",
+    "clue": "Svarbiausia JAV pietvakarių vandens arterija (2330 km), išgraužusi Didįjį kanjoną, tačiau dėl išėmimo beveik nebepasiekianti Kalifornijos įlankos.",
+    "facts": [
+      "Užtvenkta Hooverio (Mydo ež.) ir Glen Canyon (Pauelo ež.) užtvankomis.",
+      "Aprūpina vandeniu ~40 mln. žmonių (Las Vegasą, Finiksą, Los Andželą) ir Imperijos slėnio žemės ūkį.",
+      "1922 m. Kolorado upės paktas paskirstė daugiau vandens nei šiandien realiai teka dėl klimato kaitos."
+    ],
+    "tags": [
+      "upe",
+      "vanduo"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_059_makenzio_upe",
+    "name": "Makenzio upė",
+    "wiki_query": "Mackenzie River",
+    "country": "Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 67.5,
+    "lng": -134.0,
+    "image": "images/objects/gamtos_stebuklai_059_makenzio_upe.webp",
+    "clue": "Ilgiausia Kanados upė (4241 km su intakais), tekanti į šiaurę per amžinojo įšalo tundrą į Boforto jūrą.",
+    "facts": [
+      "Pavasario ledonešio metu aukštupys pietuose atitirpsta anksčiau nei žiotys šiaurėje → ledo sangrūdos ir potvyniai.",
+      "Deltoje gausu pingo kalvų (amžinojo įšalo kupolų su ledo šerdimi).",
+      "Drenuoja Didįjį Vergų ir Didįjį Lokio ežerus."
+    ],
+    "tags": [
+      "upe",
+      "arktis"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_060_sventojo_lauryno_upe",
+    "name": "Šventojo Lauryno upė",
+    "wiki_query": "Saint Lawrence River",
+    "country": "Kanada / JAV",
+    "continent": "Šiaurės Amerika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 46.8139,
+    "lng": -71.2082,
+    "image": "images/objects/gamtos_stebuklai_060_sventojo_lauryno_upe.webp",
+    "clue": "Didžiųjų ežerų ištaka (iš Ontarijo ežero), per Šv. Lauryno jūrų kelią (Seaway) jungianti žemyno gilumą su Atlantu.",
+    "facts": [
+      "Per šliuzų ir kanalų sistemą okeaniniai laivai pasiekia Čikagą ir Dulutą.",
+      "Prie upės įsikūrę Monrealis ir Kvebekas; baigiasi didžiausia pasaulio estuarija.",
+      "Itin pastovus metinis nuotėkis, nes Didieji ežerai veikia kaip milžiniškas natūralus reguliatorius."
+    ],
+    "tags": [
+      "upe",
+      "transportas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_061_parana_upe",
+    "name": "Parana (upė)",
+    "wiki_query": "Paraná River",
+    "country": "Brazilija / Paragvajus / Argentina",
+    "continent": "Pietų Amerika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -25.408,
+    "lng": -54.589,
+    "image": "images/objects/gamtos_stebuklai_061_parana_upe.webp",
+    "clue": "Antra ilgiausia Pietų Amerikos upė (4880 km), ant kurios veikia Itaipu HE, o ant intako — Igvasu kriokliai.",
+    "facts": [
+      "Su Urugvajaus upe sudaro plačiausią pasaulio estuariją — La Platą (tarp Buenos Airių ir Montevidėjo).",
+      "Svarbiausias Pietų Amerikos hidroenergijos ir sojų eksporto vandens kelias (Hidrovía).",
+      "2020–2021 m. patyrė istorinį nusekimą dėl sausros Brazilijoje."
+    ],
+    "tags": [
+      "upe",
+      "energetika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_062_orinokas",
+    "name": "Orinokas",
+    "wiki_query": "Orinoco",
+    "country": "Venesuela / Kolumbija",
+    "continent": "Pietų Amerika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 8.6,
+    "lng": -62.2,
+    "image": "images/objects/gamtos_stebuklai_062_orinokas.webp",
+    "clue": "Viena vandeningiausių pasaulio upių (2140 km), sujungta su Amazonės baseinu unikaliu natūraliu Casiquiare kanalu (bifurkacija).",
+    "facts": [
+      "Baseine — Orinoko sunkiosios naftos juosta (didžiausios įrodytos naftos atsargos pasaulyje).",
+      "Kerta Llanos savanas ir formuoja milžinišką pelkėtą deltą į Atlantą.",
+      "Ant intako Caroní pastatyta Guri HE — viena didžiausių pasaulyje."
+    ],
+    "tags": [
+      "upe",
+      "bifurkacija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_063_volga",
+    "name": "Volga",
+    "wiki_query": "Volga",
+    "country": "Rusija",
+    "continent": "Europa",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 46.35,
+    "lng": 48.03,
+    "image": "images/objects/gamtos_stebuklai_063_volga.webp",
+    "clue": "Ilgiausia (3530 km) ir vandeningiausia Europos upė, tekanti iš Valdajaus aukštumos į nenuotakią Kaspijos jūrą.",
+    "facts": [
+      "Volgos–Dono kanalas sujungia Kaspijos jūrą su Azovo ir Juodąja jūromis (Pasauliniu vandenynu).",
+      "Užtvenkta ištisa tvenkinių kaskada (Kuibyševo, Rybinsko ir kt.).",
+      "Žemupyje ties Astrachane sudaro didžiausią Europos upės deltą."
+    ],
+    "tags": [
+      "upe",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_064_dunojus",
+    "name": "Dunojus",
+    "wiki_query": "Danube",
+    "country": "10 Europos šalių",
+    "continent": "Europa",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 45.2,
+    "lng": 29.6,
+    "image": "images/objects/gamtos_stebuklai_064_dunojus.webp",
+    "clue": "Daugiausia valstybių pasaulyje (10) ir 4 sostines (Viena, Bratislava, Budapeštas, Belgradas) kertanti Europos upė.",
+    "facts": [
+      "Išteka Juodajame miške (Švarcvalde), įteka į Juodąją jūrą Rumunijoje/Ukrainoje (UNESCO biosferos rezervato delta).",
+      "Reino–Maino–Dunojaus kanalas jungia Šiaurės jūrą su Juodąja jūra.",
+      "Geležiniai vartai (tarp Serbijos ir Rumunijos) — galingiausias tarpeklis ir HE."
+    ],
+    "tags": [
+      "upe",
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_065_reinas",
+    "name": "Reinas",
+    "wiki_query": "Rhine",
+    "country": "Šveicarija / Prancūzija / Vokietija / Nyderlandai",
+    "continent": "Europa",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 51.92,
+    "lng": 4.48,
+    "image": "images/objects/gamtos_stebuklai_065_reinas.webp",
+    "clue": "Svarbiausia Vakarų Europos laivybinė ir ekonominė arterija (1233 km), tekanti iš Alpių per Rūro pramonės rajoną į Roterdamo uostą.",
+    "facts": [
+      "Aukštupyje maitinamas Alpių ledynų/sniego (vasaros maksimumas), žemupyje — lietaus (žiemos maksimumas), todėl vandeningas visus metus.",
+      "Kerta Aukštutinio Reino grabeną (tarp Vogėzų ir Švarcvaldo) bei Vidurinio Reino tarpeklį (Lorelei uola).",
+      "Sausros (pvz., 2022 m.) ties Kaubo matavimo stotimi paralyžiuoja Vokietijos baržų logistiką."
+    ],
+    "tags": [
+      "upe",
+      "ekonomika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_066_lena_upe",
+    "name": "Lena (upė)",
+    "wiki_query": "Lena (river)",
+    "country": "Rusija (Jakutija)",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 72.4,
+    "lng": 126.8,
+    "image": "images/objects/gamtos_stebuklai_066_lena_upe.webp",
+    "clue": "Ilgiausia visiškai per amžinojo įšalo sritį tekanti Sibiro upė (4400 km), suformuojanti įspūdingą arktinę deltą Laptevų jūroje.",
+    "facts": [
+      "Išteka vos už 10 km nuo Baikalo ežero; garsėja UNESCO Lenos stulpais (kambro klinties bokštais).",
+      "Pavasario ledonešiai sukelia milžiniškus potvynius ties Jakutsku.",
+      "Palydovinėse nuotraukose Lenos delta — vienas lengviausiai atpažįstamų arktinių kraštovaizdžių."
+    ],
+    "tags": [
+      "upe",
+      "delta",
+      "palydovas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_067_jenisejus_ir_obe",
+    "name": "Jenisejus ir Obė",
+    "wiki_query": "Yenisey",
+    "country": "Rusija / Mongolija / Kazachstanas",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 66.0,
+    "lng": 88.0,
+    "image": "images/objects/gamtos_stebuklai_067_jenisejus_ir_obe.webp",
+    "clue": "Dvi milžiniškos Sibiro upės, tekančios į Karos jūrą; Jenisejus yra vandeningiausia Arkties upė, o Obė (su Irtyšiumi) — 7-a ilgiausia pasaulyje.",
+    "facts": [
+      "Jenisejus skiria plokščią Vakarų Sibiro lygumą nuo Vidurio Sibiro plokščiakalnio.",
+      "Ant Jenisejaus ir Angaros veikia gigantiškos HE (Sajanų–Šušenskojės, Krasnojarsko).",
+      "Obės žiotyse — ilga Obės įlanka (estuarija), svarbi Arkties SGD (Jamalo) eksportui."
+    ],
+    "tags": [
+      "upe",
+      "sibiras"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_068_murejus_ir_darlingas",
+    "name": "Murėjus ir Darlingas",
+    "wiki_query": "Murray–Darling basin",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -34.11,
+    "lng": 141.91,
+    "image": "images/objects/gamtos_stebuklai_068_murejus_ir_darlingas.webp",
+    "clue": "Pagrindinis Australijos upių baseinas („Australijos duonos krepšys“), kenčiantis nuo drėkinimo pertekliaus, sausrų ir druskėjimo.",
+    "facts": [
+      "Murėjus išteka Australijos Alpėse (Sniego kalnuose); dalis vandens nukreipiama per Snowy Mountains schemą.",
+      "Darlingo upė sausais metais dažnai nustoja tekėti ir subyra į atskirus tvenkinius.",
+      "Klasikinis sausringos zonos vandens konfliktų (žemės ūkis vs. ekosistemos) pavyzdys."
+    ],
+    "tags": [
+      "upe",
+      "australija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_069_himalajai_everestas_8849_m",
+    "name": "Himalajai (Everestas 8849 m)",
+    "wiki_query": "Himalayas",
+    "country": "Nepalas / Kinija / Indija / Butanas / Pakistanas",
+    "continent": "Azija",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 27.9881,
+    "lng": 86.925,
+    "image": "images/objects/gamtos_stebuklai_069_himalajai_everestas_8849_m.webp",
+    "clue": "Aukščiausia pasaulio kalnų sistema, susiformavusi Indijos plokštei susidūrus su Eurazijos plokšte (žemyninė kolizija) ir tebekylanti ~5 mm/m.",
+    "facts": [
+      "Aukščiausia viršukalnė: Everestas / Džomolungma — 8848,86 m (~8849 m).",
+      "Veikia kaip klimatinis barjeras: sustabdo vasaros musoną (lietūs Indijoje) ir šaltą Sibiro orą.",
+      "„Trečiasis ašigalis“ — ledynai maitina didžiąsias Azijos upes (Gangą, Indą, Brahmaputrą, Jangdzę)."
+    ],
+    "tags": [
+      "kalnai",
+      "tektonika",
+      "kolizija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_070_karakorumas_k2_8611_m",
+    "name": "Karakorumas (K2 — 8611 m)",
+    "wiki_query": "Karakoram",
+    "country": "Pakistanas / Kinija / Indija",
+    "continent": "Azija",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 35.8808,
+    "lng": 76.5133,
+    "image": "images/objects/gamtos_stebuklai_070_karakorumas_k2_8611_m.webp",
+    "clue": "Antra pagal aukštį pasaulio kalnų sistema, garsėjanti K2 viršūne ir didžiausiais nepoliariniais kalnų ledynų plotais (Siachen, Biafo, Baltoro).",
+    "facts": [
+      "Aukščiausia viršukalnė: K2 (Čogoris) — 8611 m (techniškai sunkiausias aštuoniatūkstantininkas).",
+      "„Karakorumo anomalija“: dalis ledynų pastaraisiais dešimtmečiais buvo stabilūs ar net slinko pirmyn.",
+      "Per Chundžerabo perėją (4693 m) eina aukščiausias asfaltuotas Karakorumo greitkelis (CPEC)."
+    ],
+    "tags": [
+      "kalnai",
+      "ledynai"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_071_tiandzanis_pergales_virsune_7439_m",
+    "name": "Tiandžanis (Pergalės viršūnė 7439 m)",
+    "wiki_query": "Tian Shan",
+    "country": "Kirgizija / Kazachstanas / Kinija / Uzbekistanas",
+    "continent": "Azija",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 42.035,
+    "lng": 80.129,
+    "image": "images/objects/gamtos_stebuklai_071_tiandzanis_pergales_virsune_7439_m.webp",
+    "clue": "„Dangaus kalnai“ Centrinėje Azijoje — atjaunėjęs senas kalnynas, iškilęs dėl tolimojo Indijos–Eurazijos plokščių susidūrimo spaudimo.",
+    "facts": [
+      "Aukščiausia viršukalnė: Pergalės viršūnė (Džengiš Čokusu) — 7439 m; šalia Chan Tengri (7010 m).",
+      "Tarp kalnagūbrių telkšo neužšąlantis tektoninis Ysyk Kiolio ežeras.",
+      "Ledynų tirpsmas maitina Sirdarjos ir Tarimo baseinų drėkinimą."
+    ],
+    "tags": [
+      "kalnai",
+      "azija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_072_kunlunas_liushi_shan_7167_m",
+    "name": "Kunlunas (Liushi Shan — 7167 m)",
+    "wiki_query": "Kunlun Mountains",
+    "country": "Kinija (Tibetas / Sindziangas)",
+    "continent": "Azija",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 35.31,
+    "lng": 80.91,
+    "image": "images/objects/gamtos_stebuklai_072_kunlunas_liushi_shan_7167_m.webp",
+    "clue": "Ilgas (~3000 km) kalnynas, sudarantis šiaurinę Tibeto plynaukštės ribą; KRITINIS PATAISYMAS: aukščiausia viršūnė — Liushi Shan (7167 m), NE Aksai Činas!",
+    "facts": [
+      "Aukščiausia viršūnė: Liushi Shan (Kunlun Goddess) — 7167 m.",
+      "SPĄSTAI: „Aksai Činas“ yra ginčytina plynaukštė tarp Kinijos ir Indijos, o ne viršukalnė!",
+      "Skiria sausą Tarimo (Taklamakano) įdubą nuo aukštos Tibeto plynaukštės."
+    ],
+    "tags": [
+      "kalnai",
+      "spastai",
+      "pataisymas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_073_altajaus_kalnai_belucha_4506_m",
+    "name": "Altajaus kalnai (Belucha 4506 m)",
+    "wiki_query": "Altai Mountains",
+    "country": "Rusija / Kazachstanas / Mongolija / Kinija",
+    "continent": "Azija",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 49.8069,
+    "lng": 86.5897,
+    "image": "images/objects/gamtos_stebuklai_073_altajaus_kalnai_belucha_4506_m.webp",
+    "clue": "Centrinės Azijos kalnynas 4 valstybių sandūroje — Obės ir Irtyšiaus ištakos bei UNESCO „Auksiniai Altajaus kalnai“.",
+    "facts": [
+      "Aukščiausia viršūnė: Belucha — 4506 m (Rusijos ir Kazachstano pasienyje).",
+      "Atjaunėjęs paleozojaus (hercininės) raukšlėdaros blokinis kalnynas.",
+      "Snieginio leopardo (irbio) ir kalnų stepių–taigos perėjimo buveinė."
+    ],
+    "tags": [
+      "kalnai",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_074_andai_akonkagva_6961_m",
+    "name": "Andai (Akonkagva 6961 m)",
+    "wiki_query": "Andes",
+    "country": "7 Pietų Amerikos šalys",
+    "continent": "Pietų Amerika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": -32.6532,
+    "lng": -70.0109,
+    "image": "images/objects/gamtos_stebuklai_074_andai_akonkagva_6961_m.webp",
+    "clue": "Ilgiausia žemyninė kalnų grandinė pasaulyje (~7000 km), suformuota vandenyninės Naskos plokštės subdukcijos po Pietų Amerikos plokšte.",
+    "facts": [
+      "Aukščiausia viršūnė: Akonkagva — 6961 m (Argentina; aukščiausia pasaulyje už Azijos ribų, ne ugnikalnis!).",
+      "Sudaro ryškiausią lietaus šešėlį pasaulyje (Atakama šiaurėje, Patagonija pietuose).",
+      "Turtingiausia vario, sidabro, alavo ir ličio (Altiplanas) juosta Žemėje."
+    ],
+    "tags": [
+      "kalnai",
+      "subdukcija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_075_aliaskos_kalnagubris_denali_6190_m",
+    "name": "Aliaskos kalnagūbris (Denali 6190 m)",
+    "wiki_query": "Denali",
+    "country": "JAV (Aliaska)",
+    "continent": "Šiaurės Amerika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 63.0692,
+    "lng": -151.007,
+    "image": "images/objects/gamtos_stebuklai_075_aliaskos_kalnagubris_denali_6190_m.webp",
+    "clue": "Aukščiausias Šiaurės Amerikos kalnynas, iškilęs dėl Ramiojo vandenyno plokštės subdukcijos ir Jakutato mikrokontinento spaudimo.",
+    "facts": [
+      "Aukščiausia viršūnė: Denali (buv. Makinlis) — 6190 m; didžiausias santykinis aukštis nuo papėdės (~5500 m) sausumoje!",
+      "Subarktinė platuma lemia ekstremalų šaltį ir milžiniškus ledynus net žemuose aukščiuose.",
+      "Per šiaurinį šlaitą eina Denali tektoninis lūžis."
+    ],
+    "tags": [
+      "kalnai",
+      "subdukcija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_076_sv_elijo_kalnai_loganas_5959_m",
+    "name": "Šv. Elijo kalnai (Loganas 5959 m)",
+    "wiki_query": "Mount Logan",
+    "country": "Kanada / JAV",
+    "continent": "Šiaurės Amerika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 60.5672,
+    "lng": -140.4055,
+    "image": "images/objects/gamtos_stebuklai_076_sv_elijo_kalnai_loganas_5959_m.webp",
+    "clue": "Aukščiausias pasaulio pakrantės kalnynas, kuriame telkšo didžiausias nepoliarinis ledo laukas (Kluane / Wrangell–St. Elias UNESCO).",
+    "facts": [
+      "Aukščiausia Kanados viršūnė: Logano kalnas — 5959 m (turi didžiausią pagrindo apimtį tarp nevulkaninių kalnų).",
+      "Dėl tektoninio kilimo Loganas vis dar auga po kelis milimetrus kasmet.",
+      "Malaspinos ledynas — klasikinis papėdės (piedmont) ledyno pavyzdys."
+    ],
+    "tags": [
+      "kalnai",
+      "ledynai"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_077_uoliniai_kalnai_elbertas_4401_m",
+    "name": "Uoliniai kalnai (Elbertas 4401 m)",
+    "wiki_query": "Rocky Mountains",
+    "country": "JAV / Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 39.1178,
+    "lng": -106.4454,
+    "image": "images/objects/gamtos_stebuklai_077_uoliniai_kalnai_elbertas_4401_m.webp",
+    "clue": "4800 km ilgio Šiaurės Amerikos stuburas (Laramido orogenija), sudarantis žemyno vandenskyrą tarp Ramiojo ir Atlanto/Arkties vandenynų.",
+    "facts": [
+      "Aukščiausia viršūnė: Elberto kalnas — 4401 m (Koloradas, JAV).",
+      "Formuoja ryškų Didžiųjų lygumų lietaus šešėlį ir šiltą žieminį činuko (Chinook) feno vėją.",
+      "Ištakos Kolorado, Misūrio, Rio Grandės ir Saskačevano upėms."
+    ],
+    "tags": [
+      "kalnai",
+      "vandenskyra"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_078_apalacai_mitcelis_2037_m",
+    "name": "Apalačai (Mitčelis 2037 m)",
+    "wiki_query": "Appalachian Mountains",
+    "country": "JAV / Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 35.7649,
+    "lng": -82.2651,
+    "image": "images/objects/gamtos_stebuklai_078_apalacai_mitcelis_2037_m.webp",
+    "clue": "Senas, erozijos smarkiai nugludintas paleozojaus (Kaledono–Hercininis) kalnynas Rytų JAV, kadaise siekęs Himalajų aukštį.",
+    "facts": [
+      "Aukščiausia viršūnė: Mitčelio kalnas — 2037 m (Šiaurės Karolina).",
+      "Geologiškai susijęs su Škotijos ir Skandinavijos kalnais (buvo viena Pangėjos grandinė!).",
+      "Turtingas akmens anglies telkiniais (Vakarų Virdžinija, Pensilvanija) — pramonės revoliucijos bazė."
+    ],
+    "tags": [
+      "kalnai",
+      "paleozojus"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_079_ruvenzoris_stenlio_kalnas_5109_m",
+    "name": "Ruvenzoris (Stenlio kalnas 5109 m)",
+    "wiki_query": "Rwenzori Mountains",
+    "country": "Uganda / Kongo DR",
+    "continent": "Afrika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 0.386,
+    "lng": 29.872,
+    "image": "images/objects/gamtos_stebuklai_079_ruvenzoris_stenlio_kalnas_5109_m.webp",
+    "clue": "„Mėnulio kalnai“ prie pat pusiaujo — nevulkaninis iškeltas tektoninis blokas (horstas) Rytų Afrikos rifte su sparčiai tirpstančiais pusiaujo ledynėliais.",
+    "facts": [
+      "Aukščiausia viršūnė: Stenlio kalnas (Margherita) — 5109 m (trečias Afrikoje, bet NE ugnikalnis!).",
+      "Drėgnas rūko miškas su gigantiškais lobelijų ir žilių augalais.",
+      "UNESCO paveldas; ledynai dėl klimato kaitos gali visiškai išnykti per artimiausius dešimtmečius."
+    ],
+    "tags": [
+      "kalnai",
+      "horstas",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_080_atlaso_kalnai_tubkalis_4167_m",
+    "name": "Atlaso kalnai (Tubkalis 4167 m)",
+    "wiki_query": "Atlas Mountains",
+    "country": "Marokas / Alžyras / Tunisas",
+    "continent": "Afrika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 31.0592,
+    "lng": -7.9158,
+    "image": "images/objects/gamtos_stebuklai_080_atlaso_kalnai_tubkalis_4167_m.webp",
+    "clue": "Jaunas Alpinės raukšlėdaros kalnynas Šiaurės Vakarų Afrikoje, susiformavęs Afrikos ir Eurazijos plokščių sandūroje.",
+    "facts": [
+      "Aukščiausia viršūnė: Tubkalis — 4167 m (Aukštasis Atlasas, Marokas).",
+      "Klimatinis barjeras tarp Viduržemio jūros subtropikų (Magrebo) ir sausos Sacharos.",
+      "Gausu fosfatų (Marokas — ~70 % pasaulio atsargų!) ir geležies rūdos."
+    ],
+    "tags": [
+      "kalnai",
+      "magrebas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_081_drakeno_kalnai_tabana_ntlenjana_3482_m",
+    "name": "Drakeno kalnai (Tabana Ntlenjana 3482 m)",
+    "wiki_query": "Drakensberg",
+    "country": "PAR / Lesotas",
+    "continent": "Afrika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": -29.4675,
+    "lng": 29.2692,
+    "image": "images/objects/gamtos_stebuklai_081_drakeno_kalnai_tabana_ntlenjana_3482_m.webp",
+    "clue": "Didžiojo Pietų Afrikos skardžio (Great Escarpment) rytinis pakraštys — iki 1000 m storio bazalto dangos pakopa su Tugelos kriokliu.",
+    "facts": [
+      "Aukščiausia viršūnė: Tabana Ntlenjana — 3482 m (Lesotas).",
+      "Maitina svarbiausią PAR upę — Oranžinę (Senqu), iš kurios vanduo tiekiamas Johanesburgui.",
+      "Maloti–Drakensberg UNESCO paveldas garsėja bušmėnų (San) uolų tapyba."
+    ],
+    "tags": [
+      "kalnai",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_082_kaukazas_elbrusas_5642_m",
+    "name": "Kaukazas (Elbrusas 5642 m)",
+    "wiki_query": "Caucasus Mountains",
+    "country": "Rusija / Sakartvelas / Azerbaidžanas / Armėnija",
+    "continent": "Europa",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 43.355,
+    "lng": 42.4392,
+    "image": "images/objects/gamtos_stebuklai_082_kaukazas_elbrusas_5642_m.webp",
+    "clue": "Alpinės raukšlėdaros kalnynas tarp Juodosios ir Kaspijos jūrų (Arabijos ir Eurazijos plokščių kolizija), tradicinė Europos–Azijos riba.",
+    "facts": [
+      "Aukščiausia viršūnė: Elbrusas — 5642 m (užgesęs dviviršūnis stratovulkanas).",
+      "Išskirtinis etninis ir kalbinis mozaikiškumas (dešimtys kalbų izoliuotuose slėniuose).",
+      "Klimatinis barjeras: Kolchidės žemuma vakaruose drėgna subtropinė, rytuose — sausa stepė."
+    ],
+    "tags": [
+      "kalnai",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_083_alpes_monblanas_4808_m",
+    "name": "Alpės (Monblanas 4808 m)",
+    "wiki_query": "Alps",
+    "country": "8 Europos šalys",
+    "continent": "Europa",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 45.8326,
+    "lng": 6.8652,
+    "image": "images/objects/gamtos_stebuklai_083_alpes_monblanas_4808_m.webp",
+    "clue": "Svarbiausia Vakarų–Vidurio Europos alpinė kalnų sistema (Afrikos/Adrijos ir Eurazijos kolizija), pagrindinė Europos vandenskyra.",
+    "facts": [
+      "Aukščiausia viršūnė: Monblanas — ~4808 m (Prancūzija / Italija).",
+      "Ištakos Reinui, Ronai, Po ir Dunojaus intakams; tankiausias pasaulyje kalnų tunelių tinklas (Gotardo bazinis 57 km).",
+      "Feno vėjas ir greitas ledynų (pvz., Alečo) traukimasis."
+    ],
+    "tags": [
+      "kalnai",
+      "kolizija",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_084_pirenai_aneto_3404_m",
+    "name": "Pirėnai (Aneto 3404 m)",
+    "wiki_query": "Pyrenees",
+    "country": "Ispanija / Prancūzija / Andora",
+    "continent": "Europa",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 42.6317,
+    "lng": 0.6567,
+    "image": "images/objects/gamtos_stebuklai_084_pirenai_aneto_3404_m.webp",
+    "clue": "Natūrali kalnų siena tarp Iberijos pusiasalio ir Prancūzijos, kurioje įsikūrusi nykštukinė Andoros kunigaikštystė.",
+    "facts": [
+      "Aukščiausia viršūnė: Aneto — 3404 m (Ispanija).",
+      "Susiformavo Iberijos mikroplokštei susidūrus su Eurazija.",
+      "Garsėja ledyniniu Gavarnie karu (cirku) ir paskutiniais nykstančiais Ispanijos ledynėliais."
+    ],
+    "tags": [
+      "kalnai",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_085_karpatai_gerlachas_2655_m",
+    "name": "Karpatai (Gerlachas 2655 m)",
+    "wiki_query": "Carpathian Mountains",
+    "country": "Slovakija / Lenkija / Ukraina / Rumunija",
+    "continent": "Europa",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 49.1642,
+    "lng": 20.1339,
+    "image": "images/objects/gamtos_stebuklai_085_karpatai_gerlachas_2655_m.webp",
+    "clue": "1500 km ilgio puslankio formos Vidurio–Rytų Europos kalnynas, supantis Panonijos (Vengrijos) lygumą.",
+    "facts": [
+      "Aukščiausia viršūnė: Gerlachovský štít — 2655 m (Aukštieji Tatrai, Slovakija).",
+      "Saugomos didžiausios Europoje senųjų bukynų girios ir rudųjų lokių, vilkų bei lūšių populiacijos.",
+      "Dunojus prasilaužia per Pietų Karpatus Geležinių vartų tarpeklyje."
+    ],
+    "tags": [
+      "kalnai",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_086_skandinavijos_kalnai_galhiopigenas_2469_m",
+    "name": "Skandinavijos kalnai (Galhiopigenas 2469 m)",
+    "wiki_query": "Scandinavian Mountains",
+    "country": "Norvegija / Švedija",
+    "continent": "Europa",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 61.6365,
+    "lng": 8.3124,
+    "image": "images/objects/gamtos_stebuklai_086_skandinavijos_kalnai_galhiopigenas_2469_m.webp",
+    "clue": "Senas paleozojaus (Kaledono) kalnynas, išraižytas gilių ledyninių fjordų vakaruose ir gausus hidroenergijos.",
+    "facts": [
+      "Aukščiausia viršūnė: Galdhøpiggen — 2469 m (Norvegija, Jotunheimen).",
+      "Statūs vakariniai šlaitai sulaiko drėgnus Atlanto ciklonus (Bergene >2200 mm/m.), rytuose Švedijoje sausiau.",
+      "Norvegija >90 % elektros pasigamina šių kalnų hidroelektrinėse."
+    ],
+    "tags": [
+      "kalnai",
+      "kaledono",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_087_uralo_kalnai_narodnaja_1895_m",
+    "name": "Uralo kalnai (Narodnaja 1895 m)",
+    "wiki_query": "Ural Mountains",
+    "country": "Rusija / Kazachstanas",
+    "continent": "Europa",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 65.0333,
+    "lng": 60.1167,
+    "image": "images/objects/gamtos_stebuklai_087_uralo_kalnai_narodnaja_1895_m.webp",
+    "clue": "2500 km ilgio šiaurės–pietų krypties senas paleozojaus (hercininis) kalnynas — geografinė Europos ir Azijos riba.",
+    "facts": [
+      "Aukščiausia viršūnė: Narodnaja — 1895 m (Priepoliarinis Uralas).",
+      "Susiformavo Baltikos ir Sibiro senovinių žemynų kolizijos metu (Pangėjos formavimasis).",
+      "Išskirtinai turtingas mineralais: geležis, nikelis, platina, kalio druskos, smaragdai."
+    ],
+    "tags": [
+      "kalnai",
+      "riba"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_088_elsvorto_kalnai_vinsono_masyvas_4892_m",
+    "name": "Elsvorto kalnai (Vinsono masyvas 4892 m)",
+    "wiki_query": "Vinson Massif",
+    "country": "Antarktida",
+    "continent": "Antarktida",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": -78.5254,
+    "lng": -85.6171,
+    "image": "images/objects/gamtos_stebuklai_088_elsvorto_kalnai_vinsono_masyvas_4892_m.webp",
+    "clue": "Aukščiausias Antarktidos kalnynas Vakarų Antarktidoje, iškilęs virš Ronės ledo šelfo.",
+    "facts": [
+      "Vinsono masyvas — 4892 m (vienas iš „Septynių viršūnių“ — Seven Summits).",
+      "Apsuptas storos žemyninio ledyno dangos; ekstremalios žemos temperatūros ir katabatiniai vėjai.",
+      "Atrastas tik 1958 m. JAV karinio jūrų laivyno žvalgybinių skrydžių metu."
+    ],
+    "tags": [
+      "kalnai",
+      "antarktida"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_089_sudirmano_kalnagubris_puncak_jaya_4884_m",
+    "name": "Sudirmano kalnagūbris (Puncak Jaya 4884 m)",
+    "wiki_query": "Puncak Jaya",
+    "country": "Indonezija (Naujoji Gvinėja)",
+    "continent": "Okeanija",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": -4.0789,
+    "lng": 137.1583,
+    "image": "images/objects/gamtos_stebuklai_089_sudirmano_kalnagubris_puncak_jaya_4884_m.webp",
+    "clue": "Aukščiausias pasaulio salos kalnas ir Okeanijos viršūnė (Karstenso piramidė), kurioje sparčiai tirpsta paskutinis Okeanijos pusiaujo ledynas.",
+    "facts": [
+      "Susiformavo Australijos ir Ramiojo vandenyno plokščių kolizijoje; kietos klintys.",
+      "Vos už kelių kilometrų veikia Grasbergo — viena didžiausių pasaulyje aukso ir vario kasyklų.",
+      "Lorentzo nacionalinis parkas (UNESCO) — pilnas zonų pjūvis nuo mangrovių iki ledyno."
+    ],
+    "tags": [
+      "kalnai",
+      "okeanija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_090_pietu_alpes_aoraki_kukas_3724_m",
+    "name": "Pietų Alpės (Aoraki / Kukas 3724 m)",
+    "wiki_query": "Southern Alps",
+    "country": "Naujoji Zelandija",
+    "continent": "Okeanija",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": -43.595,
+    "lng": 170.1418,
+    "image": "images/objects/gamtos_stebuklai_090_pietu_alpes_aoraki_kukas_3724_m.webp",
+    "clue": "Jaunas kalnynas palei Alpių transforminį–konvergentinį lūžį Pietų saloje, kuriantis ryškų klimatų kontrastą tarp drėgnų vakarų ir sausų rytų.",
+    "facts": [
+      "Aukščiausia viršūnė: Aoraki / Mount Cook — 3724 m (1991 m. uolų griūtis sumažino aukštį 10 m).",
+      "Vakaruose — Franc Jozefo ir Fokso ledynai leidžiasi beveik iki vidutinių platumų drėgnojo miško!",
+      "Rytuose (Kenterberio lygumose) — sausas lietaus šešėlis ir intensyvi avininkystė/pienininkystė."
+    ],
+    "tags": [
+      "kalnai",
+      "okeanija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_091_verdono_tarpeklis",
+    "name": "Verdono tarpeklis",
+    "wiki_query": "Verdon Gorge",
+    "country": "Prancūzija (Provansas)",
+    "continent": "Europa",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 43.76,
+    "lng": 6.38,
+    "image": "images/objects/gamtos_stebuklai_091_verdono_tarpeklis.webp",
+    "clue": "„Europos Didysis kanjonas“ — 25 km ilgio ir iki 700 m gylio klintinis tarpeklis su ryškiai turkio spalvos upės vandeniu.",
+    "facts": [
+      "Išgraužtas Verdono upės Juros periodo klintyse Provanso Alpėse.",
+      "Turkio spalvą suteikia ledyninės kilmės mineralinės dalelės ir mikrodumbliai.",
+      "Baigiasi dirbtiniu Sainte-Croix tvenkiniu."
+    ],
+    "tags": [
+      "kanjonas",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_092_taros_upes_kanjonas",
+    "name": "Taros upės kanjonas",
+    "wiki_query": "Tara River Canyon",
+    "country": "Juodkalnija / Bosnija ir Hercegovina",
+    "continent": "Europa",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 43.15,
+    "lng": 19.3,
+    "image": "images/objects/gamtos_stebuklai_092_taros_upes_kanjonas.webp",
+    "clue": "Giliausias Europos upės kanjonas (iki 1300 m gylio, 82 km ilgio), priklausantis Durmitoro nacionaliniam parkui (UNESCO).",
+    "facts": [
+      "Dinarų kalnyno karstinis kraštovaizdis.",
+      "Taros upė garsėja itin švariu vandeniu („Europos ašara“).",
+      "Garsus arkinis Đurđevića Taros tiltas."
+    ],
+    "tags": [
+      "kanjonas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_093_fingalo_ola_staffa",
+    "name": "Fingalo ola (Staffa)",
+    "wiki_query": "Fingal's Cave",
+    "country": "Jungtinė Karalystė (Škotija)",
+    "continent": "Europa",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 56.431,
+    "lng": -6.341,
+    "image": "images/objects/gamtos_stebuklai_093_fingalo_ola_staffa.webp",
+    "clue": "Jūrinė bazaltinė ola negyvenamoje Stafos saloje (Vidiniai Hebridai), sudaryta iš idealiai taisyklingų šešiakampių stulpinio bazalto kolonų.",
+    "facts": [
+      "Geologiškai priklauso tam pačiam paleogeno lavos laukui kaip ir Milžinų kelias Š. Airijoje!",
+      "Dėl arkos akustikos įkvėpė F. Mendelsono uvertiūrą „Hebridai“.",
+      "Pasiekiama tik laivu iš Malo salos."
+    ],
+    "tags": [
+      "ola",
+      "bazaltas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_094_karlsbado_urvai",
+    "name": "Karlsbado urvai",
+    "wiki_query": "Carlsbad Caverns National Park",
+    "country": "JAV (Naujoji Meksika)",
+    "continent": "Šiaurės Amerika",
+    "category": "Kanjonai ir urvai",
+    "pack": "gamtos_stebuklai",
+    "lat": 32.175,
+    "lng": -104.444,
+    "image": "images/objects/gamtos_stebuklai_094_karlsbado_urvai.webp",
+    "clue": "Permo rifo klintyse susiformavusi milžiniška urvų sistema („Didysis kambarys“), išgraužta ne lietaus, o iš apačios kilusios sieros rūgšties!",
+    "facts": [
+      "Retas hipogeninio (sieros rūgšties iš naftos telkinių) karsto pavyzdys.",
+      "Vasaros vakarais iš urvo išskrenda šimtai tūkstančių šikšnosparnių.",
+      "UNESCO paveldo objektas Gvadalupės kalnuose."
+    ],
+    "tags": [
+      "urvas",
+      "karstas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_095_skaidrusis_hillier_ezeras",
+    "name": "Skaidrusis Hillier ežeras",
+    "wiki_query": "Lake Hillier",
+    "country": "Australija (Vakarų Australija)",
+    "continent": "Okeanija",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -34.095,
+    "lng": 123.203,
+    "image": "images/objects/gamtos_stebuklai_095_skaidrusis_hillier_ezeras.webp",
+    "clue": "Ryškiai rožinės (kramtomosios gumos) spalvos sūrus pakrantės ežeras Middle saloje, nuo vandenyno atskirtas tik siaura smėlio juosta.",
+    "facts": [
+      "Spalvą lemia druskamėgiai mikrodumbliai Dunaliella salina ir halobakterijos.",
+      "Skirtingai nuo kitų rožinių ežerų, spalva išlieka pastovi ištisus metus net įpylus vandens į stiklinę.",
+      "Recheršo salynas pietvakarių Australijoje."
+    ],
+    "tags": [
+      "ezeras",
+      "australija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_096_malavio_njasos_ezeras",
+    "name": "Malavio (Njasos) ežeras",
+    "wiki_query": "Lake Malawi",
+    "country": "Malavis / Mozambikas / Tanzanija",
+    "continent": "Afrika",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -12.18,
+    "lng": 34.37,
+    "image": "images/objects/gamtos_stebuklai_096_malavio_njasos_ezeras.webp",
+    "clue": "Trečias didžiausias Afrikos riftinis ežeras, kuriame gyvena daugiau žuvų rūšių (>1000 cichlidų) nei bet kuriame kitame Žemės ežere!",
+    "facts": [
+      "Gylis iki 706 m; UNESCO nacionalinis parkas pietinėje pakrantėje.",
+      "Pagrindinis baltymų šaltinis vienai skurdžiausių pasaulio šalių — Malaviui.",
+      "Priklauso Zambezės baseinui (iš jo išteka Širės upė)."
+    ],
+    "tags": [
+      "ezeras",
+      "riftas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_097_ladogos_ezeras",
+    "name": "Ladogos ežeras",
+    "wiki_query": "Lake Ladoga",
+    "country": "Rusija (Karelija / Leningrado sr.)",
+    "continent": "Europa",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 60.85,
+    "lng": 31.45,
+    "image": "images/objects/gamtos_stebuklai_097_ladogos_ezeras.webp",
+    "clue": "Didžiausias Europos gėlavandenis ežeras (~17 700 km²), iš kurio per Sankt Peterburgą į Suomijos įlanką išteka trumpa, bet vandeninga Neva.",
+    "facts": [
+      "Tektoninės-ledyninės kilmės; šiaurinė pakrantė uolėta (šcherai, Baltijos skydas), pietinė — žema.",
+      "Gyvena endeminis gėlavandenis Ladogos žieduotasis ruonis.",
+      "Svarbi Volgos–Baltijos vandens kelio dalis."
+    ],
+    "tags": [
+      "ezeras",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_098_superior_aukstutinis_ezeras",
+    "name": "Superior (Aukštutinis) ežeras",
+    "wiki_query": "Lake Superior",
+    "country": "JAV / Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 47.7,
+    "lng": -87.5,
+    "image": "images/objects/gamtos_stebuklai_098_superior_aukstutinis_ezeras.webp",
+    "clue": "Didžiausias pasaulio gėlavandenis ežeras pagal paviršiaus plotą (82 100 km² — didesnis už visą Lietuvą!) Didžiųjų ežerų sistemoje.",
+    "facts": [
+      "Sukaupęs ~10 % viso Žemės skysto paviršinio gėlo vandens; gylis iki 406 m.",
+      "Suformuotas senovinio Vidurio žemyno rifto ir kvartero ledynų.",
+      "Svarbus geležies rūdos (Mesabi telkinys) ir grūdų laivybos kelias per Soo šliuzus."
+    ],
+    "tags": [
+      "ezeras",
+      "amerika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_099_taro_thar_dykuma",
+    "name": "Taro (Thar) dykuma",
+    "wiki_query": "Thar Desert",
+    "country": "Indija / Pakistanas",
+    "continent": "Azija",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 27.0,
+    "lng": 71.0,
+    "image": "images/objects/gamtos_stebuklai_099_taro_thar_dykuma.webp",
+    "clue": "Tankiausiai apgyvendinta pasaulio dykuma (~83 žm./km²), kur Indiros Gandhi kanalas pavertė didelius smėlynus drėkinamais laukais.",
+    "facts": [
+      "Radžastano valstija (Džaisalmeras, Džodpuras) ir Pakistano Čolistano regionas.",
+      "Čia veikia Bhadla — vienas didžiausių pasaulyje saulės elektrinių parkų (>2,2 GW).",
+      "Musoninio srauto pakraštys už Aravalio kalnagūbrio."
+    ],
+    "tags": [
+      "dykuma",
+      "indija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_100_sonoros_dykuma_saguaro_kaktusai",
+    "name": "Sonoros dykuma (Saguaro kaktusai)",
+    "wiki_query": "Sonoran Desert",
+    "country": "JAV (Arizona) / Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 32.2,
+    "lng": -112.9,
+    "image": "images/objects/gamtos_stebuklai_100_sonoros_dykuma_saguaro_kaktusai.webp",
+    "clue": "Biologiškai turtingiausia Šiaurės Amerikos dykuma, kurioje auga tik čia natūraliai paplitę gigantiški Saguaro kaktusai.",
+    "facts": [
+      "Gauna du lietaus sezonus per metus (žiemos ciklonai + vasaros Šiaurės Amerikos musonas).",
+      "Joje išaugo sparčiai besiplečianti Finikso (5 mln.) aglomeracija — ekstremalaus miesto karščio salos tyrimų vieta.",
+      "Svarbi migracijos pasienio zona tarp Meksikos ir JAV."
+    ],
+    "tags": [
+      "dykuma",
+      "amerika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_101_dziudzaigou_jiuzhaigou_slenis",
+    "name": "Džiudžaigou (Jiuzhaigou) slėnis",
+    "wiki_query": "Jiuzhaigou",
+    "country": "Kinija (Sičuanas)",
+    "continent": "Azija",
+    "category": "Gamtos stebuklai",
+    "pack": "gamtos_stebuklai",
+    "lat": 33.2,
+    "lng": 103.9,
+    "image": "images/objects/gamtos_stebuklai_101_dziudzaigou_jiuzhaigou_slenis.webp",
+    "clue": "Aukštikalnių karstinis slėnis Tibeto plynaukštės pakraštyje su dešimtimis krištolo skaidrumo daugiaspalvių travertino ežerų ir didžiųjų pandų buveinėmis.",
+    "facts": [
+      "UNESCO paveldas; vandens mėlynumą ir smaragdinę spalvą lemia ištirpęs kalcio karbonatas ir nuskendę rąstai.",
+      "2017 m. 6,5 Mw žemės drebėjimas pažeidė dalį ežerų (pvz., Kibirkščiuojantįjį ežerą), kurie vėliau natūraliai atsikūrė.",
+      "Vardas reiškia „Devynių tibetiečių kaimų slėnis“."
+    ],
+    "tags": [
+      "karstas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_102_kriugerio_nacionalinis_parkas",
+    "name": "Kriugerio nacionalinis parkas",
+    "wiki_query": "Kruger National Park",
+    "country": "Pietų Afrikos Respublika",
+    "continent": "Afrika",
+    "category": "Biomai ir gamta",
+    "pack": "gamtos_stebuklai",
+    "lat": -23.988,
+    "lng": 31.555,
+    "image": "images/objects/gamtos_stebuklai_102_kriugerio_nacionalinis_parkas.webp",
+    "clue": "Vienas didžiausių (~20 000 km²) ir geriausiai valdomų Afrikos savanos nacionalinių parkų („Didysis penketas“), besiribojantis su Mozambiku ir Zimbabve.",
+    "facts": [
+      "Svarbiausia baltųjų ir juodųjų raganosių išsaugojimo bazė (intensyvi kova su brakonieriavimu).",
+      "Su kaimyninių šalių parkais sudaro tarpvalstybinį Didžiojo Limpopo taikos parką.",
+      "Klasikinis ekoturizmo pajamų panaudojimo gamtosaugai pavyzdys."
+    ],
+    "tags": [
+      "savana",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_103_apeninai_gran_sasas_2912_m",
+    "name": "Apeninai (Gran Sasas 2912 m)",
+    "wiki_query": "Apennine Mountains",
+    "country": "Italija",
+    "continent": "Europa",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 42.469,
+    "lng": 13.565,
+    "image": "images/objects/gamtos_stebuklai_103_apeninai_gran_sasas_2912_m.webp",
+    "clue": "1200 km ilgio Italijos pusiasalio stuburas (Alpinė raukšlėdara), garsėjantis dideliu seisminiu aktyvumu (L'Akvila 2009, Amatričė 2016) ir karstiniais plynaukščiais.",
+    "facts": [
+      "Aukščiausia viršūnė: Corno Grande (Gran Sasas) — 2912 m, su piečiausiu Europos ledynėliu Kalderone (beveik išnykusiu!).",
+      "Klimatinė riba tarp drėgnesnės Tirėnų ir sausesnės Adrijos pusės.",
+      "Po Gran Saso masyvu įrengta didžiausia pasaulyje požeminė neutrinų fizikos laboratorija."
+    ],
+    "tags": [
+      "kalnai",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_104_kaskadiniai_kalnai_rainier_4392_m",
+    "name": "Kaskadiniai kalnai (Rainier 4392 m)",
+    "wiki_query": "Cascade Range",
+    "country": "JAV / Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": 46.852,
+    "lng": -121.76,
+    "image": "images/objects/gamtos_stebuklai_104_kaskadiniai_kalnai_rainier_4392_m.webp",
+    "clue": "Aktyvus vulkaninis kalnynas JAV Šiaurės Vakaruose (Juan de Fuca plokštės subdukcija), kuriame stūkso Rainier, Šv. Elenos, Hoodo ir Šastos ugnikalniai.",
+    "facts": [
+      "Mount Rainier (4392 m) turi daugiausia ledynų žemyninėje JAV — laikomas pavojingiausiu JAV ugnikalniu dėl laharų rizikos Sietlo/Takomos priemiesčiams!",
+      "Kuria ryškų orografinių kritulių (Sietlas/Olimpo pusiasalis) ir lietaus šešėlio (Rytų Vašingtonas) kontrastą.",
+      "Priklauso Ramiojo vandenyno Ugnies žiedui."
+    ],
+    "tags": [
+      "kalnai",
+      "subdukcija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_105_didysis_vandenskyros_kalnagubris_kosciuska_222",
+    "name": "Didysis Vandenskyros kalnagūbris (Kosciuška 2228 m)",
+    "wiki_query": "Great Dividing Range",
+    "country": "Australija",
+    "continent": "Okeanija",
+    "category": "Kalnai",
+    "pack": "gamtos_stebuklai",
+    "lat": -36.456,
+    "lng": 148.263,
+    "image": "images/objects/gamtos_stebuklai_105_didysis_vandenskyros_kalnagubris_kosciuska_222.webp",
+    "clue": "Trečia ilgiausia žemyninė kalnų grandinė pasaulyje (3500 km palei Rytų Australiją), atskirianti tankiai apgyvendintą drėgną pakrantę nuo sauso Outback vidaus.",
+    "facts": [
+      "Aukščiausia žemyninės Australijos viršūnė — Kosciuškos kalnas (2228 m, Sniego kalnai).",
+      "Mėlynieji kalnai prie Sidnėjaus (UNESCO) garsėja eukaliptų aliejaus migla.",
+      "Dėl jo lietaus šešėlio 70 % Australijos yra sausa ar pusiau sausa."
+    ],
+    "tags": [
+      "kalnai",
+      "australija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_106_raudonosios_juros_koraliniai_rifai",
+    "name": "Raudonosios jūros koraliniai rifai",
+    "wiki_query": "Red Sea",
+    "country": "Egiptas / Sudanas / Saudo Arabija",
+    "continent": "Afrika",
+    "category": "Jūros ir krantai",
+    "pack": "gamtos_stebuklai",
+    "lat": 25.0,
+    "lng": 36.0,
+    "image": "images/objects/gamtos_stebuklai_106_raudonosios_juros_koraliniai_rifai.webp",
+    "clue": "Siaura, gili tektoninio rifto (būsimo vandenyno!) jūra su vienais karščiui atspariausių pasaulio koralinių rifų (Akabos įlankos „vilties rifai“).",
+    "facts": [
+      "Viena sūriausių (~40 ‰) ir šilčiausių jūrų pasaulyje, nes į ją neįteka nė viena nuolatinė upė, o garavimas milžiniškas!",
+      "Raudonosios jūros koralai evoliucionavo šiltame vandenyje, todėl geriausiai atlaiko klimato kaitos balimą.",
+      "Afrikos ir Arabijos plokščių skilimo (divergentinė) riba."
+    ],
+    "tags": [
+      "rifas",
+      "riftas"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_107_reino_elbes_vyslos_ir_loaros_upiu_sleniai_euro",
+    "name": "Reino, Elbės, Vyslos ir Loaros upių slėniai (Europa)",
+    "wiki_query": "Loire Valley",
+    "country": "Prancūzija / Vokietija / Lenkija",
+    "continent": "Europa",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 47.39,
+    "lng": 0.68,
+    "image": "images/objects/gamtos_stebuklai_107_reino_elbes_vyslos_ir_loaros_upiu_sleniai_euro.webp",
+    "clue": "Pagrindinės Europos lygumų upės iš UPES.pdf: Loara (ilgiausia Prancūzijoje, UNESCO pilių slėnis), Elbė (Čekija–Hamburgas), Vysla (ilgiausia Lenkijoje, į Baltiją), Po (Italijos pramonės/žemdirbystės ašis).",
+    "facts": [
+      "Po lyguma (Šiaurės Italija) sukuria ~40 % Italijos BVP, bet dėl Alpių barjero kenčia nuo blogiausios oro kokybės (smogo) Europoje ir 2022–2023 m. sausrų.",
+      "Tachas (Težas) — ilgiausia Iberijos pusiasalio upė (Ispanija → Lisabonos estuarija).",
+      "Vysla ir Odra drenuoja beveik visą Lenkiją į Baltijos jūrą."
+    ],
+    "tags": [
+      "upe",
+      "europa"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_108_jukono_ir_kolumbijos_upes",
+    "name": "Jukono ir Kolumbijos upės",
+    "wiki_query": "Columbia River",
+    "country": "JAV / Kanada",
+    "continent": "Šiaurės Amerika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 47.95,
+    "lng": -118.98,
+    "image": "images/objects/gamtos_stebuklai_108_jukono_ir_kolumbijos_upes.webp",
+    "clue": "Svarbios Šiaurės Amerikos Ramiojo vandenyno baseino upės: Kolumbija (didžiausia Š. Amerikos hidroenergijos gamintoja — Grand Coulee HE) ir Jukonas (Aliaskos aukso karštinės arterija).",
+    "facts": [
+      "Kolumbijos užtvankos sukūrė pigią elektrą Ramiojo vandenyno šiaurės vakarams (aliuminis, Boeing, duomenų centrai), bet smarkiai paveikė lašišų migraciją.",
+      "Jukonas teka 3190 km per amžinojo įšalo zonas iš Kanados į Beringo jūrą.",
+      "Klasikinis hidroenergijos vs. lašišų ekosistemų (užtvankų griovimo) debatas."
+    ],
+    "tags": [
+      "upe",
+      "amerika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_109_oranzine_ir_limpopo_upes",
+    "name": "Oranžinė ir Limpopo upės",
+    "wiki_query": "Orange River",
+    "country": "PAR / Namibija / Lesotas / Mozambikas",
+    "continent": "Afrika",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -28.6,
+    "lng": 16.45,
+    "image": "images/objects/gamtos_stebuklai_109_oranzine_ir_limpopo_upes.webp",
+    "clue": "Dvi pagrindinės Pietų Afrikos upės: Oranžinė (teka iš Drakeno kalnų į vakarus per dykumą į Atlantą, Augrabies krioklys) ir Limpopas (teka į Indijos vandenyną).",
+    "facts": [
+      "Oranžinės upės žiotyse ties Atlantu išgaunami jūriniai deimantai.",
+      "Lesoto aukštikalnių vandens projektas tuneliais tiekia Oranžinės aukštupio vandenį Johanesburgui.",
+      "Limpopas sudaro šiaurinę PAR sieną su Botsvana ir Zimbabve."
+    ],
+    "tags": [
+      "upe",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_110_amuras_ir_irtysius",
+    "name": "Amūras ir Irtyšius",
+    "wiki_query": "Amur River",
+    "country": "Rusija / Kinija / Kazachstanas",
+    "continent": "Azija",
+    "category": "Upės",
+    "pack": "gamtos_stebuklai",
+    "lat": 48.5,
+    "lng": 135.1,
+    "image": "images/objects/gamtos_stebuklai_110_amuras_ir_irtysius.webp",
+    "clue": "Amūras (Heilongjiang) — 10-a ilgiausia pasaulio upė, sudaranti didžiąją dalį Rusijos ir Kinijos sienos; Irtyšius — ilgiausias pasaulyje intakas (4248 km, į Obę).",
+    "facts": [
+      "Amūro baseinas — paskutinė Amūro tigro ir Tolimųjų Rytų leopardo buveinė.",
+      "Skirtingai nei kitos Sibiro upės, Amūras teka į rytus į Ochotsko jūrą ir maitinamas vasaros musonų (vasaros potvyniai!).",
+      "Irtyšius jungia Kiniją (Sindziangą), Kazachstaną ir Vakarų Sibirą."
+    ],
+    "tags": [
+      "upe",
+      "azija"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_111_cot_el_dzeridas_chott_el_djerid",
+    "name": "Čot el Džeridas (Chott el Djerid)",
+    "wiki_query": "Chott el Djerid",
+    "country": "Tunisas",
+    "continent": "Afrika",
+    "category": "Dykumos",
+    "pack": "gamtos_stebuklai",
+    "lat": 33.7,
+    "lng": 8.4,
+    "image": "images/objects/gamtos_stebuklai_111_cot_el_dzeridas_chott_el_djerid.webp",
+    "clue": "Didžiausias Sacharos druskos ežeras–plaja (~7000 km²), žiemą pasidengiantis plonu vandens sluoksniu, o vasarą — mirgančia druskos pluta ir miražais.",
+    "facts": [
+      "Šalia garsiosios Tozeuro datulių palmių oazės; čia filmuotos „Žvaigždžių karų“ Tatuino planetos scenos.",
+      "Tipiškas šoto (chott / sebkha) — periodinio druskos ežero sausoje įduboje pavyzdys.",
+      "Dalies ploto aukštis siekia žemiau jūros lygio."
+    ],
+    "tags": [
+      "dykuma",
+      "afrika"
+    ]
+  },
+  {
+    "id": "gamtos_stebuklai_112_guadalupe_kuoperio_krikas_ir_eiro_ezeras_kati_",
+    "name": "Guadalupe / Kuoperio krikas ir Eiro ežeras (Kati Thanda)",
+    "wiki_query": "Lake Eyre",
+    "country": "Australija (Pietų Australija)",
+    "continent": "Okeanija",
+    "category": "Ežerai ir upės",
+    "pack": "gamtos_stebuklai",
+    "lat": -28.37,
+    "lng": 137.37,
+    "image": "images/objects/gamtos_stebuklai_112_guadalupe_kuoperio_krikas_ir_eiro_ezeras_kati_.webp",
+    "clue": "Žemiausias Australijos taškas (−15 m) ir didžiausias nenuotakus druskos ežeras (9500 km²), kuris retų musoninių liūčių metais (kas ~8–10 m.) prisipildo iš Kuperio kriko ir virsta paukščių oaze.",
+    "facts": [
+      "Eiro ežero baseinas apima ~1/6 visos Australijos žemyno teritorijos!",
+      "Didžiąją laiko dalį tai sausa druskos pluta (playa).",
+      "2024–2025 m. gausios Kvinslando liūtys vėl pripildė dalį ežero."
+    ],
+    "tags": [
+      "ezeras",
+      "australija"
+    ]
+  }
+]

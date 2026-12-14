@@ -1,0 +1,1820 @@
+[
+  {
+    "id": "architektura_unesco_001_macu_pikcu",
+    "name": "Maču Pikču",
+    "wiki_query": "Machu Picchu",
+    "country": "Peru",
+    "continent": "Pietų Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -13.1631,
+    "lng": -72.545,
+    "image": "images/objects/architektura_unesco_001_macu_pikcu.webp",
+    "clue": "XV a. inkų citadelė 2430 m aukštyje ant siauros Andų keteros virš Urubambos upės, pastatyta be skiedinio (seisminė inžinerija).",
+    "facts": [
+      "Atrastas H. Binghamo 1911 m.; UNESCO mišrus paveldas ir vienas Naujųjų 7 pasaulio stebuklų.",
+      "Dėl masinio turizmo taikomi griežti dienos lankytojų limitai ir fiksuoti maršrutai.",
+      "2026 m. LitGeo savivaldybių žemėlapio užduoties #2 objektas."
+    ],
+    "tags": [
+      "unesco",
+      "inkai",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "architektura_unesco_002_baganas",
+    "name": "Baganas",
+    "wiki_query": "Bagan",
+    "country": "Mianmaras",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 21.1717,
+    "lng": 94.8585,
+    "image": "images/objects/architektura_unesco_002_baganas.webp",
+    "clue": "IX–XIII a. Pagano karalystės sostinė prie Iravadžio upės su >2200 išlikusių raudonų plytų budistinių pagodų ir šventyklų lygumoje.",
+    "facts": [
+      "UNESCO paveldas (2019 m.); 2016 m. žemės drebėjimas apgadino šimtus stupų.",
+      "2026 m. LitGeo šalies teorinės užduoties („Turizmas Indokinijoje“) objektas!",
+      "Garsus oro balionų panoramomis virš sausosios centrinio Mianmaro lygumos."
+    ],
+    "tags": [
+      "unesco",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "architektura_unesco_003_alhambra",
+    "name": "Alhambra",
+    "wiki_query": "Alhambra",
+    "country": "Ispanija (Granada)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 37.1761,
+    "lng": -3.5881,
+    "image": "images/objects/architektura_unesco_003_alhambra.webp",
+    "clue": "XIII–XIV a. Nasridų dinastijos maurų rūmų ir tvirtovės kompleksas Siera Nevados papėdėje — islamo architektūros šedevras Europoje.",
+    "facts": [
+      "Garsėja Liūtų kiemu, geometrinėmis arabeskomis ir Generalife sodų drėkinimo inžinerija.",
+      "Paskutinė musulmonų Al-Andalus tvirtovė, paimta 1492 m. Rekonkistos pabaigoje.",
+      "Lankomiausias Ispanijos kultūrinis UNESCO paminklas."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_004_sofijos_soboras_hagia_sophia",
+    "name": "Sofijos soboras (Hagia Sophia)",
+    "wiki_query": "Hagia Sophia",
+    "country": "Turkija (Stambulas)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 41.0086,
+    "lng": 28.9802,
+    "image": "images/objects/architektura_unesco_004_sofijos_soboras_hagia_sophia.webp",
+    "clue": "537 m. imperatoriaus Justiniano pastatyta Bizantijos katedra su revoliuciniu 31 m kupolu, vėliau paversta mečete, muziejumi ir 2020 m. vėl mečete.",
+    "facts": [
+      "Būdingas kultūrų sluoksniavimosi simbolis Bosforo sandūroje: krikščioniškos mozaikos + 4 osmanų minaretai.",
+      "Stambulo istorinių vietovių UNESCO paveldo širdis.",
+      "Įkvėpė visą osmanų mečečių architektūrą (pvz., gretimą Mėlynąją mečetę)."
+    ],
+    "tags": [
+      "unesco",
+      "stambulas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_005_mon_sen_miselis",
+    "name": "Mon Sen Mišelis",
+    "wiki_query": "Mont-Saint-Michel",
+    "country": "Prancūzija (Normandija)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 48.6361,
+    "lng": -1.5115,
+    "image": "images/objects/architektura_unesco_005_mon_sen_miselis.webp",
+    "clue": "Granitinė sala-abatija, kurią didžiausi žemyninės Europos potvyniai (iki 14 m amplitudė!) du kartus per parą apsupa vandeniu.",
+    "facts": [
+      "Dėl sąnašų kaupimosi senasis pylimas 2014 m. pakeistas lengvu tiltu-estakada, atkuriant salos statusą.",
+      "UNESCO paveldas nuo 1979 m.; viduramžių gotikos architektūros viršūnė.",
+      "Potvynio banga įlankoje juda „žygiuojančio arklio greičiu“ (2026 m. LitGeo internetinių tyrimų užuomina!)."
+    ],
+    "tags": [
+      "unesco",
+      "potvyniai",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "architektura_unesco_006_meka_kaaba",
+    "name": "Meka (Kaaba)",
+    "wiki_query": "Mecca",
+    "country": "Saudo Arabija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 21.4225,
+    "lng": 39.8262,
+    "image": "images/objects/architektura_unesco_006_meka_kaaba.webp",
+    "clue": "Švenčiausias islamo miestas Hidžazo kalnuose su Didžiąja mečete ir Kaaba — didžiausios pasaulyje kasmetinės religinės piligrimystės (Hadžo) tikslas.",
+    "facts": [
+      "Kasmet Hadžo metu atvyksta ~2 mln. piligrimų (ekstremalaus karščio ir minios valdymo iššūkiai).",
+      "Į miestą leidžiama įvažiuoti tik musulmonams; greta pastatytas 601 m Abraj Al-Bait laikrodžio bokštas.",
+      "Religinis turizmas — svarbi Saudo Arabijos „Vision 2030“ ekonomikos diversifikacijos dalis."
+    ],
+    "tags": [
+      "religija",
+      "piligrimyste"
+    ]
+  },
+  {
+    "id": "architektura_unesco_007_jeruzales_senamiestis_uolos_kupolas_ir_raudu_s",
+    "name": "Jeruzalės senamiestis (Uolos kupolas ir Raudų siena)",
+    "wiki_query": "Old City of Jerusalem",
+    "country": "Izraelis / Palestina",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 31.7781,
+    "lng": 35.2354,
+    "image": "images/objects/architektura_unesco_007_jeruzales_senamiestis_uolos_kupolas_ir_raudu_s.webp",
+    "clue": "Švenčiausias trijų monoteistinių religijų (judaizmo, krikščionybės, islamo) centras, padalintas į 4 kvartalus ant Šventyklos kalno.",
+    "facts": [
+      "Čia greta stovi Raudų siena, Šventojo Kapo bažnyčia ir Al-Aksos / Uolos kupolo kompleksas.",
+      "Politiniu požiūriu vienas jautriausių ginčytinų miestų pasaulyje (Rytų Jeruzalės statusas).",
+      "UNESCO paveldo objektas pavojuje."
+    ],
+    "tags": [
+      "religija",
+      "geopolitika",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_008_varanasis_gango_gatai",
+    "name": "Varanasis (Gango gatai)",
+    "wiki_query": "Varanasi",
+    "country": "Indija (Utar Pradešas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 25.3176,
+    "lng": 83.0059,
+    "image": "images/objects/architektura_unesco_008_varanasis_gango_gatai.webp",
+    "clue": "Vienas seniausių nuolat gyvenamų pasaulio miestų ir švenčiausias induizmo piligrimystės centras prie Gango laiptuotų krantinių (gatų).",
+    "facts": [
+      "Tūkstančiai piligrimų kasdien atlieka apsivalymo ritualus ir kremavimą (Manikarnika gatas).",
+      "Smarkus Gango upės užterštumas organinėmis ir pramoninėmis nuotekomis nepaisant valymo programų.",
+      "Šalia — Sarnathas, kur Buda pasakė pirmąjį pamokslą."
+    ],
+    "tags": [
+      "religija",
+      "indija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_009_sibamas_dykumos_manhatanas",
+    "name": "Šibamas („Dykumos Manhatanas“)",
+    "wiki_query": "Shibam",
+    "country": "Jemenas (Hadramautas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 15.9267,
+    "lng": 48.6267,
+    "image": "images/objects/architektura_unesco_009_sibamas_dykumos_manhatanas.webp",
+    "clue": "XVI a. įtvirtintas oazės miestas su ~500 glaudžiai sustatytų 5–11 aukštų molio plytų „dangoraižių“ — ankstyviausias vertikalios urbanistikos pavyzdys.",
+    "facts": [
+      "Pastatai iš saulėje džiovintų molio plytų (adobe) reikalauja nuolatinio pertinkavimo po retų liūčių.",
+      "Tankus vertikalus užstatymas sukuria šešėlį siaurose gatvelėse ir natūraliai vėsina karštame klimate.",
+      "UNESCO paveldo objektas pavojuje dėl Jemeno pilietinio karo ir potvynių."
+    ],
+    "tags": [
+      "architektura",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_010_fudziano_tulou",
+    "name": "Fudziano Tulou",
+    "wiki_query": "Fujian tulou",
+    "country": "Kinija (Fudzianas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 24.66,
+    "lng": 117.01,
+    "image": "images/objects/architektura_unesco_010_fudziano_tulou.webp",
+    "clue": "Didžiuliai apvalūs arba kvadratiniai 3–5 aukštų plūkto molio bendruomeniniai namai-tvirtovės, kuriuose gyvendavo iki 800 vieno klano (Hakka) žmonių.",
+    "facts": [
+      "Storos (iki 1,8 m) be langų išorinės sienos pirmuose aukštuose saugojo nuo plėšikų, o vidinis kiemas — bendruomenės centras.",
+      "Puiki pasyvi termoreguliacija (žiemą šilta, vasarą vėsu) ir atsparumas žemės drebėjimams.",
+      "46 pastatai įtraukti į UNESCO paveldą (2008 m.)."
+    ],
+    "tags": [
+      "architektura",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_011_alberobelo_trulli",
+    "name": "Alberobelo Trulli",
+    "wiki_query": "Trullo",
+    "country": "Italija (Apulija)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 40.7833,
+    "lng": 17.2333,
+    "image": "images/objects/architektura_unesco_011_alberobelo_trulli.webp",
+    "clue": "Baltos kalkakmenio trobelės su sausai (be skiedinio!) sukrautais kūginiais pilkų akmenų stogais pietų Italijoje.",
+    "facts": [
+      "Istorinė mokesčių vengimo legenda: be skiedinio pastatytus namus buvo galima greitai išardyti prieš karaliaus mokesčių rinkėjų atvykimą.",
+      "Storos akmens sienos saugo nuo Viduržemio jūros vasaros kaitros.",
+      "UNESCO paveldo objektas nuo 1996 m."
+    ],
+    "tags": [
+      "architektura",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_012_mongoliska_jurta_ger",
+    "name": "Mongoliška jurta (Ger)",
+    "wiki_query": "Yurt",
+    "country": "Mongolija / Centrinė Azija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 47.9,
+    "lng": 106.9,
+    "image": "images/objects/architektura_unesco_012_mongoliska_jurta_ger.webp",
+    "clue": "Perkeliamas apvalus medinio karkaso ir avies vilnos veltinio būstas, idealiai pritaikytas klajoklinei stepių gyvulininkystei ir stipriems vėjams.",
+    "facts": [
+      "Aerodinamiška forma atlaiko stepių uraganus; pastatoma ar išardoma per 2 valandas.",
+      "Ulan Batoro pakraščiuose „ger rajonuose“ gyvena >50 % sostinės gyventojų (žiemą sukelia didžiausią pasaulyje anglies smogo taršą).",
+      "Įėjimas tradiciškai atsuktas į pietus (nuo šaltų šiaurės vėjų)."
+    ],
+    "tags": [
+      "architektura",
+      "klajokliai"
+    ]
+  },
+  {
+    "id": "architektura_unesco_013_banaue_ifugao_ryziu_terasos",
+    "name": "Banaue (Ifugao) ryžių terasos",
+    "wiki_query": "Rice Terraces of the Philippine Cordilleras",
+    "country": "Filipinai (Lusonas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 16.924,
+    "lng": 121.055,
+    "image": "images/objects/architektura_unesco_013_banaue_ifugao_ryziu_terasos.webp",
+    "clue": "~2000 metų senumo rankomis į stačius Kordiljerų šlaitus iškaltos akmeninės ir molinės ryžių terasos, drėkinamos iš viršūnėje saugomų rūko miškų.",
+    "facts": [
+      "Pavyzdinė tvari agroekosistema: viršutiniai miškai veikia kaip kempinė, gravitacija paskirsto vandenį žemyn.",
+      "UNESCO kultūrinio kraštovaizdžio paveldas (Batad amfiteatras).",
+      "Grėsmė: jaunimo migracija į miestus palieka terasas neprižiūrimas ir pažeidžiamas erozijos."
+    ],
+    "tags": [
+      "architektura",
+      "zemes_ukis",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_014_pompeja",
+    "name": "Pompėja",
+    "wiki_query": "Pompeii",
+    "country": "Italija (Kampanija)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 40.7509,
+    "lng": 14.4869,
+    "image": "images/objects/architektura_unesco_014_pompeja.webp",
+    "clue": "Romėnų miestas, 79 m. užklotas 4–6 m storio Vezuvijaus pemzos ir piroklastinių pelenų sluoksniu, išsaugojusiu unikalią antikos kasdienybę.",
+    "facts": [
+      "Gipsinės išliejos atskleidžia piroklastinio srauto akimirksniu užkluptų žmonių pozas.",
+      "Kasmet aplanko >3,5 mln. turistų; UNESCO paveldas.",
+      "Klasikinis istorinės vulkaninės katastrofos pavyzdys."
+    ],
+    "tags": [
+      "unesco",
+      "vulkanizmas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_015_mesa_verde_uolu_bustai",
+    "name": "Mesa Verdė (Uolų būstai)",
+    "wiki_query": "Mesa Verde National Park",
+    "country": "JAV (Koloradas)",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 37.2309,
+    "lng": -108.4618,
+    "image": "images/objects/architektura_unesco_015_mesa_verde_uolu_bustai.webp",
+    "clue": "Pueblo protėvių (Anasazi) XII–XIII a. smiltainio uolų nišose pastatytos daugiaaukštės gyvenvietės (Cliff Palace), apleistos dėl ilgalaikės sausros.",
+    "facts": [
+      "Pietinė orientacija: žiemą žema saulė šildo būstus, o vasarą viršutinė uolos atbraila meta pavėsį (pasyvioji saulės architektūra!).",
+      "Pirmasis JAV kultūrinis UNESCO paveldo objektas (1978 m.).",
+      "Gyventojai dirbo žemę plokščioje stalo (mesa) viršūnėje."
+    ],
+    "tags": [
+      "architektura",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_016_atenu_akropolis_partenonas",
+    "name": "Atėnų Akropolis (Partenonas)",
+    "wiki_query": "Acropolis of Athens",
+    "country": "Graikija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 37.9715,
+    "lng": 23.7257,
+    "image": "images/objects/architektura_unesco_016_atenu_akropolis_partenonas.webp",
+    "clue": "V a. pr. Kr. klasikinės Graikijos marmuro šventyklų citadelė ant 150 m klintinės kalvos Atėnų centre.",
+    "facts": [
+      "Partenonas — UNESCO logotipo prototipas ir Vakarų civilizacijos architektūros etalonas.",
+      "Marmuras kenčia nuo rūgštaus lietaus ir miesto oro taršos; taikomi dienos lankytojų limitai (20 000/d.) ir uždarymai per karščio bangas.",
+      "Tiesiogiai susijęs su 2023–2025 m. Viduržemio jūros ekstremalių karščių tema."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_017_sagrada_familia",
+    "name": "Sagrada Família",
+    "wiki_query": "Sagrada Família",
+    "country": "Ispanija (Barselona)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 41.4036,
+    "lng": 2.1744,
+    "image": "images/objects/architektura_unesco_017_sagrada_familia.webp",
+    "clue": "Antoni Gaudí neužbaigta modernizmo bazilika (statoma nuo 1882 m.), lankomiausias Ispanijos pastatas ir Barselonos perteklinio turizmo simbolis.",
+    "facts": [
+      "Organinė gamtos formų (medžių kamienų) architektūra; UNESCO paveldas.",
+      "Finansuojama išimtinai iš turistų bilietų ir aukų (>4,5 mln. lankytojų/m.).",
+      "2026 m. numatoma užbaigti aukščiausią 172,5 m Jėzaus Kristaus bokštą."
+    ],
+    "tags": [
+      "architektura",
+      "turizmas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_018_stounhendzas",
+    "name": "Stounhendžas",
+    "wiki_query": "Stonehenge",
+    "country": "Jungtinė Karalystė (Viltšyras)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 51.1789,
+    "lng": -1.8262,
+    "image": "images/objects/architektura_unesco_018_stounhendzas.webp",
+    "clue": "Neolito ir bronzos amžiaus (~2500 m. pr. Kr.) megalitinis akmenų žiedas Solsberio lygumoje, tiksliai orientuotas į saulėgrįžų saulėtekį ir saulėlydį.",
+    "facts": [
+      "Mėlynieji akmenys (bluestones) buvo atgabenti net iš 240 km atstumo Velse!",
+      "UNESCO paveldas; nuolatiniai debatai dėl greitkelio tunelio po paminklu.",
+      "Klasikinis kultūrinės geografijos ir paveldosaugos pavyzdys."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_019_didzioji_dzenes_mecete",
+    "name": "Didžioji Dženės mečetė",
+    "wiki_query": "Great Mosque of Djenné",
+    "country": "Malis",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 13.9052,
+    "lng": -4.5555,
+    "image": "images/objects/architektura_unesco_019_didzioji_dzenes_mecete.webp",
+    "clue": "Didžiausias pasaulyje saulėje džiovinto molio (adobe) pastatas Sahelio zonoje, kurį kasmet per Crépissage šventę pertinkuoja visa bendruomenė.",
+    "facts": [
+      "Iš sienų kyšantys palmių rąstai (toron) tarnauja kaip dekoras ir nuolatiniai pastoliai kasmetiniam tinkavimui po liūčių sezono.",
+      "Sudano–Sahelio architektūros šedevras prie Bani upės (vidinė Nigerio delta).",
+      "UNESCO paveldo objektas pavojuje."
+    ],
+    "tags": [
+      "architektura",
+      "sahelis",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_020_ait_benhadu_ksaras",
+    "name": "Ait Benhadu (Ksaras)",
+    "wiki_query": "Aït Benhaddou",
+    "country": "Marokas",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 31.0472,
+    "lng": -7.1297,
+    "image": "images/objects/architektura_unesco_020_ait_benhadu_ksaras.webp",
+    "clue": "Įtvirtintas molio ir šiaudų gyvenamasis kompleksas (ksaras) buvusiame Sacharos karavanų kelyje tarp Marakešo ir Timbuktu.",
+    "facts": [
+      "Storos molio sienos ir maži langai apsaugo nuo ekstremalių dykumos temperatūros svyravimų.",
+      "UNESCO paveldas; filmuoti „Gladiatorius“, „Arabijos Lorensas“, „Sostų karai“.",
+      "Įsikūręs Aukštojo Atlaso pietinėje papėdėje."
+    ],
+    "tags": [
+      "architektura",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_021_feso_medina_ir_suaros_odos_raugykla",
+    "name": "Feso medina ir Šuaros odos raugykla",
+    "wiki_query": "Chouara Tannery",
+    "country": "Marokas (Fesas)",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 34.066,
+    "lng": -4.971,
+    "image": "images/objects/architektura_unesco_021_feso_medina_ir_suaros_odos_raugykla.webp",
+    "clue": "Didžiausia pasaulyje pėsčiųjų (be automobilių!) viduramžių medina su tūkstantmete spalvotų akmeninių kubilų odos raugykla.",
+    "facts": [
+      "2026 m. LitGeo internetinių tyrimų 8 užduoties objektas (raugiama avių, ožkų, karvių, kupranugarių oda; dėl aštraus kvapo aplink nėra restoranų, tik odos parduotuvės!).",
+      "Dažoma natūraliais pigmentais (aguonos, ciberžolė, mėtos, chna, balandžių mėšlas).",
+      "Fese veikia Al-Qarawiyyin — seniausias pasaulyje tebeveikiantis universitetas (859 m.)."
+    ],
+    "tags": [
+      "architektura",
+      "litgeo2026",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_022_gizos_piramides_ir_sfinksas",
+    "name": "Gizos piramidės ir Sfinksas",
+    "wiki_query": "Giza pyramid complex",
+    "country": "Egiptas (Kairas)",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 29.9792,
+    "lng": 31.1342,
+    "image": "images/objects/architektura_unesco_022_gizos_piramides_ir_sfinksas.webp",
+    "clue": "Vienintelis išlikęs iš Septynių antikos pasaulio stebuklų — Cheopso piramidė (4500 m.), stūksanti ties pat 22 mln. Kairo urbanistinio plėtimosi riba.",
+    "facts": [
+      "Pastatytos iš vietinio Gizos plynaukštės kalkakmenio ir Asuano granito.",
+      "2024–2025 m. šalia atidarytas Didysis Egipto muziejus (GEM) — didžiausias archeologijos muziejus pasaulyje.",
+      "Miesto plėtra tiesiogiai priartėjo prie dykumos plynaukštės krašto."
+    ],
+    "tags": [
+      "unesco",
+      "egiptas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_023_abu_simbelo_sventyklos",
+    "name": "Abu Simbelo šventyklos",
+    "wiki_query": "Abu Simbel",
+    "country": "Egiptas (Nubija)",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 22.3372,
+    "lng": 31.6258,
+    "image": "images/objects/architektura_unesco_023_abu_simbelo_sventyklos.webp",
+    "clue": "XIII a. pr. Kr. Ramzio II uoloje iškaltos šventyklos, 1964–1968 m. tarptautinės UNESCO operacijos metu supjaustytos ir perkeltos 65 m aukščiau nuo Nasero tvenkinio!",
+    "facts": [
+      "Ši gelbėjimo misija dėl Asuano užtvankos tiesiogiai paskatino sukurti 1972 m. UNESCO Pasaulio paveldo konvenciją!",
+      "Du kartus per metus (vasario 22 ir spalio 22 d.) saulės spinduliai idealiai apšviečia vidinę šventovę.",
+      "Stūkso pietų Egipte, netoli Sudano sienos."
+    ],
+    "tags": [
+      "unesco",
+      "inzinerija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_024_uzdraustasis_miestas_pekinas",
+    "name": "Uždraustasis miestas (Pekinas)",
+    "wiki_query": "Forbidden City",
+    "country": "Kinija (Pekinas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 39.9163,
+    "lng": 116.3972,
+    "image": "images/objects/architektura_unesco_024_uzdraustasis_miestas_pekinas.webp",
+    "clue": "Didžiausias pasaulyje išlikęs senovinių medinių rūmų kompleksas (980 pastatų), Ming ir Qing imperatorių rezidencija 500 metų.",
+    "facts": [
+      "Griežta šiaurės–pietų simetrijos ašis pagal fengšui principus; geltonos čerpės — imperatoriaus spalva.",
+      "Apsuptas 52 m pločio gynybinio griovio ir 10 m sienos.",
+      "UNESCO paveldas; kasmet aplanko >15 mln. lankytojų."
+    ],
+    "tags": [
+      "unesco",
+      "kinija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_025_kinkaku_ji_auksinis_paviljonas_ir_fushimi_inar",
+    "name": "Kinkaku-ji (Auksinis paviljonas) ir Fushimi Inari",
+    "wiki_query": "Kinkaku-ji",
+    "country": "Japonija (Kiotas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 35.0394,
+    "lng": 135.7292,
+    "image": "images/objects/architektura_unesco_025_kinkaku_ji_auksinis_paviljonas_ir_fushimi_inar.webp",
+    "clue": "Senosios Japonijos sostinės Kioto šedevrai — aukso lakštais dengtas dzenbudizmo paviljonas ir tūkstančiai raudonų torii vartų.",
+    "facts": [
+      "Kiote išliko >1600 budistų šventyklų ir 400 šintoistų šventovių, nes miestas išvengė II pasaulinio karo bombardavimų.",
+      "2024–2025 m. Kiotas (Gion rajonas) ribojo turistų patekimą į privačias gatveles dėl masinio turizmo.",
+      "UNESCO pasaulio paveldas."
+    ],
+    "tags": [
+      "unesco",
+      "japonija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_026_svedagono_pagoda",
+    "name": "Švedagono pagoda",
+    "wiki_query": "Shwedagon Pagoda",
+    "country": "Mianmaras (Jangonas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 16.7983,
+    "lng": 96.1495,
+    "image": "images/objects/architektura_unesco_026_svedagono_pagoda.webp",
+    "clue": "99 m aukščio auksu ir brangakmeniais dengta švenčiausia Mianmaro budistinė stupa buvusioje sostinėje Jangone.",
+    "facts": [
+      "2026 m. LitGeo šalies teorinės užduoties („Turizmas Indokinijoje“) 1 klausimo objektas!",
+      "Stovi ant Singuttara kalvos ir dominuoja visoje Jangono panoramoje.",
+      "Pasak tradicijos, saugo keturių Budų relikvijas."
+    ],
+    "tags": [
+      "religija",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "architektura_unesco_027_smaragdines_budos_sventykla_wat_phra_kaew",
+    "name": "Smaragdinės Budos šventykla (Wat Phra Kaew)",
+    "wiki_query": "Wat Phra Kaew",
+    "country": "Tailandas (Bankokas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 13.7516,
+    "lng": 100.4927,
+    "image": "images/objects/architektura_unesco_027_smaragdines_budos_sventykla_wat_phra_kaew.webp",
+    "clue": "Švenčiausia Tailando budistų šventykla Didžiųjų rūmų komplekse Bankoke — 2026 m. LitGeo šalies teorinės užduoties objektas!",
+    "facts": [
+      "Statula iš tiesų išdrožta iš žaliojo nefrito (jade), o ne smaragdo; karalius tris kartus per metus keičia jos apdarus pagal sezonus.",
+      "Bankokas — vienas lankomiausių pasaulio miestų (Tailandas 2024 m. priėmė 35,5 mln. turistų!).",
+      "Pasižymi spalvinga keraminių mozaikų ir auksinių čedžių architektūra."
+    ],
+    "tags": [
+      "religija",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "architektura_unesco_028_prambananas",
+    "name": "Prambananas",
+    "wiki_query": "Prambanan",
+    "country": "Indonezija (Java)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -7.752,
+    "lng": 110.4915,
+    "image": "images/objects/architektura_unesco_028_prambananas.webp",
+    "clue": "IX a. didžiausias hinduizmo šventyklų kompleksas Indonezijoje (47 m aukščio Šivos šventykla), stovintis šalia budistinio Borobuduro.",
+    "facts": [
+      "Liudija taikų budizmo ir hinduizmo sugyvenimą senovės Javoje prieš islamo įsitvirtinimą.",
+      "Smogė 2006 m. Džokjakartos žemės drebėjimas; UNESCO paveldas.",
+      "Pastatytas iš tamsaus vulkaninio andezito akmens."
+    ],
+    "tags": [
+      "unesco",
+      "indonezija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_029_auksine_sventykla_harmandir_sahib",
+    "name": "Auksinė šventykla (Harmandir Sahib)",
+    "wiki_query": "Golden Temple",
+    "country": "Indija (Amritsaras, Pendžabas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 31.62,
+    "lng": 74.8765,
+    "image": "images/objects/architektura_unesco_029_auksine_sventykla_harmandir_sahib.webp",
+    "clue": "Švenčiausia sikhizmo šventovė, stovinti šventojo tvenkinio (Amrit Sarovar) viduryje prie Pakistano sienos.",
+    "facts": [
+      "Keturi įėjimai į visas pasaulio puses simbolizuoja atvirumą visoms kastoms ir religijoms.",
+      "Langar — didžiausia pasaulyje nemokama valgykla, kasdien pamaitinanti 50 000–100 000 žmonių.",
+      "Sikhizmo (penktos didžiausios pasaulio religijos) dvasinis centras."
+    ],
+    "tags": [
+      "religija",
+      "indija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_030_isfahano_naqsh_e_jahan_aikste",
+    "name": "Isfahano Naqsh-e Jahan aikštė",
+    "wiki_query": "Naqsh-e Jahan Square",
+    "country": "Iranas (Isfahanas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 32.6572,
+    "lng": 51.6775,
+    "image": "images/objects/architektura_unesco_030_isfahano_naqsh_e_jahan_aikste.webp",
+    "clue": "Viena didžiausių pasaulio istorinių aikščių (XVII a. Sefevidų sostinė), apsupta mėlynų plytelių Šacho mečetės, rūmų ir didžiojo turgaus.",
+    "facts": [
+      "Persijos islamo urbanistikos ir turkio spalvos keramikos šedevras (UNESCO).",
+      "Istoriškai „Isfahanas — pusė pasaulio“ dėl Šilko kelio prekybos.",
+      "Zajanderudo upė mieste pastaraisiais metais dažnai išdžiūsta dėl vandens stygiaus ir užtvankų."
+    ],
+    "tags": [
+      "unesco",
+      "iranas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_031_hegra_al_ula_mada_in_salih",
+    "name": "Hegra (Al-Ula / Mada'in Salih)",
+    "wiki_query": "Hegra (Mada'in Salih)",
+    "country": "Saudo Arabija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 26.7917,
+    "lng": 37.9531,
+    "image": "images/objects/placeholder.svg",
+    "clue": "Antrasis pagal svarbą nabatėjų uolose iškaltas miestas (po Petros) su >110 monumentalinių smiltainio kapaviečių dykumoje.",
+    "facts": [
+      "Pirmasis Saudo Arabijos UNESCO paveldo objektas (2008 m.).",
+      "Svarbiausias kultūrinio turizmo flagmanas Saudo Arabijos „Vision 2030“ strategijoje.",
+      "Senasis smilkalų karavanų kelio mazgas."
+    ],
+    "tags": [
+      "unesco",
+      "arabija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_032_palmyra",
+    "name": "Palmyra",
+    "wiki_query": "Palmyra",
+    "country": "Sirija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 34.5506,
+    "lng": 38.2686,
+    "image": "images/objects/architektura_unesco_032_palmyra.webp",
+    "clue": "Antikinis oazės miestas Sirijos dykumoje (Šilko kelio kryžkelė), 2015 m. smarkiai nuniokotas ISIS — paveldo apsaugos konfliktuose simbolis.",
+    "facts": [
+      "Suvienijo graikų-romėnų kolonas ir persų-semitų meną.",
+      "UNESCO paveldo objektas pavojuje.",
+      "Apsupta datulinių palmių oazės, kurią maitino Efqa šaltinis."
+    ],
+    "tags": [
+      "unesco",
+      "konfliktas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_033_aksumo_obeliskai",
+    "name": "Aksumo obeliskai",
+    "wiki_query": "Axum",
+    "country": "Etiopija (Tigrajus)",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 14.1319,
+    "lng": 38.7195,
+    "image": "images/objects/architektura_unesco_033_aksumo_obeliskai.webp",
+    "clue": "IV a. gigantiškos monolitinės granito stelos (iki 24–33 m aukščio), liudijančios galingą senovinę Aksumo krikščioniškąją imperiją.",
+    "facts": [
+      "Aksumo karalystė kontroliavo Raudonosios jūros prekybą tarp Romos ir Indijos.",
+      "Vieną 24 m obeliską Italija išvežė 1937 m. ir grąžino Etiopijai tik 2005 m.",
+      "UNESCO paveldas; nukentėjo 2020–2022 m. Tigrajaus karo metu."
+    ],
+    "tags": [
+      "unesco",
+      "afrika"
+    ]
+  },
+  {
+    "id": "architektura_unesco_034_koliziejus",
+    "name": "Koliziejus",
+    "wiki_query": "Colosseum",
+    "country": "Italija (Roma)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 41.8902,
+    "lng": 12.4922,
+    "image": "images/objects/architektura_unesco_034_koliziejus.webp",
+    "clue": "Didžiausias pasaulyje antikinis amfiteatras (80 m., telpa ~50 000 žiūrovų), pastatytas iš travertino, tufų ir romėniškojo betono.",
+    "facts": [
+      "Vienas iš Naujųjų 7 pasaulio stebuklų ir UNESCO paveldas.",
+      "Lankomiausias Italijos paminklas (>12 mln. lankytojų per metus su Forumu).",
+      "Pietinė siena sugriuvo per 1349 m. žemės drebėjimą (akmenys panaudoti Romos rūmams)."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_035_sidnejaus_operos_rumai",
+    "name": "Sidnėjaus operos rūmai",
+    "wiki_query": "Sydney Opera House",
+    "country": "Australija (Sidnėjus)",
+    "continent": "Okeanija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -33.8568,
+    "lng": 151.2153,
+    "image": "images/objects/architektura_unesco_035_sidnejaus_operos_rumai.webp",
+    "clue": "XX a. ekspresionizmo architektūros šedevras (Jørn Utzon, 1973 m.) su baltų keraminių „burių“ kriauklėmis Port Džeksono uoste.",
+    "facts": [
+      "Jauniausias pasaulyje pastatas, įtrauktas į UNESCO pasaulio paveldo sąrašą (2007 m.).",
+      "Stogas padengtas >1 mln. savaime nusiplaunančių Švedijoje gamintų keraminių plytelių.",
+      "Australijos kultūrinio identiteto ir uostamiesčio regeneracijos simbolis."
+    ],
+    "tags": [
+      "architektura",
+      "unesco",
+      "australija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_036_nan_madolis",
+    "name": "Nan Madolis",
+    "wiki_query": "Nan Madol",
+    "country": "Mikronezija (Ponpėja)",
+    "continent": "Okeanija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 6.8444,
+    "lng": 158.335,
+    "image": "images/objects/architektura_unesco_036_nan_madolis.webp",
+    "clue": "„Ramiojo vandenyno Venecija“ — XIII–XVII a. šimto dirbtinių salelių miestas lagūnoje, sukrautas iš milžiniškų stulpinio bazalto rąstų.",
+    "facts": [
+      "Saudelerų dinastijos ceremoninė sostinė; UNESCO paveldo objektas pavojuje.",
+      "Kanalus užžėlė mangrovės, o kylančios bangos ardo bazalto sienas.",
+      "Iki šiol tyrinėjama, kaip okeaniečiai transportavo 5–50 tonų bazalto stulpus."
+    ],
+    "tags": [
+      "unesco",
+      "okeanija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_037_bucharos_ir_chivos_itchan_kala_senamiesciai",
+    "name": "Bucharos ir Chivos (Itchan Kala) senamiesčiai",
+    "wiki_query": "Itchan Kala",
+    "country": "Uzbekistanas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 41.3783,
+    "lng": 60.3594,
+    "image": "images/objects/architektura_unesco_037_bucharos_ir_chivos_itchan_kala_senamiesciai.webp",
+    "clue": "Puikiai išlikę Šilko kelio dykumos oazių miestai su aukštomis molio sienomis, turkio spalvos minaretais (Kalta Minor) ir medresėmis.",
+    "facts": [
+      "Chivos Itchan Kala (vidinis miestas) buvo pirmasis Centrinės Azijos UNESCO paveldo objektas (1990 m.).",
+      "Bucharos Po-i-Kalyan minaretas (1127 m.) taip sužavėjo Čingischaną, kad jis liepė jo negriauti.",
+      "Sparčiai augantis Centrinės Azijos kultūrinio turizmo koridorius (greitasis traukinys iš Taškento)."
+    ],
+    "tags": [
+      "unesco",
+      "silko_kelias"
+    ]
+  },
+  {
+    "id": "architektura_unesco_038_mohendzo_daras",
+    "name": "Mohendžo Daras",
+    "wiki_query": "Mohenjo-daro",
+    "country": "Pakistanas (Sindas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 27.3292,
+    "lng": 68.1389,
+    "image": "images/objects/architektura_unesco_038_mohendzo_daras.webp",
+    "clue": "~2500 m. pr. Kr. Indo slėnio civilizacijos didmiestis su taisyklingu stačiakampiu gatvių tinklu, degtomis plytomis ir pažangiausia antikos kanalizacija.",
+    "facts": [
+      "Garsėja „Didžiąja pirtimi“ ir išvystyta vandentiekio sistema be jokių matomų rūmų ar šventyklų.",
+      "UNESCO paveldas; 2022 m. katastrofiniai Pakistano musoniniai potvyniai smarkiai pagreitino plytų druskėjimą ir griuvimą.",
+      "Žlugo apie 1900 m. pr. Kr., tikėtina dėl musonų susilpnėjimo ir upių vagų pasikeitimo."
+    ],
+    "tags": [
+      "unesco",
+      "civilizacija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_039_eloros_olu_sventyklos_kailasa",
+    "name": "Eloros olų šventyklos (Kailasa)",
+    "wiki_query": "Ellora Caves",
+    "country": "Indija (Maharaštra)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 20.0268,
+    "lng": 75.1771,
+    "image": "images/objects/architektura_unesco_039_eloros_olu_sventyklos_kailasa.webp",
+    "clue": "34 viena šalia kitos bazalto uoloje iškaltos budistų, hinduistų ir džainistų šventyklos; Kailasa — didžiausias pasaulyje monolitinis uolos statinys.",
+    "facts": [
+      "Kailasos šventykla VIII a. išskobta iš vienos uolos iš viršaus į apačią (pašalinta ~200 000 t bazalto).",
+      "Demonstruoja senovės Indijos religinę toleranciją (3 religijos vienoje uolų sienoje).",
+      "UNESCO paveldas Dekano bazaltų (trapsų) plynaukštėje."
+    ],
+    "tags": [
+      "unesco",
+      "indija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_040_mogo_urvai_dunhuang",
+    "name": "Mogo urvai (Dunhuang)",
+    "wiki_query": "Mogao Caves",
+    "country": "Kinija (Gansu)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 40.0359,
+    "lng": 94.802,
+    "image": "images/objects/architektura_unesco_040_mogo_urvai_dunhuang.webp",
+    "clue": "492 budistinės šventyklos, iškaltos smiltainio skardyje Gobio ir Taklamakano dykumų oazėje — svarbiausia Šilko kelio meninė saugykla.",
+    "facts": [
+      "Saugo tūkstantmečio senumo freskas ir „Bibliotekos urvą“ su seniausia žinoma spausdinta knyga (Deimantinė sutra, 868 m.).",
+      "Sausas dykumos klimatas idealiai išsaugojo dažus, tačiau dabar gresia smėlio audros ir turistų drėgmė.",
+      "UNESCO pasaulio paveldo objektas."
+    ],
+    "tags": [
+      "unesco",
+      "silko_kelias"
+    ]
+  },
+  {
+    "id": "architektura_unesco_041_inuitu_iglu_igloo",
+    "name": "Inuitų iglu (Igloo)",
+    "wiki_query": "Igloo",
+    "country": "Kanados Arktis / Grenlandija",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 69.1,
+    "lng": -105.0,
+    "image": "images/objects/architektura_unesco_041_inuitu_iglu_igloo.webp",
+    "clue": "Tradicinis laikinas inuitų žiemos medžioklės būstas, kupolu sukrautas iš suspausto vėjo sniego blokų (puikus šilumos izoliatorius!).",
+    "facts": [
+      "Suspaustame sniege esantys oro tarpai izoliuoja šilumą — viduje vien nuo žmogaus kūno ir žibalinės lempos būna 0…+15 °C, kai lauke −45 °C!",
+      "Įėjimo tunelis įrengiamas žemiau nei miegamoji pakyla (šaltas oras sunkesnis ir lieka apačioje — fizikos pritaikymas!).",
+      "Klasikinis aplinkos determinizmo / adaptacijos Arkties geografijoje pavyzdys."
+    ],
+    "tags": [
+      "architektura",
+      "arktis"
+    ]
+  },
+  {
+    "id": "architektura_unesco_042_kuzkas_cusco",
+    "name": "Kuzkas (Cusco)",
+    "wiki_query": "Cusco",
+    "country": "Peru",
+    "continent": "Pietų Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -13.5319,
+    "lng": -71.9675,
+    "image": "images/objects/architektura_unesco_042_kuzkas_cusco.webp",
+    "clue": "3400 m aukštyje įsikūrusi buvusi Inkų imperijos sostinė („Pasaulio bamba“), kur ispanų kolonijinės bažnyčios pastatytos tiesiai ant žemės drebėjimams atsparių inkų pamatų.",
+    "facts": [
+      "1650 m. ir 1950 m. žemės drebėjimai sugriovė kolonijinius pastatus, bet be skiedinio sujungtos daugiakampės inkų sienos (Coricancha) atlaikė!",
+      "Vartai į Šventąjį slėnį ir Maču Pikču; UNESCO paveldas.",
+      "Pumos formos senovinis miesto planas."
+    ],
+    "tags": [
+      "unesco",
+      "inkai"
+    ]
+  },
+  {
+    "id": "architektura_unesco_043_robeno_sala",
+    "name": "Robeno sala",
+    "wiki_query": "Robben Island",
+    "country": "Pietų Afrikos Respublika",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -33.8076,
+    "lng": 18.3712,
+    "image": "images/objects/architektura_unesco_043_robeno_sala.webp",
+    "clue": "Sala prie Keiptauno, kurioje apartheido laikais 18 metų kalėjo Nelsonas Mandela — žmogaus teisių ir demokratijos pergalės UNESCO simbolis.",
+    "facts": [
+      "Anksčiau tarnavo kaip raupsuotųjų kolonija ir karinė bazė.",
+      "1999 m. įtraukta į UNESCO pasaulio paveldo sąrašą; ekskursijas dažnai veda buvę politiniai kaliniai.",
+      "Svarbus Afrikos pingvinų kolonijos prieglobstis."
+    ],
+    "tags": [
+      "unesco",
+      "apartheidas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_044_dubrovniko_senamiestis",
+    "name": "Dubrovniko senamiestis",
+    "wiki_query": "Dubrovnik",
+    "country": "Kroatija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 42.6407,
+    "lng": 18.1083,
+    "image": "images/objects/architektura_unesco_044_dubrovniko_senamiestis.webp",
+    "clue": "„Adrijos perlas“ — galingomis XVI a. gynybinėmis sienomis apjuostas jūrų respublikos miestas, tapęs Europos kruizinio perteklinio turizmo (overtourism) simboliu.",
+    "facts": [
+      "„Sostų karų“ filmavimo banga išpūtė kruizinių keleivių skaičių, todėl miestas įvedė 2 kruizinių laivų per dieną limitą.",
+      "UNESCO paveldas; turi išskirtinę geografinę padėtį — Dubrovniko eksklavą neseniai sujungė Pelješaco tiltas (2022 m.)!",
+      "Stogas po 1991 m. karo atkurtas raudonomis čerpėmis."
+    ],
+    "tags": [
+      "unesco",
+      "turizmas",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_045_hampis_vidzajanagara",
+    "name": "Hampis (Vidžajanagara)",
+    "wiki_query": "Hampi",
+    "country": "Indija (Karnataka)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 15.335,
+    "lng": 76.46,
+    "image": "images/objects/architektura_unesco_045_hampis_vidzajanagara.webp",
+    "clue": "XIV–XVI a. Vidžajanagaros imperijos griuvėsiai tarp siurrealistinio suapvalintų granito riedulių kraštovaizdžio Dekano plynaukštėje.",
+    "facts": [
+      "Garsėja akmeniniu karo vežimu (Vittala šventykla) ir dramblių arklidėmis.",
+      "Tungabhadros upės slėnis su senovinėmis drėkinimo užtvankomis.",
+      "UNESCO paveldo objektas nuo 1986 m."
+    ],
+    "tags": [
+      "unesco",
+      "indija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_046_palenke_ir_monte_albanas",
+    "name": "Palenkė ir Monte Albanas",
+    "wiki_query": "Palenque",
+    "country": "Meksika",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 17.4848,
+    "lng": -92.0459,
+    "image": "images/objects/architektura_unesco_046_palenke_ir_monte_albanas.webp",
+    "clue": "Klasikiniai Mezoamerikos kultūros centrai: džiunglių apsuptas majų miestas Palenkė (Čiapasas) ir ant nulygintos kalno viršūnės įkurtas sapotekų Monte Albanas.",
+    "facts": [
+      "Palenkės Įrašų šventykloje rastas karaliaus Pakalio sarkofagas; ištirta <10 % miesto ploto — likusi dalis po džiunglėmis.",
+      "Monte Albanas — vienas seniausių planingai suprojektuotų miestų Amerikoje (~500 m. pr. Kr.).",
+      "Abu — UNESCO pasaulio paveldo objektai."
+    ],
+    "tags": [
+      "unesco",
+      "meksika"
+    ]
+  },
+  {
+    "id": "architektura_unesco_047_taos_pueblo",
+    "name": "Taos Pueblo",
+    "wiki_query": "Taos Pueblo",
+    "country": "JAV (Naujoji Meksika)",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 36.4388,
+    "lng": -105.5444,
+    "image": "images/objects/architektura_unesco_047_taos_pueblo.webp",
+    "clue": "~1000 metų nuolat gyvenama daugiapakopė molio (adobe) indėnų gyvenvietė Uolinių kalnų papėdėje — viena seniausių gyvenamų vietovių JAV.",
+    "facts": [
+      "Iki šiol istorinėje dalyje nėra elektros ir vandentiekio, saugant tradicinį gyvenimo būdą.",
+      "Sienos kasmet atnaujinamos molio ir šiaudų tinku.",
+      "UNESCO pasaulio paveldo objektas."
+    ],
+    "tags": [
+      "architektura",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_048_lamu_senamiestis_ir_kilva_kisivanis",
+    "name": "Lamu senamiestis ir Kilva Kisivanis",
+    "wiki_query": "Lamu",
+    "country": "Kenija / Tanzanija",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -2.2696,
+    "lng": 40.902,
+    "image": "images/objects/architektura_unesco_048_lamu_senamiestis_ir_kilva_kisivanis.webp",
+    "clue": "Seniausi ir geriausiai išlikę Rytų Afrikos svahilių pakrantės prekybos miestai, pastatyti iš koralinio akmens ir mangrovių medienos.",
+    "facts": [
+      "Lamu saloje nėra automobilių — transportui naudojami tik asilai ir tradicinės dhow burinės valtys.",
+      "Liudija tūkstantmetę Indijos vandenyno musonų prekybą tarp Afrikos, Arabijos ir Indijos.",
+      "Netoli Lamu Kenija stato naują LAPSSET giluminį uostą (paveldosaugos iššūkis)."
+    ],
+    "tags": [
+      "unesco",
+      "afrika"
+    ]
+  },
+  {
+    "id": "architektura_unesco_049_versalio_rumai",
+    "name": "Versalio rūmai",
+    "wiki_query": "Palace of Versailles",
+    "country": "Prancūzija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 48.8049,
+    "lng": 2.1204,
+    "image": "images/objects/architektura_unesco_049_versalio_rumai.webp",
+    "clue": "XVII a. Liudviko XIV absoliutizmo rūmai ir geometriniai prancūziškieji parkai netoli Paryžiaus — 1919 m. Versalio taikos sutarties vieta.",
+    "facts": [
+      "UNESCO paveldas; kasmet pritraukia ~8–10 mln. lankytojų.",
+      "Paverstas visos Europos karališkųjų rūmų (Pėterhofo, Šionbruno) architektūriniu pavyzdžiu.",
+      "Prieš statybą pelkėta medžioklės vietovė buvo masiškai nusausinta."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_050_petronas_bokstai_kvala_lumpuras",
+    "name": "Petronas bokštai (Kvala Lumpūras)",
+    "wiki_query": "Petronas Towers",
+    "country": "Malaizija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 3.1579,
+    "lng": 101.7116,
+    "image": "images/objects/architektura_unesco_050_petronas_bokstai_kvala_lumpuras.webp",
+    "clue": "451,9 m aukščio aukščiausi pasaulio dvyniai dangoraižiai su dviaukščiu dangaus tiltu — 2026 m. LitGeo šalies teorinės užduoties objektas!",
+    "facts": [
+      "1998–2004 m. aukščiausias pastatas pasaulyje; geometrija paremta 8-kampe islamo žvaigžde.",
+      "Simbolizuoja Malaizijos šuolį į „Azijos tigrų“ (NIC) ekonomiką ir naftos kompaniją Petronas.",
+      "2026 m. LitGeo šalies teorinės 2 užduoties („Turizmas Indokinijoje“) objektas."
+    ],
+    "tags": [
+      "architektura",
+      "litgeo2026"
+    ]
+  },
+  {
+    "id": "architektura_unesco_051_baalbekas",
+    "name": "Baalbekas",
+    "wiki_query": "Baalbek",
+    "country": "Libanas (Bekaa slėnis)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 34.0067,
+    "lng": 36.2039,
+    "image": "images/objects/architektura_unesco_051_baalbekas.webp",
+    "clue": "Didžiausios pasaulyje romėnų šventyklos (Jupiterio ir Bakcho) su gigantiškais >800 tonų akmens blokais pamatų sienoje (Trilithon).",
+    "facts": [
+      "Antikinis Heliopolis („Saulės miestas“) derlingame Bekaa slėnyje.",
+      "UNESCO paveldo objektas, 2024 m. atsidūręs pavojuje dėl karinių veiksmų Libane.",
+      "Liudija Romos imperijos inžinerinį mastą Artimuosiuose Rytuose."
+    ],
+    "tags": [
+      "unesco",
+      "artimieji_rytai"
+    ]
+  },
+  {
+    "id": "architektura_unesco_052_bamo_citadele_arg_e_bam",
+    "name": "Bamo citadelė (Arg-e Bam)",
+    "wiki_query": "Arg-e Bam",
+    "country": "Iranas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 29.1156,
+    "lng": 58.3686,
+    "image": "images/objects/architektura_unesco_052_bamo_citadele_arg_e_bam.webp",
+    "clue": "Didžiausias pasaulyje saulėje džiovinto molio pastatų kompleksas oazėje, kurią drėkino senoviniai požeminiai kanalai — kanatai (qanats).",
+    "facts": [
+      "2003 m. gruodžio 6,6 Mw žemės drebėjimas sugriovė >80 % citadelės ir nusinešė >26 000 gyvybių (pažeidžiami molio statiniai!).",
+      "Kanatai gravitacija atveda kalnų požeminį vandenį dešimtis kilometrų be garavimo.",
+      "Atkurta tarptautinės UNESCO bendruomenės pastangomis."
+    ],
+    "tags": [
+      "unesco",
+      "kanatai",
+      "pavojai"
+    ]
+  },
+  {
+    "id": "architektura_unesco_053_chavin_de_huantar_ir_tiahuanakas",
+    "name": "Chavín de Huántar ir Tiahuanakas",
+    "wiki_query": "Tiwanaku",
+    "country": "Peru / Bolivija",
+    "continent": "Pietų Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -16.5547,
+    "lng": -68.6733,
+    "image": "images/objects/architektura_unesco_053_chavin_de_huantar_ir_tiahuanakas.webp",
+    "clue": "Svarbiausi ikikolumbiniai Andų centrai prieš inkus: Tiahuanakas (3850 m aukštyje prie Titikakos) garsėja Saulės vartais ir pakeltų laukų (suka kollus) sistema.",
+    "facts": [
+      "Pakelti drėkinami laukai su vandens kanalais aplink akumuliavo dienos šilumą ir saugojo bulves nuo naktinių Altiplano šalnų!",
+      "Chavín de Huántar (Peru) — seniausias panandinės kultūros centras su požeminėmis galerijomis.",
+      "Abu — UNESCO pasaulio paveldo objektai."
+    ],
+    "tags": [
+      "unesco",
+      "andai"
+    ]
+  },
+  {
+    "id": "architektura_unesco_054_kahokijos_piliakalniai_cahokia",
+    "name": "Kahokijos piliakalniai (Cahokia)",
+    "wiki_query": "Cahokia",
+    "country": "JAV (Ilinojus)",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 38.655,
+    "lng": -90.0619,
+    "image": "images/objects/architektura_unesco_054_kahokijos_piliakalniai_cahokia.webp",
+    "clue": "Didžiausias ikikolumbinis Šiaurės Amerikos (į šiaurę nuo Meksikos) miestas Misisipės ir Misūrio santakoje (~20 000 gyv. XII a.).",
+    "facts": [
+      "Monks Mound — didžiausia žemės piramidė Amerikoje (pagrindo plotas prilygsta Cheopso piramidei!).",
+      "Misisipės upės salpa užtikrino derlingą kukurūzų žemdirbystę ir prekybą kanojomis.",
+      "UNESCO paveldo objektas netoli Sent Luiso."
+    ],
+    "tags": [
+      "unesco",
+      "amerika"
+    ]
+  },
+  {
+    "id": "architektura_unesco_055_sukhothai_ir_ayutthaya",
+    "name": "Sukhothai ir Ayutthaya",
+    "wiki_query": "Historic City of Ayutthaya",
+    "country": "Tailandas",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 14.3532,
+    "lng": 100.5689,
+    "image": "images/objects/architektura_unesco_055_sukhothai_ir_ayutthaya.webp",
+    "clue": "Senosios Siamo (Tailando) karalystės sostinės Čao Prajos upės lygumoje, garsėjančios plytinėmis šventyklomis ir Budos galva banjano šaknyse.",
+    "facts": [
+      "Ayutthaya buvo įkurta upių apsuptoje saloje — XVII a. vienas didžiausių pasaulio miestų (~1 mln. gyv.).",
+      "2011 m. katastrofinis Tailando potvynis užliejo Ayutthaya ir paralyžiavo pasaulines kompiuterių diskų tiekimo grandines!",
+      "UNESCO pasaulio paveldo objektai."
+    ],
+    "tags": [
+      "unesco",
+      "tailandas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_056_kordobos_mecete_katedra_mezquita",
+    "name": "Kordobos mečetė–katedra (Mezquita)",
+    "wiki_query": "Mosque–Cathedral of Córdoba",
+    "country": "Ispanija (Andalūzija)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 37.8789,
+    "lng": -4.7794,
+    "image": "images/objects/architektura_unesco_056_kordobos_mecete_katedra_mezquita.webp",
+    "clue": "VIII–X a. Omejadų kalifato didžioji mečetė su 856 raudonai baltų dryžuotų arkų kolonomis, kurios viduryje XVI a. buvo įstatyta krikščioniška katedra.",
+    "facts": [
+      "Kultūrų ir religijų sambūvio (islamo ir krikščionybės) simbolis Pirėnų pusiasalyje.",
+      "UNESCO pasaulio paveldo objektas.",
+      "Kordoba X a. buvo didžiausias ir labiausiai išsilavinęs Europos miestas."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_057_sv_petro_bazilika_ir_vatikanas",
+    "name": "Šv. Petro bazilika ir Vatikanas",
+    "wiki_query": "St. Peter's Basilica",
+    "country": "Vatikanas",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 41.9022,
+    "lng": 12.4539,
+    "image": "images/objects/architektura_unesco_057_sv_petro_bazilika_ir_vatikanas.webp",
+    "clue": "Mažiausia pasaulio nepriklausoma valstybė (0,44 km² — anklavas Romos viduje!) su didžiausia istorine krikščionių bažnyčia ir Siksto koplyčia.",
+    "facts": [
+      "Visa valstybės teritorija įtraukta į UNESCO pasaulio paveldo sąrašą.",
+      "Klasikinis politinės geografijos anklavo ir mikrovalstybės pavyzdys.",
+      "Katalikų bažnyčios (1,4 mlrd. tikinčiųjų) pasaulinis centras."
+    ],
+    "tags": [
+      "unesco",
+      "anklavas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_058_prahos_senamiestis_ir_karolio_tiltas",
+    "name": "Prahos senamiestis ir Karolio tiltas",
+    "wiki_query": "Charles Bridge",
+    "country": "Čekija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 50.0865,
+    "lng": 14.4114,
+    "image": "images/objects/architektura_unesco_058_prahos_senamiestis_ir_karolio_tiltas.webp",
+    "clue": "XIV a. akmeninis pėsčiųjų tiltas per Vltavą su 30 barokinių skulptūrų, jungiantis Prahos pilį ir Senamiestį (UNESCO).",
+    "facts": [
+      "Išliko nesugriautas per II pasaulinį karą — vienas geriausiai išsilaikiusių Vidurio Europos istorinių miestų.",
+      "Viena ryškiausių Rytų/Vidurio Europos miesto turizmo (overtourism) ir istorinės gentrifikacijos vietų.",
+      "Svarbi Europos urbanistinio paveldo panorama."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_059_karaliskasis_vavelis_ir_velickos_druskos_kasyk",
+    "name": "Karališkasis Vavelis ir Veličkos druskos kasykla",
+    "wiki_query": "Wieliczka Salt Mine",
+    "country": "Lenkija (Krokuva)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 49.983,
+    "lng": 20.055,
+    "image": "images/objects/architektura_unesco_059_karaliskasis_vavelis_ir_velickos_druskos_kasyk.webp",
+    "clue": "Viena seniausių veikiančių pasaulio druskos kasyklų (XIII a., >300 km koridorių), kur 101 m po žeme iš druskos iškaltos ištisos koplyčios (Šv. Kingos koplyčia) ir ežerai.",
+    "facts": [
+      "Tarp pačių pirmųjų 12 pasaulio objektų, įtrauktų į UNESCO sąrašą 1978 m. (kartu su Krokuvos senamiesčiu ir Galapagais!).",
+      "Kasykla šimtmečius generavo trečdalį Lenkijos karalystės pajamų.",
+      "Šiandien garsus geoturizmo ir požeminio paveldo centras."
+    ],
+    "tags": [
+      "unesco",
+      "kasykla"
+    ]
+  },
+  {
+    "id": "architektura_unesco_060_meteoros_vienuolynai",
+    "name": "Meteoros vienuolynai",
+    "wiki_query": "Meteora",
+    "country": "Graikija (Tesalija)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 39.7217,
+    "lng": 21.6306,
+    "image": "images/objects/architektura_unesco_060_meteoros_vienuolynai.webp",
+    "clue": "„Pakibę ore“ — XIV a. stačiatikių vienuolynai, pastatyti ant iki 400 m aukščio vertikalių smiltainio ir konglomerato uolų bokštų.",
+    "facts": [
+      "Uolų bokštai susiformavo prieš 60 mln. m. senovinės upės deltos sąnašoms susicementavus ir vėliau erodavus tektoninio kilimo metu.",
+      "Iš 24 istorinių vienuolynų šiandien veikia 6; UNESCO mišrus (gamtos + kultūros) paveldas.",
+      "Anksčiau vienuoliai ir maistas buvo keliami tik tinklais ir kopėčiomis."
+    ],
+    "tags": [
+      "unesco",
+      "geologija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_061_krak_de_sevalje_crac_des_chevaliers",
+    "name": "Krak de Ševaljė (Crac des Chevaliers)",
+    "wiki_query": "Krac des Chevaliers",
+    "country": "Sirija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 34.7569,
+    "lng": 36.2947,
+    "image": "images/objects/architektura_unesco_061_krak_de_sevalje_crac_des_chevaliers.webp",
+    "clue": "Geriausiai išlikusi pasaulyje kryžiuočių (hospitaljerų) pilis ant bazalto kalvos, saugojusi strateginį Homso tarpeklį tarp Viduržemio jūros ir Sirijos gilumos.",
+    "facts": [
+      "Klasikinis karinės-geografinės vietos parinkimo (chokepoint kontrolė) pavyzdys.",
+      "UNESCO paveldo objektas pavojuje (apgadinta per Sirijos pilietinį karą).",
+      "T. E. Lawrence vadino ją „gražiausia pilimi pasaulyje“."
+    ],
+    "tags": [
+      "unesco",
+      "pilis"
+    ]
+  },
+  {
+    "id": "architektura_unesco_062_luksore_esancios_karnako_sventyklos_ir_karaliu",
+    "name": "Luksore esančios Karnako šventyklos ir Karalių slėnis",
+    "wiki_query": "Karnak",
+    "country": "Egiptas (Tėbai)",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 25.7188,
+    "lng": 32.6573,
+    "image": "images/objects/architektura_unesco_062_luksore_esancios_karnako_sventyklos_ir_karaliu.webp",
+    "clue": "Didžiausias pasaulyje antikinis religinis kompleksas (2000 metų statytos Hipostilio salės 134 kolonos) rytiniame Nilo krante priešais Karalių slėnį (Tutanchamono kapas).",
+    "facts": [
+      "Egiptiečių sakralinė geografija: rytinis krantas (saulėtekis) = gyvųjų miestas ir šventyklos; vakarinis krantas (saulėlydis) = mirusiųjų miestas!",
+      "UNESCO paveldas; svarbiausias Egipto kultūrinio turizmo centras Nilo kruizuose.",
+      "Apsaugotas nuo liūčių sausojo Sacharos klimato."
+    ],
+    "tags": [
+      "unesco",
+      "egiptas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_063_gondaras_fasil_ghebbi",
+    "name": "Gondaras (Fasil Ghebbi)",
+    "wiki_query": "Fasil Ghebbi",
+    "country": "Etiopija",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 12.608,
+    "lng": 37.47,
+    "image": "images/objects/architektura_unesco_063_gondaras_fasil_ghebbi.webp",
+    "clue": "„Afrikos Kamelotas“ — XVII a. Etiopijos imperatorių įtvirtintas akmeninių pilių miestas aukštikalnėse (2200 m), jungiantis Afrikos, portugalų, arabų ir Indijos architektūrą.",
+    "facts": [
+      "Įrodymas apie galingą senovinę nepriklausomą Etiopijos valstybę (vienintelė nekolonizuota Afrikos šalis!).",
+      "UNESCO paveldo objektas netoli Tanos ežero (Mėlynojo Nilo ištakų).",
+      "Timkat šventės metu Fasilido baseinas pripildomas vandens religinėms apeigoms."
+    ],
+    "tags": [
+      "unesco",
+      "afrika"
+    ]
+  },
+  {
+    "id": "architektura_unesco_064_kairo_istorinis_miestas_saladino_citadele",
+    "name": "Kairo istorinis miestas (Saladino citadelė)",
+    "wiki_query": "Historic Cairo",
+    "country": "Egiptas",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 30.029,
+    "lng": 31.261,
+    "image": "images/objects/architektura_unesco_064_kairo_istorinis_miestas_saladino_citadele.webp",
+    "clue": "„Tūkstančio minaretų miestas“ — vienas seniausių pasaulio islamo miestų su Al-Azhar universitetu (970 m.), Khan el-Khalili turgumi ir Mamelukų architektūra.",
+    "facts": [
+      "Didžiulis kontrastas tarp tankaus viduramžių Kairo ir už 45 km statomos modernios Naujosios sostinės (The New Capital).",
+      "UNESCO paveldas; susiduria su aukštu gruntiniu vandeniu, tarša ir gyventojų tankiu.",
+      "Nilo slėnio ir deltos sandūros strateginė vieta."
+    ],
+    "tags": [
+      "unesco",
+      "egiptas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_065_fatehpur_sikris_ir_raudonasis_fortas_delis",
+    "name": "Fatehpur Sikris ir Raudonasis fortas (Delis)",
+    "wiki_query": "Fatehpur Sikri",
+    "country": "Indija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 27.094,
+    "lng": 77.661,
+    "image": "images/objects/architektura_unesco_065_fatehpur_sikris_ir_raudonasis_fortas_delis.webp",
+    "clue": "XVI a. raudonojo smiltainio Mogolų imperatoriaus Akbaro sostinė, apleista vos po 14 metų dėl... geriamojo vandens stygiaus!",
+    "facts": [
+      "Klasikinis istorinės geografijos pavyzdys, kaip vandens išteklių trūkumas gali lemti ištisos sostinės žlugimą.",
+      "Buland Darwaza — aukščiausi pasaulyje vartai (54 m).",
+      "UNESCO pasaulio paveldo objektas netoli Agros."
+    ],
+    "tags": [
+      "unesco",
+      "vanduo"
+    ]
+  },
+  {
+    "id": "architektura_unesco_066_konarko_saules_sventykla_ir_minaksi_sventykla",
+    "name": "Konarko Saulės šventykla ir Minakši šventykla",
+    "wiki_query": "Konark Sun Temple",
+    "country": "Indija (Odiša / Tamilnadas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 19.8876,
+    "lng": 86.0945,
+    "image": "images/objects/architektura_unesco_066_konarko_saules_sventykla_ir_minaksi_sventykla.webp",
+    "clue": "XIII a. akmeninis Saulės dievo Sūrjos vežimas su 24 išraižytais ratais prie Bengalijos įlankos ir spalvingieji Pietų Indijos dravidų gopuramų bokštai Madurajuje.",
+    "facts": [
+      "Konarko ratas pavaizduotas ant Indijos 10 rupijų banknoto; jūrų prekybininkai jį vadino „Juodąja pagoda“.",
+      "Minakši šventykla (Madurajus) — puikiausias Pietų Indijos (dravidų) daugiaspalvės architektūros pavyzdys.",
+      "Ryškiai iliustruoja Šiaurės vs. Pietų Indijos kultūrinius ir architektūrinius skirtumus."
+    ],
+    "tags": [
+      "unesco",
+      "indija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_067_gyeongbokgung_rumai_ir_bukchon_hanok",
+    "name": "Gyeongbokgung rūmai ir Bukchon Hanok",
+    "wiki_query": "Gyeongbokgung",
+    "country": "Pietų Korėja (Seulas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 37.5796,
+    "lng": 126.977,
+    "image": "images/objects/architektura_unesco_067_gyeongbokgung_rumai_ir_bukchon_hanok.webp",
+    "clue": "XIV a. Čosono dinastijos pagrindiniai karališkieji rūmai Seulo centre, apsupti tradicinių medinių hanok namų kvartalo ir ultramodernių dangoraižių.",
+    "facts": [
+      "Hanok namai turi ondol — tradicinę grindinio šildymo sistemą žiemai ir atvirą medinę verandą vasarai (klimato adaptacija!).",
+      "Bukchon kvartale 2024 m. įvesta komendanto valanda turistams dėl perteklinio turizmo.",
+      "Rodo tradicijos ir hipermodernizmo sambūvį Rytų Azijoje."
+    ],
+    "tags": [
+      "architektura",
+      "koreja"
+    ]
+  },
+  {
+    "id": "architektura_unesco_068_nara_todai_ji_ir_sirakava_go_gassho_zukuri",
+    "name": "Nara (Tōdai-ji) ir Širakava-go (Gassho-zukuri)",
+    "wiki_query": "Historic Villages of Shirakawa-go and Gokayama",
+    "country": "Japonija",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 36.256,
+    "lng": 136.906,
+    "image": "images/objects/architektura_unesco_068_nara_todai_ji_ir_sirakava_go_gassho_zukuri.webp",
+    "clue": "Širakava-go — kalnų kaimas su itin stačiais 60° šiaudiniais „maldai sudėtų rankų“ stogais (gassho-zukuri), specialiai suprojektuotais atlaikyti 3–4 m storio sniego dangą!",
+    "facts": [
+      "Klasikinis klimato (gausaus sniego) diktuojamos tradicinės architektūros pavyzdys Japonijos Alpėse (UNESCO).",
+      "Pastogėse po stačiais stogais keliuose aukštuose buvo auginami šilkverpiai.",
+      "Tōdai-ji Naroje — vienas didžiausių medinių pastatų pasaulyje su 15 m bronziniu Buda."
+    ],
+    "tags": [
+      "architektura",
+      "klimatas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_069_jangango_yungang_grotos_ir_pingjao",
+    "name": "Jangango (Yungang) grotos ir Pingjao",
+    "wiki_query": "Yungang Grottoes",
+    "country": "Kinija (Šansi)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 40.109,
+    "lng": 113.122,
+    "image": "images/objects/architektura_unesco_069_jangango_yungang_grotos_ir_pingjao.webp",
+    "clue": "V a. 252 smiltainio uolose iškaltos grotos su 51 000 Budos statulų Šiaurės Kinijoje ir puikiai išlikęs Ming/Qing dinastijų sienomis apjuostas finansininkų miestas Pingjao.",
+    "facts": [
+      "Šansi provincija — istorinė Kinijos anglies gavybos širdis, dėl kurios taršos anksčiau nukentėjo Jungango uolų skulptūros.",
+      "Pingjao XIX a. buvo pirmųjų Kinijos bankų centras.",
+      "Abu — UNESCO pasaulio paveldo objektai."
+    ],
+    "tags": [
+      "unesco",
+      "kinija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_070_sventojo_jokubo_kelias_santjago_de_kompostela",
+    "name": "Šventojo Jokūbo kelias (Santjago de Kompostela)",
+    "wiki_query": "Santiago de Compostela Cathedral",
+    "country": "Ispanija (Galisija)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 42.8806,
+    "lng": -8.5446,
+    "image": "images/objects/architektura_unesco_070_sventojo_jokubo_kelias_santjago_de_kompostela.webp",
+    "clue": "Vienas didžiausių pasaulio krikščioniškosios piligrimystės maršrutų (Camino de Santiago, >450 000 pėsčiųjų piligrimų/m.), pasibaigiantis barokinėje Galisijos katedroje.",
+    "facts": [
+      "Tinklas driekiasi per visą Europą (įskaitant ir Camino Lituano Lietuvoje!).",
+      "Atgaivino tuštėjančius Šiaurės Ispanijos kaimo regionus („Tuščioji Ispanija“ / España vaciada) dėka pėsčiųjų turizmo.",
+      "UNESCO pasaulio paveldo objektas ir Europos Tarybos kultūros kelias."
+    ],
+    "tags": [
+      "piligrimyste",
+      "turizmas",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_071_gugenheimo_muziejus_bilbao",
+    "name": "Gugenheimo muziejus Bilbao",
+    "wiki_query": "Guggenheim Museum Bilbao",
+    "country": "Ispanija (Baskų kraštas)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 43.2687,
+    "lng": -2.934,
+    "image": "images/objects/architektura_unesco_071_gugenheimo_muziejus_bilbao.webp",
+    "clue": "1997 m. Franko Gehry titano plokščių šiuolaikinio meno muziejus — garsiausias pasaulyje „Bilbao efekto“ (kultūros paskatintos pramoninio miesto regeneracijos) pavyzdys!",
+    "facts": [
+      "Buvęs nykstantis laivų statybos ir plieno uostas per dešimtmetį tapo klestinčiu kultūrinio turizmo ir paslaugų miestu.",
+      "Muziejaus statyba (~100 mln. USD) atsipirko mokesčiais per pirmuosius 3 metus!",
+      "Klasikinis IB Urban Regeneration / Rebranding Case Study."
+    ],
+    "tags": [
+      "architektura",
+      "ib_case",
+      "urbanistika"
+    ]
+  },
+  {
+    "id": "architektura_unesco_072_sanchajaus_pudongas_ir_dubajaus_burj_khalifa",
+    "name": "Šanchajaus Pudongas ir Dubajaus Burj Khalifa",
+    "wiki_query": "Pudong",
+    "country": "Kinija (Šanchajus)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 31.2397,
+    "lng": 121.4998,
+    "image": "images/objects/architektura_unesco_072_sanchajaus_pudongas_ir_dubajaus_burj_khalifa.webp",
+    "clue": "Dramatiškiausia pasaulyje 30 metų urbanistinė transformacija: 1990 m. ryžių laukai Huangpu upės rytiniame krante virto Šanchajaus finansų dangoraižių mišku (Shanghai Tower 632 m).",
+    "facts": [
+      "Lujiazui finansų rajonas — Kinijos ekonominių reformų („Atvirų durų politika“) ir pasaulinės finansų galios poslinkio į Aziją simbolis.",
+      "Shanghai Tower (632 m) — trečias aukščiausias pastatas pasaulyje po Burj Khalifa (828 m) ir Merdeka 118 (679 m, Kvala Lumpūras).",
+      "Sujungtas su oro uostu vienintele pasaulyje komercine Maglev (430 km/h) traukinių linija."
+    ],
+    "tags": [
+      "architektura",
+      "kinija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_073_usmalis_uxmal_ir_cokekirao",
+    "name": "Ušmalis (Uxmal) ir Čokekirao",
+    "wiki_query": "Uxmal",
+    "country": "Meksika / Peru",
+    "continent": "Šiaurės Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 20.359,
+    "lng": -89.771,
+    "image": "images/objects/architektura_unesco_073_usmalis_uxmal_ir_cokekirao.webp",
+    "clue": "Majų Puuc stiliaus miestas Jukatane su ovalia Burtininko piramide ir lietaus vandens cisternomis (chultunes) — vienintelis didelis majų miestas be senotų!",
+    "facts": [
+      "Trūkstant paviršinių upių ir senotų, gyventojai iškasė šimtus požeminių lietaus surinkimo rezervuarų ir garbino lietaus dievą Čaką.",
+      "UNESCO paveldo objektas.",
+      "Rodo senovės civilizacijų prisitaikymą prie karstinio kraštovaizdžio be paviršinio vandens."
+    ],
+    "tags": [
+      "unesco",
+      "vanduo"
+    ]
+  },
+  {
+    "id": "architektura_unesco_074_banaue_ir_honghe_hani_ryziu_terasos",
+    "name": "Banaue ir Honghe Hani ryžių terasos",
+    "wiki_query": "Honghe Hani Rice Terraces",
+    "country": "Kinija (Junanas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 23.11,
+    "lng": 102.75,
+    "image": "images/objects/architektura_unesco_074_banaue_ir_honghe_hani_ryziu_terasos.webp",
+    "clue": "1300 metų hani tautos kurtos veidrodinės ryžių terasos Ailao kalnų šlaituose (>3000 pakopų!), veikiančios 4 elementų ekologinėje grandinėje: miškas → kaimas → terasos → upė.",
+    "facts": [
+      "Viršūnės miškas kaupia lietų ir rūką → vanduo teka pro kaimą (nuplaudamas organines trąšas) → į ryžių terasas (su žuvimis ir antimis!) → į slėnio upę → garuoja ir grįžta kaip lietus!",
+      "UNESCO kultūrinio kraštovaizdžio paveldas (2013 m.).",
+      "Vienas ryškiausių tvaraus kalnų žemės ūkio pavyzdžių pasaulyje."
+    ],
+    "tags": [
+      "zemes_ukis",
+      "unesco"
+    ]
+  },
+  {
+    "id": "architektura_unesco_075_san_gimignano_ir_sienos_piazza_del_campo",
+    "name": "San Gimignano ir Sienos Piazza del Campo",
+    "wiki_query": "San Gimignano",
+    "country": "Italija (Toskana)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 43.4677,
+    "lng": 11.0431,
+    "image": "images/objects/architektura_unesco_075_san_gimignano_ir_sienos_piazza_del_campo.webp",
+    "clue": "„Viduramžių Manhatanas“ — Toskanos kalvos miestelis su 14 išlikusių aukštų akmeninių bajorų bokštų (iš 72 buvusių!), liudijančių viduramžių miestų-respublikų turtus ir konkurenciją.",
+    "facts": [
+      "Stovėjo prie piligrimų ir prekybos kelio Via Francigena; bokštų aukštis demonstravo šeimos galią.",
+      "UNESCO pasaulio paveldas Toskanos kultūriniame kraštovaizdyje (kiparisai, alyvmedžiai, Chianti vynuogynai).",
+      "Puikus viduramžių Europos urbanistikos pavyzdys."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_076_bruge_briuge_ir_amsterdamas_kanalu_ziedas",
+    "name": "Brügė (Briugė) ir Amsterdamas (Kanalų žiedas)",
+    "wiki_query": "Canals of Amsterdam",
+    "country": "Nyderlandai / Belgija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 52.3676,
+    "lng": 4.9041,
+    "image": "images/objects/architektura_unesco_076_bruge_briuge_ir_amsterdamas_kanalu_ziedas.webp",
+    "clue": "XVII a. „Aukso amžiaus“ koncentrinis Amsterdamo kanalų žiedas (Grachtengordel, UNESCO) su siaurais aukštais prekybininkų namais ant medinių polių pelkėtoje žemėje.",
+    "facts": [
+      "Nuo XVII a. namai siauri, nes mokesčiai buvo skaičiuojami pagal fasado plotį prie kanalo (baldai iki šiol keliami kabliu ant frontono!).",
+      "Briugė (Belgija) klestėjo iki XV a., kol užnešė Zvino (Zwin) jūros įlanką → ekonomika sustojo, todėl idealiai išliko viduramžių miestas!",
+      "Rodo vandens geografijos lemiamą įtaką miestų likimui."
+    ],
+    "tags": [
+      "unesco",
+      "europa"
+    ]
+  },
+  {
+    "id": "architektura_unesco_077_lhasos_barkhoro_aikste_ir_dzokango_sventykla",
+    "name": "Lhasos Barkhoro aikštė ir Džokango šventykla",
+    "wiki_query": "Jokhang",
+    "country": "Kinija (Tibetas)",
+    "continent": "Azija",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 29.653,
+    "lng": 91.132,
+    "image": "images/objects/architektura_unesco_077_lhasos_barkhoro_aikste_ir_dzokango_sventykla.webp",
+    "clue": "Švenčiausia Tibeto budizmo šventykla (VII a.) 3650 m aukštyje Lasoje, aplink kurią piligrimai atlieka apeiginį ratą (korą) pagal laikrodžio rodyklę.",
+    "facts": [
+      "Kartu su Potalos rūmais sudaro UNESCO paveldo ansamblį.",
+      "Aukštikalnių klimatas ir unikalus Tibeto kultūrinės tapatybės bei Kinijos integracijos (Činghajaus–Tibeto geležinkelis) kontekstas.",
+      "Stogai dengti paauksuotos bronzos plokštėmis."
+    ],
+    "tags": [
+      "unesco",
+      "religija"
+    ]
+  },
+  {
+    "id": "architektura_unesco_078_kordiljeru_ir_altiplano_druskos_terasos_maras_",
+    "name": "Kordiljerų ir Altiplano druskos terasos (Maras, Peru)",
+    "wiki_query": "Maras, Peru",
+    "country": "Peru (Šventasis slėnis)",
+    "continent": "Pietų Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -13.302,
+    "lng": -72.156,
+    "image": "images/objects/architektura_unesco_078_kordiljeru_ir_altiplano_druskos_terasos_maras_.webp",
+    "clue": "Daugiau nei 3000 baltų stačiakampių druskos garinimo terasų (Salineras de Maras) stačiame Andų šlaite, veikiančių dar nuo ikikolumbinių laikų!",
+    "facts": [
+      "Maitinamos vienos požeminės sūrios versmės; kiekvieną baseinėlį iki šiol prižiūri vietinės bendruomenės šeimos.",
+      "Aukštikalnių (~3380 m) tradicinės kasybos ir bendruomeninio ūkio pavyzdys.",
+      "Netoli įspūdingų koncentrinių inkų žemės ūkio laboratorijos terasų Moray (kurių pakopose temperatūra skiriasi net 15 °C!)."
+    ],
+    "tags": [
+      "zemes_ukis",
+      "inkai"
+    ]
+  },
+  {
+    "id": "architektura_unesco_079_brasilia_planuota_modernistinio_lektuvo_sostin",
+    "name": "Brasília (Planuota modernistinio lėktuvo sostinė)",
+    "wiki_query": "Brasília",
+    "country": "Brazilija",
+    "continent": "Pietų Amerika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": -15.7975,
+    "lng": -47.8919,
+    "image": "images/objects/architektura_unesco_079_brasilia_planuota_modernistinio_lektuvo_sostin.webp",
+    "clue": "1960 m. per 41 mėnesį Brazilijos vidaus savanoje (Cerrado) nuo nulio pastatyta lėktuvo formos sostinė (Lúcio Costa ir Oscar Niemeyer) — vienintelis XX a. miestas UNESCO sąraše!",
+    "facts": [
+      "Tikslas — atitraukti šalies plėtrą nuo perpildytos Atlanto pakrantės (Rio de Žaneiro) į žemyno gilumą (forward capital!).",
+      "Griežtas funkcinis zonavimas ir priklausomybė nuo automobilių sukūrė socialinę segregaciją (satelitiniai darbininkų miestai už „lėktuvo“ ribų).",
+      "Klasikinis „perkeltos / suplanuotos sostinės“ (kaip Kanbera, Islamabadas, Abudža, Nusantara) pavyzdys!"
+    ],
+    "tags": [
+      "unesco",
+      "urbanistika",
+      "sostines"
+    ]
+  },
+  {
+    "id": "architektura_unesco_080_lalibela_ksarai_dogonu_bandiagaros_uola",
+    "name": "Lalibela / Ksarai / Dogonų Bandiagaros uola",
+    "wiki_query": "Cliff of Bandiagara",
+    "country": "Malis",
+    "continent": "Afrika",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 14.35,
+    "lng": -3.62,
+    "image": "images/objects/architektura_unesco_080_lalibela_ksarai_dogonu_bandiagaros_uola.webp",
+    "clue": "150 km ilgio smiltainio skardis Sahelyje, kurio papėdėje ir nišose dogonų tauta pastatė unikalios molio architektūros kaimus, grūdų svirnus ir šventvietes.",
+    "facts": [
+      "UNESCO mišrus (gamtos ir kultūros) pasaulio paveldo objektas.",
+      "Uola šimtmečius saugojo dogonus nuo stepių užpuolikų.",
+      "Garsėja unikaliais kaukėtais šokiais ir tradicine astronomija."
+    ],
+    "tags": [
+      "architektura",
+      "unesco",
+      "afrika"
+    ]
+  },
+  {
+    "id": "architektura_unesco_081_zalcburgo_halstato_ir_alpiu_kulturinis_krastov",
+    "name": "Zalcburgo, Halštato ir Alpių kultūrinis kraštovaizdis",
+    "wiki_query": "Hallstatt",
+    "country": "Austrija",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 47.5622,
+    "lng": 13.6493,
+    "image": "images/objects/architektura_unesco_081_zalcburgo_halstato_ir_alpiu_kulturinis_krastov.webp",
+    "clue": "7000 metų druskos kasybos miestelis tarp stačių Alpių šlaitų ir ežero (davęs vardą geležies amžiaus Halštato kultūrai) — tapęs vienu ekstremaliausių mažo miestelio masinio turizmo atvejų!",
+    "facts": [
+      "~750 gyventojų miestelį aplanko >1 mln. turistų per metus (Kinijoje Guangdong provincijoje net pastatyta tiksli Halštato kopija!).",
+      "UNESCO paveldo objektas (Hallstatt–Dachstein).",
+      "Priverstas įvesti turistinių autobusų kvotas ir fototaškų ribojimus."
+    ],
+    "tags": [
+      "unesco",
+      "turizmas"
+    ]
+  },
+  {
+    "id": "architektura_unesco_082_kastel_del_monte_ir_materos_sassi",
+    "name": "Kastel del Monte ir Materos Sassi",
+    "wiki_query": "Sassi di Matera",
+    "country": "Italija (Bazilikata)",
+    "continent": "Europa",
+    "category": "Architektūra ir UNESCO",
+    "pack": "architektura_unesco",
+    "lat": 40.666,
+    "lng": 16.611,
+    "image": "images/objects/architektura_unesco_082_kastel_del_monte_ir_materos_sassi.webp",
+    "clue": "9000 metų nuolat gyvenami į minkštą kalkakmenio tufą iškalti urviniai būstai (Sassi) Pietų Italijoje — nuo „Italijos gėdos“ XX a. vid. iki 2019 m. Europos kultūros sostinės!",
+    "facts": [
+      "1950-aisiais valdžia dėl skurdo ir maliarijos iškeldino 15 000 gyventojų į naujus rajonus, o po UNESCO (1993 m.) urvai virto prabangiais viešbučiais ir muziejais.",
+      "Unikali senovinė lietaus vandens surinkimo ir cisternų sistema po miestu.",
+      "Puikus kultūrinio paveldo atgaivinimo (heritage-led regeneration) pavyzdys."
+    ],
+    "tags": [
+      "unesco",
+      "urbanistika"
+    ]
+  }
+]

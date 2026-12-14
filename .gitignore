@@ -1,0 +1,15 @@
+# Raw local input files (604MB PPTX, PDFs, legacy HTML) — keep strictly local
+/sources/
+sources/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

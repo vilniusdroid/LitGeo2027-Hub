@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "groups": {
+    "water": "Vandenys ir TOPO I (jūros, sąsiauriai, srovės, įdubos, ežerai)",
+    "relief": "Reljefas ir TOPO I/II (kalnai, upės, salos, pusiasaliai)",
+    "visual": "Vaizdinė terminija (reljefas, debesys, ugnikalniai, ledynai, dirvožemiai)",
+    "lt": "Lietuva ir TOPO II (aukštumos, vandenys, UNESCO, ūkis)"
+  },
+  "decks": {
+    "seas_arctic_asia": {
+      "title": "Arkties, Azijos ir Europos jūros (16)",
+      "group": "water",
+      "cards": [
+        { "q": "Laptevų jūra", "a": "Tarp Taimyro pusiasalio ir Naujojo Sibiro salų (įteka Lena)", "note": "Arkties vandenynas (TOPO I)" },
+        { "q": "Rytų Sibiro jūra", "a": "Tarp Naujojo Sibiro salų ir Vrangelio salos", "note": "Arkties vandenynas" },
+        { "q": "Čiukčių jūra", "a": "Tarp Sibiro ir Aliaskos, į šiaurę nuo Beringo sąsiaurio", "note": "Arkties vandenynas" },
+        { "q": "Boforto jūra", "a": "Į šiaurę nuo Aliaskos ir Kanados (įteka Makenzis)", "note": "Arkties vandenynas" },
+        { "q": "Karos jūra", "a": "Į rytus nuo Naujosios Žemės (įteka Obė ir Jenisejus)", "note": "Arkties vandenynas" },
+        { "q": "Barenco jūra", "a": "Tarp Norvegijos/Murmansko, Svalbardo ir Naujosios Žemės", "note": "Pietinė dalis neužšąla dėl Š. Atlanto srovės" },
+        { "q": "Sulavesio (Celebeso) jūra", "a": "Tarp Filipinų, Sulavesio ir Borneo", "note": "Pietryčių Azija" },
+        { "q": "Sulu jūra", "a": "Tarp Filipinų (Palavano) ir Borneo", "note": "Pietryčių Azija" },
+        { "q": "Bandos jūra", "a": "Rytų Indonezijoje (Molukų salos, giliavandenė įduba)", "note": "Ramiojo vandenyno ugnies žiedas" },
+        { "q": "Arafūros jūra", "a": "Tarp Australijos ir Naujosios Gvinėjos", "note": "Sekli šelfinė jūra" },
+        { "q": "Timoro jūra", "a": "Tarp Australijos ir Timoro salos", "note": "Indijos vandenynas" },
+        { "q": "Andamanų jūra", "a": "Tarp Mianmaro/Tailando ir Andamanų–Nikobarų salų", "note": "Phang Nga įlanka" },
+        { "q": "Ochotsko jūra", "a": "Tarp Kamčiatkos, Kurilų salų, Sachalino ir Sibiro", "note": "Įteka Amūras" },
+        { "q": "Tirėnų jūra", "a": "Tarp Italijos žemyno, Sicilijos, Sardinijos ir Korsikos", "note": "TOPO II Europa; Strombolis" },
+        { "q": "Jonijos jūra", "a": "Tarp Pietų Italijos, Sicilijos ir Graikijos", "note": "Giliausia Viduržemio jūros dalis (Kalipsės įduba ~5267 m)" },
+        { "q": "Vedelio ir Roso jūros", "a": "Dvi didžiosios Antarktidos šelfinių ledynų įlankos-jūros", "note": "Vedelio — prie P. Amerikos; Roso — prie Naujosios Zelandijos" }
+      ]
+    },
+    "straits_strategic": {
+      "title": "Strateginiai sąsiauriai (16)",
+      "group": "water",
+      "cards": [
+        { "q": "Hormuzo sąsiauris", "a": "Tarp Irano ir Omano (Persijos ↔ Omano įlanka)", "note": "~20 % pasaulio naftos gabenimo" },
+        { "q": "Malakos sąsiauris", "a": "Tarp Malakos pusiasalio ir Sumatros (Singapūras)", "note": "~30 % pasaulio jūrų prekybos" },
+        { "q": "Bab el Mandebas", "a": "Tarp Jemeno ir Džibučio/Eritrėjos", "note": "Raudonoji jūra ↔ Adeno įlanka; 2024–2025 m. krizė" },
+        { "q": "Zundas (Öresund)", "a": "Tarp Danijos (Zelandijos) ir Švedijos (Skonės)", "note": "Eresundo tiltas–tunelis (2026 Šalies #12)" },
+        { "q": "Lomboko sąsiauris", "a": "Tarp Balio ir Lomboko salų (Indonezija)", "note": "Gilus sąsiauris, žymintis Voleso (Wallace) biogeografinę liniją!" },
+        { "q": "Makasaro sąsiauris", "a": "Tarp Borneo ir Sulavesio", "note": "Alternatyvus giliavandenis kelias didžiausiems tanklaiviams" },
+        { "q": "Sundos sąsiauris", "a": "Tarp Javos ir Sumatros (Krakatau ugnikalnis)", "note": "Indonezija" },
+        { "q": "Toreso sąsiauris", "a": "Tarp Australijos (Jorko kyšulio) ir Papua Naujosios Gvinėjos", "note": "Arafūros ↔ Koralų jūra" },
+        { "q": "Baso sąsiauris", "a": "Tarp Australijos žemyno ir Tasmanijos", "note": "" },
+        { "q": "Kuko sąsiauris", "a": "Tarp Naujosios Zelandijos Šiaurės ir Pietų salų", "note": "Prie Velingtono" },
+        { "q": "Dreiko perėja", "a": "Tarp Pietų Amerikos (Horno kyšulio) ir Antarktidos", "note": "Audringiausias jūrų ruožas (2026 Šalies #1)" },
+        { "q": "Magelano sąsiauris", "a": "Tarp Pietų Amerikos žemyno ir Ugnies Žemės (Čilė)", "note": "Ramesnė alternatyva Dreiko perėjai" },
+        { "q": "Deiviso sąsiauris", "a": "Tarp Grenlandijos ir Bafino salos (Kanada)", "note": "Labradoro ↔ Bafino jūra" },
+        { "q": "Kerčės sąsiauris", "a": "Tarp Krymo ir Tamanės pusiasalio", "note": "Juodoji ↔ Azovo jūra" },
+        { "q": "Skagerakas ir Kategatas", "a": "Sąsiauriai tarp Norvegijos, Danijos ir Švedijos", "note": "Šiaurės ↔ Baltijos jūros jungtis (TOPO II)" },
+        { "q": "Gibraltaro sąsiauris", "a": "Tarp Ispanijos ir Maroko (14 km)", "note": "Atlanto vandenynas ↔ Viduržemio jūra" }
+      ]
+    },
+    "currents_trenches": {
+      "title": "Vandenynų srovės ir įdubos (14)",
+      "group": "water",
+      "cards": [
+        { "q": "Golfo ir Šiaurės Atlanto srovė", "a": "Šilta: Meksikos įlanka → Vakarų ir Šiaurės Europa", "note": "Lemia neužšąlančią Norvegijos pakrantę (Tromsė, Lofotenai)" },
+        { "q": "Kurošijo srovė", "a": "Šilta: Ramusis vandenynas palei Japonijos rytus", "note": "„Ramiojo vandenyno Golfo srovė“" },
+        { "q": "Humbolto (Peru) srovė", "a": "Šalta: Čilės/Peru pakrantė → Galapagai", "note": "Sukelia Atakamos dykumą ir turtingą apvelingo žvejybą" },
+        { "q": "Benguelos srovė", "a": "Šalta: Pietvakarių Afrikos pakrantė", "note": "Sukelia Namibo pakrantės dykumą" },
+        { "q": "Kanarų srovė", "a": "Šalta: Šiaurės Vakarų Afrikos pakrantė (Marokas, Kanarai)", "note": "Vėsina Kanarų salas ir sausina Vakarų Sacharą" },
+        { "q": "Kalifornijos srovė", "a": "Šalta: JAV ir Žemutinės Kalifornijos vak. pakrantė", "note": "San Fransisko rūkai ir sausos pakrantės" },
+        { "q": "Agulhas srovė", "a": "Šilta: Pietryčių Afrikos (Mozambiko/PAR) pakrantė", "note": "Priešingybė šaltai Benguelos srovei vakaruose" },
+        { "q": "Labradoro ir Ojašijo srovės", "a": "Šaltos: Šiaurės vakarų Atlantas (Kanada) ir Šiaurės vakarų Ramusis (Japonija)", "note": "Susitikus su šiltomis (Golfo/Kurošijo) kyla tiršti rūkai ir gausu žuvies (Niufaundlendo sekluma!)" },
+        { "q": "Vakarų vėjų (Antarkties žiedinė) srovė", "a": "Šalta: vienintelė srovė, apjuosianti visą Žemę aplink Antarktidą", "note": "Didžiausias vandens pernašos tūris pasaulyje" },
+        { "q": "Marianų įduba", "a": "Giliausia pasaulyje (~10 984 m, Challenger Deep)", "note": "Ramusis vandenynas prie Guamo" },
+        { "q": "Tongos įduba", "a": "Antra giliausia pasaulyje (~10 882 m, Horizon Deep)", "note": "Pietų Ramusis vandenynas" },
+        { "q": "Puerto Riko įduba", "a": "Giliausia Atlanto vandenyne (~8376 m)", "note": "Karibų ir Š. Amerikos plokščių riba" },
+        { "q": "Javos (Sundos) įduba", "a": "Giliausia Indijos vandenyne (~7450 m)", "note": "Palei Sumatrą ir Javą (2004 m. cunamis)" },
+        { "q": "Peru–Čilės (Atakamos) įduba", "a": "Giliavandenis subdukcijos lovys palei Andus (~8065 m)", "note": "Naskos plokštės subdukcija" }
+      ]
+    },
+    "lakes_bays": {
+      "title": "Ežerai ir įlankos (16)",
+      "group": "water",
+      "cards": [
+        { "q": "Giliausias pasaulio ežeras (~1642 m), riftinis, ~20 % gėlo paviršinio vandens", "a": "Baikalas", "note": "Sibiras, Rusija" },
+        { "q": "Didžiausias uždaras vandens telkinys (~371 000 km²), vadinamas jūra", "a": "Kaspijos jūra", "note": "−28 m v.j.l." },
+        { "q": "Didžiausias gėlavandenis ežeras pagal plotą (82 100 km², JAV–Kanada)", "a": "Superior (Aukštutinis) ežeras", "note": "Didieji ežerai" },
+        { "q": "Didžiausias Afrikos ežeras; Baltojo Nilo ištakos", "a": "Viktorijos ežeras", "note": "Tanzanija, Uganda, Kenija" },
+        { "q": "Ilgiausias gėlo vandens ežeras, antras giliausias; Rytų Afrikos riftas", "a": "Tanganika", "note": "1470 m gylio" },
+        { "q": "Žemiausias sausumos taškas (~−430 m), labai sūrus", "a": "Negyvoji jūra", "note": "Jordanija / Izraelis / Palestina" },
+        { "q": "Didžiausias Europos ežeras, prie Sankt Peterburgo", "a": "Ladoga", "note": "Išteka Neva" },
+        { "q": "Pusiau gėlas (vakaruose), pusiau sūrus (rytuose) ežeras Kazachstane", "a": "Balchašas", "note": "Maitina Ilio upė" },
+        { "q": "Aukščiausias didelis laivybai tinkamas ežeras (~3812 m), Peru–Bolivija", "a": "Titikaka", "note": "Altiplanas" },
+        { "q": "Nuo 1960 m. prarado ~90 % ploto dėl medvilnės drėkinimo", "a": "Aralo jūra", "note": "Uzbekistanas / Kazachstanas" },
+        { "q": "Didžiausia pasaulyje įlanka pagal plotą", "a": "Bengalijos įlanka", "note": "Įteka Gangas ir Brahmaputra" },
+        { "q": "Naftos turtinga įlanka, išėjimas — Hormuzo sąsiauris", "a": "Persijos įlanka", "note": "" },
+        { "q": "Šalta sekli įlanka Kanados šiaurėje (Kanados skyde)", "a": "Hadsono įlanka", "note": "Poledyninis izostatinis kilimas" },
+        { "q": "Įlanka tarp JAV, Kubos ir Jukatano; priima Misisipę", "a": "Meksikos įlanka", "note": "Čiksulubo krateris, uraganai" },
+        { "q": "Įlanka su aukščiausiais pasaulyje potvyniais (iki 16 m!, Kanada)", "a": "Fandžio įlanka (Bay of Fundy)", "note": "Naujoji Škotija / Naujasis Bransvikas" },
+        { "q": "Audringa įlanka tarp Prancūzijos ir Šiaurės Ispanijos", "a": "Biskajos įlanka", "note": "TOPO II Europa" }
+      ]
+    },
+    "mountains_continents": {
+      "title": "Kalnai su kilme — su Liushi Shan pataisymu (23)",
+      "group": "relief",
+      "cards": [
+        { "q": "Himalajai (Azija): Indijos–Eurazijos plokščių kolizija", "a": "Everestas — 8849 m", "note": "Nepalas / Kinija" },
+        { "q": "Karakorumas (Azija): kolizijos juosta, didžiausi nepoliariniai ledynai", "a": "K2 (Čogoris) — 8611 m", "note": "Pakistanas / Kinija" },
+        { "q": "Tiandžanis (Azija): atjaunėjęs senas kalnagūbris", "a": "Pergalės viršukalnė — 7439 m", "note": "Kirgizija / Kinija" },
+        { "q": "Kunlunas (Azija): šiaurinė Tibeto plynaukštės riba", "a": "Liushi Shan (Kunlun Goddess) — 7167 m", "note": "KRITINIS PATAISYMAS: NE Aksai Činas (tai ginčytinas aukštaplynis!)" },
+        { "q": "Altajus (Azija): 4 valstybių sandūra", "a": "Belucha — 4506 m", "note": "Rusija / Kazachstanas" },
+        { "q": "Andai (P. Amerika): Naskos plokštės subdukcija", "a": "Akonkagva — 6961 m", "note": "Argentina; NE ugnikalnis!" },
+        { "q": "Aliaskos kalnagūbris (Š. Amerika): Ramiojo vandenyno subdukcija", "a": "Denali — 6190 m", "note": "JAV (Aliaska)" },
+        { "q": "Šv. Elijo kalnai (Š. Amerika): Jakutato terrano kolizija", "a": "Loganas — 5959 m", "note": "Kanada" },
+        { "q": "Uoliniai kalnai (Š. Amerika): Laramido orogenija", "a": "Elbertas — 4401 m", "note": "Koloradas, JAV" },
+        { "q": "Kaskadiniai kalnai (Š. Amerika): vulkaninis subdukcijos lankas", "a": "Rainier — 4392 m", "note": "Vašingtonas, JAV" },
+        { "q": "Apalačai (Š. Amerika): senas paleozojaus kalnynas", "a": "Mitčelis — 2037 m", "note": "Anglies telkiniai" },
+        { "q": "Rytų Afrikos plokščiakalnis: riftinis stratovulkanas", "a": "Kilimandžaras (Uhuru) — 5895 m", "note": "Tanzanija" },
+        { "q": "Ruvenzoris (Uganda–Kongo DR): nevulkaninis tektoninis blokas (horstas)", "a": "Stenlio kalnas (Margherita) — 5109 m", "note": "„Mėnulio kalnai“" },
+        { "q": "Atlaso kalnai (Marokas): Afrikos–Eurazijos kolizija", "a": "Tubkalis — 4167 m", "note": "Aukštasis Atlasas" },
+        { "q": "Drakeno kalnai (PAR / Lesotas): bazaltinis Didysis skardis", "a": "Tabana Ntlenjana — 3482 m", "note": "Lesotas" },
+        { "q": "Kaukazas: Arabijos plokštės spaudimas Eurazijai", "a": "Elbrusas — 5642 m", "note": "Užgesęs stratovulkanas" },
+        { "q": "Alpės: Afrikos/Adrijos ir Eurazijos kolizija", "a": "Monblanas — ~4808 m", "note": "Prancūzija / Italija" },
+        { "q": "Pirėnai: Iberijos ir Eurazijos kolizija", "a": "Aneto — 3404 m", "note": "Ispanija" },
+        { "q": "Karpatai: alpinis klostymo lankas (Aukštieji Tatrai)", "a": "Gerlachas — 2655 m", "note": "Slovakija" },
+        { "q": "Skandinavijos kalnai: Kaledono orogenija", "a": "Galhiopigenas — 2469 m", "note": "Norvegija" },
+        { "q": "Uralas: paleozojaus kolizija, Europos–Azijos riba", "a": "Narodnaja — 1895 m", "note": "Rusija" },
+        { "q": "Elsvorto kalnai (Antarktida)", "a": "Vinsono masyvas — 4892 m", "note": "Aukščiausias Antarktidos taškas" },
+        { "q": "Sudirmano kalnagūbris (Naujoji Gvinėja) ir Pietų Alpės (NZ)", "a": "Puncak Jaya (4884 m) / Kukas (3724 m)", "note": "Australijos žemyne — Kosciuška (2228 m)" }
+      ]
+    },
+    "rivers_continents": {
+      "title": "Upės: ištakos, žiotys ir objektai (24)",
+      "group": "relief",
+      "cards": [
+        { "q": "Ilgiausia Afrikos upė (~6650 km): Viktorijos ir Tanos ež. → Viduržemio jūra (arkinė delta)", "a": "Nilas", "note": "GERD, Asuanas" },
+        { "q": "Du kartus kerta pusiaują, giliausia (>220 m) → Atlantas (estuarija)", "a": "Kongas", "note": "Antra pagal vandeningumą" },
+        { "q": "Gvinėjos aukštumos → vidinė delta Malyje → Gvinėjos įlanka (paukščio pėdos delta)", "a": "Nigeris", "note": "" },
+        { "q": "Zambija → Viktorijos krioklys, Kariba → Indijos vandenynas (Mozambikas)", "a": "Zambezė", "note": "" },
+        { "q": "Ilgiausia Azijos upė (~6300 km): Tibetas → Rytų Kinijos jūra (Šanchajus)", "a": "Jangdzė", "note": "Trijų Tarpeklių HE" },
+        { "q": "Lioso plynaukštė (didžiausia nešmenų apkrova) → Bohajaus jūra", "a": "Hvanghė (Geltonoji)", "note": "" },
+        { "q": "Tibetas → 6 šalys, Tonle Sap → Pietų Kinijos jūra (delta Vietname)", "a": "Mekongas", "note": "" },
+        { "q": "Prie Baikalo → amžinasis įšalas → Laptevų jūra (didžiulė delta)", "a": "Lena", "note": "" },
+        { "q": "Tuva → į šiaurę → Karos jūra (vandeningiausia Arkties upė)", "a": "Jenisejus", "note": "" },
+        { "q": "Tibetas → Arabijos jūra (delta ties Karačiu); 1960 m. sutartis", "a": "Indas", "note": "" },
+        { "q": "Tibete Yarlung Tsangpo → su Gangu sudaro Sundarbanų deltą", "a": "Brahmaputra", "note": "" },
+        { "q": "Gangotri ledynas → Hindustano lyguma → Bengalijos įlanka", "a": "Gangas", "note": "" },
+        { "q": "Rytų Anatolija → Mesopotamija → Šat al Arabas → Persijos įlanka", "a": "Eufratas ir Tigras", "note": "Turkijos GAP projektas" },
+        { "q": "Peru Andai → didžiausias baseinas (~7 mln. km²) ir debitas → Atlantas (estuarija)", "a": "Amazonė", "note": "" },
+        { "q": "Brazilija → Itaipu HE, Igvasu ant intako → La Platos estuarija", "a": "Parana", "note": "" },
+        { "q": "Venesuela → Casiquiare kanalas jungia su Amazone → Orinoko delta", "a": "Orinokas", "note": "" },
+        { "q": "Ilgiausia Š. Amerikoje (Montana) → įteka į Misisipę ties Sent Luisu", "a": "Misūris", "note": "" },
+        { "q": "Itasca ežeras → Meksikos įlanka, paukščio pėdos delta (Naujasis Orleanas)", "a": "Misisipė", "note": "" },
+        { "q": "Didysis kanjonas, Hooverio užtvanka → Kalifornijos įlanka (išsemta)", "a": "Koloradas", "note": "" },
+        { "q": "Didžiųjų ežerų ištaka (Ontarijas) → Monrealis → Šv. Lauryno įlanka", "a": "Šv. Lauryno upė", "note": "" },
+        { "q": "Ilgiausia Europoje (~3530 km): Valdajus → Kaspijos jūra (delta)", "a": "Volga", "note": "" },
+        { "q": "Juodasis miškas → 10 šalių, 4 sostinės → Juodoji jūra (UNESCO delta)", "a": "Dunojus", "note": "" },
+        { "q": "Šveicarijos Alpės → Bodeno ež. → Šiaurės jūra (Roterdamas)", "a": "Reinas", "note": "" },
+        { "q": "Baltarusija → 937 km (LT ~359 km) → Kuršių marios (Rusnės delta) | Australijoje → Murėjus", "a": "Nemunas (ir Murėjus Australijoje)", "note": "" }
+      ]
+    },
+    "islands_peninsulas": {
+      "title": "TOPO I/II Salos ir pusiasaliai (14)",
+      "group": "relief",
+      "cards": [
+        { "q": "Didžiausias pusiasalis pasaulyje (~3,2 mln. km², nafta, Rub al Chalis)", "a": "Arabijos pusiasalis", "note": "TOPO I" },
+        { "q": "Pusiasalis, kuriame įsikūrę Tailandas, Vietnamas, Kambodža, Laosas, Mianmaras", "a": "Indokinijos pusiasalis", "note": "2026 Šalies teorinė užduotis" },
+        { "q": "Ilgas pusiasalis į pietus nuo Indokinijos (Malaizija, Singapūras)", "a": "Malakos pusiasalis", "note": "Kra sąsmauka" },
+        { "q": "Vulkaninis pusiasalis Rusijos Tolimuosiuose Rytuose (Kliučių sopka, geizeriai)", "a": "Kamčiatkos pusiasalis", "note": "UNESCO ugnikalniai" },
+        { "q": "Šiauriausias Eurazijos žemyno pusiasalis (Čeliuskino kyšulys, Norilskas)", "a": "Taimyro pusiasalis", "note": "Tarp Karos ir Laptevų jūrų" },
+        { "q": "Pusiasalis Meksikoje (senotai, Čičen Ica, Čiksulubo krateris)", "a": "Jukatano pusiasalis", "note": "Meksikos įlanka ↔ Karibų jūra" },
+        { "q": "Sausas ilgas pusiasalis vakarinėje Meksikoje tarp Ramiojo vandenyno ir Kalifornijos įlankos", "a": "Žemutinės Kalifornijos (Baja California) pusiasalis", "note": "" },
+        { "q": "Didžiausias Kanados šiaurės rytų pusiasalis (Kanados skydas, geležies rūda)", "a": "Labradoro pusiasalis", "note": "Tarp Hadsono įlankos ir Atlanto" },
+        { "q": "Pusiasalis tarp Baltijos ir Šiaurės jūrų (Danija + Šiaurės Vokietija)", "a": "Jutlandijos pusiasalis", "note": "TOPO II Europa" },
+        { "q": "Pusiasalis tarp Viduržemio jūros ir Atlanto (Ispanija, Portugalija)", "a": "Pirėnų (Iberijos) pusiasalis", "note": "Uolos kyšulys — vakariausias Europos taškas" },
+        { "q": "Pusiasalis Rusijos šiaurės vakaruose (Murmanskas, apatitai, Kolo supergilusis gręžinys 12,2 km)", "a": "Kolos pusiasalis", "note": "TOPO II Europa" },
+        { "q": "Trys didžiausios pasaulio salos (eiliškumu)", "a": "1) Grenlandija, 2) Naujoji Gvinėja, 3) Borneo", "note": "4) Madagaskaras, 5) Bafino sala (2026 Savivaldybių #1 klausimas!)" },
+        { "q": "Sausumos pusiasalis Egipte, jungiantis Afriką ir Aziją (tarp Sueco ir Akabos įlankų)", "a": "Sinajaus pusiasalis", "note": "Šarm el Šeichas, Šv. Kotrynos kalnas" },
+        { "q": "Pietinė Graikijos pusiasalio dalis, atskirta Korinto kanalu", "a": "Peloponeso pusiasalis", "note": "TOPO II Europa" }
+      ]
+    },
+    "advanced_landforms": {
+      "title": "Pažangus reljefas (13)",
+      "group": "visual",
+      "cards": [
+        { "q": "Izoliuotas prekambro smiltainio stalakalnis Venesueloje/Gajanoje", "a": "Tepui", "note": "Pvz., Roraima, Auyán-tepui" },
+        { "q": "Vėjo nugludintos lygiagrečios uolų keteros dykumoje", "a": "Jardangas (yardang)", "note": "Luto, Tarimo dykumos" },
+        { "q": "Kupolo kalva su ledo šerdimi amžinajame įšale", "a": "Pingo", "note": "Makenzio delta, Kanada" },
+        { "q": "Ryškiai daugiaspalvės smiltainio juostos (Gansu, Kinija)", "a": "Danxia reljefas", "note": "Zhangye geoparkas" },
+        { "q": "Paskendę V formos upių slėniai statmenai pakrantei (Galisija)", "a": "Rijos pakrantė", "note": "Skirk nuo fjordo!" },
+        { "q": "Ilgos siauros salos lygiagrečiai krantui — paskendę kalnagūbriai (Kroatija)", "a": "Dalmatiškoji pakrantė", "note": "" },
+        { "q": "Baltos kalcio karbonato terasos nuo karštų versmių (Turkija)", "a": "Pamukalė", "note": "Travertinas" },
+        { "q": "Baltos kopos su sezoninėmis turkio lagūnomis (Brazilija)", "a": "Lençóis Maranhenses", "note": "UNESCO 2024" },
+        { "q": "Koncentriniai geologiniai žiedai dykumoje, matomi iš kosmoso (Mauritanija)", "a": "Richat struktūra", "note": "Magminis kupolas, NE krateris!" },
+        { "q": "Didžiausia pasaulio druskos lyguma, veidrodinis efektas (Bolivija)", "a": "Salar de Uyuni", "note": "Ličio trikampis" },
+        { "q": "Spalvingas sieros/druskų kraštovaizdis, ~−125 m (Etiopija)", "a": "Danakilio įduba (Dalolas)", "note": "Afaro riftas" },
+        { "q": "Degantis dujų krateris dykumoje (Turkmėnistanas)", "a": "Darvaza („Pragaro vartai“)", "note": "Karakumai" },
+        { "q": "Sala su endeminiais drakono kraujo medžiais (Jemenas)", "a": "Sokotra", "note": "UNESCO" }
+      ]
+    },
+    "strategic_objects": {
+      "title": "Strateginiai objektai (7)",
+      "group": "visual",
+      "cards": [
+        { "q": "Vienas didžiausių atvirų vario karjerų (Juta, JAV)", "a": "Bingham Canyon", "note": "" },
+        { "q": "Milžiniškas atviras vario karjeras Atakamoje (Čilė)", "a": "Chuquicamata", "note": "" },
+        { "q": "Didžiausia pasaulyje hidroelektrinė (22,5 GW), Jangdzė (Kinija)", "a": "Trijų Tarpeklių HE", "note": "" },
+        { "q": "Dirbtinė žemė Šiaurės jūroje, didžiausias Europos uostas (Nyderlandai)", "a": "Roterdamo Maasvlakte", "note": "" },
+        { "q": "Didžiausia požeminė geležies rūdos kasykla, miestas perkeliamas (Švedija)", "a": "Kiruna", "note": "+ Per Geijer retieji žemių metalai" },
+        { "q": "Arkties nikelio/paladžio miestas, tarša, amžinasis įšalas (Rusija)", "a": "Norilskas", "note": "" },
+        { "q": "Didžiausias pasaulyje tradicinis naftos telkinys (Saudo Arabija)", "a": "Ghawar", "note": "" }
+      ]
+    },
+    "traditional_architecture": {
+      "title": "Tradicinė architektūra (6)",
+      "group": "visual",
+      "cards": [
+        { "q": "Apvalūs molio bendruomeniniai tvirtovės pastatai (Fudzianas, Kinija)", "a": "Tulou", "note": "UNESCO" },
+        { "q": "Kalkakmenio trobelės kūginiais stogais (Alberobelas, Italija)", "a": "Trulli", "note": "Be skiedinio" },
+        { "q": "Daugiaaukščiai molio „dangoraižiai“ oazėje — „dykumos Manhatanas“ (Jemenas)", "a": "Šibamas", "note": "Hadramautas" },
+        { "q": "Perkeliamas veltinio būstas stepėje (Mongolija)", "a": "Jurta (ger)", "note": "" },
+        { "q": "Į lioso uolieną iškasti būstai (Kinija)", "a": "Jaodongas (yaodong)", "note": "Lioso plynaukštė" },
+        { "q": "Įtvirtintas molio gyvenamasis kompleksas Sacharoje (Marokas)", "a": "Ksaras (Aït Benhaddou)", "note": "" }
+      ]
+    },
+    "clouds": {
+      "title": "Debesys (8)",
+      "group": "visual",
+      "cards": [
+        { "q": "Plonos plaukuotos ledo kristalų gijos aukštai (>6 km)", "a": "Cirrus", "note": "" },
+        { "q": "Pieniškas šydas, aplink Saulę — halo; artėja šiltas frontas", "a": "Cirrostratus", "note": "" },
+        { "q": "Audros debesies viršuje išsiplėtęs „priekalas“ ties tropopauze", "a": "Cumulonimbus incus", "note": "" },
+        { "q": "Kabantys maišeliai po priekalu; stipri audra, turbulencija", "a": "Mammatus", "note": "" },
+        { "q": "Nejudantys lęšio/lėkštės debesys virš kalnų (stovinčios bangos)", "a": "Lenticularis", "note": "" },
+        { "q": "Žemas „lentynos“ ar volo debesis prieš škvalo frontą", "a": "Arcus", "note": "" },
+        { "q": "Krituliai, išgaruojantys nepasiekę žemės", "a": "Virga", "note": "" },
+        { "q": "Mėlyna švytinti juosta po saulėlydžio mezosferoje (~80 km)", "a": "Noctilucent (NLC)", "note": "Sidabriškieji debesys" }
+      ]
+    },
+    "volcanoes": {
+      "title": "Ugnikalniai ir lava (8)",
+      "group": "visual",
+      "cards": [
+        { "q": "Sklandi „virvėta“ bazalto lava, mažai klampi (Havajai)", "a": "Pahoehoe", "note": "" },
+        { "q": "Aštri, šlakiška, akmenuota lavos danga", "a": "Aa (ʻaʻā)", "note": "" },
+        { "q": "Plačiais lėkštais šlaitais, skysta bazalto lava (Mauna Loa, Islandija)", "a": "Skydinis ugnikalnis", "note": "" },
+        { "q": "Stačiašlaitis kūgis, lavos ir pelenų sluoksniai, sprogstamas (Fudzi, Pinatubas)", "a": "Stratovulkanas", "note": "" },
+        { "q": "Didelis apvalus įgriuvos dubuo po magmos kameros ištuštėjimo (Santorinis)", "a": "Kaldera", "note": "" },
+        { "q": "Plokščias sprogimo krateris su ežeru; magma + gruntinis vanduo (Eifelis)", "a": "Maaras", "note": "" },
+        { "q": "Vulkaninių purvo srautų upė (Nevado del Ruiz 1985 m.)", "a": "Laharas", "note": "" },
+        { "q": "Karštas dujų ir pelenų srautas 100–700 km/h (Vezuvijus 79 m.)", "a": "Piroklastinis srautas", "note": "" }
+      ]
+    },
+    "glacial": {
+      "title": "Ledyninės formos (9)",
+      "group": "visual",
+      "cards": [
+        { "q": "Puslankio dubuo kalno šlaite, kur gimsta ledynas", "a": "Karas (cirkas)", "note": "" },
+        { "q": "Aštri ketera tarp dviejų karų", "a": "Aretė", "note": "" },
+        { "q": "Piramidinė viršūnė, suformuota kelių karų (Materhornas)", "a": "Karlingas (ragas)", "note": "" },
+        { "q": "U formos platus ledyninis slėnis plokščiu dugnu", "a": "Trogas", "note": "" },
+        { "q": "Pailga nerūšiuotos morenos kalva ledyno tėkmės kryptimi", "a": "Drumlinas", "note": "" },
+        { "q": "Ilgas vingiuotas rūšiuoto smėlio–žvyro gūbrys iš poledyninės upės", "a": "Ozas", "note": "Fliuvioglacialas" },
+        { "q": "Nedidelė smėlio–žvyro kalvelė ledyno krašte (fliuvioglacialas)", "a": "Kamas (keimas)", "note": "" },
+        { "q": "Plati smėlio ir žvyro lyguma priešais ledyną (Pietryčių Lietuva)", "a": "Zandras", "note": "" },
+        { "q": "Kalno viršūnė, kyšanti virš ledo dangos", "a": "Nunatakas", "note": "" }
+      ]
+    },
+    "soils": {
+      "title": "Dirvožemiai (7)",
+      "group": "visual",
+      "cards": [
+        { "q": "Taiga; balkšvas išplautas E horizontas virš rusvo B; rūgštus", "a": "Podzolis (jaurinis)", "note": "" },
+        { "q": "Stepės; storas tamsus humusas (~1 m); derlingiausias (Ukraina)", "a": "Juodžemis (černozemas)", "note": "" },
+        { "q": "Atogrąžos; išplautas, raudonas (Fe/Al oksidai), plonas humusas", "a": "Lateritas / feralsolis", "note": "Nederlingas iškirtus mišką!" },
+        { "q": "Moreninio priemolio, molis išplautas iš A į B; vyraujantis Lietuvoje", "a": "Palvažemis (luvisol)", "note": "" },
+        { "q": "Juodas derlingas dirvožemis iš vulkaninių pelenų (Java, Islandija)", "a": "Andosolis", "note": "" },
+        { "q": "Išsiplečiantis molis, sausą sezoną įtrūksta; medvilnė (Dekanas)", "a": "Vertisolis", "note": "" },
+        { "q": "Raudonas dirvožemis ant kalkakmenio Viduržemio jūros regione", "a": "Terra rossa", "note": "" }
+      ]
+    },
+    "lt_relief": {
+      "title": "🇱🇹 LT Aukštumos ir geologija (9)",
+      "group": "lt",
+      "cards": [
+        { "q": "Aukščiausias Lietuvos taškas (Medininkų aukštuma)", "a": "Aukštojas — 293,84 m", "note": "Vardas nuo 2005 m." },
+        { "q": "Antra aukščiausia Lietuvos kalva (Medininkų aukštuma)", "a": "Kruopynė — 293,57 m", "note": "" },
+        { "q": "Anksčiau klaidingai aukščiausiu laikytas kalnas", "a": "Juozapinės kalnas — 292,83 m", "note": "" },
+        { "q": "Aukščiausias Švenčionių aukštumos taškas", "a": "Nevaišių kalnas — ~289,7 m", "note": "" },
+        { "q": "Aukščiausia Žemaičių aukštumos viršūnė", "a": "Medvėgalis — 234,64 m", "note": "Šatrija — 229,11 m" },
+        { "q": "Aukščiausias Dzūkų aukštumos taškas", "a": "Gedanonių kalnas — ~257 m", "note": "" },
+        { "q": "Aukštuma, suformuota priešpaskutinio apledėjimo", "a": "Medininkų aukštuma", "note": "" },
+        { "q": "Tektoninė struktūra Vakarų Lietuvoje su Kambro nafta (>2 km nuosėdos)", "a": "Baltijos sineklizė", "note": "Pietryčiuose — Mozūrijos–Baltarusijos anteklizė (~220 m)" },
+        { "q": "Permo klintys, Šaltiškių Triaso molis ir Papilės Juros amonitai", "a": "Akmenės kraštas (ŠV Lietuva)", "note": "Devono gipsas — Biržai/Pasvalys" }
+      ]
+    },
+    "lt_water": {
+      "title": "🇱🇹 LT Vandenys ir pelkės (8)",
+      "group": "lt",
+      "cards": [
+        { "q": "Didžiausias Lietuvos ežeras (Dauguvos baseinas!)", "a": "Drūkšiai — 4480 ha", "note": "Ignalinos AE aušinimas" },
+        { "q": "Giliausias Lietuvos ežeras (rininis)", "a": "Tauragnas — 62,5 m", "note": "Aukštaitijos NP" },
+        { "q": "Ilgiausias Lietuvos ežeras", "a": "Asveja — 21,9 km", "note": "Sartai — 14,8 km (ilgiausia kranto linija)" },
+        { "q": "Didžiausias nenuotakus ežeras (Zarasų r.)", "a": "Šventas — 4,4 km²", "note": "" },
+        { "q": "Ilgiausia Lietuvos upė (drenuoja 72 % LT)", "a": "Nemunas — 937 km (LT ~359 km)", "note": "" },
+        { "q": "Didžiausia Lietuvos aukštapelkė (Dzūkija)", "a": "Čepkelių raistas — ~5858 ha", "note": "Valstybinis rezervatas" },
+        { "q": "Pirmoji saugoma teritorija LT (1937 m., UNESCO biosferos rez.)", "a": "Žuvintas", "note": "" },
+        { "q": "Šiaurės Lietuvos Devono gipso karstas (>4000 smegduobių)", "a": "Biržų–Pasvalio regionas", "note": "Kirkilai, Karvės ola" }
+      ]
+    },
+    "lt_protected": {
+      "title": "🇱🇹 LT Saugomos ter., UNESCO ir rieduliai (12)",
+      "group": "lt",
+      "cards": [
+        { "q": "Seniausias nacionalinis parkas (1974 m.)", "a": "Aukštaitijos NP", "note": "Centras Palūšė" },
+        { "q": "Dzūkijos NP centras (1991 m.)", "a": "Marcinkonys", "note": "Didžiausias LT NP" },
+        { "q": "Žemaitijos NP centras (1991 m.)", "a": "Plateliai", "note": "" },
+        { "q": "Kuršių nerijos NP centras (1991 m.)", "a": "Nida", "note": "" },
+        { "q": "Istorinis nacionalinis parkas (1991 m.)", "a": "Trakų istorinis NP", "note": "" },
+        { "q": "UNESCO 1994 m.", "a": "Vilniaus istorinis centras", "note": "" },
+        { "q": "UNESCO 2000 m. (su Rusija)", "a": "Kuršių nerija", "note": "" },
+        { "q": "UNESCO 2004 m.", "a": "Kernavės archeologinė vietovė", "note": "" },
+        { "q": "UNESCO 2005 m. (10 šalių)", "a": "Struvės geodezinis lankas", "note": "Meškonys, Paliepiukai, Gireišiai" },
+        { "q": "UNESCO 2023 m. (5-asis LT objektas)", "a": "Modernistinis Kaunas (1919–1939)", "note": "" },
+        { "q": "Didžiausias Lietuvos riedulys (Skuodo r., 1957 m.)", "a": "Barstyčių (Puokės) akmuo", "note": "~680 t" },
+        { "q": "Antras pagal dydį riedulys (Anykščiai, rapakivis)", "a": "Puntukas", "note": "~265 t" }
+      ]
+    },
+    "lt_economy": {
+      "title": "🇱🇹 LT Ūkis ir energetika (8)",
+      "group": "lt",
+      "cards": [
+        { "q": "Sinchronizacija su Kontinentine Europa (atsijungta nuo BRELL)", "a": "2025 m. vasario 9 d.", "note": "Per LitPol Link" },
+        { "q": "Ignalinos AE 2-as blokas uždarytas", "a": "2009 m. gruodžio 31 d.", "note": "" },
+        { "q": "Klaipėdos SGD terminalas (2014 m., išpirktas 2024 m.)", "a": "„Independence“", "note": "" },
+        { "q": "Elektros jungtys su Švedija ir Lenkija (2015 m.)", "a": "NordBalt (700 MW) ir LitPol Link (500 MW)", "note": "" },
+        { "q": "Hidroakumuliacinė elektrinė Kaišiadorių r.", "a": "Kruonio HAE (~900 MW)", "note": "Statomas 5-as agregatas" },
+        { "q": "Vienintelė naftos perdirbimo gamykla Baltijos šalyse", "a": "Mažeikių NPZ (ORLEN Lietuva)", "note": "Nafta per Būtingę" },
+        { "q": "Azotinių trąšų gamykla Jonavoje", "a": "Achema", "note": "" },
+        { "q": "Cemento gamyba iš Permo klinčių ir Triaso molio", "a": "Naujoji Akmenė", "note": "" }
+      ]
+    }
+  }
+}
