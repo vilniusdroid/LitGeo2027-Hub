@@ -99,6 +99,24 @@ body {
   white-space: nowrap;
 }
 .tb-btn:hover { background: rgba(255, 255, 255, 0.20); }
+.tb-btn:disabled { opacity: 0.85; cursor: progress; }
+.tb-btn-offline {
+  background: rgba(232, 201, 122, 0.16);
+  border-color: rgba(232, 201, 122, 0.45);
+  color: #f7e4b2;
+  font-variant-numeric: tabular-nums;
+}
+.tb-btn-offline:hover { background: rgba(232, 201, 122, 0.28); }
+.tb-btn-offline.is-caching {
+  background: rgba(226, 176, 58, 0.24);
+  border-color: #e8c97a;
+  color: #fff6dc;
+}
+.tb-btn-offline.is-done {
+  background: rgba(78, 173, 130, 0.22);
+  border-color: rgba(78, 173, 130, 0.55);
+  color: #b7f0d4;
+}
 
 /* ── HEADER ── */
 .header {

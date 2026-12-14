@@ -1,4 +1,4 @@
-const CACHE_NAME = 'litgeo-2027-hub-v1';
+const CACHE_NAME = 'litgeo-2027-hub-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -30,6 +30,12 @@ self.addEventListener('activate', event => {
   );
 });
 
+self.addEventListener('message', event => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
+
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -54,14 +60,14 @@ self.addEventListener('fetch', event => {
   }
 
   event.respondWith(
-    caches.match(req).then(cached => {
+    caches.match(req, { ignoreSearch: true }).then(cached => {
       const networkFetch = fetch(req).then(res => {
         if (res && res.status === 200) {
           const clone = res.clone();
           caches.open(CACHE_NAME).then(c => c.put(req, clone));
         }
         return res;
-      }).catch(() => cached);
+      }).catch(() => cached || (req.mode === 'navigate' ? caches.match('./index.html') : undefined));
       return cached || networkFetch;
     })
   );

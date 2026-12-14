@@ -3,6 +3,7 @@
   'use strict';
 
   const STORAGE_KEY = 'litgeo_2027_hub_v1';
+  const SW_CACHE_NAME = 'litgeo-2027-hub-v2';
   const DAY_MS = 86400000;
 
   const app = {
@@ -224,34 +225,205 @@
       fileInput.value = '';
     });
 
+    let isCachingOffline = false;
+
+    async function collectOfflineAssetUrls() {
+      let manifest = app.manifest;
+      if (!manifest || !Array.isArray(manifest.packs)) {
+        manifest = await fetchJSON('./data/objects/manifest.json');
+      }
+      const packFiles = (manifest.packs || []).map(p => p.file).filter(Boolean);
+      const packUrls = packFiles.map(f => `./data/objects/${f}`);
+
+      let allObjects = app.objects;
+      if (!allObjects || !allObjects.length) {
+        const loaded = await Promise.all(
+          packUrls.map(u => fetchJSON(u).catch(() => []))
+        );
+        allObjects = loaded.flat();
+      }
+
+      const coreUrls = Array.from(new Set([
+        './',
+        './index.html',
+        './styles.css',
+        './app.js',
+        './manifest.json',
+        './icon.svg',
+        './data/plan.json',
+        './data/capitals.json',
+        './data/topo.json',
+        './data/exams.json',
+        './data/reference.json',
+        './data/world_countries.geojson',
+        './data/objects/manifest.json',
+        ...packUrls,
+      ]));
+
+      const rawImages = allObjects
+        .map(o => o && o.image)
+        .filter(Boolean)
+        .map(p => (p.startsWith('./') || p.startsWith('http') ? p : './' + p));
+      rawImages.push('./images/objects/placeholder.svg');
+      const imageUrls = Array.from(new Set(rawImages));
+
+      return { coreUrls, imageUrls };
+    }
+
+    async function fetchAndCacheWithRetry(cache, fullUrl, retries = 1) {
+      for (let attempt = 0; attempt <= retries; attempt++) {
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 15000);
+        try {
+          const res = await fetch(fullUrl, { signal: ctrl.signal });
+          clearTimeout(tid);
+          const ct = (res.headers.get('content-type') || '').toLowerCase();
+          const isFallbackSvg = !fullUrl.endsWith('.svg') && ct.includes('svg');
+          if (res && res.ok && !isFallbackSvg) {
+            await cache.put(fullUrl, res.clone());
+            return true;
+          }
+        } catch (e) {
+          clearTimeout(tid);
+        }
+        if (attempt < retries) {
+          await new Promise(r => setTimeout(r, 400));
+        }
+      }
+      return false;
+    }
+
+    async function refreshOfflineCacheStatus() {
+      if (!('caches' in window) || isCachingOffline) return;
+      const btn = document.getElementById('btnCacheOffline');
+      const badge = document.getElementById('offlineBadge');
+      if (!btn || !app.objects.length) return;
+      try {
+        const { imageUrls } = await collectOfflineAssetUrls();
+        const cache = await caches.open(SW_CACHE_NAME);
+        const keys = await cache.keys();
+        const cachedSet = new Set(keys.map(r => r.url));
+        const totalImgs = imageUrls.length;
+        let cachedImgs = 0;
+        for (const rel of imageUrls) {
+          const full = new URL(rel, location.href).href;
+          if (cachedSet.has(full)) cachedImgs++;
+        }
+        if (totalImgs > 0 && cachedImgs >= totalImgs) {
+          btn.classList.add('is-done');
+          btn.classList.remove('is-caching');
+          btn.textContent = `✅ Offline paruošta (${cachedImgs}/${totalImgs})`;
+          if (badge) badge.textContent = `✈️ 100% Offline (${cachedImgs} nuotr.)`;
+        } else if (cachedImgs > 0) {
+          btn.classList.remove('is-done', 'is-caching');
+          btn.textContent = `📥 Atsisiųsti viską offline (${cachedImgs}/${totalImgs})`;
+        } else {
+          btn.classList.remove('is-done', 'is-caching');
+          btn.textContent = '📥 Atsisiųsti viską offline';
+        }
+      } catch (e) {
+        // Ignore status check failures on restricted contexts
+      }
+    }
+
+    app.refreshOfflineCacheStatus = refreshOfflineCacheStatus;
+
     document.getElementById('btnCacheOffline').addEventListener('click', async () => {
+      if (isCachingOffline) return;
       if (!('caches' in window)) {
-        toast('Naršyklė nepalaiko Cache API.');
+        toast('Naršyklė nepalaiko Cache API (atidaryk per HTTPS arba localhost).');
         return;
       }
       const btn = document.getElementById('btnCacheOffline');
-      btn.textContent = '⏳ Kraunama...';
+      const badge = document.getElementById('offlineBadge');
+      isCachingOffline = true;
+      btn.disabled = true;
+      btn.classList.remove('is-done');
+      btn.classList.add('is-caching');
+      btn.textContent = '⏳ Ruošiama...';
+
       try {
-        const cache = await caches.open('litgeo-2027-hub-v1');
-        const packUrls = (app.manifest?.packs || []).map(p => `./data/objects/${p.file}`);
-        const imgUrls = app.objects
-          .map(o => o.image)
-          .filter(Boolean)
-          .map(p => (p.startsWith('./') ? p : './' + p));
-        const uniqueUrls = Array.from(new Set([...packUrls, ...imgUrls]));
-        let done = 0;
-        const chunk = 16;
-        for (let i = 0; i < uniqueUrls.length; i += chunk) {
-          const slice = uniqueUrls.slice(i, i + chunk);
-          await Promise.allSettled(slice.map(u => cache.add(u)));
-          done += slice.length;
-          btn.textContent = `⏳ ${Math.min(done, uniqueUrls.length)}/${uniqueUrls.length}`;
+        if (navigator.storage && navigator.storage.persist) {
+          navigator.storage.persist().catch(() => {});
         }
-        btn.textContent = '✅ Paruošta skrydžiui!';
-        toast(`Išsaugota ${uniqueUrls.length} failų darbui be interneto!`);
+        if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        }
+
+        const { coreUrls, imageUrls } = await collectOfflineAssetUrls();
+        const cache = await caches.open(SW_CACHE_NAME);
+        const existingKeys = await cache.keys();
+        const cachedSet = new Set(existingKeys.map(r => r.url));
+
+        // 1. Ensure app shell + all JSON/GeoJSON data files are cached first
+        const missingCore = coreUrls
+          .map(u => new URL(u, location.href).href)
+          .filter(full => !cachedSet.has(full));
+        for (let i = 0; i < missingCore.length; i += 6) {
+          const slice = missingCore.slice(i, i + 6);
+          await Promise.allSettled(
+            slice.map(async full => {
+              const ok = await fetchAndCacheWithRetry(cache, full, 1);
+              if (ok) cachedSet.add(full);
+            })
+          );
+        }
+
+        // 2. Fetch and cache ALL unique images from /data/objects/*.json with live counter
+        const fullImages = imageUrls.map(u => new URL(u, location.href).href);
+        const total = fullImages.length;
+        let done = 0;
+        let failed = 0;
+        const toFetch = [];
+        for (const full of fullImages) {
+          if (cachedSet.has(full)) {
+            done++;
+          } else {
+            toFetch.push(full);
+          }
+        }
+
+        const updateCounter = () => {
+          btn.textContent = `⏳ ${done}/${total}`;
+          if (badge) badge.textContent = `Atsisiunčiama offline: ${done}/${total}`;
+        };
+        updateCounter();
+
+        let cursor = 0;
+        const CONCURRENCY = 8;
+        const workers = Array.from({ length: Math.min(CONCURRENCY, toFetch.length) }, async () => {
+          while (cursor < toFetch.length) {
+            const idx = cursor++;
+            const full = toFetch[idx];
+            const ok = await fetchAndCacheWithRetry(cache, full, 1);
+            if (ok) {
+              done++;
+            } else {
+              failed++;
+            }
+            updateCounter();
+          }
+        });
+        await Promise.all(workers);
+
+        btn.classList.remove('is-caching');
+        if (failed === 0) {
+          btn.classList.add('is-done');
+          btn.textContent = `✅ Offline paruošta (${done}/${total})`;
+          if (badge) badge.textContent = `✈️ 100% Offline (${done} nuotr.)`;
+          toast(`Visi duomenys ir ${done}/${total} nuotraukų išsaugoti darbui be interneto!`);
+        } else {
+          btn.textContent = `⚠️ ${done}/${total} (spausk tęsti)`;
+          if (badge) badge.textContent = `Talpykloje: ${done}/${total} nuotr.`;
+          toast(`Išsaugota ${done}/${total} nuotraukų (${failed} nepavyko — spausk dar kartą tęsti).`);
+        }
       } catch (err) {
-        btn.textContent = '✈️ Offline talpykla';
-        toast('Dalis failų jau išsaugota talpykloje.');
+        btn.classList.remove('is-caching');
+        btn.textContent = '📥 Atsisiųsti viską offline';
+        toast('Nepavyko atsisiųsti visų failų — patikrink interneto ryšį.');
+      } finally {
+        isCachingOffline = false;
+        btn.disabled = false;
       }
     });
 
@@ -1770,6 +1942,7 @@
 
       buildAllDecks();
       renderAll();
+      if (app.refreshOfflineCacheStatus) app.refreshOfflineCacheStatus();
     } catch (err) {
       console.error('LitGeo Hub boot error:', err);
       document.getElementById('planContainer').innerHTML = `
